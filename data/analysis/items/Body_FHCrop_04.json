@@ -1,0 +1,55 @@
+{
+  "item_id": "31019968",
+  "name": "Tie Dye T-shirt",
+  "metadata": {
+    "item_id": "31019968",
+    "name": "Tie Dye T-shirt",
+    "release_date": "2024-11-06",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2411 OES",
+    "game_item_id": "Item_Body_FHCrop_04_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_FHCrop_04"
+  },
+  "tags": {
+    "description": "This is a cropped t-shirt with a blue and white tie-dye spiral pattern. The shirt has a round neckline and short sleeves, creating a casual and comfortable look.",
+    "description_ko": "블루와 화이트 색상의 타이다이 나선형 패턴이 있는 크롭 티셔츠입니다. 라운드 네크라인과 반팔 소매로 캐주얼하고 편안한 룩을 연출합니다.",
+    "item_type": "tshirt",
+    "color": "blue",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "other",
+    "fit": "cropped",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:49:50.749Z"
+}

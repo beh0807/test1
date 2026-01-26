@@ -1,0 +1,56 @@
+{
+  "item_id": "11050379",
+  "name": "PGC 2025 Night Vanguard Jacket",
+  "metadata": {
+    "item_id": "11050379",
+    "name": "PGC 2025 Night Vanguard Jacket",
+    "release_date": "2025-11-05",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2511 PGC : Pick'em",
+    "game_item_id": "Item_Jacket_25PGCM_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_25PGCM_01"
+  },
+  "tags": {
+    "description": "This is a black jacket with gold armored accents on the chest and shoulders, giving it a futuristic and combat-ready look. The jacket features long sleeves with text detail on the cuffs and a high, possibly turtleneck-style collar.",
+    "description_ko": "가슴과 어깨에 금색 갑옷 장식이 있어 미래지향적이면서도 전투 준비가 된 듯한 느낌을 주는 검은색 재킷입니다. 커프스에 텍스트 디테일이 있는 긴소매와 하이넥 또는 터틀넥 스타일의 칼라가 특징입니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "turtleneck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:35:41.108Z"
+}

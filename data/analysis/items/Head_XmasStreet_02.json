@@ -1,0 +1,66 @@
+{
+  "item_id": "31060055",
+  "name": "Pom Pom Penguin Beanie",
+  "metadata": {
+    "item_id": "31060055",
+    "name": "Pom Pom Penguin Beanie",
+    "release_date": "2025-12-03",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2512 OES",
+    "game_item_id": "Item_Head_XmasStreet_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_XmasStreet_02"
+  },
+  "tags": {
+    "description": "A gray knitted beanie features a penguin design on the front with a white face and an orange beak. It also has a pom-pom on top and two more dangling from the bottom.",
+    "description_ko": "앞면에 흰색 얼굴과 주황색 부리가 있는 펭귄 디자인이 특징인 회색 니트 비니입니다. 또한 상단에 폼폼이 있고 하단에 두 개가 더 매달려 있습니다.",
+    "item_type": "hat",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "orange",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "pom-pom"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "pom-pom",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:13:00.620Z"
+}

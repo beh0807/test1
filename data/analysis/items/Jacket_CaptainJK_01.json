@@ -1,0 +1,85 @@
+{
+  "item_id": "11050262",
+  "name": "Captain's Jacket",
+  "metadata": {
+    "item_id": "11050262",
+    "name": "Captain's Jacket",
+    "release_date": "2023-07-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Marine Look",
+    "game_item_id": "Item_Jacket_CaptainJK_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_CaptainJK_01"
+  },
+  "tags": {
+    "description": "This is a white military-style jacket with gold buttons and black accents on the collar, shoulders, and cuffs. It features multiple medals and badges, contributing to its formal and decorative appearance.",
+    "description_ko": "흰색 밀리터리 스타일 재킷으로 금색 단추와 검은색 액센트가 칼라, 어깨 및 커프에 있습니다. 여러 개의 메달과 배지가 달려 있어 포멀하고 장식적인 외관을 연출합니다.",
+    "item_type": "jacket",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "decorative"
+    ],
+    "feature": [
+      "badge"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "decorative",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "badge",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:29:30.906Z"
+}

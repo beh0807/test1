@@ -1,0 +1,58 @@
+{
+  "item_id": "11040082",
+  "name": "Bunny Express Delivery Gloves",
+  "metadata": {
+    "item_id": "11040082",
+    "name": "Bunny Express Delivery Gloves",
+    "release_date": "2022-04-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2022-04 Mayday",
+    "game_item_id": "Item_Hands_T_Laborday22_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_T_Laborday22_01"
+  },
+  "tags": {
+    "description": "These are black leather gloves with orange accents and hard knuckle protectors. They appear to be designed for combat or high-impact activities.",
+    "description_ko": "주황색 액센트와 단단한 너클 프로텍터가 있는 검은색 가죽 장갑입니다. 전투 또는 높은 충격 활동을 위해 설계된 것으로 보입니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "orange"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:07:55.414Z"
+}

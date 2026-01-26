@@ -1,0 +1,58 @@
+{
+  "item_id": "31040026",
+  "name": "Stranded Pilot Gloves",
+  "metadata": {
+    "item_id": "31040026",
+    "name": "Stranded Pilot Gloves",
+    "release_date": "2024-05-14",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2405 OES",
+    "game_item_id": "Item_Hands_E_11_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_E_11"
+  },
+  "tags": {
+    "description": "These are a pair of dark leather gloves with brown accents, silver metal accents over the fingers, and padding on the knuckles. The gloves have a glossy texture and a modern, rugged design.",
+    "description_ko": "손등에는 갈색 액센트, 손가락 위에는 은색 금속 액센트, 너클에는 패딩이 있는 어두운색 가죽 장갑 한 켤레입니다. 장갑은 광택이 있는 질감과 현대적이고 견고한 디자인을 가지고 있습니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "brown",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:00:32.031Z"
+}

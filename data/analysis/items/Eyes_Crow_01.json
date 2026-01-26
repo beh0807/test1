@@ -1,0 +1,51 @@
+{
+  "item_id": "11080112",
+  "name": "Mystic Maven's Eye Mask",
+  "metadata": {
+    "item_id": "11080112",
+    "name": "Mystic Maven's Eye Mask",
+    "release_date": "2025-03-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2503 Magical : Store",
+    "game_item_id": "Item_Eyes_Crow_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Crow_01"
+  },
+  "tags": {
+    "description": "A black masquerade mask with a stylized shape and golden leaf pattern around the eye holes. A golden teardrop-shaped accent sits to the side, adding a touch of elegance.",
+    "description_ko": "눈 주위 구멍에 금색 잎사귀 패턴이 있는 스타일리시한 모양의 검은색 가면 무도회 마스크입니다. 우아함을 더하는 금색 눈물방울 모양의 액센트가 옆에 있습니다.",
+    "item_type": "glasses",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "retro",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:06:03.677Z"
+}

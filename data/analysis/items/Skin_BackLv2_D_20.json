@@ -1,0 +1,68 @@
+{
+  "item_id": "32031039",
+  "name": "Stranded Pilot Backpack (Level 2)",
+  "metadata": {
+    "item_id": "32031039",
+    "name": "Stranded Pilot Backpack (Level 2)",
+    "release_date": "2024-05-14",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2405 OES",
+    "game_item_id": "Item_Skin_BackLv2_D_20_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_D_20"
+  },
+  "tags": {
+    "description": "A vintage khaki backpack with a brown leather base, featuring a \"MYLTA AIRWAYS\" logo patch on the front and a circular emblem with a red airplane on the top. It has a zippered front pocket and adjustable straps.",
+    "description_ko": "빈티지 카키색 백팩으로, 갈색 가죽 베이스와 앞면에 \"MYLTA AIRWAYS\" 로고 패치가 특징이며 상단에는 빨간색 비행기가 있는 원형 엠블럼이 있습니다. 앞면에 지퍼 포켓이 있고 스트랩은 조절 가능합니다.",
+    "item_type": "backpack",
+    "color": "beige",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "muted",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "patch",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:18:26.214Z"
+}

@@ -1,0 +1,67 @@
+{
+  "item_id": "11060117",
+  "name": "Dinoland Mascot Head (Blue)",
+  "metadata": {
+    "item_id": "11060117",
+    "name": "Dinoland Mascot Head (Blue)",
+    "release_date": "2021-07-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN PC Cafe Event",
+    "game_item_id": "Item_Head_Dino_03_C",
+    "category": "Multislot",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "Mask",
+    "constraint_slotnames_hide": "Eyes",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Dino_03"
+  },
+  "tags": {
+    "description": "This is a cartoonish dinosaur head mask in light blue. It has a red fin, white horns, and a red bandana around its neck. The overall style is cute and playful.",
+    "description_ko": "이것은 연한 파란색의 만화 같은 공룡 머리 마스크입니다. 빨간색 지느러미, 흰색 뿔, 목에 빨간색 반다나가 있습니다. 전반적인 스타일은 귀엽고 장난스럽습니다.",
+    "item_type": "hood",
+    "color": "blue",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "dot",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [
+      "scarf"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:42:40.865Z"
+}

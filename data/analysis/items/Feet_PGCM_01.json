@@ -1,0 +1,67 @@
+{
+  "item_id": "11030371",
+  "name": "PGC 2023 Emperor's Storm Boots",
+  "metadata": {
+    "item_id": "11030371",
+    "name": "PGC 2023 Emperor's Storm Boots",
+    "release_date": "2023-10-11",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "2023 PGC",
+    "game_item_id": "Item_Feet_PGCM_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_PGCM_01"
+  },
+  "tags": {
+    "description": "These black, knee-high boots feature a lace-up design with metal grommets and a ridged toe and heel. A black, ribbed knit sock-like material extends from the top of the boot, adding a unique style.",
+    "description_ko": "이 검은색 무릎 높이의 부츠는 금속 아일렛이 있는 레이스업 디자인과 능선 모양의 발가락과 뒤꿈치가 특징입니다. 독특한 스타일을 더해주는 검은색 골지 니트 양말 같은 소재가 부츠 상단에서 뻗어 있습니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "gold",
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "knit",
+      "leather",
+      "metal",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "buckle",
+      "lace",
+      "padding",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:53:49.921Z"
+}

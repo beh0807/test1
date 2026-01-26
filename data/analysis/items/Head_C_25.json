@@ -1,0 +1,64 @@
+{
+  "item_id": "31060033",
+  "name": "Retro Rewind Hat",
+  "metadata": {
+    "item_id": "31060033",
+    "name": "Retro Rewind Hat",
+    "release_date": "2023-01-18",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2301 PHQ",
+    "game_item_id": "Item_Head_C_25_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_C_25"
+  },
+  "tags": {
+    "description": "This is a baseball cap with a white front panel featuring a blue smiley face graphic, an orange brim, and denim-blue side and back panels. It has a casual, worn appearance.",
+    "description_ko": "파란색 스마일리 페이스 그래픽이 있는 흰색 전면 패널, 주황색 챙, 데님 블루 측면 및 후면 패널이 있는 야구 모자입니다. 캐주얼하고 낡은 느낌을 줍니다.",
+    "item_type": "cap",
+    "color": "white",
+    "secondary_colors": [
+      "blue",
+      "orange"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:11:45.019Z"
+}

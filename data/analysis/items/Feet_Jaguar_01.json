@@ -1,0 +1,53 @@
+{
+  "item_id": "11030296",
+  "name": "Desert Grifter Boots",
+  "metadata": {
+    "item_id": "11030296",
+    "name": "Desert Grifter Boots",
+    "release_date": "2022-07-13",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Deston Pass",
+    "game_item_id": "Item_Feet_Jaguar_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Jaguar_01"
+  },
+  "tags": {
+    "description": "These are mid-calf black military-style boots with a worn, dirty look, featuring a lace-up closure and a thick, rugged sole. The laces are wrapped around the top of the boot.",
+    "description_ko": "미드 카프 길이의 검은색 밀리터리 스타일 부츠로, 닳고 더러워진 모습이 특징이며, 끈으로 묶는 형태이고 두껍고 튼튼한 밑창이 달려 있습니다. 신발 끈은 부츠 상단에 감겨 있습니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:49:17.490Z"
+}

@@ -1,0 +1,56 @@
+{
+  "item_id": "11010578",
+  "name": "W.I.A Hot Love Top",
+  "metadata": {
+    "item_id": "11010578",
+    "name": "W.I.A Hot Love Top",
+    "release_date": "2024-04-09",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration WIA",
+    "game_item_id": "Item_Body_SV_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_SV_01"
+  },
+  "tags": {
+    "description": "This is a pink cropped top featuring an off-shoulder design with thin straps and detached short sleeves. It showcases colorful graphic prints including hearts, flames, and the text 'L.A' and 'Loneliness is Safer'.",
+    "description_ko": "얇은 스트랩과 분리된 반소매가 있는 오프숄더 디자인의 핑크색 크롭탑입니다. 하트, 불꽃, 'L.A' 및 'Loneliness is Safer'라는 텍스트를 포함한 다채로운 그래픽 프린트가 특징입니다.",
+    "item_type": "blouse",
+    "color": "pink",
+    "secondary_colors": [
+      "blue",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "cropped",
+    "neckline": "off-shoulder",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:57:04.870Z"
+}

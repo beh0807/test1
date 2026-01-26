@@ -1,0 +1,77 @@
+{
+  "item_id": "11030341",
+  "name": "Fluffy Demon Clogs",
+  "metadata": {
+    "item_id": "11030341",
+    "name": "Fluffy Demon Clogs",
+    "release_date": "2023-05-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2305 PastelGoth",
+    "game_item_id": "Item_Feet_Nurse_06_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Nurse_06"
+  },
+  "tags": {
+    "description": "This image showcases a pair of purple Crocs adorned with spiked studs, paired with knee-high socks featuring a teal and black checkered pattern. The overall aesthetic leans towards a punk or edgy style.",
+    "description_ko": "이 이미지는 스파이크 스터드로 장식된 보라색 크록스와 청록색과 검은색 체크무늬가 있는 무릎 높이 양말을 보여줍니다. 전체적인 미학은 펑크 또는 엣지 스타일로 기울어집니다.",
+    "item_type": "socks",
+    "color": "purple",
+    "secondary_colors": [
+      "black",
+      "teal"
+    ],
+    "palette": "bright",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "scary",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "spiked"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "spiked",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:51:57.171Z"
+}

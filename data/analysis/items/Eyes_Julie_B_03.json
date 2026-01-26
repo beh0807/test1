@@ -1,0 +1,50 @@
+{
+  "item_id": "11080046",
+  "name": "Julie's Infiltrator Glasses",
+  "metadata": {
+    "item_id": "11080046",
+    "name": "Julie's Infiltrator Glasses",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Eyes_Julie_B_03_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Julie_B_03"
+  },
+  "tags": {
+    "description": "These are black sunglasses with round lenses. They have a retro style with a dark, muted palette.",
+    "description_ko": "둥근 렌즈가 있는 검은색 선글라스입니다. 어둡고 차분한 팔레트로 레트로 스타일을 가지고 있습니다.",
+    "item_type": "sunglasses",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:02:37.173Z"
+}

@@ -1,0 +1,65 @@
+{
+  "item_id": "11030056",
+  "name": "Madsy BG1 Chasers",
+  "metadata": {
+    "item_id": "11030056",
+    "name": "Madsy BG1 Chasers",
+    "release_date": "2019-06-26",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Oliver Jones Edition",
+    "game_item_id": "Item_Feet_E_05_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_E_05"
+  },
+  "tags": {
+    "description": "The image shows a pair of high-top sneakers with a gray base overlaid with red and blue camouflage patterns. They have white accents and gray laces, with a patch logo near the top.",
+    "description_ko": "이미지에는 빨간색과 파란색 위장 패턴이 오버레이된 회색 베이스의 하이탑 스니커즈 한 켤레가 보입니다. 흰색 액센트와 회색 끈이 있으며 상단 근처에 패치 로고가 있습니다.",
+    "item_type": "sneakers",
+    "color": "gray",
+    "secondary_colors": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "camouflage",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace",
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:35:26.758Z"
+}

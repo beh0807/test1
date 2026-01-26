@@ -1,0 +1,71 @@
+{
+  "item_id": "11020256",
+  "name": "LISA's BLACKPINK Skirt",
+  "metadata": {
+    "item_id": "11020256",
+    "name": "LISA's BLACKPINK Skirt",
+    "release_date": "2021-08-04",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "BLACKPINK",
+    "game_item_id": "Item_Legs_BPLisa_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BPLisa_01"
+  },
+  "tags": {
+    "description": "A light blue denim pleated skirt with a black belt and silver chain detail. The skirt features a small front pocket, and white stitching is visible along the bottom hem and pocket outline.",
+    "description_ko": "밝은 파란색 데님 플리츠 스커트로, 검은색 벨트와 은색 체인 디테일이 있습니다. 스커트는 작은 앞주머니가 있으며, 밑단과 주머니 윤곽을 따라 흰색 스티치가 보입니다.",
+    "item_type": "skirt",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "built-in-belt",
+      "pocket"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:16:24.371Z"
+}

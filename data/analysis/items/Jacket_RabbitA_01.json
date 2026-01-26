@@ -1,0 +1,54 @@
+{
+  "item_id": "11050129",
+  "name": "Floptop Hoodie",
+  "metadata": {
+    "item_id": "11050129",
+    "name": "Floptop Hoodie",
+    "release_date": "2020-09-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Lunar 2020",
+    "game_item_id": "Item_Jacket_RabbitA_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Hands",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_RabbitA_01"
+  },
+  "tags": {
+    "description": "This is a gray, long coat with a hood featuring bunny ears, giving it a unique and slightly whimsical appearance. It has a fitted silhouette and various buckles and straps for added detail.",
+    "description_ko": "이것은 토끼 귀가 달린 후드가 달린 회색 롱 코트로 독특하고 약간 기발한 외관을 제공합니다. 몸에 꼭 맞는 실루엣과 추가 디테일을 위한 다양한 버클과 스트랩이 있습니다.",
+    "item_type": "coat",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "hood",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:22:44.604Z"
+}

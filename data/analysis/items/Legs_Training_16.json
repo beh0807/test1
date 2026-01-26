@@ -1,0 +1,71 @@
+{
+  "item_id": "11020388",
+  "name": "Aston Martin Sweatpants",
+  "metadata": {
+    "item_id": "11020388",
+    "name": "Aston Martin Sweatpants",
+    "release_date": "2023-08-09",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "2308 Aston Martin",
+    "game_item_id": "Item_Legs_Training_16_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Training_16"
+  },
+  "tags": {
+    "description": "These are gray trackpants with a jogger fit, featuring ribbed cuffs and a drawstring waistband. A subtle logo is placed on the upper right leg, and there's a panel design around the knee area.",
+    "description_ko": "조거 핏의 회색 트랙팬츠로, 리브 커프스와 드로스트링 허리 밴드가 특징입니다. 오른쪽 다리 상단에 미묘한 로고가 있으며, 무릎 부분에는 패널 디자인이 있습니다.",
+    "item_type": "trackpants",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "drawstring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "drawstring",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:24:01.378Z"
+}

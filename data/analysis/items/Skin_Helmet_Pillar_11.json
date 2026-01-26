@@ -1,0 +1,56 @@
+{
+  "item_id": "12031137",
+  "name": "PCS7 - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031137",
+    "name": "PCS7 - Helmet (Level 2)",
+    "release_date": "2022-09-07",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PCS7",
+    "game_item_id": "Item_Skin_Helmet_Pillar_11_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Pillar_11"
+  },
+  "tags": {
+    "description": "The black and white helmet features a unique graphic pattern with distorted lettering and a halftone dot effect on one side. A colorful logo is visible near the helmet's edge, and it has a chinstrap with buckle.",
+    "description_ko": "검은색과 흰색 헬멧은 독특한 그래픽 패턴이 특징이며, 한쪽 면에는 왜곡된 글자와 하프톤 점 효과가 있습니다. 헬멧 가장자리 근처에는 다채로운 로고가 보이며 버클이 달린 턱끈이 있습니다.",
+    "item_type": "helmet",
+    "color": "black",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:15:14.752Z"
+}

@@ -1,0 +1,70 @@
+{
+  "item_id": "12031074",
+  "name": "Baa'd Dreams - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031074",
+    "name": "Baa'd Dreams - Helmet (Level 2)",
+    "release_date": "2021-04-28",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pajama",
+    "game_item_id": "Item_Skin_Helmet_F_A_24_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_A_24"
+  },
+  "tags": {
+    "description": "This is a combat helmet with a playful design, featuring a light blue base color resembling a cloudy sky, adorned with cartoon sheep wearing rainbow sweaters and scattered stars. It has a military style shape with black straps and buckles.",
+    "description_ko": "구름 낀 하늘을 연상시키는 밝은 파란색 바탕에 무지개 스웨터를 입은 만화 양과 흩뿌려진 별들이 장식된 장난스러운 디자인의 전투 헬멧입니다. 검은색 스트랩과 버클이 있는 밀리터리 스타일의 모양을 하고 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "blue",
+    "secondary_colors": [
+      "beige",
+      "black",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:11:36.163Z"
+}

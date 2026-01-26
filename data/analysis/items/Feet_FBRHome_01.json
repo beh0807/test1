@@ -1,0 +1,49 @@
+{
+  "item_id": "11030110",
+  "name": "Schwizard's Moonglow Slippers",
+  "metadata": {
+    "item_id": "11030110",
+    "name": "Schwizard's Moonglow Slippers",
+    "release_date": "2020-03-18",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "FBR - Wizard",
+    "game_item_id": "Item_Feet_FBRHome_01_C",
+    "category": "Feet",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_FBRHome_01"
+  },
+  "tags": {
+    "description": "A pair of gray fuzzy slippers with a gold crescent moon design on the front. They appear soft and comfortable.",
+    "description_ko": "앞면에 금색 초승달 디자인이 있는 회색의 푹신한 슬리퍼 한 켤레입니다. 부드럽고 편안해 보입니다.",
+    "item_type": "shorts",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:38:31.865Z"
+}

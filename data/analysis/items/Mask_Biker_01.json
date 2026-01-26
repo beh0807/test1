@@ -1,0 +1,55 @@
+{
+  "item_id": "11070009",
+  "name": "Biker Bone Mask",
+  "metadata": {
+    "item_id": "11070009",
+    "name": "Biker Bone Mask",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Regular Supply System 1809",
+    "game_item_id": "Item_Mask_Biker_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Biker_01"
+  },
+  "tags": {
+    "description": "This is a dark gray cloth mask with a stylized white graphic print resembling a monstrous grin or teeth, giving it a frightening appearance. It covers the lower half of the face and is likely made of fabric.",
+    "description_ko": "무시무시한 미소 또는 이빨을 연상시키는 스타일화된 흰색 그래픽 프린트가 있는 짙은 회색 천 마스크입니다. 얼굴 하반부를 가리고 있으며 천으로 만들어졌을 가능성이 높습니다.",
+    "item_type": "mask",
+    "color": "gray",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:50:21.796Z"
+}

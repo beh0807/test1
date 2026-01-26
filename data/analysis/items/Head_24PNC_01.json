@@ -1,0 +1,60 @@
+{
+  "item_id": "11060217",
+  "name": "PNC 2024 Golf Visor",
+  "metadata": {
+    "item_id": "11060217",
+    "name": "PNC 2024 Golf Visor",
+    "release_date": "2024-09-04",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "2409 Esports : Store",
+    "game_item_id": "Item_Head_24PNC_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_24PNC_01"
+  },
+  "tags": {
+    "description": "This is a green and black visor with a checkerboard band. The visor has a green honeycomb pattern with yellow accents and a dark trim.",
+    "description_ko": "체커보드 밴드가 있는 녹색 및 검은색 바이저입니다. 바이저에는 노란색 악센트가 있는 녹색 벌집 패턴과 어두운색 트림이 있습니다.",
+    "item_type": "hat",
+    "color": "green",
+    "secondary_colors": [
+      "black",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:47:27.342Z"
+}

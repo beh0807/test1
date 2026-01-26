@@ -1,0 +1,77 @@
+{
+  "item_id": "11020284",
+  "name": "TUBE's Pants",
+  "metadata": {
+    "item_id": "11020284",
+    "name": "TUBE's Pants",
+    "release_date": "2021-12-01",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "KAKAO FRIENDS",
+    "game_item_id": "Item_Legs_Training_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Training_03"
+  },
+  "tags": {
+    "description": "These yellow trackpants feature a dotted pattern and ribbed cuffs with the word 'TUBE' printed around the ankles. They appear to be a casual and sporty piece of clothing.",
+    "description_ko": "이 노란색 트랙팬츠는 점선 패턴과 발목 주위에 'TUBE'라는 단어가 인쇄된 골지 커프스가 특징입니다. 캐주얼하고 스포티한 느낌을 주는 의류입니다.",
+    "item_type": "trackpants",
+    "color": "yellow",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:17:57.104Z"
+}

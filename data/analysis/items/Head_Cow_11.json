@@ -1,0 +1,56 @@
+{
+  "item_id": "11060260",
+  "name": "Casual Rancher Hat",
+  "metadata": {
+    "item_id": "11060260",
+    "name": "Casual Rancher Hat",
+    "release_date": "2026-01-07",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2601 Off Range : SurvivorPass",
+    "game_item_id": "Item_Head_Cow_11_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Cow_11"
+  },
+  "tags": {
+    "description": "This is a burgundy cowboy hat with a braided black band. It appears worn and has a rugged look.",
+    "description_ko": "검은색 꼬임 밴드가 있는 버건디 카우보이 모자입니다. 낡고 험악한 모습입니다.",
+    "item_type": "hat",
+    "color": "purple",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt"
+    ],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:49:51.484Z"
+}

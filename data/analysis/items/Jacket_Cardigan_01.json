@@ -1,0 +1,67 @@
+{
+  "item_id": "11050285",
+  "name": "Mingle 'n Jingle Sweater",
+  "metadata": {
+    "item_id": "11050285",
+    "name": "Mingle 'n Jingle Sweater",
+    "release_date": "2023-12-06",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2312 Christmas",
+    "game_item_id": "Item_Jacket_Cardigan_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Cardigan_01"
+  },
+  "tags": {
+    "description": "This is a knitted green cardigan with a v-neck and long sleeves. The cardigan features a cable knit pattern and has dark buttons. A Santa and reindeer pin is attached to the chest.",
+    "description_ko": "V넥과 긴소매가 있는 니트 그린 카디건입니다. 케이블 니트 패턴이 특징이며 어두운 색상의 단추가 있습니다. 산타와 순록 핀이 가슴에 부착되어 있습니다.",
+    "item_type": "cardigan",
+    "color": "green",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "v-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "cable knit"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "cable knit",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:30:34.179Z"
+}

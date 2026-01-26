@@ -1,0 +1,67 @@
+{
+  "item_id": "11030532",
+  "name": "Time Keeper's Boots",
+  "metadata": {
+    "item_id": "11030532",
+    "name": "Time Keeper's Boots",
+    "release_date": "2026-02-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2602 Spring Fest : Workshop",
+    "game_item_id": "Item_Feet_CyberKnot_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_CyberKnot_01"
+  },
+  "tags": {
+    "description": "A pair of chunky black boots with light blue accents on the soles and around the ankles, paired with stockings. One leg features a large dragon tattoo.",
+    "description_ko": "두툼한 검은색 부츠는 밑창과 발목 주위에 밝은 파란색 악센트가 있으며 스타킹과 짝을 이룹니다. 한쪽 다리에는 큰 용 문신이 있습니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "beige",
+      "blue",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sci-fi",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:03:10.817Z"
+}

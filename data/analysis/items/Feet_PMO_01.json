@@ -1,0 +1,74 @@
+{
+  "item_id": "11030502",
+  "name": "G-DRAGON's Boots",
+  "metadata": {
+    "item_id": "11030502",
+    "name": "G-DRAGON's Boots",
+    "release_date": "2025-09-10",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration G-Dragon",
+    "game_item_id": "Item_Feet_PMO_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_PMO_01"
+  },
+  "tags": {
+    "description": "A pair of black platform boots with a laced-up front and a side zipper on one of the boots. They have a rugged, punk-inspired appearance.",
+    "description_ko": "레이스업 앞면과 부츠 중 하나의 측면 지퍼가 달린 검은색 플랫폼 부츠 한 켤레입니다. 펑크 스타일의 견고한 외관을 가지고 있습니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "platform sole"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "platform sole",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:01:24.902Z"
+}

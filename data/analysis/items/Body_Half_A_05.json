@@ -1,0 +1,64 @@
+{
+  "item_id": "31010046",
+  "name": "Fully Boosted Shirt",
+  "metadata": {
+    "item_id": "31010046",
+    "name": "Fully Boosted Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Body_Half_A_05_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Half_A_05"
+  },
+  "tags": {
+    "description": "This is a grey t-shirt featuring a graphic print of a character wearing a helmet and giving a thumbs-up, encircled by a red ring. The text \"ENERGY DRINK\" is printed at the bottom.",
+    "description_ko": "헬멧을 쓰고 엄지손가락을 치켜세운 캐릭터 그래픽 프린트가 있는 회색 티셔츠이며, 빨간색 링으로 둘러싸여 있습니다. 하단에는 \"ENERGY DRINK\"라는 텍스트가 인쇄되어 있습니다.",
+    "item_type": "tshirt",
+    "color": "gray",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:46:16.117Z"
+}

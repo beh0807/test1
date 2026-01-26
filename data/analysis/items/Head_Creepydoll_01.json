@@ -1,0 +1,86 @@
+{
+  "item_id": "11060075",
+  "name": "Carrionette Wig",
+  "metadata": {
+    "item_id": "11060075",
+    "name": "Carrionette Wig",
+    "release_date": "2020-09-16",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2020",
+    "game_item_id": "Item_Head_Creepydoll_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Creepydoll_01"
+  },
+  "tags": {
+    "description": "This is a pink bob wig with blunt bangs and a large black bow attached at the crown. The wig has a matte texture and gives off a cute and stylish vibe.",
+    "description_ko": "앞머리가 있는 핑크색 밥 스타일 가발이며 정수리 부분에 큰 검은색 리본이 달려 있습니다. 무광택 질감의 가발은 귀엽고 세련된 느낌을 줍니다.",
+    "item_type": "wig",
+    "color": "pink",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful",
+      "trendy",
+      "youthful"
+    ],
+    "feature": [
+      "bow"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "trendy",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "youthful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "bow",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:40:25.513Z"
+}

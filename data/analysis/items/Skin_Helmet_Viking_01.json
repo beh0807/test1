@@ -1,0 +1,69 @@
+{
+  "item_id": "12031028",
+  "name": "Lindh Rite of Passage Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031028",
+    "name": "Lindh Rite of Passage Helmet (Level 1)",
+    "release_date": "2020-04-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Skin_Helmet_Viking_01_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Viking_01"
+  },
+  "tags": {
+    "description": "This is a brown, horned helmet with gold trim, styled in a medieval fashion. The helmet appears worn and rugged, possibly made of leather and metal.",
+    "description_ko": "중세 스타일의 금색 장식이 있는 갈색 뿔 투구입니다. 투구는 가죽과 금속으로 만들어졌을 가능성이 있으며 낡고 튼튼해 보입니다.",
+    "item_type": "helmet",
+    "color": "brown",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "fantasy",
+    "era": "medieval",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "horns"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "horns",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:08:53.272Z"
+}

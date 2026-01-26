@@ -1,0 +1,60 @@
+{
+  "item_id": "11040199",
+  "name": "PGC 2025 Veiled Guardian Gloves",
+  "metadata": {
+    "item_id": "11040199",
+    "name": "PGC 2025 Veiled Guardian Gloves",
+    "release_date": "2025-11-05",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2511 PGC : Pick'em",
+    "game_item_id": "Item_Hands_25PGCF_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_25PGCF_01"
+  },
+  "tags": {
+    "description": "These are a pair of black gloves with gold accents. The gloves have a futuristic style with carbon fiber details and armored sections.",
+    "description_ko": "금색 액센트가 있는 검은색 장갑 한 켤레입니다. 장갑은 탄소 섬유 디테일과 장갑 부분이 있는 미래지향적인 스타일입니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "dot",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "buckle",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:14:41.866Z"
+}

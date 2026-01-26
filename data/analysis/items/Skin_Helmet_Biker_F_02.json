@@ -1,0 +1,56 @@
+{
+  "item_id": "12031218",
+  "name": "2504 temp Painless and Stainless - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031218",
+    "name": "2504 temp Painless and Stainless - Helmet (Level 1)",
+    "release_date": "2025-04-09",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2504 Contender : Workshop",
+    "game_item_id": "Item_Skin_Helmet_Biker_F_02_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_F_02"
+  },
+  "tags": {
+    "description": "A gray and black combat helmet with a red metal faceguard. The helmet features a stripe across the top and a red letter 'J' on the side, indicating a sports or racing theme.",
+    "description_ko": "빨간색 금속 안면 보호대가 있는 회색 및 검은색 전투 헬멧입니다. 헬멧 상단에는 줄무늬가 있고 옆면에는 빨간색 글자 'J'가 있어 스포츠 또는 레이싱 테마를 나타냅니다.",
+    "item_type": "combat-helmet",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:20:01.228Z"
+}

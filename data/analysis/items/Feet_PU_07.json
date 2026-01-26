@@ -1,0 +1,61 @@
+{
+  "item_id": "11030132",
+  "name": "Duncan's Shoes",
+  "metadata": {
+    "item_id": "11030132",
+    "name": "Duncan's Shoes",
+    "release_date": "2020-07-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #8",
+    "game_item_id": "Item_Feet_PU_07_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_PU_07"
+  },
+  "tags": {
+    "description": "These are a pair of beige high-top sneakers with a retro design. The shoes feature a rounded toe, lace-up closure, and the Adidas signature three stripe design on the sides, conveying a worn and casual aesthetic.",
+    "description_ko": "복고풍 디자인의 베이지색 하이탑 스니커즈입니다. 둥근 토, 끈으로 묶는 방식, 아디다스의 시그니처인 세 줄 디자인이 측면에 있으며, 낡고 캐주얼한 미학을 전달합니다.",
+    "item_type": "sneakers",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:39:38.451Z"
+}

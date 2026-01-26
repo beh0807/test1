@@ -1,0 +1,51 @@
+{
+  "item_id": "11080070",
+  "name": "NieR:Automata - 2B's Combat Goggles",
+  "metadata": {
+    "item_id": "11080070",
+    "name": "NieR:Automata - 2B's Combat Goggles",
+    "release_date": "2022-03-16",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "NieR:Automata",
+    "game_item_id": "Item_Eyes_Nier2B_01_C",
+    "category": "Multislot",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "Mask",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Nier2B_01"
+  },
+  "tags": {
+    "description": "A black fabric bandana designed for the eyes. The bandana features detailed stitching along the edges and appears worn, suggesting a rugged or survivalist style.",
+    "description_ko": "눈을 가리기 위해 디자인된 검은색 천 반다나입니다. 반다나는 가장자리를 따라 섬세한 스티칭이 특징이며 닳아 보여 거칠거나 생존주의 스타일을 암시합니다.",
+    "item_type": "glasses",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:03:51.511Z"
+}

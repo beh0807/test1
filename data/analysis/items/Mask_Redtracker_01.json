@@ -1,0 +1,72 @@
+{
+  "item_id": "11070142",
+  "name": "Clockwork Carnage Gas Mask",
+  "metadata": {
+    "item_id": "11070142",
+    "name": "Clockwork Carnage Gas Mask",
+    "release_date": "2024-04-09",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2404 Workshop",
+    "game_item_id": "Item_Mask_Redtracker_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Redtracker_01"
+  },
+  "tags": {
+    "description": "A futuristic-looking gas mask with a gray-green color scheme, featuring a full-face mask with dual orange-lensed goggles mounted on top and orange-accented air filters on either side of the mouth. It's part of a balaclava-style head covering made of a dark gray fabric.",
+    "description_ko": "미래적인 느낌의 방독면으로 회색-녹색 색상 조합을 가지고 있으며, 얼굴 전체를 가리는 마스크에 듀얼 오렌지 렌즈 고글이 장착되어 있고 입 양쪽에는 오렌지색으로 강조된 공기 필터가 있습니다. 다크 그레이 패브릭으로 만들어진 발라클라바 스타일의 머리 덮개의 일부입니다.",
+    "item_type": "gasmask",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "green",
+      "orange"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "goggles"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "goggles",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:58:30.690Z"
+}

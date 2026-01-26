@@ -1,0 +1,54 @@
+{
+  "item_id": "12032169",
+  "name": "Greenback Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032169",
+    "name": "Greenback Backpack (Level 3)",
+    "release_date": "2023-04-12",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass: Bank Robber",
+    "game_item_id": "Item_Skin_BackLv3_C_17_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_C_17"
+  },
+  "tags": {
+    "description": "This is a PUBG backpack covered with a unique money pattern, featuring what appears to be images of hundred-dollar bills. The backpack has visible zippers, straps, and padding, suggesting a combination of utility and style.",
+    "description_ko": "이것은 독특한 돈 패턴으로 덮인 PUBG 백팩으로, 100달러 지폐 이미지가 특징입니다. 이 백팩에는 지퍼, 스트랩 및 패딩이 보이며 유틸리티와 스타일의 조합을 보여줍니다.",
+    "item_type": "backpack",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:33:57.462Z"
+}

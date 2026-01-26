@@ -1,0 +1,54 @@
+{
+  "item_id": "12032163",
+  "name": "Black Tortoise Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032163",
+    "name": "Black Tortoise Backpack (Level 1)",
+    "release_date": "2023-01-18",
+    "event_name": "",
+    "collection_name": "pass",
+    "comment1": "SPRING FEST 2023: PASS",
+    "game_item_id": "Item_Skin_BackLv1_C_09_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_C_09"
+  },
+  "tags": {
+    "description": "The backpack features a sleek black and gold color scheme. The front panel has a honeycomb pattern in gold, contrasting with the matte black body. The shoulder straps are also black, and the overall design gives off a futuristic and stylish vibe.",
+    "description_ko": "이 백팩은 매끄러운 검은색과 금색 색상 배합이 특징입니다. 전면 패널은 금색의 벌집 무늬로 되어 있으며, 무광 검정색 몸체와 대조를 이룹니다. 어깨끈도 검은색이며, 전체적인 디자인은 미래지향적이면서도 세련된 느낌을 줍니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:33:35.607Z"
+}

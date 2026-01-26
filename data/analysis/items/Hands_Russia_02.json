@@ -1,0 +1,56 @@
+{
+  "item_id": "11040012",
+  "name": "Stitched Leather Gloves (Ash)",
+  "metadata": {
+    "item_id": "11040012",
+    "name": "Stitched Leather Gloves (Ash)",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Hands_Russia_02_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Russia_02"
+  },
+  "tags": {
+    "description": "The image shows a pair of dark brown leather gloves with beige knit cuffs. They appear well-worn, suggesting a vintage or rugged style.",
+    "description_ko": "이미지는 베이지색 니트 커프스가 있는 짙은 갈색 가죽 장갑 한 켤레를 보여줍니다. 빈티지하거나 견고한 스타일을 암시하며, 많이 닳아 보입니다.",
+    "item_type": "gloves",
+    "color": "brown",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:03:50.985Z"
+}

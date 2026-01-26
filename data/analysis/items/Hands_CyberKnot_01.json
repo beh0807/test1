@@ -1,0 +1,56 @@
+{
+  "item_id": "11040211",
+  "name": "Time Keeper's Gloves",
+  "metadata": {
+    "item_id": "11040211",
+    "name": "Time Keeper's Gloves",
+    "release_date": "2026-02-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2602 Spring Fest : Workshop",
+    "game_item_id": "Item_Hands_CyberKnot_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_CyberKnot_01"
+  },
+  "tags": {
+    "description": "The image features a pair of black, glossy gloves that extend to the mid-forearm, where they are wrapped in layers of white fabric. The gloves appear to be made of leather or a similar material, contrasting with the soft, textured appearance of the fabric wraps.",
+    "description_ko": "이미지에는 팔뚝 중간까지 덮는 검은색의 윤기 있는 장갑 한 켤레가 있으며, 팔뚝 부분은 흰색 천으로 여러 겹 감싸져 있습니다. 장갑은 가죽 또는 유사한 소재로 만들어진 것처럼 보이며, 부드러운 질감의 천 랩과 대조를 이룹니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:15:23.252Z"
+}

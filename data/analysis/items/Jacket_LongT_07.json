@@ -1,0 +1,67 @@
+{
+  "item_id": "11050326",
+  "name": "Astro Bunny T-shirt",
+  "metadata": {
+    "item_id": "11050326",
+    "name": "Astro Bunny T-shirt",
+    "release_date": "2024-09-04",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2409 Thanksgiving Day : Store",
+    "game_item_id": "Item_Jacket_LongT_07_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_LongT_07"
+  },
+  "tags": {
+    "description": "This is a white t-shirt with a graphic print on the front. The print features a bunny in a spacesuit on a planet, with a pink and yellow space scene in the background. The shirt has short sleeves and a relaxed fit.",
+    "description_ko": "이 제품은 앞면에 그래픽 프린트가 있는 흰색 티셔츠입니다. 프린트는 행성에 있는 우주복을 입은 토끼를 특징으로 하며, 배경에는 분홍색과 노란색의 우주 장면이 있습니다. 이 셔츠는 반팔 소매와 편안한 착용감을 가지고 있습니다.",
+    "color": "white",
+    "secondary_colors": [
+      "pink",
+      "purple",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "oversized",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "null"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "null",
+      "from": "item_type",
+      "reason": "not in item_type.Outer"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:32:48.668Z"
+}

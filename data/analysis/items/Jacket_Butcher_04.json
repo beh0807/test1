@@ -1,0 +1,58 @@
+{
+  "item_id": "11050283",
+  "name": "Cursed Werewolf Apron",
+  "metadata": {
+    "item_id": "11050283",
+    "name": "Cursed Werewolf Apron",
+    "release_date": "2023-10-11",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2310 Halloween",
+    "game_item_id": "Item_Jacket_Butcher_04_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Butcher_04"
+  },
+  "tags": {
+    "description": "This is a digital rendering of a worn shirt with a brown and tan plaid pattern, topped with a black leather apron that has a front pocket and is secured by a belt. The apron appears dirty and torn, suggesting it's been used extensively.",
+    "description_ko": "갈색과 황갈색 격자 무늬의 낡은 셔츠 위에 앞주머니가 있고 벨트로 고정된 검은색 가죽 앞치마를 디지털로 렌더링한 이미지입니다. 앞치마는 더럽고 찢어져 있어 많이 사용된 것으로 보입니다.",
+    "item_type": "vest",
+    "color": "brown",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "check",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "distressed",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:30:30.656Z"
+}

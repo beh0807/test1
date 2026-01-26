@@ -1,0 +1,66 @@
+{
+  "item_id": "12032090",
+  "name": "Griffin Legend Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032090",
+    "name": "Griffin Legend Backpack (Level 2)",
+    "release_date": "2021-08-04",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "School",
+    "game_item_id": "Item_Skin_BackLv2_B_02_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_B_02"
+  },
+  "tags": {
+    "description": "A beige backpack with a plaid pattern on the sides and a 'Griffin Legend' patch on the front. It features a buckle closure and gray shoulder straps, creating a casual and rugged look.",
+    "description_ko": "측면에 격자 무늬 패턴이 있고 전면에 'Griffin Legend' 패치가 있는 베이지색 백팩입니다. 버클 여밈과 회색 어깨끈이 특징으로 캐주얼하고 튼튼한 느낌을 줍니다.",
+    "item_type": "backpack",
+    "color": "beige",
+    "secondary_colors": [
+      "brown",
+      "gray"
+    ],
+    "palette": "muted",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "patch",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:29:16.140Z"
+}

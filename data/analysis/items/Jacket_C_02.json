@@ -1,0 +1,60 @@
+{
+  "item_id": "11050002",
+  "name": "Padded Jacket (Purple)",
+  "metadata": {
+    "item_id": "11050002",
+    "name": "Padded Jacket (Purple)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box3",
+    "game_item_id": "Item_Jacket_C_02_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_C_02"
+  },
+  "tags": {
+    "description": "This is a purple parka jacket with a fur-trimmed hood. It features padding, a zipper closure, and multiple pockets, suitable for cold weather survival situations.",
+    "description_ko": "보라색 파카 재킷으로 모피 트리밍 후드가 있습니다. 패딩 처리되어 있고 지퍼 잠금, 여러 개의 포켓이 있어 추운 날씨의 생존 상황에 적합합니다.",
+    "item_type": "parka",
+    "color": "purple",
+    "secondary_colors": [
+      "black",
+      "brown"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "fur"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood",
+      "padding",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:15:32.600Z"
+}

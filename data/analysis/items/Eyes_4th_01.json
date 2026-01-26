@@ -1,0 +1,69 @@
+{
+  "item_id": "11080048",
+  "name": "Shutter Glasses (Gold)",
+  "metadata": {
+    "item_id": "11080048",
+    "name": "Shutter Glasses (Gold)",
+    "release_date": "2021-02-09",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "PUBG 4th",
+    "game_item_id": "Item_Eyes_4th_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_4th_01"
+  },
+  "tags": {
+    "description": "Gold-colored shutter shade sunglasses with 'Squad Up!' spelled out across the top in a blocky, dimensional font. The glasses have a retro, party vibe.",
+    "description_ko": "'Squad Up!'이라는 문구가 블록 모양의 입체적인 글꼴로 상단에 쓰여 있는 금색 셔터 선글라스입니다. 복고풍 파티 분위기를 풍깁니다.",
+    "item_type": "sunglasses",
+    "color": "gold",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "party",
+      "fun"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "party",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "fun",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:02:43.717Z"
+}

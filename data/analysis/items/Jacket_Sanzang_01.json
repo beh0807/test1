@@ -1,0 +1,67 @@
+{
+  "item_id": "11050299",
+  "name": "Tang Sanzang's Jacket",
+  "metadata": {
+    "item_id": "11050299",
+    "name": "Tang Sanzang's Jacket",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : STEPUP",
+    "game_item_id": "Item_Jacket_Sanzang_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Sanzang_01"
+  },
+  "tags": {
+    "description": "This is a purple jacket with a unique asymmetrical cut, featuring short sleeves, a high collar with a zipper, and a black strap with buckle. A small triangular patch is on the left chest.",
+    "description_ko": "독특한 비대칭 컷이 돋보이는 보라색 재킷으로, 짧은 소매, 지퍼가 달린 하이 칼라, 버클이 달린 검은색 스트랩이 특징입니다. 왼쪽 가슴에는 작은 삼각형 패치가 있습니다.",
+    "item_type": "jacket",
+    "color": "purple",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "oversized",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "built-in-belt",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:31:18.380Z"
+}

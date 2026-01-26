@@ -1,0 +1,53 @@
+{
+  "item_id": "11020112",
+  "name": "White Weather Slacks",
+  "metadata": {
+    "item_id": "11020112",
+    "name": "White Weather Slacks",
+    "release_date": "2019-10-23",
+    "event_name": "store",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #5",
+    "game_item_id": "Item_Legs_Xmas_07_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Xmas_07"
+  },
+  "tags": {
+    "description": "The image showcases a pair of beige-colored slacks. The slacks appear worn, exhibiting a vintage style with a button closure and a slim fit.",
+    "description_ko": "이미지는 베이지색 슬랙스 한 벌을 보여줍니다. 이 슬랙스는 버튼 여밈과 슬림핏으로 빈티지 스타일을 보여주며, 낡은 느낌을 줍니다.",
+    "item_type": "slacks",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:07:45.382Z"
+}

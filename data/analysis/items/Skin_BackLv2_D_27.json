@@ -1,0 +1,76 @@
+{
+  "item_id": "12032274",
+  "name": "Painted Altar Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032274",
+    "name": "Painted Altar Backpack (Level 2)",
+    "release_date": "2025-10-15",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2510 Día de los Muertos : SurvivorPass",
+    "game_item_id": "Item_Skin_BackLv2_D_27_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_D_27"
+  },
+  "tags": {
+    "description": "This is a black backpack with red straps and bottom. It is decorated with colorful Day of the Dead themed embroidery, including a sugar skull and the words \"Dia De Los Muertos\".",
+    "description_ko": "빨간색 스트랩과 밑면이 있는 검은색 백팩입니다. 설탕 해골과 \"Dia De Los Muertos\"라는 단어를 포함하여 다채로운 죽은 자의 날 테마 자수로 장식되어 있습니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "bright",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": null,
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "embroidery",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "festive",
+      "colorful"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "festive",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "colorful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:40:21.792Z"
+}

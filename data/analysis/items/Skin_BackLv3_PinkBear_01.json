@@ -1,0 +1,69 @@
+{
+  "item_id": "12032158",
+  "name": "LINE FRIENDS CHOCO Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032158",
+    "name": "LINE FRIENDS CHOCO Backpack (Level 3)",
+    "release_date": "2022-12-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Line Friends",
+    "game_item_id": "Item_Skin_BackLv3_PinkBear_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_PinkBear_01"
+  },
+  "tags": {
+    "description": "A pink backpack featuring a Choco bear doll attached to the front. The backpack has a small handle on top and pink straps, while the doll wears a matching pink dress and bow.",
+    "description_ko": "앞면에 초코 베어 인형이 부착된 핑크색 백팩입니다. 백팩 상단에는 작은 손잡이가 있고 핑크색 스트랩이 있으며 인형은 핑크색 드레스와 리본을 착용하고 있습니다.",
+    "item_type": "backpack",
+    "color": "pink",
+    "secondary_colors": [
+      "brown",
+      "orange"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "doll"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "doll",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:33:18.698Z"
+}

@@ -1,0 +1,75 @@
+{
+  "item_id": "11020023",
+  "name": "Denim Bootcut Pants",
+  "metadata": {
+    "item_id": "11020023",
+    "name": "Denim Bootcut Pants",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "BOX5(FEVER CRATE)",
+    "game_item_id": "Item_Legs_P_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_P_03"
+  },
+  "tags": {
+    "description": "These are cropped denim pants in a light blue wash, featuring embroidered red rose designs on the hip and hem. They are styled with a brown belt and have a flared leg opening.",
+    "description_ko": "밝은 파란색 워싱의 크롭 데님 팬츠로, 엉덩이와 밑단에 빨간 장미 자수 디자인이 특징입니다. 갈색 벨트로 스타일을 연출했으며, 다리 부분이 넓게 퍼지는 디자인입니다.",
+    "item_type": "jeans",
+    "color": "blue",
+    "secondary_colors": [
+      "brown",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "floral",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "embroidery"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:02:47.214Z"
+}

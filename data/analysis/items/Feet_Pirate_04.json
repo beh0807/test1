@@ -1,0 +1,61 @@
+{
+  "item_id": "11030412",
+  "name": "Carp Diem Sandals",
+  "metadata": {
+    "item_id": "11030412",
+    "name": "Carp Diem Sandals",
+    "release_date": "2024-07-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2407 Oriental Beachwear : Store",
+    "game_item_id": "Item_Feet_Pirate_04_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Pirate_04"
+  },
+  "tags": {
+    "description": "The image showcases a pair of red sandals with a medieval-inspired design, featuring a flat sole, multiple straps that crisscross over the foot, and an ankle cuff. The sandals have a worn and slightly bloody appearance, adding to their rugged style.",
+    "description_ko": "이미지는 중세풍 디자인의 빨간색 샌들 한 켤레를 보여줍니다. 평평한 밑창과 발 위로 교차하는 여러 개의 스트랩, 발목 커프가 특징입니다. 샌들은 낡고 약간 피 묻은 외관을 가지고 있어 거친 스타일을 더합니다.",
+    "item_type": "sandals",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "rigid",
+    "style": "horror",
+    "era": "medieval",
+    "formality": "informal",
+    "condition": "bloody",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:56:15.839Z"
+}

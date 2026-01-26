@@ -1,0 +1,56 @@
+{
+  "item_id": "12032223",
+  "name": "Paw Pals Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032223",
+    "name": "Paw Pals Backpack (Level 3)",
+    "release_date": "2024-08-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2408 PupsPlushBag: Store",
+    "game_item_id": "Item_Skin_BackLv3_Puppy_02_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_Puppy_02"
+  },
+  "tags": {
+    "description": "This is a light beige backpack with orange trim, designed as a pet carrier. It features a plush white dog head peeking out from the front, along with side pockets and a front pocket containing pet supplies.",
+    "description_ko": "주황색 트림이 있는 밝은 베이지색 백팩으로 애완동물 캐리어로 디자인되었습니다. 앞면에서 엿보는 봉제 흰색 강아지 머리와 애완 동물 용품이 들어 있는 옆면 포켓과 앞면 포켓이 특징입니다.",
+    "item_type": "backpack",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "orange",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:37:14.514Z"
+}

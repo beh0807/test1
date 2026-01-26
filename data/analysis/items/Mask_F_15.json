@@ -1,0 +1,51 @@
+{
+  "item_id": "31070028",
+  "name": "Niu Mowang's Mask",
+  "metadata": {
+    "item_id": "31070028",
+    "name": "Niu Mowang's Mask",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : OES",
+    "game_item_id": "Item_Mask_F_15_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_F_15"
+  },
+  "tags": {
+    "description": "A silver-colored mask with a glossy, brick-like texture, featuring ear loops for attachment. The design gives off a rigid and armored appearance.",
+    "description_ko": "광택이 있는 벽돌 질감의 은색 마스크로, 부착을 위한 귀걸이가 특징입니다. 디자인은 단단하고 갑옷 같은 느낌을 줍니다.",
+    "item_type": "facemask",
+    "color": "silver",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:14:33.217Z"
+}

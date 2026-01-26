@@ -1,0 +1,69 @@
+{
+  "item_id": "31020093",
+  "name": "Dragon Rider Pants",
+  "metadata": {
+    "item_id": "31020093",
+    "name": "Dragon Rider Pants",
+    "release_date": "2024-01-10",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2401 OES",
+    "game_item_id": "Item_Legs_Dragon_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Dragon_03"
+  },
+  "tags": {
+    "description": "These blue trackpants feature a drawstring waist and cuffed ankles with a distinct pattern. The pants have a slightly worn and relaxed appearance, perfect for a casual style.",
+    "description_ko": "이 파란색 트랙팬츠는 드로스트링 허리와 독특한 패턴이 있는 커프스 앵클이 특징입니다. 캐주얼한 스타일에 완벽하게 어울리는 약간 닳고 편안한 느낌을 줍니다.",
+    "item_type": "trackpants",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "drawstring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "drawstring",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:55:10.149Z"
+}

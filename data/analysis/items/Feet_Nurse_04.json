@@ -1,0 +1,62 @@
+{
+  "item_id": "11030217",
+  "name": "Gulfwatch Lifeguard Shoes",
+  "metadata": {
+    "item_id": "11030217",
+    "name": "Gulfwatch Lifeguard Shoes",
+    "release_date": "2021-07-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer",
+    "game_item_id": "Item_Feet_Nurse_04_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Nurse_04"
+  },
+  "tags": {
+    "description": "The image displays a pair of red clog-style shoes. They have a rounded toe, multiple ventilation holes, and a back strap, with one shoe featuring a white 'H' inside a red circle on the upper.",
+    "description_ko": "이미지는 빨간색 클로그 스타일 신발 한 켤레를 보여줍니다. 둥근 발가락, 여러 개의 통풍 구멍 및 백 스트랩이 있으며, 한쪽 신발 상단에는 빨간색 원 안에 흰색 'H'가 있습니다.",
+    "item_type": "shoes",
+    "color": "red",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "rigid",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:44:40.243Z"
+}

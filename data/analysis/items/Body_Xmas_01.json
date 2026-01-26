@@ -1,0 +1,67 @@
+{
+  "item_id": "11010112",
+  "name": "Festive Chicken Sweater",
+  "metadata": {
+    "item_id": "11010112",
+    "name": "Festive Chicken Sweater",
+    "release_date": "2018-12-05",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Christmas 2018",
+    "game_item_id": "Item_Body_Xmas_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Xmas_01"
+  },
+  "tags": {
+    "description": "This is a green and red Christmas-themed sweatshirt with a festive chicken graphic on the front. The sleeves and neckline are red, featuring a holiday pattern, and the body of the sweatshirt is decorated with white snowflake patterns.",
+    "description_ko": "이것은 앞면에 축제 분위기의 닭 그래픽이 있는 녹색과 빨간색 크리스마스 테마의 스웨트셔츠입니다. 소매와 네크라인은 빨간색이며 휴일 패턴이 특징이며 스웨트셔츠 몸체는 흰색 눈송이 패턴으로 장식되어 있습니다.",
+    "item_type": "sweatshirt",
+    "color": "green",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "festive"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "festive",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:35:58.485Z"
+}

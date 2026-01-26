@@ -1,0 +1,72 @@
+{
+  "item_id": "12032036",
+  "name": "PCS2 Ammostacks Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032036",
+    "name": "PCS2 Ammostacks Backpack (Level 2)",
+    "release_date": "2020-08-19",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PCS 2020 - 2",
+    "game_item_id": "Item_Skin_BackLv2_B_20PCS_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_B_20PCS"
+  },
+  "tags": {
+    "description": "The backpack is predominantly black and green, featuring a gray logo and the text 'PCS2' on its front. It has brown straps and accents, multiple zippers, and a buckle closure, giving it a rugged and tactical appearance.",
+    "description_ko": "이 백팩은 주로 검은색과 녹색으로 이루어져 있으며, 앞면에 회색 로고와 'PCS2'라는 텍스트가 특징입니다. 갈색 스트랩과 액센트, 여러 개의 지퍼, 버클 잠금 장치가 있어 튼튼하고 전술적인 느낌을 줍니다.",
+    "item_type": "backpack",
+    "color": "green",
+    "secondary_colors": [
+      "black",
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "tactical"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "tactical",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:26:03.053Z"
+}

@@ -1,0 +1,54 @@
+{
+  "item_id": "31020091",
+  "name": "Aqua Assault Pants",
+  "metadata": {
+    "item_id": "31020091",
+    "name": "Aqua Assault Pants",
+    "release_date": "2023-11-08",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2311 PHQ",
+    "game_item_id": "Item_Legs_Roland_08_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Roland_08"
+  },
+  "tags": {
+    "description": "These are cropped cargo pants in a muted blue color, featuring a mountain graphic print on the front. They have a regular fit, with details such as a built-in belt and multiple cargo pockets.",
+    "description_ko": "앞면에 산 그래픽 프린트가 있는 차분한 파란색 크롭 카고 바지입니다. 레귤러 핏으로, 빌트인 벨트와 여러 개의 카고 포켓과 같은 디테일이 있습니다.",
+    "item_type": "cargo-pants",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "built-in-belt",
+      "pocket",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:55:03.281Z"
+}

@@ -1,0 +1,76 @@
+{
+  "item_id": "11010513",
+  "name": "Sky Captain Vest",
+  "metadata": {
+    "item_id": "11010513",
+    "name": "Sky Captain Vest",
+    "release_date": "2023-04-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2304 SteamPunk",
+    "game_item_id": "Item_Body_Isaac_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Isaac_01"
+  },
+  "tags": {
+    "description": "A steampunk-style vest, primarily dark gray with leather trim, featuring a high collar with a maroon cravat. The vest has gold buttons and chain detailing, worn over a white shirt with rolled-up sleeves, conveying a vintage, rugged aesthetic.",
+    "description_ko": "스팀펑크 스타일의 조끼로, 주로 어두운 회색이며 가죽 트림이 있고, 마룬색 크라바트가 있는 높은 칼라가 특징입니다. 조끼는 금색 단추와 체인 디테일이 있으며, 롤업 소매가 있는 흰색 셔츠 위에 착용하여 빈티지하고 튼튼한 미학을 전달합니다.",
+    "item_type": "shirt",
+    "color": "gray",
+    "secondary_colors": [
+      "brown",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "formal",
+    "era": "vintage",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [
+      "chain",
+      "tie"
+    ],
+    "mood": [
+      "elegant",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:53:12.553Z"
+}

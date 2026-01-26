@@ -1,0 +1,53 @@
+{
+  "item_id": "11070023",
+  "name": "Festive Striped Scarf (Red)",
+  "metadata": {
+    "item_id": "11070023",
+    "name": "Festive Striped Scarf (Red)",
+    "release_date": "2018-12-05",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Christmas 2018",
+    "game_item_id": "Item_Mask_Xmas_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Xmas_01"
+  },
+  "tags": {
+    "description": "A red and gray striped scarf with frayed ends, likely made of a knit material. It is presented in a looped configuration, suggesting it can be worn as a neck covering, which in the game would be for disguise and or protection.",
+    "description_ko": "니트 소재로 만들어진 듯한 빨간색과 회색 줄무늬 스카프입니다. 끝은 닳아 해졌으며, 목을 덮는 형태로 고정되어 있어 게임 내에서 위장 및 보호용으로 착용할 수 있습니다.",
+    "item_type": "mask",
+    "color": "red",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [
+      "scarf"
+    ],
+    "mood": [
+      "comfortable",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:51:07.675Z"
+}

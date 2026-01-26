@@ -1,0 +1,61 @@
+{
+  "item_id": "11010612",
+  "name": "PNC 2024 Gameday Suit",
+  "metadata": {
+    "item_id": "11010612",
+    "name": "PNC 2024 Gameday Suit",
+    "release_date": "2024-09-04",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "2409 Esports : Store",
+    "game_item_id": "Item_Body_24PNCSuit_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_24PNCSuit_01"
+  },
+  "tags": {
+    "description": "A black, form-fitting bodysuit with red, white, gray, and blue accents, featuring a front zipper and logo on the chest. It has short sleeves and a sci-fi style, complete with armored padding on the legs.",
+    "description_ko": "앞면 지퍼와 가슴의 로고가 특징인 빨간색, 흰색, 회색 및 파란색 액센트가 있는 검은색의 몸에 꼭 맞는 바디수트입니다. 반팔 소매이며 다리에 갑옷 패딩이 있는 공상 과학 스타일입니다.",
+    "item_type": "bodysuit",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "gray",
+      "red",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "leather",
+      "special"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:58:17.710Z"
+}

@@ -1,0 +1,62 @@
+{
+  "item_id": "12032228",
+  "name": "PNC 2024 Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032228",
+    "name": "PNC 2024 Backpack (Level 3)",
+    "release_date": "2024-09-04",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2409 Esports : Pick'em",
+    "game_item_id": "Item_Skin_BackLv3_B_20_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_B_20"
+  },
+  "tags": {
+    "description": "A red backpack with blue accents and silver buckles, featuring the white text \"PNG 2024\" on the front. It has a boxy shape and multiple pockets, with visible straps and padding.",
+    "description_ko": "전면에 흰색 텍스트 \"PNG 2024\"가 있고 파란색 액센트와 은색 버클이 있는 빨간색 백팩입니다. 상자 모양이며 여러 개의 주머니가 있고 스트랩과 패딩이 보입니다.",
+    "item_type": "backpack",
+    "color": "red",
+    "secondary_colors": [
+      "blue",
+      "silver",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "padding",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:37:33.614Z"
+}

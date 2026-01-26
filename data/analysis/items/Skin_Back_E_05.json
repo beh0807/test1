@@ -1,0 +1,57 @@
+{
+  "item_id": "12032052",
+  "name": "Flannel Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032052",
+    "name": "Flannel Backpack (Level 1)",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Christmas",
+    "game_item_id": "Item_Skin_Back_E_05_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Back_E_05"
+  },
+  "tags": {
+    "description": "This is a backpack that features a patchwork design of green, red plaid, and black sections. The straps have \"HAPPY HOLYDAYS!!\" printed on them and there are black webbing strips running along the sides.",
+    "description_ko": "이 백팩은 녹색, 빨간색 격자 무늬, 검은색 부분이 패치워크 디자인으로 되어 있습니다. 스트랩에는 \"HAPPY HOLYDAYS!!\"가 인쇄되어 있으며 측면에는 검은색 웨빙 스트립이 있습니다.",
+    "item_type": "backpack",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "green"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:26:57.666Z"
+}

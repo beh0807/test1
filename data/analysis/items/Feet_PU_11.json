@@ -1,0 +1,63 @@
+{
+  "item_id": "11030270",
+  "name": "Cotton Candy Shoes",
+  "metadata": {
+    "item_id": "11030270",
+    "name": "Cotton Candy Shoes",
+    "release_date": "2022-02-16",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2022 White Day",
+    "game_item_id": "Item_Feet_PU_11_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_PU_11"
+  },
+  "tags": {
+    "description": "The image shows a pair of high-top sneakers in white and pink. They feature a pink sole, stripes, and laces, giving them a retro sports vibe.",
+    "description_ko": "이미지는 흰색과 분홍색 하이탑 스니커즈 한 켤레를 보여줍니다. 분홍색 밑창, 줄무늬, 끈이 특징이며 복고풍 스포츠 분위기를 풍깁니다.",
+    "item_type": "sneakers",
+    "color": "white",
+    "secondary_colors": [
+      "pink"
+    ],
+    "palette": "pastel",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:47:45.188Z"
+}

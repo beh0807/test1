@@ -1,0 +1,59 @@
+{
+  "item_id": "12032133",
+  "name": "Ganado Print Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032133",
+    "name": "Ganado Print Backpack (Level 3)",
+    "release_date": "2022-07-13",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Deston Pass",
+    "game_item_id": "Item_Skin_BackLv3_C_11_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_C_11"
+  },
+  "tags": {
+    "description": "A beige and cream-colored backpack features a geometric patterned side panel and a small zippered pocket on the front. The backpack is made of a glossy material and has adjustable straps and buckle closures.",
+    "description_ko": "베이지색과 크림색의 백팩은 기하학적 패턴의 사이드 패널과 앞면에 작은 지퍼 포켓이 특징입니다. 이 백팩은 광택 있는 소재로 만들어졌으며 조절 가능한 스트랩과 버클 잠금 장치가 있습니다.",
+    "item_type": "backpack",
+    "color": "beige",
+    "secondary_colors": [
+      "cream"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:31:47.513Z"
+}

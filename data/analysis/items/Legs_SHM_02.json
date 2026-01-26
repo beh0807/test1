@@ -1,0 +1,53 @@
+{
+  "item_id": "11020347",
+  "name": "Neymar Jr.'s Shorts",
+  "metadata": {
+    "item_id": "11020347",
+    "name": "Neymar Jr.'s Shorts",
+    "release_date": "2022-11-09",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Neymar Jr",
+    "game_item_id": "Item_Legs_SHM_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_SHM_02"
+  },
+  "tags": {
+    "description": "These are sports shorts featuring a yellow to green gradient, with a subtle all-over logo pattern and the number 10 on one leg. They appear to be made of a smooth fabric, likely for athletic use.",
+    "description_ko": "이 스포츠 반바지는 노란색에서 녹색으로의 그라데이션이 특징이며, 전체적으로 미묘한 로고 패턴과 한쪽 다리에 숫자 10이 있습니다. 운동용으로 제작되었을 가능성이 높은 부드러운 소재로 보입니다.",
+    "item_type": "shorts",
+    "color": "yellow",
+    "secondary_colors": [
+      "green"
+    ],
+    "palette": "vivid",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:21:37.891Z"
+}

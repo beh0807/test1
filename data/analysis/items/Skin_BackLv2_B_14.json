@@ -1,0 +1,69 @@
+{
+  "item_id": "12032256",
+  "name": "Mr. Fix It Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032256",
+    "name": "Mr. Fix It Backpack (Level 2)",
+    "release_date": "2025-06-11",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2506 Service : Store",
+    "game_item_id": "Item_Skin_BackLv2_B_14_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_B_14"
+  },
+  "tags": {
+    "description": "The backpack features a vibrant green and gray color scheme, with orange straps and accents. It includes a front buckle closure and multiple patches, suggesting a sporty or outdoor aesthetic.",
+    "description_ko": "배낭은 생생한 녹색과 회색 색상 구성이 특징이며 주황색 스트랩과 액센트가 있습니다. 앞면 버클 잠금과 여러 개의 패치가 있어 스포티하거나 야외적인 미학을 보여줍니다.",
+    "item_type": "backpack",
+    "color": "green",
+    "secondary_colors": [
+      "gray",
+      "orange"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "glossy",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "patch",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:39:16.397Z"
+}

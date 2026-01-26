@@ -1,0 +1,53 @@
+{
+  "item_id": "11020188",
+  "name": "Karakin Local Pants",
+  "metadata": {
+    "item_id": "11020188",
+    "name": "Karakin Local Pants",
+    "release_date": "2020-11-18",
+    "event_name": "minipass",
+    "collection_name": "pass",
+    "comment1": "Mini Pass",
+    "game_item_id": "Item_Legs_Jean_07_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Jean_07"
+  },
+  "tags": {
+    "description": "These are slim-fit, beige jeans with a subtle herringbone pattern. They have a button closure, front pockets, and a distressed look with worn areas, giving them a rugged appearance.",
+    "description_ko": "헤링본 패턴이 있는 슬림핏 베이지색 청바지입니다. 버튼으로 잠그는 형태이며 앞 포켓이 있고 마모된 부분과 디스트레스드룩이 있어 험악한 느낌을 줍니다.",
+    "item_type": "jeans",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "distressed",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:12:24.079Z"
+}

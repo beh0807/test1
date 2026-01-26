@@ -1,0 +1,59 @@
+{
+  "item_id": "11050048",
+  "name": "Lil_Lexi's Jacket",
+  "metadata": {
+    "item_id": "11050048",
+    "name": "Lil_Lexi's Jacket",
+    "release_date": "2018-12-05",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Jacket_J_LilLexi_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_J_LilLexi_01"
+  },
+  "tags": {
+    "description": "This is a gray denim jacket with red flame detailing on the bottom and cuffs, along with a faux fur collar and a colorful unicorn badge on the chest. It has a worn and edgy look.",
+    "description_ko": "밑단과 커프스에 붉은색 불꽃 디테일이 있는 회색 데님 재킷으로, 인조 모피 칼라와 가슴에 다채로운 유니콘 배지가 있습니다. 닳고 날카로운 느낌을 줍니다.",
+    "item_type": "jacket",
+    "color": "gray",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "denim",
+      "fur"
+    ],
+    "texture": "rough",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:17:53.832Z"
+}

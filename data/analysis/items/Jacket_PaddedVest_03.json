@@ -1,0 +1,56 @@
+{
+  "item_id": "31050142",
+  "name": "Night Stalker Vest",
+  "metadata": {
+    "item_id": "31050142",
+    "name": "Night Stalker Vest",
+    "release_date": "2024-12-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2412 CN",
+    "game_item_id": "Item_Jacket_PaddedVest_03_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_PaddedVest_03"
+  },
+  "tags": {
+    "description": "This is a glossy black puffer vest with a white hood lining. It features the PUBG Battlegrounds logo on the chest and a striped design along the sides. The vest has a sporty and modern appearance.",
+    "description_ko": "광택이 있는 검은색 패딩 조끼로 흰색 후드 안감이 있습니다. 가슴에 PUBG Battlegrounds 로고가 있고 옆면을 따라 스트라이프 디자인이 특징입니다. 스포티하고 현대적인 외관을 가지고 있습니다.",
+    "item_type": "vest",
+    "color": "black",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "sleeveless",
+    "material": [
+      "nylon"
+    ],
+    "texture": "glossy",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "padding",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:09:00.548Z"
+}

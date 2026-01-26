@@ -1,0 +1,51 @@
+{
+  "item_id": "11080081",
+  "name": "PGC 2022 Iridescent Danger Glasses",
+  "metadata": {
+    "item_id": "11080081",
+    "name": "PGC 2022 Iridescent Danger Glasses",
+    "release_date": "2022-10-12",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PGC 2022",
+    "game_item_id": "Item_Eyes_22PGC_Suit_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_22PGC_Suit_01"
+  },
+  "tags": {
+    "description": "A pair of futuristic, black visor-style sunglasses. The glasses have a smooth, glossy finish and a sleek, streamlined design, suitable for a sci-fi or sports theme.",
+    "description_ko": "미래적인 느낌의 검은색 바이저 스타일 선글라스입니다. 매끄럽고 광택이 나는 마감과 세련되고 유선형 디자인으로 SF 또는 스포츠 테마에 적합합니다.",
+    "item_type": "sunglasses",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:04:26.616Z"
+}

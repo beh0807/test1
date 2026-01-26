@@ -1,0 +1,54 @@
+{
+  "item_id": "12032034",
+  "name": "Corgi Crew Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032034",
+    "name": "Corgi Crew Backpack (Level 2)",
+    "release_date": "2020-07-22",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Promotion",
+    "game_item_id": "Item_Skin_BackLv2_A_08_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_A_08"
+  },
+  "tags": {
+    "description": "This is a beige PUBG backpack with a corgi print. The backpack features a structured shape with multiple pockets and adjustable straps, adorned with cute corgi illustrations, and has a glossy, textured finish.",
+    "description_ko": "이것은 코기 프린트가 있는 베이지색 PUBG 백팩입니다. 이 백팩은 여러 개의 포켓과 조절 가능한 스트랩이 있는 구조적인 모양이 특징이며 귀여운 코기 일러스트로 장식되어 있으며 광택 있고 질감이 있는 마감 처리가 되어 있습니다.",
+    "item_type": "backpack",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:25:55.931Z"
+}

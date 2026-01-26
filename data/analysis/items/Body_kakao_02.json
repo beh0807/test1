@@ -1,0 +1,54 @@
+{
+  "item_id": "31010016",
+  "name": "kakao T-Shirt v2",
+  "metadata": {
+    "item_id": "31010016",
+    "name": "kakao T-Shirt v2",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Body_kakao_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_kakao_02"
+  },
+  "tags": {
+    "description": "This is a gray raglan t-shirt with black sleeves. It features a small \"PLAYERUNKNOWN'S BATTLEGROUNDS\" logo on the chest. The t-shirt has a regular fit and a casual style, suitable for everyday wear.",
+    "description_ko": "검은색 소매가 달린 회색 래글런 티셔츠입니다. 가슴에는 작은 \"PLAYERUNKNOWN'S BATTLEGROUNDS\" 로고가 있습니다. 레귤러 핏의 캐주얼 스타일로 일상복으로 적합합니다.",
+    "item_type": "tshirt",
+    "color": "gray",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:44:43.626Z"
+}

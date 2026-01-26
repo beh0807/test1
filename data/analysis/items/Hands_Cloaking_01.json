@@ -1,0 +1,81 @@
+{
+  "item_id": "11040209",
+  "name": "Obscura's Gloves",
+  "metadata": {
+    "item_id": "11040209",
+    "name": "Obscura's Gloves",
+    "release_date": "2026-02-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2602 Spring Fest : Workshop",
+    "game_item_id": "Item_Hands_Cloaking_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Cloaking_01"
+  },
+  "tags": {
+    "description": "The image showcases a pair of black leather gloves with metallic finger attachments, featuring a sharp, pointed design on one finger and rings on others. The gloves give off a gothic, edgy vibe.",
+    "description_ko": "이미지는 검은색 가죽 장갑 한 켤레를 보여주는데, 금속 손가락 부착물이 특징입니다. 한 손가락에는 날카롭고 뾰족한 디자인이 있고 다른 손가락에는 반지가 있습니다. 장갑은 고딕풍의 날카로운 분위기를 풍깁니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "scary",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "ring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "punk",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "ring",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:15:15.903Z"
+}

@@ -1,0 +1,74 @@
+{
+  "item_id": "11020220",
+  "name": "Sterling Pants",
+  "metadata": {
+    "item_id": "11020220",
+    "name": "Sterling Pants",
+    "release_date": "2021-02-09",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "WhiteDay",
+    "game_item_id": "Item_Legs_Polka_04_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Polka_04"
+  },
+  "tags": {
+    "description": "The image showcases gray slacks featuring a straight fit and cuffed hems. The slacks are paired with a black belt and exude a vintage style, likely worn.",
+    "description_ko": "이미지에는 스트레이트 핏과 커프스 밑단이 있는 회색 슬랙스가 있습니다. 슬랙스는 검은색 벨트와 매치되어 빈티지 스타일을 풍기며, 닳은 듯한 느낌을 줍니다.",
+    "item_type": "slacks",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "vintage",
+    "formality": "semi-formal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "built-in-belt",
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:14:17.703Z"
+}

@@ -1,0 +1,60 @@
+{
+  "item_id": "11030369",
+  "name": "Hollowed Witch Leggings",
+  "metadata": {
+    "item_id": "11030369",
+    "name": "Hollowed Witch Leggings",
+    "release_date": "2023-10-11",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2310 Halloween",
+    "game_item_id": "Item_Feet_WitchSkull_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_WitchSkull_01"
+  },
+  "tags": {
+    "description": "These are dark brown wedge shoes with matching torn stockings. The shoes have a gold trim.",
+    "description_ko": "이것은 어두운 갈색 웨지 신발에 어울리는 찢어진 스타킹입니다. 신발에는 금색 트림이 있습니다.",
+    "item_type": "shoes",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "torn",
+    "feature": [
+      "distressed"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:53:38.404Z"
+}

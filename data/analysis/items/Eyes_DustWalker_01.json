@@ -1,0 +1,69 @@
+{
+  "item_id": "11080109",
+  "name": "End of Days Combat Goggles",
+  "metadata": {
+    "item_id": "11080109",
+    "name": "End of Days Combat Goggles",
+    "release_date": "2024-12-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2412 Skin Workshop",
+    "game_item_id": "Item_Eyes_DustWalker_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_DustWalker_01"
+  },
+  "tags": {
+    "description": "These are black goggles with bright blue lenses and a gray adjustable strap. The goggles have a matte texture and a retro style.",
+    "description_ko": "밝은 파란색 렌즈와 회색 조절 가능한 스트랩이 달린 검은색 고글입니다. 고글은 무광택 질감과 복고풍 스타일을 가지고 있습니다.",
+    "item_type": "goggles",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "adjustable"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "adjustable",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:05:54.389Z"
+}

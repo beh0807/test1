@@ -1,0 +1,66 @@
+{
+  "item_id": "11030278",
+  "name": "PCS6 Brushstroke Boots",
+  "metadata": {
+    "item_id": "11030278",
+    "name": "PCS6 Brushstroke Boots",
+    "release_date": "2022-03-16",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PCS6",
+    "game_item_id": "Item_Feet_Vigilante_22PCS6_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Vigilante_22PCS6"
+  },
+  "tags": {
+    "description": "A pair of sci-fi style high-top sneakers featuring a unique layered sole design in white and black. The upper part of the sneakers is blue with a bold black logo, accented with a vibrant yellow strap for a futuristic and stylish look.",
+    "description_ko": "독특한 레이어드 솔 디자인이 특징인 미래적인 스타일의 하이탑 스니커즈 한 켤레입니다. 스니커즈 상단은 파란색이며 굵은 검정색 로고가 있고, 생동감 있는 노란색 스트랩으로 포인트를 주어 미래적이면서도 스타일리시한 느낌을 줍니다.",
+    "item_type": "sneakers",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "white",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "futuristic",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:48:16.330Z"
+}

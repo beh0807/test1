@@ -1,0 +1,59 @@
+{
+  "item_id": "12031116",
+  "name": "Bunny Express - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031116",
+    "name": "Bunny Express - Helmet (Level 2)",
+    "release_date": "2022-04-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2022-04 Mayday",
+    "game_item_id": "Item_Skin_Helmet_F_B_33_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_B_33"
+  },
+  "tags": {
+    "description": "The helmet is gray with a black checkerboard pattern on top, featuring a white rabbit logo on the side. It has red and silver striping along the side and a black chinstrap.",
+    "description_ko": "헬멧은 회색이며 상단에는 검은색 체커보드 패턴이 있고 측면에는 흰색 토끼 로고가 있습니다. 옆면에는 빨간색과 은색 줄무늬가 있고 검은색 턱끈이 있습니다.",
+    "item_type": "helmet",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "red",
+      "silver",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:13:58.889Z"
+}

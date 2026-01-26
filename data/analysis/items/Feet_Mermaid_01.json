@@ -1,0 +1,52 @@
+{
+  "item_id": "11030206",
+  "name": "Mermaid Flip-flops",
+  "metadata": {
+    "item_id": "11030206",
+    "name": "Mermaid Flip-flops",
+    "release_date": "2021-06-02",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "UnderTheSea",
+    "game_item_id": "Item_Feet_Mermaid_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Mermaid_01"
+  },
+  "tags": {
+    "description": "These are teal flip-flops decorated with white seashell accents. They have a casual, summery style and appear to be made of rubber or a similar flexible material.",
+    "description_ko": "흰색 조개 껍질 장식으로 장식된 청록색 플립플롭입니다. 캐주얼하고 여름 스타일이며 고무 또는 이와 유사한 유연한 소재로 만들어진 것으로 보입니다.",
+    "item_type": "sandals",
+    "color": "teal",
+    "secondary_colors": [],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:44:02.202Z"
+}

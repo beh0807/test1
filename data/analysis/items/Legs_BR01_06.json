@@ -1,0 +1,60 @@
+{
+  "item_id": "11020197",
+  "name": "Prototype Sweatpants",
+  "metadata": {
+    "item_id": "11020197",
+    "name": "Prototype Sweatpants",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass_console",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Legs_BR01_06_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR01_06"
+  },
+  "tags": {
+    "description": "These bright yellow trackpants feature a repeating 'PROTOTYPE' graphic print. The pants have a regular fit, an elastic waistband, and a white stripe detail down the side.",
+    "description_ko": "이 밝은 노란색 트랙 팬츠는 반복되는 'PROTOTYPE' 그래픽 프린트가 특징입니다. 바지는 레귤러 핏이며, 탄성 허리 밴드와 측면의 흰색 스트라이프 디테일이 있습니다.",
+    "item_type": "trackpants",
+    "color": "yellow",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:12:54.769Z"
+}

@@ -1,0 +1,54 @@
+{
+  "item_id": "12031255",
+  "name": "The Expendables PGC 2024 Champion - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031255",
+    "name": "The Expendables PGC 2024 Champion - Helmet (Level 3)",
+    "release_date": "2025-07-09",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2507 PGC Champion",
+    "game_item_id": "Item_Skin_Helmet_G_106_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_106"
+  },
+  "tags": {
+    "description": "This is a level 3 combat helmet with a red and grey color scheme, adorned with a graphic pattern reminiscent of a demon's face. The helmet is designed in the style of a menacing creature, complete with horns and a toothy grin.",
+    "description_ko": "레벨 3 전투 헬멧으로 빨간색과 회색 색상으로 구성되어 있으며 악마의 얼굴을 연상시키는 그래픽 패턴으로 장식되어 있습니다. 헬멧은 뿔과 이빨을 드러낸 미소를 가진 위협적인 생물의 스타일로 디자인되었습니다.",
+    "item_type": "combat-helmet",
+    "color": "red",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:22:14.317Z"
+}

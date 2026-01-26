@@ -1,0 +1,72 @@
+{
+  "item_id": "31050101",
+  "name": "Red Suede Prep Jacket",
+  "metadata": {
+    "item_id": "31050101",
+    "name": "Red Suede Prep Jacket",
+    "release_date": "2022-08-10",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2209 OES",
+    "game_item_id": "Item_Jacket_Preppy_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Preppy_01"
+  },
+  "tags": {
+    "description": "A red blazer with silver trim and a red and black striped bow tie. The blazer has a double-breasted closure with silver buttons and a small pocket on the right side. It appears worn with some dirt.",
+    "description_ko": "실버 트림과 빨간색과 검은색 스트라이프 보우 타이가 있는 빨간색 블레이저입니다. 블레이저는 실버 버튼이 달린 더블 브레스트 클로저와 오른쪽에 작은 포켓이 있습니다. 약간의 먼지가 있어 낡아 보입니다.",
+    "item_type": "blazer",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "retro",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:06:56.876Z"
+}

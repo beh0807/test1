@@ -1,0 +1,69 @@
+{
+  "item_id": "31010037",
+  "name": "Splatter Tank",
+  "metadata": {
+    "item_id": "31010037",
+    "name": "Splatter Tank",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Twitch Prime",
+    "game_item_id": "Item_Body_Spa_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Spa_02"
+  },
+  "tags": {
+    "description": "This is a white tank top with purple trim. The tank top has a Twitch logo on the front with purple paint splatters around it, giving it a dirty, worn look.",
+    "description_ko": "보라색 트림이 있는 흰색 탱크 탑입니다. 탱크 탑 전면에는 트위치 로고가 있으며 주변에 보라색 페인트가 튀어 지저분하고 낡은 느낌을 줍니다.",
+    "item_type": "tanktop",
+    "color": "white",
+    "secondary_colors": [
+      "purple"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "dirty",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:45:48.112Z"
+}

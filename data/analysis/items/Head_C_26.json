@@ -1,0 +1,74 @@
+{
+  "item_id": "11060178",
+  "name": "Aston Martin Cap",
+  "metadata": {
+    "item_id": "11060178",
+    "name": "Aston Martin Cap",
+    "release_date": "2023-08-09",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "2308 Aston Martin",
+    "game_item_id": "Item_Head_C_26_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_C_26"
+  },
+  "tags": {
+    "description": "This is a black cap with the Aston Martin logo in yellow on the front and a green trim along the edge of the brim. It is a stylish sports accessory.",
+    "description_ko": "이것은 앞면에 노란색 Aston Martin 로고가 있고 챙 가장자리를 따라 녹색 트림이 있는 검은색 모자입니다. 세련된 스포츠 액세서리입니다.",
+    "item_type": "cap",
+    "color": "black",
+    "secondary_colors": [
+      "green",
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "material": [
+      "fabric"
+    ],
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "fit",
+      "reason": "not in fit.values (strict)"
+    },
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "neckline",
+      "reason": "not in neckline.values (strict)"
+    },
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "sleeve",
+      "reason": "not in sleeve.values (strict)"
+    },
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "texture",
+      "reason": "not in texture.values (strict)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:45:53.905Z"
+}

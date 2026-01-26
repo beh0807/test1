@@ -1,0 +1,65 @@
+{
+  "item_id": "11030492",
+  "name": "Bearly Awake Sneakers",
+  "metadata": {
+    "item_id": "11030492",
+    "name": "Bearly Awake Sneakers",
+    "release_date": "2025-08-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2508 AnimalCos : Store",
+    "game_item_id": "Item_Feet_DustWalker_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_DustWalker_02"
+  },
+  "tags": {
+    "description": "The image features a pair of high-top sneakers with a chunky sole. The sneakers have a color scheme of brown and beige with white accents, giving them a modern, stylish look.",
+    "description_ko": "이미지에는 두꺼운 밑창이 있는 하이탑 스니커즈 한 켤레가 있습니다. 스니커즈는 갈색과 베이지색의 색상 구성에 흰색 악센트가 있어 모던하고 스타일리시한 느낌을 줍니다.",
+    "item_type": "sneakers",
+    "color": "brown",
+    "secondary_colors": [
+      "beige",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:00:50.585Z"
+}

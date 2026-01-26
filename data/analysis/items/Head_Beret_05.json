@@ -1,0 +1,56 @@
+{
+  "item_id": "11060193",
+  "name": "Guardian Angel Hat",
+  "metadata": {
+    "item_id": "11060193",
+    "name": "Guardian Angel Hat",
+    "release_date": "2024-01-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2401 Eclipse",
+    "game_item_id": "Item_Head_Beret_05_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Beret_05"
+  },
+  "tags": {
+    "description": "A white beret with intricate designs including a wing, abstract shapes, and geometric patterns in black, gold, and gray. It has a smooth texture and a dark band around the edge.",
+    "description_ko": "검은색, 금색, 회색으로 날개, 추상적인 모양, 기하학적 패턴을 포함한 복잡한 디자인이 있는 흰색 베레모입니다. 부드러운 질감과 가장자리에는 어두운 밴드가 있습니다.",
+    "item_type": "beret",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:46:19.947Z"
+}

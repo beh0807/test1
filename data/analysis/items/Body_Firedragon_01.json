@@ -1,0 +1,60 @@
+{
+  "item_id": "11010146",
+  "name": "FireDragon's Shirt",
+  "metadata": {
+    "item_id": "11010146",
+    "name": "FireDragon's Shirt",
+    "release_date": "2019-05-22",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_Firedragon_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Firedragon_01"
+  },
+  "tags": {
+    "description": "This is a light blue t-shirt with a print of a red cartoon dragon on the front. The shirt has a round neck and short sleeves, suggesting a casual style.",
+    "description_ko": "앞면에 빨간색 만화 용 그림이 프린트된 밝은 파란색 티셔츠입니다. 라운드넥과 반팔 소매가 있어 캐주얼한 스타일을 연출합니다.",
+    "item_type": "tshirt",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:38:00.049Z"
+}

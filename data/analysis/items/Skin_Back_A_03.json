@@ -1,0 +1,60 @@
+{
+  "item_id": "12032029",
+  "name": "Coldfront Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032029",
+    "name": "Coldfront Backpack (Level 3)",
+    "release_date": "2020-04-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Skin_Back_A_03_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Back_A_03"
+  },
+  "tags": {
+    "description": "A beige backpack with a textured pattern, multiple pockets adorned with metal studs and rivets, and metallic buckle-like features. The backpack has adjustable straps and a rugged aesthetic.",
+    "description_ko": "베이지색 배낭으로, 질감 있는 패턴과 금속 스터드 및 리벳으로 장식된 여러 개의 주머니, 그리고 금속 버클 같은 특징이 있습니다. 배낭에는 조절 가능한 스트랩이 있으며 견고한 미학을 가지고 있습니다.",
+    "item_type": "backpack",
+    "color": "beige",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "padding",
+      "pocket",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:25:38.664Z"
+}

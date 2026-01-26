@@ -1,0 +1,65 @@
+{
+  "item_id": "11080002",
+  "name": "Sunglasses",
+  "metadata": {
+    "item_id": "11080002",
+    "name": "Sunglasses",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Used on XB/Pioneer crate",
+    "game_item_id": "Item_Eyes_D_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_D_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of black sunglasses with a sleek, retro-futuristic design. The lenses are rounded with a teardrop shape, and the thin metal frame gives it a minimalist look.",
+    "description_ko": "이미지는 매끄럽고 복고풍의 미래적인 디자인을 가진 검은색 선글라스를 보여줍니다. 렌즈는 눈물방울 모양으로 둥글고, 얇은 금속 프레임은 미니멀한 느낌을 줍니다.",
+    "item_type": "sunglasses",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sci-fi",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "modern",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:00:26.684Z"
+}

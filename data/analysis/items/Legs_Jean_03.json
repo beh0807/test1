@@ -1,0 +1,54 @@
+{
+  "item_id": "11020084",
+  "name": "MET Asia Series Distressed Jeans",
+  "metadata": {
+    "item_id": "11020084",
+    "name": "MET Asia Series Distressed Jeans",
+    "release_date": "2019-06-26",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PPE 2019",
+    "game_item_id": "Item_Legs_Jean_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Jean_03"
+  },
+  "tags": {
+    "description": "These are slim-fit gray jeans with distressed details, including a ripped area at the knee. The jeans feature a 'PUBG Classic' graphic print and red splatter accents on the side of one leg.",
+    "description_ko": "무릎 부분에 찢어진 디테일이 있는 슬림핏 회색 청바지입니다. 청바지 한쪽 다리 옆면에 'PUBG Classic' 그래픽 프린트와 빨간색 얼룩 액센트가 있습니다.",
+    "item_type": "jeans",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rigid",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "torn",
+    "feature": [
+      "distressed",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:06:10.099Z"
+}

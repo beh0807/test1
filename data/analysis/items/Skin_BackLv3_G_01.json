@@ -1,0 +1,57 @@
+{
+  "item_id": "12032284",
+  "name": "Porsche Socialite Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032284",
+    "name": "Porsche Socialite Backpack (Level 3)",
+    "release_date": "2025-11-05",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Porsche",
+    "game_item_id": "Item_Skin_BackLv3_G_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_G_01"
+  },
+  "tags": {
+    "description": "The black backpack features a rectangular design with red accents, including stripes along the edges and zippers on the side pockets. It has the 'PORSCHE' logo printed in white on the front.",
+    "description_ko": "검은색 백팩은 직사각형 디자인으로, 가장자리를 따라 빨간색 스트라이프와 측면 포켓의 지퍼를 포함하여 빨간색 액센트가 있습니다. 앞면에는 흰색으로 'PORSCHE' 로고가 인쇄되어 있습니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:40:58.015Z"
+}

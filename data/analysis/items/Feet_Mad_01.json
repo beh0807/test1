@@ -1,0 +1,61 @@
+{
+  "item_id": "11030135",
+  "name": "Mad's Boots",
+  "metadata": {
+    "item_id": "11030135",
+    "name": "Mad's Boots",
+    "release_date": "2020-07-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #8",
+    "game_item_id": "Item_Feet_Mad_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Mad_01"
+  },
+  "tags": {
+    "description": "These are black leather ankle boots with a front zipper closure and a cord wrapped around the ankle. They appear worn and distressed, suitable for a rugged style.",
+    "description_ko": "앞면에 지퍼 잠금장치가 있고 발목에 코드가 감겨 있는 검은색 가죽 앵클 부츠입니다. 험악한 스타일을 연출하기에 적합하며 닳고 해진 듯한 느낌을 줍니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:39:48.456Z"
+}

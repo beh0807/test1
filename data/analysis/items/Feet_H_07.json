@@ -1,0 +1,66 @@
+{
+  "item_id": "11030335",
+  "name": "Mad Science Shoes",
+  "metadata": {
+    "item_id": "11030335",
+    "name": "Mad Science Shoes",
+    "release_date": "2023-03-15",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Mad Scientist",
+    "game_item_id": "Item_Feet_H_07_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_H_07"
+  },
+  "tags": {
+    "description": "The image features a pair of gray, formal shoes. They have a lace-up closure and a worn texture, suggesting a vintage or retro style.",
+    "description_ko": "이미지는 회색의 포멀한 신발 한 켤레를 보여줍니다. 끈으로 묶는 스타일이며, 낡은 질감은 빈티지 또는 레트로 스타일을 암시합니다.",
+    "item_type": "shoes",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "formal",
+    "era": "vintage",
+    "formality": "formal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:51:35.799Z"
+}

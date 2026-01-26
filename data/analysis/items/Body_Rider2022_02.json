@@ -1,0 +1,59 @@
+{
+  "item_id": "31019975",
+  "name": "Stealth Mode Hoodie",
+  "metadata": {
+    "item_id": "31019975",
+    "name": "Stealth Mode Hoodie",
+    "release_date": "2025-05-14",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2025 CN",
+    "game_item_id": "Item_Body_Rider2022_02_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Rider2022_02"
+  },
+  "tags": {
+    "description": "This is a grey and white long-sleeve hoodie with a red-trimmed black hood and red tactical vest. The hoodie has a graphic design on the sleeves and upper chest, and the vest has neon green accents.",
+    "description_ko": "회색과 흰색의 긴팔 후드티이며, 빨간색 테두리가 있는 검은색 후드와 빨간색 전술 조끼가 있습니다. 후드티는 소매와 가슴 상단에 그래픽 디자인이 있고 조끼에는 네온 그린 액센트가 있습니다.",
+    "item_type": "hoodie",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:50:10.999Z"
+}

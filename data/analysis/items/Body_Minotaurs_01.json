@@ -1,0 +1,57 @@
+{
+  "item_id": "11010630",
+  "name": "Minotaur's Shirt",
+  "metadata": {
+    "item_id": "11010630",
+    "name": "Minotaur's Shirt",
+    "release_date": "2025-01-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2501 Spring Fest : Workshop",
+    "game_item_id": "Item_Body_Minotaurs_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Minotaurs_01"
+  },
+  "tags": {
+    "description": "This is a black short-sleeved t-shirt with a brown V-shaped pattern on the front and golden ribcage accents on the lower torso. It also features a gold chain around the neckline.",
+    "description_ko": "앞면에 갈색 V자 모양 패턴이 있고 하체에 금색 갈비뼈 액센트가 있는 검은색 반팔 티셔츠입니다. 또한 목선 주위에 금색 체인이 있습니다.",
+    "item_type": "tshirt",
+    "color": "black",
+    "secondary_colors": [
+      "brown",
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:58:58.145Z"
+}

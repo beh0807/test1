@@ -1,0 +1,77 @@
+{
+  "item_id": "31030053",
+  "name": "Beach Bum Socks and Sandals",
+  "metadata": {
+    "item_id": "31030053",
+    "name": "Beach Bum Socks and Sandals",
+    "release_date": "2024-07-10",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2407 OES",
+    "game_item_id": "Item_Feet_FBRBarba_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_FBRBarba_02"
+  },
+  "tags": {
+    "description": "The image shows a pair of white socks with blue stripes at the top, worn with brown sandals that have gray soles and adjustable straps. This combination gives off a casual and somewhat unconventional style.",
+    "description_ko": "이미지는 상단에 파란색 줄무늬가 있는 흰색 양말과 회색 밑창과 조절 가능한 스트랩이 있는 갈색 샌들을 함께 착용한 모습을 보여줍니다. 이 조합은 캐주얼하면서도 다소 파격적인 스타일을 연출합니다.",
+    "item_type": "sandals",
+    "color": "white",
+    "secondary_colors": [
+      "blue",
+      "brown",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "adjustable"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "adjustable",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:58:42.643Z"
+}

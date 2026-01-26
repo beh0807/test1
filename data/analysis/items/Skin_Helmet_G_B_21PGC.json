@@ -1,0 +1,70 @@
+{
+  "item_id": "12031102",
+  "name": "PGC 2021 Contingent Chaos - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031102",
+    "name": "PGC 2021 Contingent Chaos - Helmet (Level 3)",
+    "release_date": "2021-11-03",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "PGC 2021",
+    "game_item_id": "Item_Skin_Helmet_G_B_21PGC_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_B_21PGC"
+  },
+  "tags": {
+    "description": "This is a Level 3 helmet skin from PUBG, showcasing a striking black and gold color scheme. The top section features a black base with a geometric white pattern, while the lower part is textured with a cracked gold-like material. The visor is black with a gold trim.",
+    "description_ko": "PUBG의 레벨 3 헬멧 스킨으로, 눈에 띄는 검은색과 금색 배색이 특징입니다. 윗부분은 기하학적인 흰색 패턴이 있는 검은색 베이스로 되어 있고, 아랫부분은 갈라진 금과 유사한 질감의 재료로 되어 있습니다. 바이저는 금색 트림이 있는 검은색입니다.",
+    "item_type": "combat-helmet",
+    "color": "black",
+    "secondary_colors": [
+      "gold",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "visor"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "visor",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:13:14.123Z"
+}

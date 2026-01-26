@@ -1,0 +1,60 @@
+{
+  "item_id": "31030013",
+  "name": "Sandals",
+  "metadata": {
+    "item_id": "31030013",
+    "name": "Sandals",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Twitch Prime",
+    "game_item_id": "Item_Feet_Spa_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Spa_01"
+  },
+  "tags": {
+    "description": "These are a pair of dark gray rubber sandals with a simple design, featuring a flat sole and a single strap between the toes. The sandals appear worn, suggesting frequent use.",
+    "description_ko": "단색 디자인의 어두운 회색 고무 샌들 한 켤레입니다. 평평한 밑창과 발가락 사이를 가로지르는 하나의 스트랩이 특징입니다. 샌들은 닳아 보여 자주 사용되었음을 알 수 있습니다.",
+    "item_type": "sandals",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:56:42.212Z"
+}

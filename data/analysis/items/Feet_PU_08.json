@@ -1,0 +1,58 @@
+{
+  "item_id": "11030176",
+  "name": "Hazardous Shoes",
+  "metadata": {
+    "item_id": "11030176",
+    "name": "Hazardous Shoes",
+    "release_date": "2021-01-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "graffiti",
+    "game_item_id": "Item_Feet_PU_08_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_PU_08"
+  },
+  "tags": {
+    "description": "The image shows a pair of used high-top sneakers with a white toe box, black trim, and yellow stripes. The sneakers feature a speckled black upper and a circular logo with an 'X' on the side, conveying a worn, street style.",
+    "description_ko": "이미지는 흰색 토 박스, 검은색 트림, 노란색 줄무늬가 있는 사용감이 있는 하이탑 스니커즈 한 켤레를 보여줍니다. 스니커즈는 얼룩덜룩한 검은색 갑피와 측면에 'X'가 있는 원형 로고가 특징이며, 낡은 스트리트 스타일을 연출합니다.",
+    "item_type": "sneakers",
+    "color": "yellow",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:42:16.358Z"
+}

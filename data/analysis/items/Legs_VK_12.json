@@ -1,0 +1,63 @@
+{
+  "item_id": "11020402",
+  "name": "Baby It's Cold Outside Shorts",
+  "metadata": {
+    "item_id": "11020402",
+    "name": "Baby It's Cold Outside Shorts",
+    "release_date": "2023-12-06",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2312 Christmas",
+    "game_item_id": "Item_Legs_VK_12_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_VK_12"
+  },
+  "tags": {
+    "description": "Fluffy white shorts with a soft, textured appearance. The shorts have a short, boy-short style fit and are presented on a black background.",
+    "description_ko": "부드러운 질감의 푹신한 흰색 반바지입니다. 숏 스타일의 보이 쇼트 핏이며 검정색 배경에 놓여 있습니다.",
+    "item_type": "shorts",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "soft"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "soft",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:24:46.809Z"
+}

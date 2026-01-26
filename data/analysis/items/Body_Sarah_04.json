@@ -1,0 +1,62 @@
+{
+  "item_id": "11010692",
+  "name": "Rodeo Rattler Top",
+  "metadata": {
+    "item_id": "11010692",
+    "name": "Rodeo Rattler Top",
+    "release_date": "2026-01-07",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2601 Off Range : SurvivorPass",
+    "game_item_id": "Item_Body_Sarah_04_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Sarah_04"
+  },
+  "tags": {
+    "description": "A black bandana with a white paisley pattern. It's tied around the head and has two loose ends.",
+    "description_ko": "흰색 페이즐리 무늬가 있는 검은색 반다나입니다. 머리에 묶여 있고 두 개의 느슨한 끝이 있습니다.",
+    "item_type": "shirt",
+    "color": "black",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:01:06.829Z"
+}

@@ -1,0 +1,65 @@
+{
+  "item_id": "11020454",
+  "name": "Happy Hibernation Bow Bottoms",
+  "metadata": {
+    "item_id": "11020454",
+    "name": "Happy Hibernation Bow Bottoms",
+    "release_date": "2024-10-10",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2410 SurvivorPass : Bedtime Beasts",
+    "game_item_id": "Item_Legs_PajamaBear_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_PajamaBear_02"
+  },
+  "tags": {
+    "description": "These are white, ruffled shorts with a slightly puffed silhouette. They have an elastic waistband adorned with two small, pink bows.",
+    "description_ko": "약간 부풀린 실루엣의 흰색 러플 반바지입니다. 작은 핑크색 리본 두 개로 장식된 신축성 있는 허리 밴드가 있습니다.",
+    "item_type": "shorts",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "frill"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "bow"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "bow",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:27:40.766Z"
+}

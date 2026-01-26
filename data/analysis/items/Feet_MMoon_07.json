@@ -1,0 +1,69 @@
+{
+  "item_id": "11030275",
+  "name": "Punk Rock Shoes",
+  "metadata": {
+    "item_id": "11030275",
+    "name": "Punk Rock Shoes",
+    "release_date": "2022-03-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survival Pass Punk Wave",
+    "game_item_id": "Item_Feet_MMoon_07_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_MMoon_07"
+  },
+  "tags": {
+    "description": "These black high-top sneakers feature a punk style with rivet detailing and a worn, dirty condition. They have a lace-up closure and a white label on the tongue, giving them a rugged, street-ready vibe.",
+    "description_ko": "이 검은색 하이탑 스니커즈는 리벳 디테일과 낡고 더러워진 상태로 펑크 스타일을 특징으로 합니다. 끈으로 묶는 디자인과 설포에 흰색 라벨이 있어 거칠고 스트리트 스타일 분위기를 연출합니다.",
+    "item_type": "sneakers",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace",
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:48:04.200Z"
+}

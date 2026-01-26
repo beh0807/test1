@@ -1,0 +1,61 @@
+{
+  "item_id": "31030035",
+  "name": "Hot Pockets Camo Shoes",
+  "metadata": {
+    "item_id": "31030035",
+    "name": "Hot Pockets Camo Shoes",
+    "release_date": "2022-02-16",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "NA-HP",
+    "game_item_id": "Item_Feet_MadsyBoxer_04_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_MadsyBoxer_04"
+  },
+  "tags": {
+    "description": "A pair of red, ankle-high shoes with a glossy texture and gray soles. The shoes appear to be sleek and form-fitting, giving them a modern or futuristic look.",
+    "description_ko": "광택이 있는 질감과 회색 밑창을 가진 빨간색 발목 높이의 신발 한 켤레입니다. 신발은 매끄럽고 몸에 꼭 맞는 것처럼 보이며 현대적이거나 미래적인 느낌을 줍니다.",
+    "item_type": "shoes",
+    "color": "red",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sci-fi",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:57:46.603Z"
+}

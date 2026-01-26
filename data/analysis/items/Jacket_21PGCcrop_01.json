@@ -1,0 +1,59 @@
+{
+  "item_id": "11050183",
+  "name": "PGC 2021 Contingent Chaos Jacket",
+  "metadata": {
+    "item_id": "11050183",
+    "name": "PGC 2021 Contingent Chaos Jacket",
+    "release_date": "2021-11-03",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PGC 2021",
+    "game_item_id": "Item_Jacket_21PGCcrop_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_21PGCcrop_01"
+  },
+  "tags": {
+    "description": "This cropped white jacket features black shoulder pads and sleeves with gold zipper detailing along the outer arms. The jacket has a high collar and a decorative gold emblem on the chest, complemented by a gold chain necklace.",
+    "description_ko": "이 크롭 화이트 재킷은 블랙 숄더 패드와 팔 바깥쪽에 금색 지퍼 디테일이 있는 소매가 특징입니다. 재킷은 하이 칼라 스타일이며, 가슴에는 장식적인 금색 엠블럼이 있고 금색 체인 목걸이로 포인트를 주었습니다.",
+    "item_type": "jacket",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": "cropped",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "rivet",
+      "zipper"
+    ],
+    "accessory": [
+      "chain",
+      "necklace"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:25:40.580Z"
+}

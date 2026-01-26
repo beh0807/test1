@@ -1,0 +1,74 @@
+{
+  "item_id": "11050175",
+  "name": "Caution Hoodie",
+  "metadata": {
+    "item_id": "11050175",
+    "name": "Caution Hoodie",
+    "release_date": "2021-10-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Freshhood",
+    "game_item_id": "Item_Jacket_HoodieMid_02_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_HoodieMid_02"
+  },
+  "tags": {
+    "description": "This is a black hoodie with yellow accents and caution tape-themed graphics. It features the words \"DANGER\" and \"WARNING\" in a repeating pattern, creating a unique and eye-catching design.",
+    "description_ko": "이것은 노란색 액센트와 주의 테마 그래픽이 있는 검은색 후드티입니다. \"위험\"과 \"경고\"라는 단어가 반복적인 패턴으로 특징지어져 독특하고 눈길을 끄는 디자인을 만들어냅니다.",
+    "color": "yellow",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "hoodie"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "hoodie",
+      "from": "item_type",
+      "reason": "not in item_type.Outer"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:25:14.862Z"
+}

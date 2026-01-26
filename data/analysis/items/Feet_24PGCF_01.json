@@ -1,0 +1,57 @@
+{
+  "item_id": "11030439",
+  "name": "PGC 2024 Boots",
+  "metadata": {
+    "item_id": "11030439",
+    "name": "PGC 2024 Boots",
+    "release_date": "2024-11-06",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "2411 Esports : Store",
+    "game_item_id": "Item_Feet_24PGCF_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_24PGCF_01"
+  },
+  "tags": {
+    "description": "The image showcases a pair of gray, mid-height combat boots with orange accents. These boots feature a lace-up closure, a rugged sole, and the \"PGC\" logo on the side, indicating a blend of sports and military aesthetics.",
+    "description_ko": "이미지는 오렌지색 액센트가 있는 회색의 중간 높이 전투 부츠 한 켤레를 보여줍니다. 이 부츠는 끈으로 묶는 여밈, 견고한 밑창, 측면에 \"PGC\" 로고가 특징이며 스포츠와 밀리터리 미학의 조화를 나타냅니다.",
+    "item_type": "boots",
+    "color": "gray",
+    "secondary_colors": [
+      "orange"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:57:49.831Z"
+}

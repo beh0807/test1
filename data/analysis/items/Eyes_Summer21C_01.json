@@ -1,0 +1,68 @@
+{
+  "item_id": "11080063",
+  "name": "Gulfwatch Sunglasses",
+  "metadata": {
+    "item_id": "11080063",
+    "name": "Gulfwatch Sunglasses",
+    "release_date": "2021-07-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer",
+    "game_item_id": "Item_Eyes_Summer21C_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Summer21C_01"
+  },
+  "tags": {
+    "description": "The image displays a pair of retro-style sunglasses. They feature a gold-tone metal frame with square lenses outlined in red, giving them a bold and fashionable appearance.",
+    "description_ko": "이미지는 복고풍 스타일의 선글라스를 보여줍니다. 골드 톤의 금속 프레임과 빨간색으로 윤곽이 그려진 사각형 렌즈가 특징이며, 대담하고 세련된 외관을 제공합니다.",
+    "item_type": "sunglasses",
+    "color": "gold",
+    "secondary_colors": [
+      "black",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": null,
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:03:28.819Z"
+}

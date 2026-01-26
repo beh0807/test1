@@ -1,0 +1,66 @@
+{
+  "item_id": "11060091",
+  "name": "Cow Boy Hat (Black)",
+  "metadata": {
+    "item_id": "11060091",
+    "name": "Cow Boy Hat (Black)",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "NewYear",
+    "game_item_id": "Item_Head_Cow_04_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Cow_04"
+  },
+  "tags": {
+    "description": "This is a cowboy hat with a unique black and white cow print design. It features a brown band around the base and has a classic western style.",
+    "description_ko": "독특한 흑백 소 무늬 디자인이 돋보이는 카우보이 모자입니다. 밑단에는 갈색 밴드가 둘러져 있으며, 클래식한 서부 스타일을 가지고 있습니다.",
+    "item_type": "hat",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt"
+    ],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "cute",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:41:15.057Z"
+}

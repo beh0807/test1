@@ -1,0 +1,65 @@
+{
+  "item_id": "11010284",
+  "name": "Thomas' Sweater",
+  "metadata": {
+    "item_id": "11010284",
+    "name": "Thomas' Sweater",
+    "release_date": "2020-10-21",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "CN Streamer",
+    "game_item_id": "Item_Body_Thomas_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Thomas_01"
+  },
+  "tags": {
+    "description": "This is a white knit sweater with gray long sleeves and a cartoon Husky dog face printed on the front. The sweater has a round neck and paw prints on the sleeves, and a small bell necklace.",
+    "description_ko": "전면에 만화 허스키 강아지 얼굴이 프린트된 회색 긴소매 흰색 니트 스웨터입니다. 스웨터는 라운드넥과 소매에 발자국이 있으며 작은 종 목걸이가 있습니다.",
+    "item_type": "sweatshirt",
+    "color": "white",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [
+      "necklace"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:45:14.793Z"
+}

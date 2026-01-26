@@ -1,0 +1,59 @@
+{
+  "item_id": "12032064",
+  "name": "PGI.S Tactical Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032064",
+    "name": "PGI.S Tactical Backpack (Level 3)",
+    "release_date": "2021-01-13",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "PGI",
+    "game_item_id": "Item_Skin_BackLv3_B_09_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_B_09"
+  },
+  "tags": {
+    "description": "A black backpack with silver and purple geometric pattern accents, featuring multiple pockets, straps, and a logo patch on the front. It has a rugged, tactical appearance suitable for survival or military settings.",
+    "description_ko": "검은색 배낭으로 은색과 보라색의 기하학적 패턴 액센트가 있으며, 여러 개의 주머니, 스트랩, 전면에 로고 패치가 특징입니다. 생존 또는 군사 환경에 적합한 견고하고 전술적인 외관을 가지고 있습니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "purple",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "camouflage",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal",
+      "nylon"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:27:41.627Z"
+}

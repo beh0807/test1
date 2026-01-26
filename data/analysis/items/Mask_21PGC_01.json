@@ -1,0 +1,70 @@
+{
+  "item_id": "11070092",
+  "name": "PGC 2021 Contingent Chaos Mask",
+  "metadata": {
+    "item_id": "11070092",
+    "name": "PGC 2021 Contingent Chaos Mask",
+    "release_date": "2021-11-03",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PGC 2021",
+    "game_item_id": "Item_Mask_21PGC_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_21PGC_01"
+  },
+  "tags": {
+    "description": "A gold-colored mask resembling a skull, specifically the lower portion of a skull, adorned with ornate, swirling patterns on its right side. The mask is highly detailed and textured, suggesting a fantasy or horror theme.",
+    "description_ko": "해골을 닮은 금색 마스크로, 특히 해골의 아랫부분을 본떠 만들었으며 오른쪽에는 화려하고 소용돌이치는 무늬로 장식되어 있습니다. 마스크는 매우 디테일하고 질감이 살아있어 판타지 또는 호러 테마를 연상시킵니다.",
+    "item_type": "mask",
+    "color": "gold",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "goth",
+    "era": "medieval",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "elegant",
+      "scary",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "ornate"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "ornate",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:55:17.081Z"
+}

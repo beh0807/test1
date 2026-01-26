@@ -1,0 +1,71 @@
+{
+  "item_id": "11030040",
+  "name": "Festive Boots (Purple)",
+  "metadata": {
+    "item_id": "11030040",
+    "name": "Festive Boots (Purple)",
+    "release_date": "2019-01-17",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (Console)",
+    "game_item_id": "Item_Feet_Clown_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Clown_03"
+  },
+  "tags": {
+    "description": "The image showcases a pair of purple boots with a distinctly fantastical style. These ankle-high boots feature a curled, elongated toe, resembling elf shoes, and a somewhat wrinkled texture, giving them a worn or softened appearance.",
+    "description_ko": "이미지는 뚜렷한 판타지 스타일의 보라색 부츠 한 켤레를 보여줍니다. 이 앵클 하이 부츠는 엘프 신발과 유사한 말려 있고 길쭉한 발가락과 다소 주름진 질감이 특징으로, 닳았거나 부드러워진 느낌을 줍니다.",
+    "item_type": "boots",
+    "color": "purple",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "soft",
+    "style": "fantasy",
+    "era": "medieval",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "elongated toe"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "elongated toe",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:34:29.266Z"
+}

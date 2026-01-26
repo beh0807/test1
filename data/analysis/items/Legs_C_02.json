@@ -1,0 +1,71 @@
+{
+  "item_id": "21020001",
+  "name": "Combat Pants (Khaki)",
+  "metadata": {
+    "item_id": "21020001",
+    "name": "Combat Pants (Khaki)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Basic costume. Unable to sell.",
+    "game_item_id": "Item_Legs_C_02_C",
+    "category": "Legs",
+    "preview_category": "",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_C_02"
+  },
+  "tags": {
+    "description": "The item is a pair of slim-fit, beige-colored cargo pants, likely denim, with a brown belt. It has a rugged and military style, perfect for survival or combat situations.",
+    "description_ko": "이 아이템은 슬림핏의 베이지색 카고 바지이며, 데님 소재로 보입니다. 갈색 벨트가 달려 있습니다. 험준하고 밀리터리 스타일로, 생존 또는 전투 상황에 적합합니다.",
+    "item_type": "pants",
+    "color": "beige",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "built-in-belt",
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:43:52.367Z"
+}

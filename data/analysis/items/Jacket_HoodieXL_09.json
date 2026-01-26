@@ -1,0 +1,70 @@
+{
+  "item_id": "11050194",
+  "name": "Wild Cat Hoodie",
+  "metadata": {
+    "item_id": "11050194",
+    "name": "Wild Cat Hoodie",
+    "release_date": "2022-01-12",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "New Tiger",
+    "game_item_id": "Item_Jacket_HoodieXL_09_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_HoodieXL_09"
+  },
+  "tags": {
+    "description": "This is a black hoodie with a \"WILD CAT\" graphic printed in pink on the front. The lower part of the hoodie and the cuffs appear to be bleached or stained, giving it a worn and distressed look.",
+    "description_ko": "앞면에 핑크색으로 \"WILD CAT\" 그래픽이 프린트된 검정색 후드티입니다. 후드티 하단과 소매 끝단은 표백되거나 얼룩진 것처럼 보이며, 낡고 닳은 듯한 느낌을 줍니다.",
+    "color": "black",
+    "secondary_colors": [
+      "pink",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "dirty",
+    "feature": [
+      "hood",
+      "pocket",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "scary",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "hoodie"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "hoodie",
+      "from": "item_type",
+      "reason": "not in item_type.Outer"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:26:14.698Z"
+}

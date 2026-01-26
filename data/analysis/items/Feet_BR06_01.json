@@ -1,0 +1,65 @@
+{
+  "item_id": "11030390",
+  "name": "School Shoes",
+  "metadata": {
+    "item_id": "11030390",
+    "name": "School Shoes",
+    "release_date": "2024-05-14",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "2405 PHQ",
+    "game_item_id": "Item_Feet_BR06_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BR06_01"
+  },
+  "tags": {
+    "description": "A pair of dark brown leather shoes with a simple design and laces. They appear to be worn, suggesting a practical or everyday use.",
+    "description_ko": "단순한 디자인과 끈이 달린 짙은 갈색 가죽 신발 한 켤레입니다. 실용적이거나 일상적인 용도로 사용된 듯 닳아 보입니다.",
+    "item_type": "shoes",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "practical"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "practical",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:54:57.095Z"
+}

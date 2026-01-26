@@ -1,0 +1,61 @@
+{
+  "item_id": "11030059",
+  "name": "Madsy Classic Loafers",
+  "metadata": {
+    "item_id": "11030059",
+    "name": "Madsy Classic Loafers",
+    "release_date": "2019-06-26",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Oliver Jones Edition",
+    "game_item_id": "Item_Feet_I_06_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_I_06"
+  },
+  "tags": {
+    "description": "These are a pair of worn slip-on shoes with a beige fabric upper and black trim. There's a small purple detail visible inside the shoe.",
+    "description_ko": "베이지색 천 갑피와 검은색 트림이 있는 한 벌의 닳은 슬립온 신발입니다. 신발 안쪽에 작은 보라색 디테일이 보입니다.",
+    "item_type": "shoes",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "purple"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:35:36.957Z"
+}

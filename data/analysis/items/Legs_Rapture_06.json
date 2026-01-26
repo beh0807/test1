@@ -1,0 +1,55 @@
+{
+  "item_id": "11020384",
+  "name": "Gen.G Pants",
+  "metadata": {
+    "item_id": "11020384",
+    "name": "Gen.G Pants",
+    "release_date": "2023-07-12",
+    "event_name": "",
+    "collection_name": "esports",
+    "comment1": "PGS2",
+    "game_item_id": "Item_Legs_Rapture_06_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Rapture_06"
+  },
+  "tags": {
+    "description": "The image shows a pair of white cargo pants with gold and black accents. The pants feature a tiger graphic on the cargo pockets and a color block design at the top.",
+    "description_ko": "이미지는 금색과 검은색 액센트가 있는 흰색 카고 바지를 보여줍니다. 바지는 카고 포켓에 호랑이 그래픽이 있고 상단에 컬러 블록 디자인이 특징입니다.",
+    "item_type": "cargo-pants",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:23:47.774Z"
+}

@@ -1,0 +1,78 @@
+{
+  "item_id": "12031187",
+  "name": "PUBG x NewJeans - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031187",
+    "name": "PUBG x NewJeans - Helmet (Level 1)",
+    "release_date": "2024-06-12",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration NewJeans",
+    "game_item_id": "Item_Skin_Helmet_E_06_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_E_06"
+  },
+  "tags": {
+    "description": "This is a light blue helmet with a retro style, featuring fluffy white bunny ears and goggles with red lenses. It combines a sense of retro aviation gear with playful, cute design elements.",
+    "description_ko": "이것은 복고풍 스타일의 밝은 파란색 헬멧으로, 푹신한 흰색 토끼 귀와 빨간색 렌즈가 달린 고글이 특징입니다. 복고풍 항공 장비의 느낌과 장난스럽고 귀여운 디자인 요소가 결합되어 있습니다.",
+    "item_type": "helmet",
+    "color": "blue",
+    "secondary_colors": [
+      "gray",
+      "red",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur",
+      "metal"
+    ],
+    "texture": "fluffy",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful"
+    ],
+    "feature": [
+      "goggles"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "goggles",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:18:13.145Z"
+}

@@ -1,0 +1,58 @@
+{
+  "item_id": "12032042",
+  "name": "Tribal Empire Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032042",
+    "name": "Tribal Empire Backpack (Level 3)",
+    "release_date": "2020-10-21",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "SurvivorPass #9",
+    "game_item_id": "Item_Skin_BackLv3_B_05_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_B_05"
+  },
+  "tags": {
+    "description": "This is a black backpack with a unique black and white patterned print, accented by black leather trim. It features multiple pockets, straps and an \"Adventure\" patch with a turquoise border, making it ideal for outdoor pursuits.",
+    "description_ko": "검정색 가죽 트리밍으로 강조된 독특한 흑백 패턴 프린트가 있는 검정색 백팩입니다. 여러 개의 포켓, 스트랩, 청록색 테두리가 있는 \"Adventure\" 패치가 특징이며 야외 활동에 이상적입니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "rigid",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "patch",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:26:24.120Z"
+}

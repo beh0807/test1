@@ -1,0 +1,55 @@
+{
+  "item_id": "11050250",
+  "name": "Mad Science Coat",
+  "metadata": {
+    "item_id": "11050250",
+    "name": "Mad Science Coat",
+    "release_date": "2023-03-15",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Mad Scientist",
+    "game_item_id": "Item_Jacket_Resistance_03_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Resistance_03"
+  },
+  "tags": {
+    "description": "This is a long, pale pink coat with a lapel collar and multiple white strapped pockets on the lower half. The coat appears to be made of a smooth material and has a sci-fi or futuristic style.",
+    "description_ko": "라펠 칼라와 하단에 여러 개의 흰색 스트랩 포켓이 있는 긴 옅은 핑크색 코트입니다. 코트는 매끄러운 소재로 만들어진 것으로 보이며 공상 과학 또는 미래 지향적인 스타일을 가지고 있습니다.",
+    "item_type": "coat",
+    "color": "pink",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:28:49.671Z"
+}

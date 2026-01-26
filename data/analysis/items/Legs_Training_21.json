@@ -1,0 +1,70 @@
+{
+  "item_id": "31020089",
+  "name": "Trolli Sour Crawler Camo Sweatpants",
+  "metadata": {
+    "item_id": "31020089",
+    "name": "Trolli Sour Crawler Camo Sweatpants",
+    "release_date": "2023-08-09",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "NA Trolli Collaboration",
+    "game_item_id": "Item_Legs_Training_21_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Training_21"
+  },
+  "tags": {
+    "description": "These are black trackpants featuring a pattern of colorful gummy worms. The worms are in shades of blue, green, yellow, orange, and pink, creating a playful and eye-catching design.",
+    "description_ko": "이것은 다채로운 구미 웜 패턴이 특징인 검은색 트랙팬츠입니다. 웜은 파란색, 녹색, 노란색, 주황색 및 분홍색 음영으로 되어 있어 장난스럽고 눈길을 끄는 디자인을 만듭니다.",
+    "item_type": "trackpants",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "green",
+      "orange",
+      "pink",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:54:56.854Z"
+}

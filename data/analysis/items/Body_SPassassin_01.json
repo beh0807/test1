@@ -1,0 +1,81 @@
+{
+  "item_id": "11010512",
+  "name": "Victorian Assassin Top",
+  "metadata": {
+    "item_id": "11010512",
+    "name": "Victorian Assassin Top",
+    "release_date": "2023-04-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2304 SteamPunk",
+    "game_item_id": "Item_Body_SPassassin_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_SPassassin_01"
+  },
+  "tags": {
+    "description": "This is a gothic-style outfit featuring a beige turtleneck sweater, a black corset top with a white collar, and black leather sleeves with buckle details. It also includes a black leather belt with chain accents and a white button-down shirt worn underneath.",
+    "description_ko": "베이지색 터틀넥 스웨터, 흰색 칼라가 있는 검은색 코르셋 탑, 버클 디테일이 있는 검은색 가죽 슬리브가 특징인 고딕 스타일 의상입니다. 또한 체인 액센트가 있는 검은색 가죽 벨트와 그 아래에 흰색 버튼다운 셔츠가 있습니다.",
+    "item_type": "blouse",
+    "color": "black",
+    "secondary_colors": [
+      "beige",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "turtleneck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "knit",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "goth",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "buckle",
+      "button"
+    ],
+    "accessory": [
+      "chain",
+      "necklace"
+    ],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "dark"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "dark",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:53:08.702Z"
+}

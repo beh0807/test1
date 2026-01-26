@@ -1,0 +1,65 @@
+{
+  "item_id": "12031249",
+  "name": "PNC 2025 022 - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031249",
+    "name": "PNC 2025 022 - Helmet (Level 3)",
+    "release_date": "2025-07-09",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2507 PNC : Pick'em",
+    "game_item_id": "Item_Skin_Helmet_G_102_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_102"
+  },
+  "tags": {
+    "description": "The PUBG combat helmet is painted in a blue, red and white color scheme. It features 'PNC 2025' on the front, a white visor and red padding with straps.",
+    "description_ko": "PUBG 전투 헬멧은 파란색, 빨간색, 흰색 배색으로 칠해져 있습니다. 전면에는 'PNC 2025'가, 흰색 바이저와 빨간색 패딩과 스트랩이 특징입니다.",
+    "item_type": "combat-helmet",
+    "color": "blue",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:21:52.775Z"
+}

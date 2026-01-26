@@ -1,0 +1,56 @@
+{
+  "item_id": "11030383",
+  "name": "Tang Sanzang's Boots",
+  "metadata": {
+    "item_id": "11030383",
+    "name": "Tang Sanzang's Boots",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : STEPUP",
+    "game_item_id": "Item_Feet_Sanzang_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Sanzang_01"
+  },
+  "tags": {
+    "description": "These black, high-cut gladiator sandals feature a wooden sole and leather straps. The boots have decorative zippers and buckle-like straps.",
+    "description_ko": "이 블랙 색상의 하이컷 글래디에이터 샌들은 나무 밑창과 가죽 스트랩이 특징입니다. 부츠에는 장식용 지퍼와 버클 같은 스트랩이 있습니다.",
+    "item_type": "sandals",
+    "color": "black",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:54:33.325Z"
+}

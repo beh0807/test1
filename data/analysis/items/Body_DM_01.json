@@ -1,0 +1,70 @@
+{
+  "item_id": "31010035",
+  "name": "Mau5 Tee-5hirt",
+  "metadata": {
+    "item_id": "31010035",
+    "name": "Mau5 Tee-5hirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Twitch Prime",
+    "game_item_id": "Item_Body_DM_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_DM_01"
+  },
+  "tags": {
+    "description": "This is a black t-shirt featuring a stylized silver-colored mouse head graphic on the front. It also has a small PUBG logo patch on the sleeve. The shirt appears worn and dirty.",
+    "description_ko": "전면에 은색 스타일의 마우스 머리 그래픽이 있는 검은색 티셔츠입니다. 소매에는 작은 PUBG 로고 패치가 있습니다. 셔츠는 낡고 더러워 보입니다.",
+    "item_type": "tshirt",
+    "color": "black",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "dirty",
+    "feature": [
+      "patch",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:45:41.964Z"
+}

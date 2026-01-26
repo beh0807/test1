@@ -1,0 +1,62 @@
+{
+  "item_id": "12032139",
+  "name": "Bunny Academy Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032139",
+    "name": "Bunny Academy Backpack (Level 3)",
+    "release_date": "2022-08-10",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "22 Thanksgiving Day",
+    "game_item_id": "Item_Skin_BackLV3_C_12_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLV3_C_12"
+  },
+  "tags": {
+    "description": "This is a grey backpack with a brown suede bottom and light blue plaid section. It is decorated with white straps, a black flower, and a blue bunny plushie.",
+    "description_ko": "갈색 스웨이드 하단과 하늘색 격자 무늬 부분이 있는 회색 백팩입니다. 흰색 스트랩, 검은색 꽃, 파란색 토끼 플러시로 장식되어 있습니다.",
+    "item_type": "backpack",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "blue",
+      "brown",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "suede"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "patch",
+      "strap"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:32:08.908Z"
+}

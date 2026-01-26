@@ -1,0 +1,64 @@
+{
+  "item_id": "11020234",
+  "name": "Ringmaster's Pants",
+  "metadata": {
+    "item_id": "11020234",
+    "name": "Ringmaster's Pants",
+    "release_date": "2021-04-28",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Circus",
+    "game_item_id": "Item_Legs_Jean_11_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Jean_11"
+  },
+  "tags": {
+    "description": "These are slim-fit purple pants with a detailed gold pattern running down the side of the right leg. The pants appear to be made of denim and have a slightly worn texture, suggesting a casual and stylish look.",
+    "description_ko": "오른쪽 다리 측면을 따라 디테일한 금색 패턴이 있는 슬림핏 보라색 바지입니다. 데님 소재로 보이며 약간 낡은 듯한 질감으로 캐주얼하면서도 스타일리시한 느낌을 줍니다.",
+    "item_type": "pants",
+    "color": "purple",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:15:07.129Z"
+}

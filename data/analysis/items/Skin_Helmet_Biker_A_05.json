@@ -1,0 +1,59 @@
+{
+  "item_id": "12031013",
+  "name": "Collar Bone Jet Fighter - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031013",
+    "name": "Collar Bone Jet Fighter - Helmet (Level 1)",
+    "release_date": "2019-08-27",
+    "event_name": "store",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #4",
+    "game_item_id": "Item_Skin_Helmet_Biker_A_05_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_A_05"
+  },
+  "tags": {
+    "description": "This is a motorcycle helmet with a distressed, worn appearance. It features a bulldog graphic, an orange stripe, and turquoise accents, giving it a retro yet edgy look, with brown leather padding inside.",
+    "description_ko": "빈티지한 느낌의 오토바이 헬멧입니다. 낡은 듯한 외관에 불독 그래픽과 주황색 줄무늬, 청록색 포인트가 있어 복고적이면서도 엣지있는 느낌을 주며, 내부에는 갈색 가죽 패딩이 있습니다.",
+    "item_type": "motorcycle-helmet",
+    "color": "gray",
+    "secondary_colors": [
+      "blue",
+      "brown",
+      "orange"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:08:01.122Z"
+}

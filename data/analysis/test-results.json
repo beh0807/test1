@@ -1,0 +1,234 @@
+[
+  {
+    "item_id": "11010001",
+    "name": "Bloody Tank Top (White)",
+    "metadata": {
+      "item_id": "11010001",
+      "name": "Bloody Tank Top (White)",
+      "category": "Body",
+      "preview_category": "TORSO",
+      "equipslot_id": "Torso",
+      "base_name": "Body_C_04"
+    },
+    "tags": {
+      "description": "A dirty beige tank top, soiled with what appears to be blood stains. It has a standard fit and is paired with a pendant necklace.",
+      "description_ko": "피 얼룩으로 보이는 것으로 더러워진 베이지색 탱크 탑입니다. 스탠다드 핏이며 펜던트 목걸이와 함께 착용합니다.",
+      "item_type": "tanktop",
+      "color": "beige",
+      "secondary_colors": [],
+      "palette": "muted",
+      "pattern": "solid",
+      "fit": "regular",
+      "neckline": "round-neck",
+      "sleeve": "sleeveless",
+      "material": [
+        "cotton"
+      ],
+      "texture": "soft",
+      "style": "casual",
+      "era": "modern",
+      "formality": "casual",
+      "condition": "bloody",
+      "feature": [],
+      "accessory": [
+        "necklace"
+      ],
+      "mood": [
+        "survival",
+        "combat",
+        "rugged",
+        "dirty",
+        "plain"
+      ]
+    },
+    "analyzedAt": "2026-01-25T07:38:18.151Z"
+  },
+  {
+    "item_id": "11010002",
+    "name": "Shirt (White)",
+    "metadata": {
+      "item_id": "11010002",
+      "name": "Shirt (White)",
+      "category": "Body",
+      "preview_category": "TORSO",
+      "equipslot_id": "Torso",
+      "base_name": "Body_D_01"
+    },
+    "tags": {
+      "description": "The image showcases a long-sleeved, white button-up shirt with a brown tie, commonly seen in PUBG. It features roll-up sleeves, a classic collar, and a regular fit, giving it a semi-formal yet casual appearance.",
+      "description_ko": "이미지는 PUBG에서 흔히 볼 수 있는 갈색 넥타이가 있는 흰색 긴팔 버튼업 셔츠를 보여줍니다. 롤업 소매, 클래식 칼라, 레귤러 핏이 특징이며, 세미 포멀하면서도 캐주얼한 느낌을 줍니다.",
+      "item_type": "shirt",
+      "color": "white",
+      "secondary_colors": [
+        "brown"
+      ],
+      "palette": "midtone",
+      "pattern": "solid",
+      "fit": "regular",
+      "neckline": "collar",
+      "sleeve": "long-sleeve",
+      "material": [
+        "cotton"
+      ],
+      "texture": "smooth",
+      "style": "casual",
+      "era": "modern",
+      "formality": "semi-formal",
+      "condition": "new",
+      "feature": [
+        "button",
+        "pocket"
+      ],
+      "accessory": [
+        "tie"
+      ],
+      "mood": [
+        "neat",
+        "stylish",
+        "chic",
+        "plain",
+        "elegant"
+      ]
+    },
+    "analyzedAt": "2026-01-25T07:38:21.613Z"
+  },
+  {
+    "item_id": "11010003",
+    "name": "Shirt (Black)",
+    "metadata": {
+      "item_id": "11010003",
+      "name": "Shirt (Black)",
+      "category": "Body",
+      "preview_category": "TORSO",
+      "equipslot_id": "Torso",
+      "base_name": "Body_D_02"
+    },
+    "tags": {
+      "description": "This is a black long-sleeve shirt with roll-up sleeves, featuring two chest pockets and a tie. The shirt has a military style with a patch on the sleeve.",
+      "description_ko": "롤업 소매가 있는 검은색 긴팔 셔츠로, 가슴 포켓 2개와 타이가 특징입니다. 셔츠는 소매에 패치가 있는 밀리터리 스타일입니다.",
+      "item_type": "shirt",
+      "color": "black",
+      "secondary_colors": [],
+      "palette": "dark",
+      "pattern": "solid",
+      "fit": "regular",
+      "neckline": "collar",
+      "sleeve": "roll-up",
+      "material": [
+        "cotton"
+      ],
+      "texture": "matte",
+      "style": "military",
+      "era": "modern",
+      "formality": "casual",
+      "condition": "normal",
+      "feature": [
+        "button",
+        "pocket",
+        "roll-up"
+      ],
+      "accessory": [
+        "tie",
+        "patch"
+      ],
+      "mood": [
+        "combat",
+        "rugged",
+        "survival",
+        "stylish"
+      ]
+    },
+    "analyzedAt": "2026-01-25T07:38:24.861Z"
+  },
+  {
+    "item_id": "11010004",
+    "name": "Bloody Shirt",
+    "metadata": {
+      "item_id": "11010004",
+      "name": "Bloody Shirt",
+      "category": "Body",
+      "preview_category": "TORSO",
+      "equipslot_id": "Torso",
+      "base_name": "Body_D_03"
+    },
+    "tags": {
+      "description": "This is a light gray long-sleeved shirt. The shirt features two chest pockets, roll-up sleeves, and button-down closure, exhibiting a casual style with a rugged texture.",
+      "description_ko": "밝은 회색 긴팔 셔츠입니다. 이 셔츠는 가슴 포켓 두 개, 롤업 소매, 버튼다운 여밈이 특징이며, 거친 질감으로 캐주얼한 스타일을 보여줍니다.",
+      "item_type": "shirt",
+      "color": "gray",
+      "secondary_colors": [],
+      "palette": "muted",
+      "pattern": "solid",
+      "fit": "regular",
+      "neckline": "collar",
+      "sleeve": "roll-up",
+      "material": [
+        "cotton"
+      ],
+      "texture": "rough",
+      "style": "casual",
+      "era": "modern",
+      "formality": "casual",
+      "condition": "normal",
+      "feature": [
+        "button",
+        "pocket"
+      ],
+      "accessory": [],
+      "mood": [
+        "casual",
+        "rugged",
+        "plain",
+        "comfortable",
+        "survival"
+      ]
+    },
+    "analyzedAt": "2026-01-25T07:38:28.274Z"
+  },
+  {
+    "item_id": "11010005",
+    "name": "Floral Shirt",
+    "metadata": {
+      "item_id": "11010005",
+      "name": "Floral Shirt",
+      "category": "Body",
+      "preview_category": "TORSO",
+      "equipslot_id": "Torso",
+      "base_name": "Body_D_04"
+    },
+    "tags": {
+      "description": "This is a long-sleeved shirt featuring a beige base with a floral pattern in orange. It has a classic button-down design with visible seams and a regular fit, suitable for casual wear.",
+      "description_ko": "베이지색 바탕에 오렌지색 플로럴 패턴이 있는 긴팔 셔츠입니다. 클래식한 버튼다운 디자인으로 솔기가 보이며 레귤러 핏으로 캐주얼하게 입기에 적합합니다.",
+      "item_type": "shirt",
+      "color": "beige",
+      "secondary_colors": [
+        "orange"
+      ],
+      "palette": "midtone",
+      "pattern": "floral",
+      "fit": "regular",
+      "neckline": "collar",
+      "sleeve": "long-sleeve",
+      "material": [
+        "cotton"
+      ],
+      "texture": "smooth",
+      "style": "casual",
+      "era": "modern",
+      "formality": "casual",
+      "condition": "normal",
+      "feature": [
+        "button",
+        "pocket"
+      ],
+      "accessory": [],
+      "mood": [
+        "casual",
+        "comfortable",
+        "stylish",
+        "neat"
+      ]
+    },
+    "analyzedAt": "2026-01-25T07:38:31.590Z"
+  }
+]

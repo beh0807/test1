@@ -1,0 +1,62 @@
+{
+  "item_id": "11010165",
+  "name": "The Last Sports Top",
+  "metadata": {
+    "item_id": "11010165",
+    "name": "The Last Sports Top",
+    "release_date": "2019-07-24",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #4",
+    "game_item_id": "Item_Body_CTop_04_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_CTop_04"
+  },
+  "tags": {
+    "description": "This is a white tank top with a gray accent on the side. The top has the words \"THE LAST\" printed in bold gray letters across the front.",
+    "description_ko": "옆면에 회색 액센트가 있는 흰색 탱크 탑입니다. 상의 전면에 굵은 회색 글자로 \"THE LAST\"라는 단어가 인쇄되어 있습니다.",
+    "item_type": "tanktop",
+    "color": "white",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:39:16.105Z"
+}

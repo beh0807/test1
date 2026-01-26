@@ -1,0 +1,63 @@
+{
+  "item_id": "11030090",
+  "name": "Madsy Weave Skate Shoes",
+  "metadata": {
+    "item_id": "11030090",
+    "name": "Madsy Weave Skate Shoes",
+    "release_date": "2019-11-20",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Madsy",
+    "game_item_id": "Item_Feet_MadsySneakers_01_C",
+    "category": "Feet",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_MadsySneakers_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of low-cut sneakers with a gray toe cap and sole. The shoes feature a woven pattern in black, orange, and purple, with orange laces.",
+    "description_ko": "이미지는 회색 토 캡과 밑창이 있는 로우컷 스니커즈 한 켤레를 보여줍니다. 신발은 검은색, 주황색, 보라색으로 짜여진 패턴이 특징이며 주황색 끈이 있습니다.",
+    "item_type": "shorts",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "orange",
+      "purple"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:37:22.953Z"
+}

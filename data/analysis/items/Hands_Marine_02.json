@@ -1,0 +1,56 @@
+{
+  "item_id": "31040030",
+  "name": "Shower Scrub Gloves",
+  "metadata": {
+    "item_id": "31040030",
+    "name": "Shower Scrub Gloves",
+    "release_date": "2025-02-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2502 OES",
+    "game_item_id": "Item_Hands_Marine_02_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Marine_02"
+  },
+  "tags": {
+    "description": "These are green gloves with ribbed cuffs that have yellow and black stripes. The gloves appear to be made of a rough material and are for hand protection.",
+    "description_ko": "노란색과 검은색 줄무늬가 있는 리브 커프스가 달린 녹색 장갑입니다. 장갑은 거친 재질로 만들어졌으며 손 보호용으로 보입니다.",
+    "item_type": "gloves",
+    "color": "green",
+    "secondary_colors": [
+      "black",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:00:46.265Z"
+}

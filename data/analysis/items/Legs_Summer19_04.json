@@ -1,0 +1,53 @@
+{
+  "item_id": "11020505",
+  "name": "Midnight Ritual Shorts",
+  "metadata": {
+    "item_id": "11020505",
+    "name": "Midnight Ritual Shorts",
+    "release_date": "2025-10-15",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2510 Día de los Muertos : SurvivorPass",
+    "game_item_id": "Item_Legs_Summer19_04_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Summer19_04"
+  },
+  "tags": {
+    "description": "These are tight black shorts with a high waist and a diamond pattern on the side. They appear to be made of a leather-like material and have a worn texture, suggesting a rugged or military style.",
+    "description_ko": "이것은 허리 높고 옆면에 다이아몬드 패턴이 있는 타이트한 검은색 반바지입니다. 가죽과 유사한 소재로 만들어진 것으로 보이며 낡은 질감은 견고하거나 밀리터리 스타일을 암시합니다.",
+    "item_type": "shorts",
+    "color": "black",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:30:40.512Z"
+}

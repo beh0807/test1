@@ -1,0 +1,56 @@
+{
+  "item_id": "31040019",
+  "name": "Jiscar Survivor Gloves",
+  "metadata": {
+    "item_id": "31040019",
+    "name": "Jiscar Survivor Gloves",
+    "release_date": "2023-09-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "2309 Jiscar",
+    "game_item_id": "Item_Hands_T_15_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_T_15"
+  },
+  "tags": {
+    "description": "These PUBG game gloves are pink with a cartoonish graphic of a girl with brown hair on the back of one hand and yellow accents. They appear to be fingerless gloves with blue embellishments on the fingers and white trim on the ends.",
+    "description_ko": "이 PUBG 게임 장갑은 분홍색이며 한 손등에 갈색 머리를 가진 만화 스타일의 소녀 그림이 있고 노란색 악센트가 있습니다. 손가락이 없는 장갑처럼 보이며 손가락에는 파란색 장식이 있고 끝에는 흰색 테두리가 있습니다.",
+    "item_type": "gloves",
+    "color": "pink",
+    "secondary_colors": [
+      "blue",
+      "white",
+      "yellow"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:00:05.614Z"
+}

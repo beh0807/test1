@@ -1,0 +1,57 @@
+{
+  "item_id": "11020162",
+  "name": "VTR Activist Pants",
+  "metadata": {
+    "item_id": "11020162",
+    "name": "VTR Activist Pants",
+    "release_date": "2020-07-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #8",
+    "game_item_id": "Item_Legs_Talut_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Talut_02"
+  },
+  "tags": {
+    "description": "These are beige cropped cargo pants with a rugged military style. They feature a built-in belt, a cargo pocket on the right leg, a company logo patch on the left leg, and knee padding for added protection.",
+    "description_ko": "견고한 밀리터리 스타일의 베이지색 크롭 카고 바지입니다. 내장 벨트, 오른쪽 다리에 카고 포켓, 왼쪽 다리에 회사 로고 패치, 추가 보호를 위한 무릎 패드가 특징입니다.",
+    "item_type": "cargo-pants",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "belt",
+      "buckle",
+      "built-in-belt",
+      "padding",
+      "patch",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:10:56.276Z"
+}

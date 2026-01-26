@@ -1,0 +1,69 @@
+{
+  "item_id": "31010038",
+  "name": "PGI Sporty Top",
+  "metadata": {
+    "item_id": "31010038",
+    "name": "PGI Sporty Top",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "esports",
+    "comment1": "PGI 2018",
+    "game_item_id": "Item_Body_CTop_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_CTop_02"
+  },
+  "tags": {
+    "description": "This is a black sports bra with red trim, featuring a racerback design and a close fit. The bra appears to be made of a smooth, stretchy fabric.",
+    "description_ko": "레드 트림이 있는 검정색 스포츠 브라로, 레이서백 디자인과 몸에 딱 맞는 핏이 특징입니다. 브라는 매끄럽고 신축성 있는 원단으로 만들어진 것으로 보입니다.",
+    "item_type": "tanktop",
+    "color": "black",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:45:50.779Z"
+}

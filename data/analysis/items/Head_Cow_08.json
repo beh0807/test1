@@ -1,0 +1,67 @@
+{
+  "item_id": "11060157",
+  "name": "Quickdraw Hat",
+  "metadata": {
+    "item_id": "11060157",
+    "name": "Quickdraw Hat",
+    "release_date": "2022-07-13",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Deston Pass",
+    "game_item_id": "Item_Head_Cow_08_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Cow_08"
+  },
+  "tags": {
+    "description": "This is a black hat with a decorative band around the crown. The hat has a classic fedora shape with a wide brim and a slightly pinched crown, giving it a stylish and timeless look.",
+    "description_ko": "크라운을 감싸는 장식적인 밴드가 있는 검은색 모자입니다. 이 모자는 넓은 챙과 살짝 꼬집힌 크라운이 있는 클래식한 페도라 모양으로 스타일리시하고 시대를 초월한 외관을 제공합니다.",
+    "item_type": "hat",
+    "color": "black",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "dark",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "elegant",
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "band"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "band",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:44:48.096Z"
+}

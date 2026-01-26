@@ -1,0 +1,66 @@
+{
+  "item_id": "11060081",
+  "name": "Los Leones Lions Hat",
+  "metadata": {
+    "item_id": "11060081",
+    "name": "Los Leones Lions Hat",
+    "release_date": "2020-10-21",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Baseball",
+    "game_item_id": "Item_Head_C_12_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_C_12"
+  },
+  "tags": {
+    "description": "A red cap with a white letter 'L' on the front. It has a classic baseball cap shape with a curved bill.",
+    "description_ko": "앞면에 흰색 'L'자 로고가 있는 빨간색 모자입니다. 곡선형 챙이 있는 클래식한 야구 모자 모양입니다.",
+    "item_type": "cap",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:40:45.698Z"
+}

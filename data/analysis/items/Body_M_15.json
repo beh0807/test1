@@ -1,0 +1,66 @@
+{
+  "item_id": "11010639",
+  "name": "Guardian of the Groove Shirt",
+  "metadata": {
+    "item_id": "11010639",
+    "name": "Guardian of the Groove Shirt",
+    "release_date": "2025-03-12",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2503 SurvivorPass : Spirit Squad",
+    "game_item_id": "Item_Body_M_15_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_M_15"
+  },
+  "tags": {
+    "description": "This is a blue security polo shirt. It features short sleeves, a collar, and the word 'SECURITY' printed in white on the chest. It also has a security patch on the left sleeve and a whistle hanging from a red lanyard around the neck.",
+    "description_ko": "파란색 보안 폴로 셔츠입니다. 반팔 소매, 칼라, 가슴에 흰색으로 인쇄된 'SECURITY' 단어가 특징입니다. 또한 왼쪽 소매에 보안 패치가 있고 목에 빨간색 끈으로 연결된 호루라기가 있습니다.",
+    "item_type": "shirt",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "patch",
+      "print"
+    ],
+    "accessory": [
+      "badge",
+      "necklace"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:59:24.433Z"
+}

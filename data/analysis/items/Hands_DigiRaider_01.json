@@ -1,0 +1,58 @@
+{
+  "item_id": "11040158",
+  "name": "Neon Warlord Gloves",
+  "metadata": {
+    "item_id": "11040158",
+    "name": "Neon Warlord Gloves",
+    "release_date": "2024-09-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2409 Skin Workshop",
+    "game_item_id": "Item_Hands_DigiRaider_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_DigiRaider_01"
+  },
+  "tags": {
+    "description": "The image features a pair of futuristic gloves in black, yellow, and teal with blue light accents. The gloves are designed with segmented fingers and reinforced knuckles, giving off a sci-fi aesthetic.",
+    "description_ko": "이미지는 파란색 라이트 액센트가 있는 검은색, 노란색, 청록색의 미래적인 장갑 한 켤레를 보여줍니다. 장갑은 분할된 손가락과 강화된 손가락 관절로 디자인되어 공상 과학적인 미학을 풍깁니다.",
+    "item_type": "gloves",
+    "color": "yellow",
+    "secondary_colors": [
+      "black",
+      "silver",
+      "teal"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "special"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:12:21.114Z"
+}

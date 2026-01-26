@@ -1,0 +1,51 @@
+{
+  "item_id": "11010234",
+  "name": "Ice Princess Sweater",
+  "metadata": {
+    "item_id": "11010234",
+    "name": "Ice Princess Sweater",
+    "release_date": "2020-04-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Body_J_06_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_J_06"
+  },
+  "tags": {
+    "description": "This is a beige knit sweater with a turtleneck neckline and long sleeves. It features a white diamond pattern around the neck and on the cuffs, offering a comfortable and stylish look.",
+    "description_ko": "터틀넥과 긴 소매가 있는 베이지색 니트 스웨터입니다. 목과 소매에 흰색 다이아몬드 패턴이 있어 편안하고 스타일리시한 룩을 제공합니다.",
+    "item_type": "blouse",
+    "color": "beige",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": "slim",
+    "neckline": "turtleneck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:43:00.193Z"
+}

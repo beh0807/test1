@@ -1,0 +1,55 @@
+{
+  "item_id": "11020266",
+  "name": "Midnight Equalizer Pants",
+  "metadata": {
+    "item_id": "11020266",
+    "name": "Midnight Equalizer Pants",
+    "release_date": "2021-09-08",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Club DJ",
+    "game_item_id": "Item_Legs_T_04_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_T_04"
+  },
+  "tags": {
+    "description": "These are black leather pants with multiple ribbed sections on the thighs and knees. The pants have a slim fit and a zipper detail on the front.",
+    "description_ko": "허벅지와 무릎에 여러 개의 주름진 부분이 있는 검은색 가죽 바지입니다. 슬림핏이며 앞면에 지퍼 디테일이 있습니다.",
+    "item_type": "pants",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "built-in-belt",
+      "padding",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:16:58.714Z"
+}

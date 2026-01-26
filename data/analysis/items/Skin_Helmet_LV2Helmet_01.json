@@ -1,0 +1,53 @@
+{
+  "item_id": "12031063",
+  "name": "Pillar Tactical - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031063",
+    "name": "Pillar Tactical - Helmet (Level 2)",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Skin_Helmet_LV2Helmet_01_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_LV2Helmet_01"
+  },
+  "tags": {
+    "description": "A worn, black tactical helmet features a rounded design with a few circular vents, a 'Pillar' logo on one side, and a faded symbol on the other. It includes a chin strap for secure fastening.",
+    "description_ko": "닳고 헤진 검은색 전술 헬멧은 둥근 디자인에 몇 개의 원형 통풍구가 있고 한쪽 면에는 'Pillar' 로고, 다른 쪽에는 희미한 기호가 특징입니다. 안전한 고정을 위한 턱끈이 포함되어 있습니다.",
+    "item_type": "tactical-helmet",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:10:56.962Z"
+}

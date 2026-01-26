@@ -1,0 +1,87 @@
+{
+  "item_id": "11010313",
+  "name": "PGI.S Tactical Jacket",
+  "metadata": {
+    "item_id": "11010313",
+    "name": "PGI.S Tactical Jacket",
+    "release_date": "2021-01-13",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "PGI",
+    "game_item_id": "Item_Body_21PGIS_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_21PGIS_01"
+  },
+  "tags": {
+    "description": "This futuristic jacket features a half-and-half design with one side being black leather with straps and the other a shiny, geometric patterned fabric in iridescent purple and silver tones. It has a fur-trimmed hood and a rugged, sci-fi aesthetic.",
+    "description_ko": "미래적인 느낌의 이 재킷은 반반 디자인으로, 한쪽은 스트랩이 달린 검은색 가죽이고 다른 쪽은 홀로그램 보라색과 은색 톤의 반짝이는 기하학적 패턴 원단으로 되어 있습니다. 모피 트리밍 후드가 달려 있으며 튼튼한 공상 과학 미학을 가지고 있습니다.",
+    "item_type": "hoodie",
+    "color": "black",
+    "secondary_colors": [
+      "purple",
+      "silver"
+    ],
+    "palette": "bright",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "fur",
+      "leather",
+      "special"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "hood",
+      "padding",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "fur"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "futuristic",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "discarded",
+      "value": "geometric",
+      "from": "pattern",
+      "reason": "not in pattern.values (strict)"
+    },
+    {
+      "action": "proposed",
+      "value": "fur",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:46:15.502Z"
+}

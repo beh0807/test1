@@ -1,0 +1,87 @@
+{
+  "item_id": "12031139",
+  "name": "Burning Chicken Festival - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031139",
+    "name": "Burning Chicken Festival - Helmet (Level 1)",
+    "release_date": "2022-09-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Desert Festival",
+    "game_item_id": "Item_Skin_Helmet_Biker_Desert_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_Desert"
+  },
+  "tags": {
+    "description": "This is a black motorcycle helmet with gold and silver spikes on top and gold studs along the brim. It has a graphic featuring a red guitar with wings and the word \"FREEDOM\".",
+    "description_ko": "이것은 검은색 오토바이 헬멧으로, 상단에는 금색과 은색 스파이크가 있고 챙을 따라 금색 스터드가 있습니다. 빨간색 기타와 날개가 있는 그래픽과 \"FREEDOM\"이라는 단어가 있습니다.",
+    "item_type": "motorcycle-helmet",
+    "color": "black",
+    "secondary_colors": [
+      "gold",
+      "red",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "rebellious"
+    ],
+    "feature": [
+      "spike"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "punk",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "rebellious",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "spike",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:15:21.756Z"
+}

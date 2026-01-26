@@ -1,0 +1,68 @@
+{
+  "item_id": "12031018",
+  "name": "Leopard Spots - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031018",
+    "name": "Leopard Spots - Helmet (Level 2)",
+    "release_date": "2019-10-23",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #5",
+    "game_item_id": "Item_Skin_Helmet_F_08_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_08"
+  },
+  "tags": {
+    "description": "This is a helmet with a unique design, featuring a leopard print overlaid with a gold chain pattern. The helmet also has leather straps for secure fitting, and the interior appears to be lined with fur.",
+    "description_ko": "독특한 디자인의 헬멧으로, 표범 무늬에 금색 체인 패턴이 겹쳐져 있습니다. 헬멧에는 가죽 스트랩이 달려 있어 안전하게 착용할 수 있으며, 내부는 모피로 안감 처리된 것으로 보입니다.",
+    "item_type": "helmet",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "brown",
+      "gold"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:08:19.193Z"
+}

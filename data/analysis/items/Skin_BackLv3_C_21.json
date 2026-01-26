@@ -1,0 +1,60 @@
+{
+  "item_id": "12032191",
+  "name": "Breath of Death Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032191",
+    "name": "Breath of Death Backpack (Level 3)",
+    "release_date": "2023-10-11",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2310 Halloween",
+    "game_item_id": "Item_Skin_BackLv3_C_21_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_C_21"
+  },
+  "tags": {
+    "description": "This is a blue denim backpack with a graphic print of a monstrous, toothy mouth. The mouth is filled with red and orange accents, and a dark red pouch is placed inside, giving it a scary and edgy appearance.",
+    "description_ko": "이것은 괴물 같은 이빨 모양의 그래픽 프린트가 있는 파란색 데님 백팩입니다. 입 안은 빨간색과 주황색으로 강조되어 있으며, 어두운 빨간색 파우치가 안에 있어 무섭고 엣지있는 느낌을 줍니다.",
+    "item_type": "backpack",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "pocket",
+      "print",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:35:18.990Z"
+}

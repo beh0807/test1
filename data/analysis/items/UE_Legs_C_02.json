@@ -1,0 +1,55 @@
+{
+  "item_id": "1708011",
+  "name": "Combat Pants (khaki)",
+  "metadata": {
+    "item_id": "1708011",
+    "name": "Combat Pants (khaki)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "",
+    "game_item_id": "Item_UE_Legs_C_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "UE_Legs_C_02"
+  },
+  "tags": {
+    "description": "Beige cargo pants with a slim fit, featuring multiple pockets and a brown belt. The pants have a textured appearance and appear worn, contributing to a rugged, survival-oriented look.",
+    "description_ko": "베이지색 카고 바지로 슬림핏이며 여러 개의 포켓과 갈색 벨트가 특징입니다. 질감이 있는 외관과 낡은 듯한 모습은 험악하고 생존 지향적인 느낌을 더합니다.",
+    "item_type": "cargo-pants",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:43:28.415Z"
+}

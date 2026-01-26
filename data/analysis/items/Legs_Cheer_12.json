@@ -1,0 +1,67 @@
+{
+  "item_id": "11020491",
+  "name": "Cozy Cub Skirt",
+  "metadata": {
+    "item_id": "11020491",
+    "name": "Cozy Cub Skirt",
+    "release_date": "2025-08-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2508 AnimalCos : Store",
+    "game_item_id": "Item_Legs_Cheer_12_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Cheer_12"
+  },
+  "tags": {
+    "description": "This is a white pleated mini skirt with pink straps that are attached to the waistband with silver clasps. The straps have the words 'STAY COZY WITH' printed on them along with heart designs.",
+    "description_ko": "실버 걸쇠로 허리 밴드에 부착된 분홍색 스트랩이 달린 흰색 주름 미니 스커트입니다. 스트랩에는 하트 디자인과 함께 'STAY COZY WITH'라는 단어가 인쇄되어 있습니다.",
+    "item_type": "skirt",
+    "color": "white",
+    "secondary_colors": [
+      "pink",
+      "silver"
+    ],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "pleated"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "pleated",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:29:50.703Z"
+}

@@ -1,0 +1,57 @@
+{
+  "item_id": "11020410",
+  "name": "Sun Wukong's Pants",
+  "metadata": {
+    "item_id": "11020410",
+    "name": "Sun Wukong's Pants",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : WORKSHOP",
+    "game_item_id": "Item_Legs_Wukong_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Wukong_01"
+  },
+  "tags": {
+    "description": "These military-style cargo pants are dark gray with red trim, featuring an apron-like front panel, adjustable straps, and multiple pockets. They have a baggy fit and ribbed cuffs, presenting a rugged and functional look.",
+    "description_ko": "이 군복 스타일 카고 바지는 다크 그레이 색상에 레드 트림이 특징이며, 앞치마 같은 앞면 패널, 조절 가능한 스트랩 및 여러 개의 포켓이 있습니다. 헐렁한 핏과 골지 커프스가 있어 튼튼하고 기능적인 느낌을 줍니다.",
+    "item_type": "cargo-pants",
+    "color": "gray",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:25:14.176Z"
+}

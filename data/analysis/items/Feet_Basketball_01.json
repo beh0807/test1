@@ -1,0 +1,64 @@
+{
+  "item_id": "11030187",
+  "name": "Looters Basketball Shoes",
+  "metadata": {
+    "item_id": "11030187",
+    "name": "Looters Basketball Shoes",
+    "release_date": "2021-02-09",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Basketball",
+    "game_item_id": "Item_Feet_Basketball_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Basketball_01"
+  },
+  "tags": {
+    "description": "The image showcases a pair of black high-top sneakers with red laces and socks, featuring a white sole and dark red accents on the upper portion of the shoe and sock. The socks have a geometric pattern.",
+    "description_ko": "이미지는 흰색 밑창과 신발 및 양말의 상단 부분에 진한 빨간색 액센트가 있는 빨간색 끈과 양말이 있는 검은색 하이탑 스니커즈 한 켤레를 보여줍니다. 양말은 기하학적 패턴이 있습니다.",
+    "item_type": "sneakers",
+    "color": "black",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:42:54.000Z"
+}

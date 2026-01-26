@@ -1,0 +1,58 @@
+{
+  "item_id": "11040015",
+  "name": "Constable's Gloves",
+  "metadata": {
+    "item_id": "11040015",
+    "name": "Constable's Gloves",
+    "release_date": "2019-01-30",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "EAST ERANGEL POLICE CRATE",
+    "game_item_id": "Item_Hands_Bobby_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Bobby_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of beige gloves. They appear to be made of a smooth material and have a fitted design. The gloves are simple and functional in appearance.",
+    "description_ko": "이미지는 베이지색 장갑 한 켤레를 보여줍니다. 매끄러운 소재로 만들어졌으며 착용감이 좋은 디자인입니다. 장갑은 외관상 단순하고 기능적으로 보입니다.",
+    "item_type": "gloves",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:04:00.309Z"
+}

@@ -1,0 +1,62 @@
+{
+  "item_id": "11010390",
+  "name": "Hermes Airfoil Jacket",
+  "metadata": {
+    "item_id": "11010390",
+    "name": "Hermes Airfoil Jacket",
+    "release_date": "2021-09-08",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Club DJ",
+    "game_item_id": "Item_Body_Hermes_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Hermes_01"
+  },
+  "tags": {
+    "description": "This is a purple iridescent puffer vest with the brand name 'HERMES' on the left side, worn over a white short-sleeve shirt. The outfit is accessorized with a thick silver chain necklace.",
+    "description_ko": "이것은 왼쪽 면에 'HERMES' 브랜드 이름이 있는 보라색 무지개 빛깔의 패딩 조끼로, 흰색 반팔 셔츠 위에 착용합니다. 의상은 두꺼운 은색 체인 목걸이로 액세서리를 착용했습니다.",
+    "item_type": "shirt",
+    "color": "purple",
+    "secondary_colors": [
+      "blue",
+      "silver",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "glossy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "padding",
+      "zipper"
+    ],
+    "accessory": [
+      "chain",
+      "necklace"
+    ],
+    "mood": [
+      "active",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:48:50.946Z"
+}

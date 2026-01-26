@@ -1,0 +1,66 @@
+{
+  "item_id": "11030008",
+  "name": "Sneakers (Black)",
+  "metadata": {
+    "item_id": "11030008",
+    "name": "Sneakers (Black)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box3",
+    "game_item_id": "Item_Feet_BR02_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BR02_02"
+  },
+  "tags": {
+    "description": "A pair of black high-top sneakers with a white sole and subtle red stripes. They appear worn and are paired with gray socks.",
+    "description_ko": "흰색 밑창과 미묘한 빨간색 줄무늬가 있는 검은색 하이탑 운동화 한 켤레입니다. 닳아 보이며 회색 양말과 짝을 이루고 있습니다.",
+    "item_type": "sneakers",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "red",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:32:42.257Z"
+}

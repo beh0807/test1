@@ -1,0 +1,64 @@
+{
+  "item_id": "11030363",
+  "name": "Techno Rave Bunny Flats",
+  "metadata": {
+    "item_id": "11030363",
+    "name": "Techno Rave Bunny Flats",
+    "release_date": "2023-09-06",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "23 Thanksgiving Day",
+    "game_item_id": "Item_Feet_BunnyOpe_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BunnyOpe_01"
+  },
+  "tags": {
+    "description": "These are pink, futuristic shoes with a sleek, glossy finish. They feature a distinctive white structural support that curves around the heel and instep, giving them a modern and unique design.",
+    "description_ko": "미래적인 핑크색 신발로, 매끄럽고 광택 있는 마감 처리가 되어 있습니다. 힐과 발등 주위를 감싸는 독특한 흰색 구조적 지지대가 특징이며, 모던하고 독특한 디자인을 연출합니다.",
+    "item_type": "shoes",
+    "color": "pink",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "modern",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:53:18.471Z"
+}

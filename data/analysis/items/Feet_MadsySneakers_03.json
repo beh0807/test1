@@ -1,0 +1,64 @@
+{
+  "item_id": "11030152",
+  "name": "Shiba Crew Shoes (Pastel)",
+  "metadata": {
+    "item_id": "11030152",
+    "name": "Shiba Crew Shoes (Pastel)",
+    "release_date": "2020-10-21",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Guanggun",
+    "game_item_id": "Item_Feet_MadsySneakers_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_MadsySneakers_03"
+  },
+  "tags": {
+    "description": "A pair of low-top sneakers featuring a beige fabric upper with white laces and a matching white rubber sole and toe cap. The shoes have a casual, worn-in appearance, suggesting a modern era style.",
+    "description_ko": "베이지색 천 갑피, 흰색 끈, 흰색 고무 밑창 및 토캡이 특징인 로우탑 스니커즈 한 켤레입니다. 신발은 캐주얼하고 닳은 듯한 느낌을 주며 현대적인 스타일을 암시합니다.",
+    "item_type": "sneakers",
+    "color": "beige",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:40:48.526Z"
+}

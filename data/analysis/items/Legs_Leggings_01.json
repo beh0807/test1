@@ -1,0 +1,74 @@
+{
+  "item_id": "31020026",
+  "name": "PGI Title Leggings",
+  "metadata": {
+    "item_id": "31020026",
+    "name": "PGI Title Leggings",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "esports",
+    "comment1": "PGI",
+    "game_item_id": "Item_Legs_Leggings_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Leggings_01"
+  },
+  "tags": {
+    "description": "These are black leggings with red accents on the sides and knees, featuring a waistband with white text that reads \"PGI BERLIN 2018\". The leggings have a slim fit and a modern, sporty style.",
+    "description_ko": "옆면과 무릎에 빨간색 액센트가 있고 \"PGI BERLIN 2018\"이라고 적힌 흰색 텍스트가 있는 허리 밴드가 특징인 검은색 레깅스입니다. 슬림핏에 모던하고 스포티한 스타일의 레깅스입니다.",
+    "item_type": "leggings",
+    "color": "black",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "sporty"
+    ],
+    "feature": [
+      "band"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "sporty",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "band",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:51:28.039Z"
+}

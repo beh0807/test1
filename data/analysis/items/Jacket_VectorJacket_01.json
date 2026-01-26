@@ -1,0 +1,76 @@
+{
+  "item_id": "11050381",
+  "name": "Porsche Offtrack Jacket",
+  "metadata": {
+    "item_id": "11050381",
+    "name": "Porsche Offtrack Jacket",
+    "release_date": "2025-11-05",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "2508 Bugatti : Workshop",
+    "game_item_id": "Item_Jacket_VectorJacket_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_VectorJacket_01"
+  },
+  "tags": {
+    "description": "This is a hooded jacket with a color block design. It features a gray upper portion, a white stripe across the chest, and a red lower section. The jacket also has a small zip pocket and 'PORSCHE' logo on the upper left chest, a front zipper closure, and long sleeves.",
+    "description_ko": "색상 블록 디자인의 후드 재킷입니다. 회색 상단 부분, 가슴을 가로지르는 흰색 줄무늬, 빨간색 하단 부분이 특징입니다. 재킷에는 또한 왼쪽 가슴 상단에 작은 지퍼 포켓과 'PORSCHE' 로고가 있으며, 앞면 지퍼 잠금과 긴 소매가 있습니다.",
+    "item_type": "jacket",
+    "color": "gray",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "sporty"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "sporty",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:35:48.697Z"
+}

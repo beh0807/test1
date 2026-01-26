@@ -1,0 +1,49 @@
+{
+  "item_id": "11030193",
+  "name": "Pretty Pajama Slippers",
+  "metadata": {
+    "item_id": "11030193",
+    "name": "Pretty Pajama Slippers",
+    "release_date": "2021-04-28",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pajama",
+    "game_item_id": "Item_Feet_Pajama_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Pajama_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of pink, fluffy slippers. They have a soft texture and are adorned with a pom-pom on top.",
+    "description_ko": "이미지는 핑크색의 푹신한 슬리퍼 한 켤레를 보여줍니다. 부드러운 질감을 가지고 있으며 윗부분에 폼폼으로 장식되어 있습니다.",
+    "item_type": "sandals",
+    "color": "pink",
+    "secondary_colors": [],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:43:14.789Z"
+}

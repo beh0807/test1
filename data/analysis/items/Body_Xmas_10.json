@@ -1,0 +1,70 @@
+{
+  "item_id": "11010551",
+  "name": "Home for the Holidays Sweater",
+  "metadata": {
+    "item_id": "11010551",
+    "name": "Home for the Holidays Sweater",
+    "release_date": "2023-12-06",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2312 Christmas",
+    "game_item_id": "Item_Body_Xmas_10_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Xmas_10"
+  },
+  "tags": {
+    "description": "This is a beige long-sleeve sweater with a Christmas design. It features a fireplace with stockings and the phrase \"Jingle Bells\" written on it, all against a brick-like pattern.",
+    "description_ko": "크리스마스 디자인이 특징인 베이지색 긴팔 스웨터입니다. 벽돌과 같은 패턴을 배경으로 양말이 있는 벽난로와 \"Jingle Bells\"라는 문구가 적혀 있습니다.",
+    "item_type": "sweatshirt",
+    "color": "beige",
+    "secondary_colors": [
+      "brown",
+      "green",
+      "red",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "festive"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "festive",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:55:58.162Z"
+}

@@ -1,0 +1,56 @@
+{
+  "item_id": "32031034",
+  "name": "Jiscar Baby Chick - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "32031034",
+    "name": "Jiscar Baby Chick - Helmet (Level 2)",
+    "release_date": "2023-09-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "2309 Jiscar",
+    "game_item_id": "Item_Skin_Helmet_Pillar_18_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Pillar_18"
+  },
+  "tags": {
+    "description": "This is a pink helmet with yellow and white stripes, a light blue trim, and various stickers. The helmet has a retro, sporty style, and is designed for combat or motorcycle use.",
+    "description_ko": "이 헬멧은 핑크색 바탕에 노란색과 흰색 줄무늬가 있고, 하늘색 트림과 다양한 스티커가 붙어 있습니다. 헬멧은 복고풍의 스포티한 스타일이며, 전투 또는 오토바이용으로 디자인되었습니다.",
+    "item_type": "helmet",
+    "color": "pink",
+    "secondary_colors": [
+      "blue",
+      "white",
+      "yellow"
+    ],
+    "palette": "pastel",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "cute",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:18:08.994Z"
+}

@@ -1,0 +1,65 @@
+{
+  "item_id": "11040034",
+  "name": "Lunchmeat's Handwraps",
+  "metadata": {
+    "item_id": "11040034",
+    "name": "Lunchmeat's Handwraps",
+    "release_date": "2020-07-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #8",
+    "game_item_id": "Item_Hands_F_02_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_F_02"
+  },
+  "tags": {
+    "description": "A pair of worn, beige-colored fingerless gloves tightly wrapped in fabric bandages, accented with a 'Titan Survival' logo patch. The gloves suggest a rugged and survivalist style.",
+    "description_ko": "베이지색의 낡은 핑거리스 장갑 한 쌍은 천 붕대로 단단히 감겨 있으며, 'Titan Survival' 로고 패치가 돋보입니다. 이 장갑은 견고하고 생존주의적인 스타일을 연상시킵니다.",
+    "item_type": "gloves",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "dirty"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "dirty",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:05:08.532Z"
+}

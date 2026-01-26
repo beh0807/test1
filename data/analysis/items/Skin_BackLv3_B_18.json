@@ -1,0 +1,59 @@
+{
+  "item_id": "12032207",
+  "name": "Digital Delivery Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032207",
+    "name": "Digital Delivery Backpack (Level 3)",
+    "release_date": "2024-05-14",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Off the Grid",
+    "game_item_id": "Item_Skin_BackLv3_B_18_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_B_18"
+  },
+  "tags": {
+    "description": "This is a sci-fi style backpack in gray and teal. It features a screen with a smiley face, multiple pockets and buckle straps, making it a functional and futuristic accessory.",
+    "description_ko": "회색과 청록색의 SF 스타일 백팩입니다. 웃는 얼굴이 있는 스크린과 여러 개의 주머니, 버클 스트랩이 있어 기능적이고 미래 지향적인 액세서리입니다.",
+    "item_type": "backpack",
+    "color": "blue",
+    "secondary_colors": [
+      "gray",
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:36:18.043Z"
+}

@@ -1,0 +1,97 @@
+{
+  "item_id": "11020468",
+  "name": "Cerberus' Pants",
+  "metadata": {
+    "item_id": "11020468",
+    "name": "Cerberus' Pants",
+    "release_date": "2025-01-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2501 Spring Fest : Workshop",
+    "game_item_id": "Item_Legs_Cerberus_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Cerberus_01"
+  },
+  "tags": {
+    "description": "Brown denim jeans featuring ripped detailing, chains, and graffiti-style prints with phrases like 'HAHAHA' and 'DARK'. They also have a black belt with eyelets.",
+    "description_ko": "찢어진 디테일, 체인, 'HAHAHA', 'DARK' 같은 문구가 있는 그래피티 스타일 프린트가 특징인 갈색 데님 청바지입니다. 또한 아일렛이 달린 검은색 벨트가 있습니다.",
+    "item_type": "jeans",
+    "color": "brown",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "torn",
+    "feature": [
+      "belt",
+      "distressed",
+      "print"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "edgy",
+      "rugged",
+      "scary"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "ripped"
+    ],
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "ripped",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:28:32.002Z"
+}

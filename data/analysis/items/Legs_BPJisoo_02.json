@@ -1,0 +1,53 @@
+{
+  "item_id": "11020280",
+  "name": "NEO's Shorts",
+  "metadata": {
+    "item_id": "11020280",
+    "name": "NEO's Shorts",
+    "release_date": "2021-12-01",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "KAKAO FRIENDS",
+    "game_item_id": "Item_Legs_BPJisoo_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BPJisoo_02"
+  },
+  "tags": {
+    "description": "These are pink shorts with a cartoonish graphic print depicting a desk with various items such as a purse, accessories, and a small shelf filled with shoes and other objects. The waistband is blue and the overall style is casual.",
+    "description_ko": "이것은 책상, 가방, 액세서리, 신발과 다른 물건들로 채워진 작은 선반을 묘사한 만화 그래픽 프린트가 있는 분홍색 반바지입니다. 허리 밴드는 파란색이며 전체적인 스타일은 캐주얼합니다.",
+    "item_type": "shorts",
+    "color": "pink",
+    "secondary_colors": [
+      "blue"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:17:43.848Z"
+}

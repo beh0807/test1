@@ -1,0 +1,70 @@
+{
+  "item_id": "11030031",
+  "name": "Dahmien7's Champion Shoes",
+  "metadata": {
+    "item_id": "11030031",
+    "name": "Dahmien7's Champion Shoes",
+    "release_date": "2018-11-07",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Feet_BR02_Dahmien7_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BR02_Dahmien7_01"
+  },
+  "tags": {
+    "description": "The image showcases a pair of high-top sneakers, primarily black with vibrant blue accents on the toe, sole, stripes, and laces, giving them a stylish and sporty appearance. Socks with a similar blue hue peek out from the top of the shoes, completing the coordinated look.",
+    "description_ko": "이미지는 하이탑 스니커즈 한 켤레를 보여줍니다. 주로 검은색이며, 발가락, 밑창, 줄무늬, 끈에 선명한 파란색 액센트가 있어 스타일리시하고 스포티한 느낌을 줍니다. 비슷한 파란색 색조의 양말이 신발 윗부분에서 살짝 보여 코디된 룩을 완성합니다.",
+    "item_type": "sneakers",
+    "color": "black",
+    "secondary_colors": [
+      "blue"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:33:56.402Z"
+}

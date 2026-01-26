@@ -1,0 +1,59 @@
+{
+  "item_id": "1708004",
+  "name": "T-shirt (Red)",
+  "metadata": {
+    "item_id": "1708004",
+    "name": "T-shirt (Red)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "",
+    "game_item_id": "Item_UE_Body_F_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "UE_Body_F_02"
+  },
+  "tags": {
+    "description": "This is a worn, red V-neck T-shirt. It appears to be made of a soft, possibly cotton fabric, giving it a casual and comfortable look. The shirt has short sleeves and a regular fit.",
+    "description_ko": "낡은 느낌의 빨간색 V넥 티셔츠입니다. 부드러운 면 소재로 보이며, 캐주얼하고 편안한 느낌을 줍니다. 반팔에 레귤러 핏입니다.",
+    "item_type": "tshirt",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "v-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:43:08.116Z"
+}

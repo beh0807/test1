@@ -1,0 +1,67 @@
+{
+  "item_id": "12031133",
+  "name": "Fauxhawk - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031133",
+    "name": "Fauxhawk - Helmet (Level 3)",
+    "release_date": "2022-07-13",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Deston Pass",
+    "game_item_id": "Item_Skin_Helmet_G_C_38_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_C_38"
+  },
+  "tags": {
+    "description": "This is a worn-looking combat helmet featuring a distressed gray metallic finish. It is adorned with brown feathers attached to the top and a perforated visor, giving it a rugged, post-apocalyptic aesthetic.",
+    "description_ko": "낡아 보이는 전투 헬멧으로, 거친 회색 금속 마감이 특징입니다. 상단에는 갈색 깃털이 부착되어 있고 구멍이 뚫린 바이저가 있어 험악한 종말 이후의 미학을 보여줍니다.",
+    "item_type": "combat-helmet",
+    "color": "gray",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur",
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "distressed",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:14:58.164Z"
+}

@@ -1,0 +1,56 @@
+{
+  "item_id": "12032159",
+  "name": "LINE FRIENDS SALLY Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032159",
+    "name": "LINE FRIENDS SALLY Backpack (Level 2)",
+    "release_date": "2022-12-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Line Friends",
+    "game_item_id": "Item_Skin_BackLv2_Chick_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_Chick_01"
+  },
+  "tags": {
+    "description": "This is a yellow backpack designed to resemble a cartoon duck's face. It features a circular shape with a rounded orange beak and two black circular eyes, complemented by orange straps and trim.",
+    "description_ko": "만화 오리 얼굴을 닮은 노란색 백팩입니다. 둥근 오렌지색 부리와 두 개의 검은색 원형 눈이 특징이며, 오렌지색 스트랩과 트림으로 보완되었습니다.",
+    "item_type": "backpack",
+    "color": "yellow",
+    "secondary_colors": [
+      "black",
+      "orange"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:33:22.226Z"
+}

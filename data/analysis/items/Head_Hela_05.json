@@ -1,0 +1,71 @@
+{
+  "item_id": "11060077",
+  "name": "Tribal Glyph Winter Hat",
+  "metadata": {
+    "item_id": "11060077",
+    "name": "Tribal Glyph Winter Hat",
+    "release_date": "2020-10-21",
+    "event_name": "survivorpass_console",
+    "collection_name": "pass",
+    "comment1": "SurvivorPass #9",
+    "game_item_id": "Item_Head_Hela_05_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Hela_05"
+  },
+  "tags": {
+    "description": "This is a gray knit hat with beige geometric patterns. It features ear flaps with pom-poms and a larger pom-pom on top, giving it a warm and casual look.",
+    "description_ko": "베이지색 기하학적 무늬가 있는 회색 니트 모자입니다. 챙이 귀까지 덮도록 디자인되었고, 귀덮개에 폼폼 장식이 달려 있으며, 상단에는 더 큰 폼폼이 달려 있어 따뜻하고 캐주얼한 느낌을 줍니다.",
+    "item_type": "hat",
+    "color": "gray",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "pom-pom"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "pom-pom",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:40:32.347Z"
+}

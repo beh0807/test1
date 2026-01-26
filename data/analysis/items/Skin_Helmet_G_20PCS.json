@@ -1,0 +1,55 @@
+{
+  "item_id": "12031050",
+  "name": "PCS3 Smoke Stacked - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031050",
+    "name": "PCS3 Smoke Stacked - Helmet (Level 3)",
+    "release_date": "2020-10-21",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "PCS 3",
+    "game_item_id": "Item_Skin_Helmet_G_20PCS_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_20PCS"
+  },
+  "tags": {
+    "description": "This is a silver level 3 combat helmet from PUBG, featuring a visor with a blue-tinted screen and tribal-like flame patterns throughout its surface. It has a worn look, appropriate for the game's battle royale setting.",
+    "description_ko": "PUBG의 은색 3레벨 전투 헬멧으로, 푸른색 색조의 스크린이 있는 바이저와 표면 전체에 부족 스타일의 불꽃 무늬가 특징입니다. 게임의 배틀 로얄 설정에 적합한 닳은 듯한 외관을 가지고 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "silver",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:10:10.754Z"
+}

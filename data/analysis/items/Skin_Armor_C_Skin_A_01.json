@@ -1,0 +1,80 @@
+{
+  "item_id": "12033002",
+  "name": "PCS4 Survivor Vest (Level 3)",
+  "metadata": {
+    "item_id": "12033002",
+    "name": "PCS4 Survivor Vest (Level 3)",
+    "release_date": "2021-06-02",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "PCS4",
+    "game_item_id": "Item_Skin_Armor_C_Skin_A_01_C",
+    "category": "EquipSkin",
+    "preview_category": "VEST",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Armor_C_Skin_A_01"
+  },
+  "tags": {
+    "description": "The PUBG vest is a military-style tactical vest with a teal base, tan webbing, and brown straps and pouches. It features patches, buckles, and multiple utility pouches, offering an armored and rugged appearance.",
+    "description_ko": "PUBG 조끼는 청록색 베이스, 황갈색 웨빙, 갈색 스트랩 및 파우치가 있는 밀리터리 스타일의 전술 조끼입니다. 패치, 버클 및 여러 유틸리티 파우치가 특징이며, 갑옷을 입은 듯한 튼튼한 외관을 제공합니다.",
+    "color": "teal",
+    "secondary_colors": [
+      "brown",
+      "tan"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "belt",
+      "buckle",
+      "patch",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "Vest"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "Vest",
+      "from": "item_type",
+      "reason": "not in item_type.Vest"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:42:04.171Z"
+}

@@ -1,0 +1,58 @@
+{
+  "item_id": "12032144",
+  "name": "McLaren Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032144",
+    "name": "McLaren Backpack (Level 2)",
+    "release_date": "2022-09-07",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "McLaren highest package",
+    "game_item_id": "Item_Skin_BackLv2_A_14_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_A_14"
+  },
+  "tags": {
+    "description": "This is a gray backpack with orange trim and accents. It has a McLaren logo on the top and brown leather straps and buckles.",
+    "description_ko": "주황색 트림과 액센트가 있는 회색 백팩입니다. 상단에 맥라렌 로고가 있고 갈색 가죽 스트랩과 버클이 있습니다.",
+    "item_type": "backpack",
+    "color": "gray",
+    "secondary_colors": [
+      "brown",
+      "orange"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:32:26.269Z"
+}

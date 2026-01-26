@@ -1,0 +1,59 @@
+{
+  "item_id": "11040159",
+  "name": "Heart Huntress Gloves",
+  "metadata": {
+    "item_id": "11040159",
+    "name": "Heart Huntress Gloves",
+    "release_date": "2024-10-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2410 Succubus : Store",
+    "game_item_id": "Item_Hands_Legacy_02_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Legacy_02"
+  },
+  "tags": {
+    "description": "Red fingerless gloves with black flame designs and strap details. The gloves are worn with a rugged appearance, featuring lace-up and grommet accents at the back.",
+    "description_ko": "검은색 불꽃 디자인과 스트랩 디테일이 있는 빨간색 핑거리스 장갑입니다. 이 장갑은 닳은 듯한 외관을 가지고 있으며, 뒷면에는 레이스업 및 아일렛 액센트가 있습니다.",
+    "item_type": "gloves",
+    "color": "red",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "lace",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:12:24.418Z"
+}

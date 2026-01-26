@@ -1,0 +1,66 @@
+{
+  "item_id": "11030273",
+  "name": "Rebel Mind Boots",
+  "metadata": {
+    "item_id": "11030273",
+    "name": "Rebel Mind Boots",
+    "release_date": "2022-03-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survival Pass Punk Wave",
+    "game_item_id": "Item_Feet_Roland_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Roland_03"
+  },
+  "tags": {
+    "description": "A pair of black leather combat boots with red accents, featuring studded details at the top. They have a thick sole and a worn appearance, suitable for a tough, rugged style.",
+    "description_ko": "상단에 스터드 디테일이 있는 빨간색 액센트가 있는 검은색 가죽 전투화 한 켤레입니다. 두꺼운 밑창과 닳은 듯한 외관을 가지고 있어 거칠고 튼튼한 스타일에 적합합니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace",
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:47:56.497Z"
+}

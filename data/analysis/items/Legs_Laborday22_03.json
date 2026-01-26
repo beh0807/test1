@@ -1,0 +1,58 @@
+{
+  "item_id": "31020106",
+  "name": "Agent Hopper Pants",
+  "metadata": {
+    "item_id": "31020106",
+    "name": "Agent Hopper Pants",
+    "release_date": "2025-04-09",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2504 OES",
+    "game_item_id": "Item_Legs_Laborday22_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Laborday22_03"
+  },
+  "tags": {
+    "description": "These are gray cargo pants with unique orange and pink splatter-paint designs on the lower legs. They feature multiple pockets and buckle details.",
+    "description_ko": "회색 카고 바지로, 하단 다리에 독특한 주황색과 분홍색 스플래터 페인트 디자인이 있습니다. 여러 개의 주머니와 버클 디테일이 특징입니다.",
+    "item_type": "cargo-pants",
+    "color": "gray",
+    "secondary_colors": [
+      "orange",
+      "pink"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:55:53.956Z"
+}

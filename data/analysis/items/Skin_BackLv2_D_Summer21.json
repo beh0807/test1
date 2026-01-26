@@ -1,0 +1,58 @@
+{
+  "item_id": "12032086",
+  "name": "Beach Trail Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032086",
+    "name": "Beach Trail Backpack (Level 2)",
+    "release_date": "2021-07-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer",
+    "game_item_id": "Item_Skin_BackLv2_D_Summer21_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_D_Summer21"
+  },
+  "tags": {
+    "description": "This is a white backpack with a gray grid pattern and gray straps. It has a front pocket with a iridescent purple top, and a small stylized purple logo on the front.",
+    "description_ko": "회색 격자 무늬와 회색 스트랩이 있는 흰색 백팩입니다. 앞면에 무지개 빛깔의 보라색 상단이 있는 앞주머니가 있고 앞면에 작은 스타일의 보라색 로고가 있습니다.",
+    "item_type": "backpack",
+    "color": "white",
+    "secondary_colors": [
+      "gray",
+      "purple"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "plain",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:29:01.730Z"
+}

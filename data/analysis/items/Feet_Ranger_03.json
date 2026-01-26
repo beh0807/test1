@@ -1,0 +1,53 @@
+{
+  "item_id": "31030047",
+  "name": "Mysterious Hazmat Boots",
+  "metadata": {
+    "item_id": "31030047",
+    "name": "Mysterious Hazmat Boots",
+    "release_date": "2023-09-06",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2309 OES",
+    "game_item_id": "Item_Feet_Ranger_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Ranger_03"
+  },
+  "tags": {
+    "description": "Olive green rubber boots with a rolled-down cuff. The boots have a rounded toe and a low heel, giving them a utilitarian appearance.",
+    "description_ko": "올리브 그린 색상의 고무 장화로, 롤다운 커프가 특징입니다. 둥근 앞코와 낮은 굽이 있어 실용적인 외관을 가지고 있습니다.",
+    "item_type": "boots",
+    "color": "green",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:58:23.330Z"
+}

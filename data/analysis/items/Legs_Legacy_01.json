@@ -1,0 +1,55 @@
+{
+  "item_id": "11020286",
+  "name": "Battle-hardened Legacy Pants",
+  "metadata": {
+    "item_id": "11020286",
+    "name": "Battle-hardened Legacy Pants",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Legacy Reward",
+    "game_item_id": "Item_Legs_Legacy_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Legacy_01"
+  },
+  "tags": {
+    "description": "These are slim-fit black jeans with patches featuring graphics like a skull octopus and lettering. The jeans are detailed with studded embellishments on the lower legs, giving them a punk-inspired, rugged aesthetic.",
+    "description_ko": "해골 문어와 글자가 그려진 패치가 부착된 슬림핏 블랙 진입니다. 바지 다리 아랫부분에는 스터드 장식이 디테일하게 장식되어 펑크 스타일의 거친 미학을 연출합니다.",
+    "item_type": "jeans",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rigid",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "distressed",
+      "patch",
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:18:04.619Z"
+}

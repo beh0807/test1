@@ -1,0 +1,66 @@
+{
+  "item_id": "12031019",
+  "name": "Urban Jungle - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031019",
+    "name": "Urban Jungle - Helmet (Level 3)",
+    "release_date": "2019-10-23",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #5",
+    "game_item_id": "Item_Skin_Helmet_G_05_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_05"
+  },
+  "tags": {
+    "description": "This is a combat helmet featuring a camouflage pattern with orange and gray tones, accented by a black visor and triangular warning symbol. The helmet appears worn and ready for combat.",
+    "description_ko": "오렌지색과 회색 톤의 위장 패턴이 특징인 전투 헬멧으로, 검은색 바이저와 삼각형 경고 기호로 강조되어 있습니다. 헬멧은 낡았으며 전투 준비가 된 것처럼 보입니다.",
+    "item_type": "combat-helmet",
+    "color": "orange",
+    "secondary_colors": [
+      "beige",
+      "black",
+      "gray"
+    ],
+    "palette": "muted",
+    "pattern": "camouflage",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:08:22.496Z"
+}

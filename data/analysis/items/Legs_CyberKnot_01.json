@@ -1,0 +1,56 @@
+{
+  "item_id": "11020530",
+  "name": "Time Keeper's Shorts",
+  "metadata": {
+    "item_id": "11020530",
+    "name": "Time Keeper's Shorts",
+    "release_date": "2026-02-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2602 Spring Fest : Workshop",
+    "game_item_id": "Item_Legs_CyberKnot_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_CyberKnot_01"
+  },
+  "tags": {
+    "description": "These are black shorts with a distinctive layered black belt. The belt features a wide band with a light beige accent and a textured surface.",
+    "description_ko": "독특한 레이어드 블랙 벨트가 있는 검은색 반바지입니다. 벨트는 밝은 베이지색 액센트와 질감이 있는 표면의 넓은 밴드가 특징입니다.",
+    "item_type": "shorts",
+    "color": "black",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "built-in-belt"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:32:03.976Z"
+}

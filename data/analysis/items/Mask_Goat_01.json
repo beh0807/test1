@@ -1,0 +1,57 @@
+{
+  "item_id": "11070117",
+  "name": "Demon Biker Mask",
+  "metadata": {
+    "item_id": "11070117",
+    "name": "Demon Biker Mask",
+    "release_date": "2023-03-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2303 Skin Workshop",
+    "game_item_id": "Item_Mask_Goat_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Goat_01"
+  },
+  "tags": {
+    "description": "This is a dark metal mask with small glowing blue lights and a fabric strap. The mask features a textured surface and rivet detailing.",
+    "description_ko": "작은 파란색 빛과 천 스트랩이 있는 어두운 금속 마스크입니다. 마스크는 질감이 있는 표면과 리벳 디테일이 특징입니다.",
+    "item_type": "mask",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:57:04.286Z"
+}

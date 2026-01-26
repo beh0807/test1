@@ -1,0 +1,64 @@
+{
+  "item_id": "31020027",
+  "name": "PGI Ringside Trunks",
+  "metadata": {
+    "item_id": "31020027",
+    "name": "PGI Ringside Trunks",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "esports",
+    "comment1": "PGI",
+    "game_item_id": "Item_Legs_P_07_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_P_07"
+  },
+  "tags": {
+    "description": "Olive green shorts with a black elastic waistband and the word \"INVITATION\" printed in black on the right leg. The shorts have a casual style and a relaxed fit.",
+    "description_ko": "블랙 탄성 허리 밴드가 있는 올리브 그린 반바지로, 오른쪽 다리에 검은색으로 \"INVITATION\"이라는 단어가 인쇄되어 있습니다. 캐주얼 스타일의 편안한 핏입니다.",
+    "item_type": "shorts",
+    "color": "green",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "pocket",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:51:30.964Z"
+}

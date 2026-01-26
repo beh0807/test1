@@ -1,0 +1,79 @@
+{
+  "item_id": "11050288",
+  "name": "Forbidden Flare Jacket",
+  "metadata": {
+    "item_id": "11050288",
+    "name": "Forbidden Flare Jacket",
+    "release_date": "2023-12-06",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Rondo",
+    "game_item_id": "Item_Jacket_CNopen_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_CNopen_01"
+  },
+  "tags": {
+    "description": "This is a cream-colored cropped jacket with a floral pattern in gold. It features a wide collar, long sleeves, and a buckle closure, creating a retro and elegant look.",
+    "description_ko": "금색 꽃무늬가 있는 크림색 크롭 재킷입니다. 넓은 칼라, 긴소매, 버클 여밈이 특징이며 복고풍의 우아한 느낌을 줍니다.",
+    "item_type": "jacket",
+    "color": "cream",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "midtone",
+    "pattern": "floral",
+    "fit": "cropped",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "buckle"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "chic",
+      "sophisticated"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "proposed",
+      "value": "chic",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "sophisticated",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:30:40.630Z"
+}

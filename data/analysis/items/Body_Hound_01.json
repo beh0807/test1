@@ -1,0 +1,70 @@
+{
+  "item_id": "11010353",
+  "name": "Blood Hound Jacket",
+  "metadata": {
+    "item_id": "11010353",
+    "name": "Blood Hound Jacket",
+    "release_date": "2021-06-02",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Vigilantes",
+    "game_item_id": "Item_Body_Hound_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Hound_01"
+  },
+  "tags": {
+    "description": "This is a short-sleeved leather vest with a red hood and shoulder panels. Underneath is a black t-shirt with a skeleton ribcage design and a silver chain necklace with a gold padlock.",
+    "description_ko": "레드 후드와 숄더 패널이 있는 반팔 가죽 조끼입니다. 안에는 해골 갈비뼈 디자인이 있는 검은색 티셔츠와 금색 자물쇠가 달린 은색 체인 목걸이가 있습니다.",
+    "item_type": "shirt",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "hood",
+      "zipper"
+    ],
+    "accessory": [
+      "chain",
+      "necklace"
+    ],
+    "mood": [
+      "edgy",
+      "rugged",
+      "scary",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:47:32.401Z"
+}

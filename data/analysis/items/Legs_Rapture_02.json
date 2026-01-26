@@ -1,0 +1,63 @@
+{
+  "item_id": "11020164",
+  "name": "Lunchmeat's Pants",
+  "metadata": {
+    "item_id": "11020164",
+    "name": "Lunchmeat's Pants",
+    "release_date": "2020-07-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #8",
+    "game_item_id": "Item_Legs_Rapture_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Rapture_02"
+  },
+  "tags": {
+    "description": "These are military-style cargo pants in a muted green color. The pants feature padding on the knees and multiple pockets, suggesting a rugged and practical design.",
+    "description_ko": "차분한 녹색의 밀리터리 스타일 카고 바지입니다. 무릎에 패딩이 있고 여러 개의 주머니가 있어 튼튼하고 실용적인 디자인을 보여줍니다.",
+    "item_type": "cargo-pants",
+    "color": "green",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "padding",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:11:03.011Z"
+}

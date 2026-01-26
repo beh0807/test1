@@ -1,0 +1,65 @@
+{
+  "item_id": "11060008",
+  "name": "Patrol Cap (Brown)",
+  "metadata": {
+    "item_id": "11060008",
+    "name": "Patrol Cap (Brown)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box3",
+    "game_item_id": "Item_Head_H_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_H_02"
+  },
+  "tags": {
+    "description": "This is a beige cap with a black strap around the base. It features a patch on the front with the word \"CHICKEN\" on it. The cap has a worn and rugged look.",
+    "description_ko": "검은색 스트랩이 베이스 주위에 있는 베이지색 모자입니다. 앞면에는 \"CHICKEN\"이라는 단어가 있는 패치가 있습니다. 모자는 낡고 튼튼한 외관을 가지고 있습니다.",
+    "item_type": "cap",
+    "color": "beige",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "muted",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "patch",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:36:51.353Z"
+}

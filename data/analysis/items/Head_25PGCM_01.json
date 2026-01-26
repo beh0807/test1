@@ -1,0 +1,64 @@
+{
+  "item_id": "11060250",
+  "name": "PGC 2025 Night Vanguard Cap",
+  "metadata": {
+    "item_id": "11060250",
+    "name": "PGC 2025 Night Vanguard Cap",
+    "release_date": "2025-11-05",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2511 PGC : Pick'em",
+    "game_item_id": "Item_Head_25PGCM_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_25PGCM_01"
+  },
+  "tags": {
+    "description": "This is a black cap with a modern, tactical design. It features a decorative buckle on the back strap, a zipper on the brim, and a unique, square-shaped accent on the front.",
+    "description_ko": "현대적인 택티컬 디자인의 검정색 캡입니다. 뒷면 스트랩에는 장식용 버클이 있고, 챙에는 지퍼가 있으며, 앞면에는 독특한 사각형 모양의 장식이 있습니다.",
+    "item_type": "cap",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:49:26.009Z"
+}

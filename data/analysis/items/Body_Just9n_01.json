@@ -1,0 +1,55 @@
+{
+  "item_id": "11010138",
+  "name": "Just9n's Shirt",
+  "metadata": {
+    "item_id": "11010138",
+    "name": "Just9n's Shirt",
+    "release_date": "2019-04-24",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR Batch 4",
+    "game_item_id": "Item_Body_Just9n_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Just9n_01"
+  },
+  "tags": {
+    "description": "This is a black t-shirt with a large graphic of a yellow \"C\" on the front with a black shadow behind it. The shirt appears to be worn and possibly dirty, giving it a rugged look.",
+    "description_ko": "검은색 티셔츠로, 앞면에 노란색 \"C\" 그래픽이 크게 있고 뒤에 검은색 그림자가 있습니다. 셔츠는 낡고 더러워 보이며, 거친 느낌을 줍니다.",
+    "item_type": "tshirt",
+    "color": "black",
+    "secondary_colors": [
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:37:31.861Z"
+}

@@ -1,0 +1,58 @@
+{
+  "item_id": "11030394",
+  "name": "Chrono Retro Commando Boots",
+  "metadata": {
+    "item_id": "11030394",
+    "name": "Chrono Retro Commando Boots",
+    "release_date": "2024-04-09",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2404 Workshop",
+    "game_item_id": "Item_Feet_Martina_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Martina_01"
+  },
+  "tags": {
+    "description": "The image showcases a pair of futuristic boots with a chunky, multi-faceted gray sole and a black upper. The boots feature strap details with metallic accents and a worn, rugged appearance.",
+    "description_ko": "이미지는 뭉툭하고 다면적인 회색 밑창과 검은색 갑피를 가진 미래적인 부츠 한 켤레를 보여줍니다. 이 부츠는 금속 장식이 있는 스트랩 디테일과 닳고 험악한 외관이 특징입니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:55:11.655Z"
+}

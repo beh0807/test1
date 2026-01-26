@@ -1,0 +1,71 @@
+{
+  "item_id": "31020111",
+  "name": "Snow Utility Pants",
+  "metadata": {
+    "item_id": "31020111",
+    "name": "Snow Utility Pants",
+    "release_date": "2025-12-03",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2512 OES",
+    "game_item_id": "Item_Legs_Laborday22_04_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Laborday22_04"
+  },
+  "tags": {
+    "description": "These are blue-gray cargo pants with a blue belt. They have several pockets and straps, giving them a practical and utilitarian look.",
+    "description_ko": "파란색 벨트가 있는 청회색 카고 바지입니다. 여러 개의 주머니와 스트랩이 있어 실용적이고 기능적인 느낌을 줍니다.",
+    "item_type": "cargo-pants",
+    "color": "blue",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "built-in-belt",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:56:09.937Z"
+}

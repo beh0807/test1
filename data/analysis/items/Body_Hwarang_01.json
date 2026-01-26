@@ -1,0 +1,83 @@
+{
+  "item_id": "11010121",
+  "name": "Hwarang Shirt",
+  "metadata": {
+    "item_id": "11010121",
+    "name": "Hwarang Shirt",
+    "release_date": "2019-01-30",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "Lunar New Year 2019",
+    "game_item_id": "Item_Body_Hwarang_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Hwarang_01"
+  },
+  "tags": {
+    "description": "This is a light blue Hanbok-style top with a black belt and black undersleeves, trimmed with white accents. It features a decorative tassel and knot, giving it a traditional yet slightly worn appearance.",
+    "description_ko": "검은색 벨트와 검은색 속소매가 있고 흰색 액센트로 장식된 밝은 파란색 한복 스타일 상의입니다. 장식용 술과 매듭이 특징이며 전통적이면서도 약간 낡은 느낌을 줍니다.",
+    "item_type": "blouse",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "traditional"
+    ],
+    "accessory": [
+      "tassel"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "traditional",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "tassel",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:36:31.728Z"
+}

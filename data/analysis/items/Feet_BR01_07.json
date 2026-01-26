@@ -1,0 +1,63 @@
+{
+  "item_id": "11030266",
+  "name": "Striped Survivor Shoes",
+  "metadata": {
+    "item_id": "11030266",
+    "name": "Striped Survivor Shoes",
+    "release_date": "2022-01-12",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "New Tiger",
+    "game_item_id": "Item_Feet_BR01_07_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BR01_07"
+  },
+  "tags": {
+    "description": "The image features a pair of tiger-striped sneakers paired with white socks adorned with black and orange stripes at the top. The sneakers have a white strap across the top, adding a contrasting element to the overall design.",
+    "description_ko": "이미지는 상단에 검은색과 주황색 줄무늬가 있는 흰색 양말과 함께 호랑이 줄무늬 운동화 한 켤레를 특징으로 합니다. 운동화 상단에는 흰색 스트랩이 있어 전체 디자인에 대비되는 요소를 더합니다.",
+    "item_type": "sneakers",
+    "color": "orange",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:47:30.650Z"
+}

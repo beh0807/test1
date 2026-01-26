@@ -1,0 +1,62 @@
+{
+  "item_id": "11050092",
+  "name": "PGC 2019 Tactical Hoodie",
+  "metadata": {
+    "item_id": "11050092",
+    "name": "PGC 2019 Tactical Hoodie",
+    "release_date": "2019-10-23",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PGC 2019",
+    "game_item_id": "Item_Jacket_19PGC_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_19PGC_01"
+  },
+  "tags": {
+    "description": "This is a white hooded jacket with a black tactical vest. The jacket has red stripes on the sleeves and black lettering around the hood. The tactical vest has a zipper closure and pouches.",
+    "description_ko": "이것은 검은색 전술 조끼가 있는 흰색 후드 재킷입니다. 재킷에는 소매에 빨간색 줄무늬가 있고 후드 주위에 검은색 글자가 있습니다. 전술 조끼에는 지퍼 클로저와 파우치가 있습니다.",
+    "item_type": "jacket",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "red"
+    ],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "soft",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "hood",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:20:32.897Z"
+}

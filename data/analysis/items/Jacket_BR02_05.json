@@ -1,0 +1,63 @@
+{
+  "item_id": "11050036",
+  "name": "Suit Coat (Gray)",
+  "metadata": {
+    "item_id": "11050036",
+    "name": "Suit Coat (Gray)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "FALL 2018 CRATE",
+    "game_item_id": "Item_Jacket_BR02_05_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_BR02_05"
+  },
+  "tags": {
+    "description": "A gray blazer with a notched lapel and a pocket square in the breast pocket. It has a modern, semi-formal style suitable for a variety of occasions.",
+    "description_ko": "노치 라펠과 가슴 주머니에 포켓 스퀘어가 있는 회색 블레이저입니다. 다양한 경우에 어울리는 현대적인 세미 정장 스타일입니다.",
+    "item_type": "blazer",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [
+      "scarf"
+    ],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:17:14.024Z"
+}

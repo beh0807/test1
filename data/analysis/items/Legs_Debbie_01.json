@@ -1,0 +1,61 @@
+{
+  "item_id": "11020401",
+  "name": "Cyber Survivor Bottom",
+  "metadata": {
+    "item_id": "11020401",
+    "name": "Cyber Survivor Bottom",
+    "release_date": "2023-12-06",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2312 Workshop",
+    "game_item_id": "Item_Legs_Debbie_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Debbie_01"
+  },
+  "tags": {
+    "description": "These are dark military-style pants with a camo top section and multiple straps and buckles down the legs. They appear rugged and designed for combat.",
+    "description_ko": "밀리터리 스타일의 어두운 색 바지로, 카모 패턴 상단 부분과 다리 부분에 여러 스트랩과 버클이 있습니다. 튼튼해 보이며 전투용으로 디자인되었습니다.",
+    "item_type": "pants",
+    "color": "black",
+    "secondary_colors": [
+      "beige",
+      "brown"
+    ],
+    "palette": "dark",
+    "pattern": "camouflage",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "padding",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:24:43.527Z"
+}

@@ -1,0 +1,67 @@
+{
+  "item_id": "31020101",
+  "name": "LFLong's March Forward Pants",
+  "metadata": {
+    "item_id": "31020101",
+    "name": "LFLong's March Forward Pants",
+    "release_date": "2024-09-04",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Collaboration StreamerLFLong",
+    "game_item_id": "Item_Legs_Exercise_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Exercise_01"
+  },
+  "tags": {
+    "description": "These are black trackpants with a wide fit. They feature brown dragon scale pattern stripes down the sides, a drawstring waist, and elasticated cuffs.",
+    "description_ko": "이것은 넓은 핏의 검은색 트랙팬츠입니다. 측면에 갈색 용 비늘 패턴 스트라이프가 있고 드로스트링 허리와 신축성 있는 커프가 있습니다.",
+    "item_type": "trackpants",
+    "color": "black",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:55:37.009Z"
+}

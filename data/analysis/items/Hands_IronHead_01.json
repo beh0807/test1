@@ -1,0 +1,61 @@
+{
+  "item_id": "11040066",
+  "name": "Tormented Knight Gloves",
+  "metadata": {
+    "item_id": "11040066",
+    "name": "Tormented Knight Gloves",
+    "release_date": "2021-10-06",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2021",
+    "game_item_id": "Item_Hands_IronHead_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_IronHead_01"
+  },
+  "tags": {
+    "description": "The image showcases a pair of leather gauntlets, one shorter and more compact, and the other extending further up the arm with a rigid, segmented design adorned with metal studs. Both pieces have fabric-wrapped lower parts with leather straps, conveying a worn, combat-ready aesthetic.",
+    "description_ko": "이미지에는 한 쌍의 가죽 건틀릿이 있습니다. 하나는 더 짧고 콤팩트하며 다른 하나는 팔 위로 더 길게 뻗어 있고 금속 스터드로 장식된 단단한 분할 디자인이 특징입니다. 두 부분 모두 가죽 스트랩으로 감싼 천으로 덮인 하단 부분이 있어 낡고 전투 준비가 된 미학을 전달합니다.",
+    "item_type": "gauntlet",
+    "color": "black",
+    "secondary_colors": [
+      "brown",
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "medieval",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "padding",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:06:59.652Z"
+}

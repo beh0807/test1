@@ -1,0 +1,62 @@
+{
+  "item_id": "11010653",
+  "name": "Mrs. Fix It Suit",
+  "metadata": {
+    "item_id": "11010653",
+    "name": "Mrs. Fix It Suit",
+    "release_date": "2025-06-11",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2506 Service : Store",
+    "game_item_id": "Item_Body_Welder_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Welder_01"
+  },
+  "tags": {
+    "description": "This is a full-body jumpsuit with a utility style, featuring a dark blue base accented with bright green and orange details. The jumpsuit is adorned with various patches and straps, adding to its functional and rugged aesthetic.",
+    "description_ko": "유틸리티 스타일의 전신 점프수트로, 어두운 파란색 바탕에 밝은 녹색과 주황색 디테일이 강조되어 있습니다. 점프수트는 다양한 패치와 스트랩으로 장식되어 기능적이고 튼튼한 미학을 더합니다.",
+    "item_type": "bodysuit",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "green",
+      "orange"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": "v-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "buckle",
+      "patch",
+      "strap"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:59:56.284Z"
+}

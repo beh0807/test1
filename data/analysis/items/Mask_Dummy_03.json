@@ -1,0 +1,53 @@
+{
+  "item_id": "11070139",
+  "name": "Guardian Angel Mask",
+  "metadata": {
+    "item_id": "11070139",
+    "name": "Guardian Angel Mask",
+    "release_date": "2024-01-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2401 Eclipse",
+    "game_item_id": "Item_Mask_Dummy_03_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Dummy_03"
+  },
+  "tags": {
+    "description": "A white mask with an angular shard pattern over one eye. The mask has two adjustable straps on each side for secure fitting. It looks futuristic and stylish.",
+    "description_ko": "한쪽 눈에 각진 파편 패턴이 있는 흰색 마스크입니다. 마스크에는 안전한 착용을 위해 양쪽에 조절 가능한 스트랩이 두 개씩 있습니다. 미래적이고 세련되게 보입니다.",
+    "item_type": "mask",
+    "color": "silver",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "special"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:58:19.709Z"
+}

@@ -1,0 +1,78 @@
+{
+  "item_id": "11040115",
+  "name": "Cuddle Punk Gloves",
+  "metadata": {
+    "item_id": "11040115",
+    "name": "Cuddle Punk Gloves",
+    "release_date": "2023-05-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2305 PastelGoth",
+    "game_item_id": "Item_Hands_PastelPink_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_PastelPink_01"
+  },
+  "tags": {
+    "description": "This item is a quirky and colorful gauntlet designed for the hands, featuring a fuzzy pink texture on the palm and fingers, accented by a pastel-striped knit arm covering. The fingers have individually painted nails in various pastel shades, and a novelty ring is worn on the index finger, adding to its whimsical charm.",
+    "description_ko": "이 아이템은 손을 위해 디자인된 톡톡 튀는 다채로운 건틀릿으로, 손바닥과 손가락에 솜털 같은 분홍색 질감이 특징이며, 파스텔 줄무늬 니트 팔 덮개로 강조되어 있습니다. 손가락에는 다양한 파스텔 색조로 개별적으로 칠해진 손톱이 있고, 인덱스 손가락에는 참신한 반지가 착용되어 있어 기발한 매력을 더합니다.",
+    "item_type": "gauntlet",
+    "color": "pink",
+    "secondary_colors": [
+      "black",
+      "blue",
+      "gray",
+      "yellow"
+    ],
+    "palette": "pastel",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "fur",
+      "knit"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "unique"
+    ],
+    "accessory": [
+      "ring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "unique",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "ring",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:09:51.694Z"
+}

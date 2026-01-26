@@ -1,0 +1,82 @@
+{
+  "item_id": "11020104",
+  "name": "Desert Flower Jeans",
+  "metadata": {
+    "item_id": "11020104",
+    "name": "Desert Flower Jeans",
+    "release_date": "2019-10-23",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #5",
+    "game_item_id": "Item_Legs_TD_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_TD_02"
+  },
+  "tags": {
+    "description": "These are slim fit denim jeans in a dark gray color with sunflower prints on the thighs and lower leg. They feature a black studded belt with a silver buckle and a chain detail on the waist.",
+    "description_ko": "허벅지와 종아리에 해바라기 프린트가 있는 짙은 회색 슬림핏 데님 청바지입니다. 허리에는 은색 버클이 달린 검은색 스터드 벨트와 체인 디테일이 있습니다.",
+    "item_type": "jeans",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "floral",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "print",
+      "rivet"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:07:17.195Z"
+}

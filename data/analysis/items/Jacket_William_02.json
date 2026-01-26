@@ -1,0 +1,56 @@
+{
+  "item_id": "11050147",
+  "name": "Street Beat Jacket",
+  "metadata": {
+    "item_id": "11050147",
+    "name": "Street Beat Jacket",
+    "release_date": "2021-01-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "graffiti",
+    "game_item_id": "Item_Jacket_William_02_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_William_02"
+  },
+  "tags": {
+    "description": "This is a black and purple jacket from PUBG, featuring graffiti-style graphics on the chest. The jacket has a sporty, street style with a hood and black paneling on the sleeves and shoulders.",
+    "description_ko": "PUBG의 검은색과 보라색 재킷으로, 가슴 부분에 그래피티 스타일 그래픽이 특징입니다. 이 재킷은 스포티하고 스트리트 스타일이며, 후드가 달려 있고 소매와 어깨에 검은색 패널이 있습니다.",
+    "item_type": "jacket",
+    "color": "purple",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:23:37.871Z"
+}

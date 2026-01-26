@@ -1,0 +1,72 @@
+{
+  "item_id": "12031069",
+  "name": "Harlequin - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031069",
+    "name": "Harlequin - Helmet (Level 1)",
+    "release_date": "2021-04-28",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Circus",
+    "game_item_id": "Item_Skin_Helmet_Biker_A_A_15_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_A_A_15"
+  },
+  "tags": {
+    "description": "This is a vintage-style motorcycle helmet with a white base, adorned with a harlequin-like checkerboard pattern in red and black on the side. It features brown leather padding around the ears and a chin strap, accented with gold trim.",
+    "description_ko": "빈티지 스타일의 오토바이 헬멧으로, 흰색 바탕에 측면에는 빨간색과 검은색의 할리퀸 스타일의 체크 무늬가 장식되어 있습니다. 귀 주변에는 갈색 가죽 패딩이 있으며 턱 끈이 있고 금색 트림으로 강조되어 있습니다.",
+    "item_type": "motorcycle-helmet",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "brown",
+      "gold",
+      "red"
+    ],
+    "palette": "vintage",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:11:18.055Z"
+}

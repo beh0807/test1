@@ -1,0 +1,62 @@
+{
+  "item_id": "11070057",
+  "name": "\"Dinoland \"\"Benny\"\" Mask\"",
+  "metadata": {
+    "item_id": "11070057",
+    "name": "\"Dinoland \"\"Benny\"\" Mask\"",
+    "release_date": "2020-04-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Mask_Dino_Benny_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Dino_Benny_01"
+  },
+  "tags": {
+    "description": "This is a yellow dinosaur mask with dark eye holes and brown stripes on its head. It has a short beak and a black strap.",
+    "description_ko": "머리에 어두운 눈구멍과 갈색 줄무늬가 있는 노란색 공룡 마스크입니다. 짧은 부리와 검은색 끈이 있습니다.",
+    "item_type": "mask",
+    "color": "yellow",
+    "secondary_colors": [
+      "black",
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "plain"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:53:00.390Z"
+}

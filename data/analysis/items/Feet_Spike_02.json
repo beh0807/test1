@@ -1,0 +1,68 @@
+{
+  "item_id": "11030145",
+  "name": "El Pozo Pollos Locos Shoes",
+  "metadata": {
+    "item_id": "11030145",
+    "name": "El Pozo Pollos Locos Shoes",
+    "release_date": "2020-10-21",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Baseball",
+    "game_item_id": "Item_Feet_Spike_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Spike_02"
+  },
+  "tags": {
+    "description": "The image showcases a pair of brown sports shoes with black laces and black accent stripes on the sides. They feature a low-cut design with visible cleats on the soles, giving them a retro sports appearance.",
+    "description_ko": "이미지에는 갈색 스포츠화 한 켤레가 있는데, 옆면에 검은색 끈과 검은색 액센트 줄무늬가 있습니다. 밑창에 클리트가 보이는 로우컷 디자인이 특징이며, 레트로 스포츠 외관을 제공합니다.",
+    "item_type": "shoes",
+    "color": "brown",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:40:22.893Z"
+}

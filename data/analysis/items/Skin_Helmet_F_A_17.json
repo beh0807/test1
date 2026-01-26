@@ -1,0 +1,77 @@
+{
+  "item_id": "12031057",
+  "name": "Cow Print - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031057",
+    "name": "Cow Print - Helmet (Level 2)",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "NewYear",
+    "game_item_id": "Item_Skin_Helmet_F_A_17_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_A_17"
+  },
+  "tags": {
+    "description": "The image shows a unique helmet with a cow print design, featuring black spots on a gray background. The helmet is adorned with horn-like protrusions on the top and has brown leather straps and braided edges for a retro or fantasy look.",
+    "description_ko": "이미지는 회색 배경에 검은색 반점이 있는 소 무늬 디자인의 독특한 헬멧을 보여줍니다. 헬멧 상단에는 뿔 모양의 돌출부가 장식되어 있으며, 갈색 가죽 스트랩과 땋은 가장자리로 복고풍 또는 판타지 느낌을 줍니다.",
+    "item_type": "helmet",
+    "color": "gray",
+    "secondary_colors": [
+      "beige",
+      "black",
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "dot",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "fantasy",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "horn",
+      "braided"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "horn",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "braided",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:10:36.486Z"
+}

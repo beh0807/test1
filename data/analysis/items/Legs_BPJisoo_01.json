@@ -1,0 +1,49 @@
+{
+  "item_id": "11020254",
+  "name": "JISOO's BLACKPINK Shorts",
+  "metadata": {
+    "item_id": "11020254",
+    "name": "JISOO's BLACKPINK Shorts",
+    "release_date": "2021-08-04",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "BLACKPINK",
+    "game_item_id": "Item_Legs_BPJisoo_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BPJisoo_01"
+  },
+  "tags": {
+    "description": "These are form-fitting, high-waisted black shorts. They appear to be made of a slightly glossy material and have a simple, minimalist design.",
+    "description_ko": "몸에 꼭 맞는 하이웨이스트 블랙 반바지입니다. 약간 광택이 있는 소재로 만들어진 듯하며, 단순하고 미니멀한 디자인입니다.",
+    "item_type": "shorts",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:16:16.845Z"
+}

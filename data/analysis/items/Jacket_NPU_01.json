@@ -1,0 +1,57 @@
+{
+  "item_id": "31050095",
+  "name": "PUBG 5th Anniversary Hooded Jacket",
+  "metadata": {
+    "item_id": "31050095",
+    "name": "PUBG 5th Anniversary Hooded Jacket",
+    "release_date": "2022-03-16",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "5th OES",
+    "game_item_id": "Item_Jacket_NPU_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_NPU_01"
+  },
+  "tags": {
+    "description": "This is a black hooded leather jacket. It has ribbed details on the sleeves and shoulders. There are also several military style medals pinned to the jacket.",
+    "description_ko": "검은색 후드 가죽 재킷입니다. 소매와 어깨에 골지 디테일이 있습니다. 재킷에 여러 개의 군사 스타일 메달도 부착되어 있습니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "hood",
+      "padding",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:06:38.386Z"
+}

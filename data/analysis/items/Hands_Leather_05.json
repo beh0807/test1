@@ -1,0 +1,53 @@
+{
+  "item_id": "11040184",
+  "name": "Mister Bugatti Gloves",
+  "metadata": {
+    "item_id": "11040184",
+    "name": "Mister Bugatti Gloves",
+    "release_date": "2025-08-13",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Bugatti",
+    "game_item_id": "Item_Hands_Leather_05_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Leather_05"
+  },
+  "tags": {
+    "description": "These are a pair of black leather gloves. The right glove features a silver buckle with the intertwined letters 'EB', adding a touch of sophistication.",
+    "description_ko": "검은색 가죽 장갑 한 켤레입니다. 오른쪽 장갑에는 은색 버클이 있으며, 겹쳐진 'EB' 글자가 세련미를 더합니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "buckle"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:13:50.343Z"
+}

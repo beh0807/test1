@@ -1,0 +1,72 @@
+{
+  "item_id": "12031163",
+  "name": "Bon Voyage - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031163",
+    "name": "Bon Voyage - Helmet (Level 1)",
+    "release_date": "2023-07-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Marine Look",
+    "game_item_id": "Item_Skin_Helmet_Biker_A_33_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_A_33"
+  },
+  "tags": {
+    "description": "This is a retro-styled motorcycle helmet featuring a navy blue color scheme with red and white stripes, a gold anchor emblem, and cream-colored padded interior. It gives off a nautical vibe with its design.",
+    "description_ko": "레트로 스타일의 모터사이클 헬멧으로, 네이비 블루 색상에 빨간색과 흰색 줄무늬, 금색 닻 엠블럼, 크림색 패딩 내부가 특징입니다. 디자인에서 해양풍의 느낌을 줍니다.",
+    "item_type": "motorcycle-helmet",
+    "color": "navy",
+    "secondary_colors": [
+      "cream",
+      "gold",
+      "red",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:16:47.123Z"
+}

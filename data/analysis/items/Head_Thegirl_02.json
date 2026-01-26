@@ -1,0 +1,70 @@
+{
+  "item_id": "31060029",
+  "name": "Bun Bun Ribbon",
+  "metadata": {
+    "item_id": "31060029",
+    "name": "Bun Bun Ribbon",
+    "release_date": "2022-08-10",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2209 OES",
+    "game_item_id": "Item_Head_Thegirl_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Thegirl_02"
+  },
+  "tags": {
+    "description": "A peach-colored headband featuring a tied bow, giving it a cute and retro appearance. The fabric has a slight texture that catches the light, adding depth to its design.",
+    "description_ko": "복숭아색 머리띠는 묶인 리본이 특징이며 귀엽고 복고풍적인 외관을 제공합니다. 원단은 약간의 질감을 가지고 있어 빛을 포착하여 디자인에 깊이를 더합니다.",
+    "item_type": "headband",
+    "color": "orange",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "bow"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "proposed",
+      "value": "bow",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:11:31.299Z"
+}

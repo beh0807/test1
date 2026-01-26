@@ -1,0 +1,52 @@
+{
+  "item_id": "11010140",
+  "name": "Esports Camper Shirt",
+  "metadata": {
+    "item_id": "11010140",
+    "name": "Esports Camper Shirt",
+    "release_date": "2019-04-24",
+    "event_name": "",
+    "collection_name": "esports",
+    "comment1": "E-Sports Giveaway",
+    "game_item_id": "Item_Body_TShirt_04_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_TShirt_04"
+  },
+  "tags": {
+    "description": "Maroon t-shirt with 'CAMPING NOOB' printed on the upper left chest. The t-shirt has a standard short-sleeve design and a round neck, appearing slightly worn.",
+    "description_ko": "왼쪽 가슴 상단에 'CAMPING NOOB'이 인쇄된 마룬 티셔츠입니다. 이 티셔츠는 일반적인 반소매 디자인과 라운드넥을 가지고 있으며, 약간 낡아 보입니다.",
+    "item_type": "tshirt",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:37:38.868Z"
+}

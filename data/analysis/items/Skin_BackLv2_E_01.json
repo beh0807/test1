@@ -1,0 +1,53 @@
+{
+  "item_id": "12032189",
+  "name": "RASH BeiXi Marry Me Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032189",
+    "name": "RASH BeiXi Marry Me Backpack (Level 2)",
+    "release_date": "2023-10-11",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Streamer Rash Collaboration",
+    "game_item_id": "Item_Skin_BackLv2_E_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_E_01"
+  },
+  "tags": {
+    "description": "This is a round pink backpack with quilted diamond patterns and rose decorations on top. It features a braided handle and a cartoon cat face emblem on the front.",
+    "description_ko": "다이아몬드 퀼팅 패턴과 상단에 장미 장식이 있는 둥근 모양의 핑크색 백팩입니다. 땋은 핸들과 앞면에 만화 고양이 얼굴 엠블럼이 특징입니다.",
+    "item_type": "backpack",
+    "color": "pink",
+    "secondary_colors": [],
+    "palette": "pastel",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "quilting"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:35:11.716Z"
+}

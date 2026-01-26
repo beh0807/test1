@@ -1,0 +1,59 @@
+{
+  "item_id": "11060235",
+  "name": "Mr. Fix It Welding Mask",
+  "metadata": {
+    "item_id": "11060235",
+    "name": "Mr. Fix It Welding Mask",
+    "release_date": "2025-06-11",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2506 Service : Store",
+    "game_item_id": "Item_Head_Welder_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Welder_01"
+  },
+  "tags": {
+    "description": "This is a welding hood with a teal to purple gradient. It has a dark viewing window, a knob on the side, and a black head strap.",
+    "description_ko": "이것은 청록색에서 보라색으로 그라데이션이 들어간 용접 후드입니다. 어두운 뷰 윈도우, 측면에 손잡이, 검은색 머리끈이 있습니다.",
+    "item_type": "hood",
+    "color": "teal",
+    "secondary_colors": [
+      "black",
+      "purple"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon",
+      "rubber",
+      "special"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:48:23.674Z"
+}

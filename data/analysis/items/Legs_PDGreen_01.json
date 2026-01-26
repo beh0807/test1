@@ -1,0 +1,72 @@
+{
+  "item_id": "11020516",
+  "name": "Smiles Pants",
+  "metadata": {
+    "item_id": "11020516",
+    "name": "Smiles Pants",
+    "release_date": "2026-05-13",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2605 Payday Test",
+    "game_item_id": "Item_Legs_PDGreen_01_C",
+    "category": "Multislot",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "Feet",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_PDGreen_01"
+  },
+  "tags": {
+    "description": "This is a pair of distressed blue jeans with brown leather boots. The jeans feature rips and a studded leather belt with red decorative tassels, while the boots have multiple buckle straps.",
+    "description_ko": "갈색 가죽 부츠가 있는 디스트레스드 블루 청바지입니다. 청바지는 찢김과 붉은색 장식 술이 달린 스터드 가죽 벨트가 특징이며, 부츠는 여러 개의 버클 스트랩이 있습니다.",
+    "item_type": "jeans",
+    "color": "blue",
+    "secondary_colors": [
+      "brown",
+      "red",
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "torn",
+    "feature": [
+      "belt",
+      "buckle",
+      "distressed",
+      "rivet"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:31:18.235Z"
+}

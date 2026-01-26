@@ -1,0 +1,58 @@
+{
+  "item_id": "11050064",
+  "name": "NPL 2019 Phase 2 Jacket",
+  "metadata": {
+    "item_id": "11050064",
+    "name": "NPL 2019 Phase 2 Jacket",
+    "release_date": "2019-04-24",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "E-Sports Sales",
+    "game_item_id": "Item_Jacket_NPL_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_NPL_01"
+  },
+  "tags": {
+    "description": "This is a gray and black jacket with yellow accents and a white and blue logo on the back. It has long sleeves and a bomber jacket style.",
+    "description_ko": "회색과 검정색 재킷으로, 뒷면에 노란색 액센트와 흰색과 파란색 로고가 있습니다. 긴 소매와 봄버 재킷 스타일입니다.",
+    "item_type": "jacket",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "blue",
+      "white",
+      "yellow"
+    ],
+    "palette": "muted",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:18:48.093Z"
+}

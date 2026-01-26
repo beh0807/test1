@@ -1,0 +1,81 @@
+{
+  "item_id": "11070037",
+  "name": "Scarecrow Mask",
+  "metadata": {
+    "item_id": "11070037",
+    "name": "Scarecrow Mask",
+    "release_date": "2019-09-25",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2019",
+    "game_item_id": "Item_Mask_Scarecrow_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Scarecrow_01"
+  },
+  "tags": {
+    "description": "This is a horror-themed mask resembling a scarecrow's head, constructed from roughly stitched fabric with exposed wire 'teeth'. It has a beige color with a gray rope tied around the neck, creating a scary and rugged aesthetic.",
+    "description_ko": "이것은 허수아비 머리를 닮은 공포 테마 마스크로, 대략 바느질된 천으로 만들어졌고 와이어 '이빨'이 드러나 있습니다. 베이지색이며 회색 밧줄이 목에 묶여 있어 무섭고 험악한 미학을 연출합니다.",
+    "item_type": "mask",
+    "color": "beige",
+    "secondary_colors": [
+      "brown",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "stitched"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "stitched",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:51:56.231Z"
+}

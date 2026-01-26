@@ -1,0 +1,63 @@
+{
+  "item_id": "31030012",
+  "name": "Mau5hoes",
+  "metadata": {
+    "item_id": "31030012",
+    "name": "Mau5hoes",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Twitch Prime",
+    "game_item_id": "Item_Feet_DM_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_DM_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of gold sneakers with gray toe caps and soles. They are paired with gray socks featuring a mouse-like graphic.",
+    "description_ko": "이미지에는 회색 토캡과 밑창이 있는 한 켤레의 금색 스니커즈가 보입니다. 마우스 모양의 그래픽이 있는 회색 양말과 짝을 이루고 있습니다.",
+    "item_type": "sneakers",
+    "color": "gold",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:56:39.424Z"
+}

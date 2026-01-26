@@ -1,0 +1,58 @@
+{
+  "item_id": "32031007",
+  "name": "BLACKPINK Backpack (Level 3)",
+  "metadata": {
+    "item_id": "32031007",
+    "name": "BLACKPINK Backpack (Level 3)",
+    "release_date": "2021-08-04",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "BLACKPINK",
+    "game_item_id": "Item_Skin_BackLv3_B_11_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_B_11"
+  },
+  "tags": {
+    "description": "This is a BLACKPINK themed backpack, primarily black with pink accents. It features the BLACKPINK logo, signatures, and straps, and has a modern street style appearance.",
+    "description_ko": "이것은 BLACKPINK 테마의 백팩으로, 주로 검은색에 핑크색 액센트가 있습니다. BLACKPINK 로고, 서명 및 스트랩이 특징이며 현대적인 스트리트 스타일 외관을 가지고 있습니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "pink"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:16:33.590Z"
+}

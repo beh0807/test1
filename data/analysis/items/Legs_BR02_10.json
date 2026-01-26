@@ -1,0 +1,70 @@
+{
+  "item_id": "11020492",
+  "name": "Mister Bugatti Pants",
+  "metadata": {
+    "item_id": "11020492",
+    "name": "Mister Bugatti Pants",
+    "release_date": "2025-08-13",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Bugatti",
+    "game_item_id": "Item_Legs_BR02_10_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR02_10"
+  },
+  "tags": {
+    "description": "These are brown houndstooth patterned pants with a slim fit, featuring a leather belt with a distinctive 'B' buckle. The pants have a modern style and appear to be in normal condition, making them suitable for semi-formal occasions.",
+    "description_ko": "슬림핏의 브라운 하운드투스 패턴 바지로, 독특한 'B' 버클이 달린 가죽 벨트가 특징입니다. 모던한 스타일의 이 바지는 상태가 양호하며, 세미 포멀한 자리에 적합합니다.",
+    "item_type": "pants",
+    "color": "brown",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "check",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "retro",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:29:54.350Z"
+}

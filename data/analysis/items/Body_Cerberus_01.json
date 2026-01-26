@@ -1,0 +1,64 @@
+{
+  "item_id": "11010631",
+  "name": "Cerberus' Vest",
+  "metadata": {
+    "item_id": "11010631",
+    "name": "Cerberus' Vest",
+    "release_date": "2025-01-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2501 Spring Fest : Workshop",
+    "game_item_id": "Item_Body_Cerberus_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Cerberus_01"
+  },
+  "tags": {
+    "description": "The image features a vibrant green tactical vest with a distinct honeycomb mesh pattern. The vest is adorned with dark brown leather straps, secured by silver buckles and rivets, complemented by a studded collar and chain necklace, creating a punk-inspired aesthetic.",
+    "description_ko": "이미지는 독특한 벌집 모양의 메쉬 패턴이 있는 생생한 녹색 전술 조끼를 특징으로 합니다. 이 조끼는 은색 버클과 리벳으로 고정된 짙은 갈색 가죽 스트랩으로 장식되어 있으며, 스터드 칼라와 체인 목걸이로 보완되어 펑크 스타일의 미학을 연출합니다.",
+    "item_type": "tanktop",
+    "color": "green",
+    "secondary_colors": [
+      "brown",
+      "silver"
+    ],
+    "palette": "neon",
+    "pattern": "dot",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "buckle",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [
+      "chain",
+      "necklace"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:59:02.002Z"
+}

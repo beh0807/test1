@@ -1,0 +1,65 @@
+{
+  "item_id": "11060175",
+  "name": "Fisherman's Beanie",
+  "metadata": {
+    "item_id": "11060175",
+    "name": "Fisherman's Beanie",
+    "release_date": "2023-07-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Marine Look",
+    "game_item_id": "Item_Head_Beanie_05_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Beanie_05"
+  },
+  "tags": {
+    "description": "This is a navy blue knit beanie with red and white stripes near the brim, and a square tan patch featuring a black anchor symbol. The beanie has a ribbed texture and a classic, casual style.",
+    "description_ko": "브림 근처에 빨간색과 흰색 줄무늬가 있고 검은색 닻 심볼이 있는 사각형 황갈색 패치가 있는 네이비 블루 니트 비니입니다. 비니는 골지 텍스처와 클래식하고 캐주얼한 스타일을 가지고 있습니다.",
+    "item_type": "hat",
+    "color": "blue",
+    "secondary_colors": [
+      "beige",
+      "red",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:45:43.755Z"
+}

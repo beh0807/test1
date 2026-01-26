@@ -1,0 +1,53 @@
+{
+  "item_id": "11030169",
+  "name": "Mocks (Blue)",
+  "metadata": {
+    "item_id": "11030169",
+    "name": "Mocks (Blue)",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Feet_Nurse_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Nurse_03"
+  },
+  "tags": {
+    "description": "The image showcases a pair of blue rubber clogs. These shoes have a rounded toe and a pivoting heel strap, showing signs of wear and dirt accumulation, giving them a used, rugged appearance.",
+    "description_ko": "이미지에는 한 켤레의 파란색 고무 클로그가 전시되어 있습니다. 이 신발은 둥근 앞코와 회전하는 뒤꿈치 스트랩이 있으며, 마모 및 먼지 축적 흔적이 있어 사용감이 있는 견고한 외관을 보여줍니다.",
+    "item_type": "shoes",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "dirty",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:41:51.210Z"
+}

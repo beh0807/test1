@@ -1,0 +1,56 @@
+{
+  "item_id": "12031132",
+  "name": "Starblock - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031132",
+    "name": "Starblock - Helmet (Level 2)",
+    "release_date": "2022-07-13",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Deston Pass",
+    "game_item_id": "Item_Skin_Helmet_F_C_37_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_C_37"
+  },
+  "tags": {
+    "description": "This is a brown helmet featuring a subtle houndstooth pattern. It has a golden sphere on top and gold chevron details on the side, complemented by a chin strap with gold buckles.",
+    "description_ko": "은은한 하운드투스 패턴이 특징인 브라운 헬멧입니다. 상단에는 금색 구체가 있고 측면에는 금색 셰브론 디테일이 있으며, 금색 버클이 달린 턱끈으로 보완되었습니다.",
+    "item_type": "helmet",
+    "color": "brown",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:14:54.457Z"
+}

@@ -1,0 +1,54 @@
+{
+  "item_id": "11010689",
+  "name": "Furious Fluff Jacket",
+  "metadata": {
+    "item_id": "11010689",
+    "name": "Furious Fluff Jacket",
+    "release_date": "2025-12-03",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2512 Winter Creature : Store",
+    "game_item_id": "Item_Body_Happy_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Happy_01"
+  },
+  "tags": {
+    "description": "A fluffy white oversized sweatshirt with a teal neck scarf is shown. The sweatshirt appears to be made of fur material and has long, puffy sleeves.",
+    "description_ko": "목에 청록색 스카프가 달린 푹신한 흰색 오버사이즈 스웨트셔츠가 보입니다. 스웨트셔츠는 털 소재로 만들어졌으며 길고 푹신한 소매가 있습니다.",
+    "item_type": "sweatshirt",
+    "color": "white",
+    "secondary_colors": [
+      "teal"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": "oversized",
+    "neckline": "turtleneck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [
+      "scarf"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:01:03.486Z"
+}

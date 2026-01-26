@@ -1,0 +1,71 @@
+{
+  "item_id": "12032263",
+  "name": "Pigff's Tactical Piggies Jammer Pack",
+  "metadata": {
+    "item_id": "12032263",
+    "name": "Pigff's Tactical Piggies Jammer Pack",
+    "release_date": "2025-07-09",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "2507 CN Streamer : Store",
+    "game_item_id": "Item_Skin_Back_BlueBlocker_03_C",
+    "category": "EquipSkin",
+    "preview_category": "JAMMERPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Back_BlueBlocker_03"
+  },
+  "tags": {
+    "description": "This is a futuristic-style gray backpack with neon green accents and black patterned details. It features a complex electronic device attached to the back with a small screen, buttons, and the word \"PIGFF\" in neon green on the bottom section.",
+    "description_ko": "미래적인 스타일의 회색 백팩으로, 네온 그린 액센트와 검은색 패턴 디테일이 있습니다. 뒷면에는 작은 화면과 버튼이 있는 복잡한 전자 장치가 부착되어 있으며, 하단에는 네온 그린 색상으로 \"PIGFF\"라는 단어가 적혀 있습니다.",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "green"
+    ],
+    "palette": "neon",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "nylon",
+      "special"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "Jammerpack"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "Jammerpack",
+      "from": "item_type",
+      "reason": "not in item_type.Jammerpack"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:39:42.139Z"
+}

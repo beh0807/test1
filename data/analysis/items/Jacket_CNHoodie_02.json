@@ -1,0 +1,63 @@
+{
+  "item_id": "31050066",
+  "name": "Jijing Hoodie",
+  "metadata": {
+    "item_id": "31050066",
+    "name": "Jijing Hoodie",
+    "release_date": "2019-01-30",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Exclusive",
+    "game_item_id": "Item_Jacket_CNHoodie_02_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_CNHoodie_02"
+  },
+  "tags": {
+    "description": "A light blue hoodie featuring yellow accents and a playful design with a chick wearing a PUBG helmet on the back and a smaller version on the sleeve, giving it a casual yet game-themed appearance.",
+    "description_ko": "밝은 파란색 후드티로, 노란색 액센트와 뒤쪽에 PUBG 헬멧을 쓴 병아리 디자인, 소매에 작은 버전이 있어 캐주얼하면서도 게임 테마적인 외관을 제공합니다.",
+    "item_type": "jacket",
+    "color": "blue",
+    "secondary_colors": [
+      "yellow"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:04:42.293Z"
+}

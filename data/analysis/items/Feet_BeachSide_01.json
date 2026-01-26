@@ -1,0 +1,75 @@
+{
+  "item_id": "11030478",
+  "name": "Beach Walks Sandals",
+  "metadata": {
+    "item_id": "11030478",
+    "name": "Beach Walks Sandals",
+    "release_date": "2025-07-09",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2507 Kiss the Sun : SurvivorPass",
+    "game_item_id": "Item_Feet_BeachSide_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BeachSide_01"
+  },
+  "tags": {
+    "description": "A pair of sandals with a thick platform sole made of cork and a striped black and white patterned toe strap. The sandals also have a white ankle strap and accents of green, orange, and blue beads.",
+    "description_ko": "두꺼운 코르크 플랫폼 밑창과 줄무늬 검정색과 흰색 패턴의 토 스트랩이 있는 샌들 한 켤레입니다. 샌들은 또한 흰색 발목 스트랩과 녹색, 주황색, 파란색 구슬 악센트가 있습니다.",
+    "item_type": "sandals",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "bead"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "bead",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:00:04.578Z"
+}

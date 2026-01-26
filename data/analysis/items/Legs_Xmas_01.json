@@ -1,0 +1,54 @@
+{
+  "item_id": "11020055",
+  "name": "Windowpane Check Pants (Blue)",
+  "metadata": {
+    "item_id": "11020055",
+    "name": "Windowpane Check Pants (Blue)",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Legs_Xmas_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Xmas_01"
+  },
+  "tags": {
+    "description": "These are blue slacks with a beige grid pattern. The pants have a slim fit and appear worn and dirty, giving them a rugged look.",
+    "description_ko": "베이지색 격자 무늬가 있는 파란색 슬랙스입니다. 슬림핏의 바지는 낡고 더러워 보이며 험악한 느낌을 줍니다.",
+    "item_type": "pants",
+    "color": "blue",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "muted",
+    "pattern": "check",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:04:31.520Z"
+}

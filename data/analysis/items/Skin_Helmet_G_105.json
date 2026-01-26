@@ -1,0 +1,73 @@
+{
+  "item_id": "12031260",
+  "name": "Pretty in Punk - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031260",
+    "name": "Pretty in Punk - Helmet (Level 3)",
+    "release_date": "2025-09-10",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2509 Thanksgiving Bunny : Store",
+    "game_item_id": "Item_Skin_Helmet_G_105_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_105"
+  },
+  "tags": {
+    "description": "This is a level 3 combat helmet with a black base, adorned with blue spikes on top. It features a pink visor area with a plaid pattern and a distinctive pink 'teeth' detail along the lower edge, giving it a unique and slightly menacing appearance.",
+    "description_ko": "검정색 바탕에 상단에 파란색 스파이크가 장식된 3레벨 전투 헬멧입니다. 핑크색 체크무늬 바이저 부분과 하단 가장자리를 따라 독특한 핑크색 '이빨' 디테일이 있어 독특하고 약간 위협적인 외관을 가지고 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "pink"
+    ],
+    "palette": "bright",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "scary",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "spike"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "spike",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:22:31.340Z"
+}

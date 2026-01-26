@@ -1,0 +1,67 @@
+{
+  "item_id": "11010483",
+  "name": "PGC 2022 Tac-Tech Shirt",
+  "metadata": {
+    "item_id": "11010483",
+    "name": "PGC 2022 Tac-Tech Shirt",
+    "release_date": "2022-10-12",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PGC 2022",
+    "game_item_id": "Item_Body_22PGC_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_22PGC_01"
+  },
+  "tags": {
+    "description": "This is a dark gray sci-fi style bodysuit with a high neckline and short sleeves that have futuristic purple patterns. The torso features a triangular cutout, and there are harness-like straps across the chest.",
+    "description_ko": "미래적인 보라색 패턴이 있는 짧은 소매와 목선이 높은 다크 그레이 색상의 공상과학 스타일 바디수트입니다. 몸통에는 삼각형 컷아웃이 있고 가슴에는 하네스 같은 스트랩이 있습니다.",
+    "item_type": "bodysuit",
+    "color": "black",
+    "secondary_colors": [
+      "purple"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "turtleneck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "cutout"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "cutout",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:52:03.440Z"
+}

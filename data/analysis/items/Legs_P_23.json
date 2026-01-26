@@ -1,0 +1,86 @@
+{
+  "item_id": "31020053",
+  "name": "Sunpetal Denim Shorts",
+  "metadata": {
+    "item_id": "31020053",
+    "name": "Sunpetal Denim Shorts",
+    "release_date": "2021-09-08",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Viewership",
+    "game_item_id": "Item_Legs_P_23_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_P_23"
+  },
+  "tags": {
+    "description": "These are light blue denim shorts with a distressed, frayed hem. They feature a brown belt with colorful floral embroidery and a large silver buckle, as well as a butterfly patch and decorative white lace trim on the side.",
+    "description_ko": "빈티지한 느낌의 연청 데님 반바지입니다. 데미지 디테일과 프린지 밑단이 특징이며, 화려한 플라워 자수와 은색 버클이 달린 브라운 벨트, 나비 패치, 장식적인 흰색 레이스 트림이 있습니다.",
+    "item_type": "shorts",
+    "color": "blue",
+    "secondary_colors": [
+      "brown",
+      "silver",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "floral",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "torn",
+    "feature": [
+      "belt",
+      "button",
+      "distressed",
+      "embroidery",
+      "frill",
+      "lace",
+      "patch",
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:52:50.363Z"
+}

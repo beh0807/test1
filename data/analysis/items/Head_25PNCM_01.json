@@ -1,0 +1,69 @@
+{
+  "item_id": "11060236",
+  "name": "PNC 2025 Power Up Headphones",
+  "metadata": {
+    "item_id": "11060236",
+    "name": "PNC 2025 Power Up Headphones",
+    "release_date": "2025-07-09",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2507 PNC : Pick'em",
+    "game_item_id": "Item_Head_25PNCM_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_25PNCM_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of high-tech-looking headphones with a white and gray color scheme. They feature a cushioned white headband, gray earcups with blue accents, and what appears to be digital display panels on the sides.",
+    "description_ko": "이미지는 흰색과 회색 색상으로 구성된 하이테크 스타일의 헤드폰 한 쌍을 보여줍니다. 쿠션 처리된 흰색 헤드밴드, 파란색 액센트가 있는 회색 이어컵, 측면에 디지털 디스플레이 패널처럼 보이는 것이 특징입니다.",
+    "item_type": "headband",
+    "color": "white",
+    "secondary_colors": [
+      "blue",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber",
+      "special"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "display"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "display",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:48:27.229Z"
+}

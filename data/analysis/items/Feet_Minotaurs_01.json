@@ -1,0 +1,71 @@
+{
+  "item_id": "11030451",
+  "name": "Minotaur's Boots",
+  "metadata": {
+    "item_id": "11030451",
+    "name": "Minotaur's Boots",
+    "release_date": "2025-01-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2501 Spring Fest : Workshop",
+    "game_item_id": "Item_Feet_Minotaurs_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Minotaurs_01"
+  },
+  "tags": {
+    "description": "These high-top sneakers feature a split-toe design, a red textured sole, and a gray fabric upper. The shoe is accented with black and gold trim, giving it a unique and stylish appearance.",
+    "description_ko": "이 하이탑 스니커즈는 분리된 발가락 디자인, 빨간색 텍스처 밑창, 회색 천 갑피가 특징입니다. 신발은 검은색과 금색 트림으로 강조되어 독특하고 스타일리시한 외관을 제공합니다.",
+    "item_type": "sneakers",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "unique"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "unique",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:58:31.571Z"
+}

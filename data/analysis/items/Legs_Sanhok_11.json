@@ -1,0 +1,53 @@
+{
+  "item_id": "11020290",
+  "name": "Super Scary Tiger Shorts",
+  "metadata": {
+    "item_id": "11020290",
+    "name": "Super Scary Tiger Shorts",
+    "release_date": "2022-01-12",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "New Tiger",
+    "game_item_id": "Item_Legs_Sanhok_11_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Sanhok_11"
+  },
+  "tags": {
+    "description": "These are white casual shorts. They feature a regular fit, a button, and are made of fabric material. It shows a small torn detail on the left leg.",
+    "description_ko": "흰색 캐주얼 반바지입니다. 레귤러 핏, 버튼이 특징이며 패브릭 소재로 제작되었습니다. 왼쪽 다리에 작은 찢어진 디테일이 보입니다.",
+    "item_type": "shorts",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:18:17.814Z"
+}

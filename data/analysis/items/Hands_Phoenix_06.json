@@ -1,0 +1,63 @@
+{
+  "item_id": "31040024",
+  "name": "Lovely Lace Gloves",
+  "metadata": {
+    "item_id": "31040024",
+    "name": "Lovely Lace Gloves",
+    "release_date": "2024-03-13",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2403 PHQ",
+    "game_item_id": "Item_Hands_Phoenix_06_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Phoenix_06"
+  },
+  "tags": {
+    "description": "The image features a pair of white gloves with black string-like patterns wrapping around the wrists and fingers, along with pink diamond accents. The design includes a heart shape on the back of one glove, lending a playful, fantasy-inspired aesthetic.",
+    "description_ko": "이미지에는 손목과 손가락을 감싸는 검은색 끈 모양 패턴과 분홍색 다이아몬드 액센트가 있는 흰색 장갑 한 켤레가 있습니다. 디자인에는 한쪽 장갑 뒷면에 하트 모양이 있어 장난스럽고 판타지적인 미학을 선사합니다.",
+    "item_type": "gloves",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "pink"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:00:23.525Z"
+}

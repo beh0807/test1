@@ -1,0 +1,71 @@
+{
+  "item_id": "11020362",
+  "name": "Petrichor Road Pants",
+  "metadata": {
+    "item_id": "11020362",
+    "name": "Petrichor Road Pants",
+    "release_date": "2023-04-12",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2304 PGS",
+    "game_item_id": "Item_Legs_Training_14_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Training_14"
+  },
+  "tags": {
+    "description": "These black trackpants feature a perforated texture with turquoise accents at the cuffs and a subtle logo detail on the upper thigh. The sides are adorned with reflective panels and stylized blue-toned graphics, blending a sporty aesthetic with a futuristic edge.",
+    "description_ko": "이 검은색 트랙 팬츠는 커프스 부분에 터키석 액센트가 있고 허벅지 윗부분에 미묘한 로고 디테일이 있어 천공된 질감이 특징입니다. 측면은 반사 패널과 스타일리시한 푸른색 톤 그래픽으로 장식되어 스포티한 미학과 미래적인 느낌을 조화시켰습니다.",
+    "item_type": "trackpants",
+    "color": "black",
+    "secondary_colors": [
+      "turquoise"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "sci-fi",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:22:32.458Z"
+}

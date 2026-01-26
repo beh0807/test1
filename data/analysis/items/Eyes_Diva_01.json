@@ -1,0 +1,66 @@
+{
+  "item_id": "11080089",
+  "name": "Beach Babe Inteli-Shades",
+  "metadata": {
+    "item_id": "11080089",
+    "name": "Beach Babe Inteli-Shades",
+    "release_date": "2023-06-14",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Water Festival",
+    "game_item_id": "Item_Eyes_Diva_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Diva_01"
+  },
+  "tags": {
+    "description": "A futuristic pair of goggles with a black frame, reflective silver lenses, and an attached microphone. The goggles have a small blue light on the side.",
+    "description_ko": "검은색 프레임, 반사되는 은색 렌즈, 부착된 마이크가 있는 미래적인 고글입니다. 고글 측면에 작은 파란색 불빛이 있습니다.",
+    "item_type": "goggles",
+    "color": "black",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "special"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "microphone"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "microphone",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:04:50.596Z"
+}

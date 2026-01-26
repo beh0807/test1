@@ -1,0 +1,73 @@
+{
+  "item_id": "12033015",
+  "name": "DNW PGC 2023 Champion Edition Vest (Level 2)",
+  "metadata": {
+    "item_id": "12033015",
+    "name": "DNW PGC 2023 Champion Edition Vest (Level 2)",
+    "release_date": "2024-08-07",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2408 Esports Champion",
+    "game_item_id": "Item_Skin_Armor_D_Skin_A_07_C",
+    "category": "EquipSkin",
+    "preview_category": "VEST",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Armor_D_Skin_A_07"
+  },
+  "tags": {
+    "description": "This is a golden-patterned vest with a tactical design, featuring multiple pouches, straps, and a front zipper. The vest combines style and functionality, suggesting combat-ready gear.",
+    "description_ko": "전술적인 디자인의 금색 패턴 조끼입니다. 여러 개의 파우치, 스트랩, 앞면 지퍼가 특징입니다. 스타일과 기능성을 결합하여 전투 준비가 된 장비를 연상시킵니다.",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "buckle",
+      "padding",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "Vest"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "Vest",
+      "from": "item_type",
+      "reason": "not in item_type.Vest"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:42:52.617Z"
+}

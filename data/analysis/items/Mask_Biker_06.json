@@ -1,0 +1,51 @@
+{
+  "item_id": "11070050",
+  "name": "Textile Mask",
+  "metadata": {
+    "item_id": "11070050",
+    "name": "Textile Mask",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass# 6",
+    "game_item_id": "Item_Mask_Biker_06_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Biker_06"
+  },
+  "tags": {
+    "description": "A brown cloth mask with a rough texture, featuring a camouflage-like pattern of dark and light brown hues. It appears rugged and worn, designed for a practical, perhaps survival-oriented look.",
+    "description_ko": "거친 질감의 갈색 천 마스크로, 어둡고 밝은 갈색 색조의 위장 무늬가 특징입니다. 튼튼하고 낡아 보이며 실용적이고 생존 지향적인 디자인입니다.",
+    "item_type": "mask",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "camouflage",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:52:37.037Z"
+}

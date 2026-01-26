@@ -1,0 +1,66 @@
+{
+  "item_id": "11030212",
+  "name": "Son Heung-min's Cleats",
+  "metadata": {
+    "item_id": "11030212",
+    "name": "Son Heung-min's Cleats",
+    "release_date": "2021-07-07",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Son HeungMin",
+    "game_item_id": "Item_Feet_Soccer_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Soccer_03"
+  },
+  "tags": {
+    "description": "The image features a pair of high-top sneakers with matching socks. The sneakers have a light gray body, black accents with a triangular pattern, and a red outsole, while the socks are black with a gray band at the mid-calf and a logo near the ankle.",
+    "description_ko": "이미지는 하이탑 운동화와 어울리는 양말 한 켤레를 특징으로 합니다. 운동화는 밝은 회색 몸체, 삼각형 패턴이 있는 검은색 악센트, 빨간색 밑창이 있으며, 양말은 검은색이며 종아리 중간에 회색 밴드가 있고 발목 근처에 로고가 있습니다.",
+    "item_type": "socks",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "red",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:44:23.782Z"
+}

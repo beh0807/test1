@@ -1,0 +1,62 @@
+{
+  "item_id": "11020039",
+  "name": "fps_shaka's Combat Pants",
+  "metadata": {
+    "item_id": "11020039",
+    "name": "fps_shaka's Combat Pants",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Legs_BR02_fps_shaka_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR02_fps_shaka_01"
+  },
+  "tags": {
+    "description": "These are gray pants with a golden floral pattern on the right leg. They feature a regular fit, belt loops, and a slightly worn condition, giving them a rugged, casual style.",
+    "description_ko": "오른쪽 다리에 금색 꽃무늬가 있는 회색 바지입니다. 레귤러 핏, 벨트 고리, 약간 닳은 상태로 견고하고 캐주얼한 스타일을 연출합니다.",
+    "item_type": "pants",
+    "color": "gray",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "midtone",
+    "pattern": "floral",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:03:37.450Z"
+}

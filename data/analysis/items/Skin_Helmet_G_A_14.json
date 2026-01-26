@@ -1,0 +1,67 @@
+{
+  "item_id": "12031058",
+  "name": "Cow Print - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031058",
+    "name": "Cow Print - Helmet (Level 3)",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "NewYear",
+    "game_item_id": "Item_Skin_Helmet_G_A_14_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_A_14"
+  },
+  "tags": {
+    "description": "This is a level 3 combat helmet, resembling a cow. It features a black and white spotted pattern, and it has two small horns on the top. A golden ring hangs from the front, resembling a bull's nose ring.",
+    "description_ko": "이것은 소를 닮은 3레벨 전투 헬멧입니다. 흑백 반점 패턴이 특징이며 상단에 두 개의 작은 뿔이 있습니다. 황금색 고리가 정면에 매달려 있는데, 황소의 코걸이를 닮았습니다.",
+    "item_type": "combat-helmet",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "removed",
+      "value": "null",
+      "from": "accessory",
+      "reason": "empty/none value"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:10:40.344Z"
+}

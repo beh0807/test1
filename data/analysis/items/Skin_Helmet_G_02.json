@@ -1,0 +1,82 @@
+{
+  "item_id": "12031009",
+  "name": "Medieval - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031009",
+    "name": "Medieval - Helmet (Level 3)",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Skin_Helmet_G_02_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_02"
+  },
+  "tags": {
+    "description": "The PUBG helmet appears weathered with a gray metallic color, featuring a full-face visor, a protective throat guard with ventilation holes, and a subtle floral design on the side. It gives off a rugged, combat-ready vibe, suggesting it's been through battles.",
+    "description_ko": "이 PUBG 헬멧은 회색 금속 색상으로 풍화된 모습을 보이며, 풀페이스 바이저, 통풍구가 있는 보호용 목 보호대, 측면의 미묘한 꽃무늬 디자인이 특징입니다. 험준하고 전투 준비가 된 분위기를 풍기며 전투를 겪어온 듯한 인상을 줍니다.",
+    "item_type": "helmet",
+    "color": "gray",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "muted",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "visor",
+      "ventilation holes"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "visor",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "ventilation holes",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:07:46.208Z"
+}

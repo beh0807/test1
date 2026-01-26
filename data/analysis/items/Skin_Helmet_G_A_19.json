@@ -1,0 +1,92 @@
+{
+  "item_id": "12031071",
+  "name": "Harlequin - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031071",
+    "name": "Harlequin - Helmet (Level 3)",
+    "release_date": "2021-04-28",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Circus",
+    "game_item_id": "Item_Skin_Helmet_G_A_19_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_A_19"
+  },
+  "tags": {
+    "description": "A level 3 combat helmet with a jester theme, featuring black, red, and white harlequin patterning on the upper part, a white visor with a red nose and teardrop design, and a jester's hat with a golden bell. The visor has a decorative, gold-trimmed design with diamond symbols.",
+    "description_ko": "검정색, 빨간색, 흰색 할리퀸 패턴이 있는 레벨 3 전투 헬멧으로, 윗부분에 빨간색 코와 눈물 디자인이 있는 흰색 바이저와 황금 종이 달린 광대 모자가 있습니다. 바이저는 다이아몬드 기호가 있는 장식적인 금색 테두리 디자인을 가지고 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "scary",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "visor"
+    ],
+    "accessory": [
+      "bell"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "visor",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "bell",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:11:25.859Z"
+}

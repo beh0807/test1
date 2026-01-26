@@ -1,0 +1,77 @@
+{
+  "item_id": "11040116",
+  "name": "WackyJacky101's Gloves",
+  "metadata": {
+    "item_id": "11040116",
+    "name": "WackyJacky101's Gloves",
+    "release_date": "2023-05-17",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Collaboration Wackyjacky",
+    "game_item_id": "Item_Hands_Wackyjacky_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Wackyjacky_01"
+  },
+  "tags": {
+    "description": "The image showcases a pair of fingerless gloves with a brown fishnet pattern, complemented by black leather-like straps and metallic ring accents. The gloves have a punk-goth aesthetic.",
+    "description_ko": "이미지는 갈색 망사 패턴과 검은색 가죽 느낌의 스트랩, 금속 링 장식으로 보완된 한 쌍의 핑거리스 장갑을 보여줍니다. 이 장갑은 펑크 고스 스타일을 가지고 있습니다.",
+    "item_type": "gloves",
+    "color": "brown",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "ring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "ring",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:09:54.945Z"
+}

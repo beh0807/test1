@@ -1,0 +1,78 @@
+{
+  "item_id": "12031072",
+  "name": "Survivors Biker - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031072",
+    "name": "Survivors Biker - Helmet (Level 2)",
+    "release_date": "2021-04-28",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Discovery",
+    "game_item_id": "Item_Skin_Helmet_F_A_22_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_A_22"
+  },
+  "tags": {
+    "description": "A vintage-style leather helmet with attached goggles. The helmet is brown with visible stitching, and the goggles have dark lenses framed by a gold rim. It gives a retro, rugged impression.",
+    "description_ko": "빈티지 스타일의 가죽 헬멧으로 고글이 부착되어 있습니다. 헬멧은 갈색이며 스티치가 보이고, 고글은 금색 테두리로 둘러싸인 어두운 렌즈를 가지고 있습니다. 복고풍의 거친 느낌을 줍니다.",
+    "item_type": "helmet",
+    "color": "brown",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "plain",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "goggles"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "proposed",
+      "value": "goggles",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:11:29.301Z"
+}

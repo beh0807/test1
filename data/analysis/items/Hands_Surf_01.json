@@ -1,0 +1,62 @@
+{
+  "item_id": "11040117",
+  "name": "Marina Misfit Gloves",
+  "metadata": {
+    "item_id": "11040117",
+    "name": "Marina Misfit Gloves",
+    "release_date": "2023-06-14",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Water Festival",
+    "game_item_id": "Item_Hands_Surf_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Surf_01"
+  },
+  "tags": {
+    "description": "These are a pair of black leather gloves adorned with silver pyramid studs along the fingers and wrist. The design conveys a punk or edgy aesthetic.",
+    "description_ko": "손가락과 손목을 따라 은색 피라미드 스터드로 장식된 검은색 가죽 장갑입니다. 펑크 또는 엣지있는 미학을 전달하는 디자인입니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:09:58.195Z"
+}

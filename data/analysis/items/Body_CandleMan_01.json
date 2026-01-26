@@ -1,0 +1,53 @@
+{
+  "item_id": "11010526",
+  "name": "Candlelit Sinner Sleeveless Turtleneck",
+  "metadata": {
+    "item_id": "11010526",
+    "name": "Candlelit Sinner Sleeveless Turtleneck",
+    "release_date": "2023-06-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2306 Horror",
+    "game_item_id": "Item_Body_CandleMan_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_CandleMan_01"
+  },
+  "tags": {
+    "description": "This is a gray and dark gray striped tank top with a turtleneck neckline. The fabric appears to be knit with a rough texture, giving it a worn and rugged look.",
+    "description_ko": "목폴라 네크라인이 있는 회색 및 짙은 회색 스트라이프 민소매 상의입니다. 원단은 니트 소재로 보이며 거친 질감으로 인해 낡고 튼튼해 보입니다.",
+    "item_type": "tanktop",
+    "color": "gray",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": "turtleneck",
+    "sleeve": "sleeveless",
+    "material": [
+      "knit"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:53:43.833Z"
+}

@@ -1,0 +1,58 @@
+{
+  "item_id": "11030515",
+  "name": "PGC 2025 Veiled Guardian Boots",
+  "metadata": {
+    "item_id": "11030515",
+    "name": "PGC 2025 Veiled Guardian Boots",
+    "release_date": "2025-11-05",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2511 PGC : Pick'em",
+    "game_item_id": "Item_Feet_25PGCF_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_25PGCF_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of black high-top sneakers with gold accents. These futuristic-looking shoes have a strap closure and a unique patterned sole, blending a sporty design with a touch of luxury.",
+    "description_ko": "이미지에는 금색 액센트가 있는 검은색 하이탑 스니커즈 한 켤레가 있습니다. 이 미래적인 신발은 스트랩 클로저와 독특한 패턴의 밑창을 가지고 있으며 스포티한 디자인과 고급스러움을 조화롭게 결합했습니다.",
+    "item_type": "sneakers",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:02:13.612Z"
+}

@@ -1,0 +1,66 @@
+{
+  "item_id": "11020333",
+  "name": "Burning Chicken Festival Leggings",
+  "metadata": {
+    "item_id": "11020333",
+    "name": "Burning Chicken Festival Leggings",
+    "release_date": "2022-09-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Desert Festival",
+    "game_item_id": "Item_Legs_Leggings_23_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Leggings_23"
+  },
+  "tags": {
+    "description": "These black leggings feature short, shorts-style upper section and a decorative belt with circular accents. The design incorporates a mesh-like pattern with solid horizontal and vertical lines creating a boxy grid on the thighs and lower legs.",
+    "description_ko": "이 검은색 레깅스는 짧은 반바지 스타일의 윗부분과 원형 장식이 있는 장식 벨트가 특징입니다. 허벅지와 하단 다리에 상자형 격자를 만드는 견고한 수평 및 수직선이 있는 메시와 같은 패턴이 디자인에 통합되어 있습니다.",
+    "item_type": "leggings",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "built-in-belt"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:20:47.453Z"
+}

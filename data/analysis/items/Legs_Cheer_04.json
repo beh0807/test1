@@ -1,0 +1,63 @@
+{
+  "item_id": "11020228",
+  "name": "Pathfinder's Skirt",
+  "metadata": {
+    "item_id": "11020228",
+    "name": "Pathfinder's Skirt",
+    "release_date": "2021-04-28",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Discovery",
+    "game_item_id": "Item_Legs_Cheer_04_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Cheer_04"
+  },
+  "tags": {
+    "description": "This is a short, pleated skirt. The skirt is a dark brown color and has a rigid texture. The skirt features evenly spaced pleats all around.",
+    "description_ko": "짧은 주름 스커트입니다. 스커트는 짙은 갈색이며 질감이 뻣뻣합니다. 스커트 전체에 일정한 간격의 주름이 있습니다.",
+    "item_type": "skirt",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rigid",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "pleated"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "pleated",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:14:46.171Z"
+}

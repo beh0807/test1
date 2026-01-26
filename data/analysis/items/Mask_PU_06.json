@@ -1,0 +1,68 @@
+{
+  "item_id": "11070101",
+  "name": "Deputy's Scarf",
+  "metadata": {
+    "item_id": "11070101",
+    "name": "Deputy's Scarf",
+    "release_date": "2022-06-08",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "High Noon",
+    "game_item_id": "Item_Mask_PU_06_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_PU_06"
+  },
+  "tags": {
+    "description": "A gray balaclava with a star pattern and white stripes. It features a fringed edge, creating a unique and rugged look.",
+    "description_ko": "별 패턴과 흰색 줄무늬가 있는 회색 바라클라바입니다. 프린지 장식이 되어 있어 독특하고 견고한 느낌을 줍니다.",
+    "item_type": "balaclava",
+    "color": "gray",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [
+      "scarf"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "fringe"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "fringe",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:55:43.637Z"
+}

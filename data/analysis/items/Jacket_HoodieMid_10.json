@@ -1,0 +1,56 @@
+{
+  "item_id": "11050325",
+  "name": "Space Critters Hoodie",
+  "metadata": {
+    "item_id": "11050325",
+    "name": "Space Critters Hoodie",
+    "release_date": "2024-09-04",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2409 Thanksgiving Day : Store",
+    "game_item_id": "Item_Jacket_HoodieMid_10_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_HoodieMid_10"
+  },
+  "tags": {
+    "description": "This is a hoodie with a galaxy print. The hoodie has a hood and a pocket on the front.",
+    "description_ko": "이것은 은하 프린트가 있는 후드티입니다. 이 후드티는 후드와 앞면에 주머니가 있습니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "orange",
+      "purple"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:32:44.966Z"
+}

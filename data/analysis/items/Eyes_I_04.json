@@ -1,0 +1,49 @@
+{
+  "item_id": "11080040",
+  "name": "Aviator Sunglasses (Crimson)",
+  "metadata": {
+    "item_id": "11080040",
+    "name": "Aviator Sunglasses (Crimson)",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "NewYear",
+    "game_item_id": "Item_Eyes_I_04_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_I_04"
+  },
+  "tags": {
+    "description": "A pair of aviator-style sunglasses with a dark frame and red lenses. The design is simple and classic, giving it a retro vibe.",
+    "description_ko": "어두운 프레임과 빨간색 렌즈가 있는 파일럿 스타일의 선글라스입니다. 심플하고 클래식한 디자인으로 복고풍의 느낌을 줍니다.",
+    "item_type": "sunglasses",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:02:19.514Z"
+}

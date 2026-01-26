@@ -1,0 +1,78 @@
+{
+  "item_id": "12032187",
+  "name": "Techno Rave Bunny Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032187",
+    "name": "Techno Rave Bunny Backpack (Level 3)",
+    "release_date": "2023-09-06",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "23 Thanksgiving Day",
+    "game_item_id": "Item_Skin_BackLv3_Techno_03_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_Techno_03"
+  },
+  "tags": {
+    "description": "This is a futuristic-looking backpack in pink and gray, adorned with various cartoonish stickers and markings, including a skull bunny logo. It features a unique hard-shell design with adjustable straps and buckles, suggesting a blend of utility and playful aesthetics.",
+    "description_ko": "핑크색과 회색으로 이루어진 미래적인 느낌의 백팩으로, 해골 토끼 로고를 포함한 다양한 만화풍 스티커와 마킹으로 장식되어 있습니다. 독특한 하드 쉘 디자인에 조절 가능한 스트랩과 버클이 있어 실용성과 재미있는 미학이 조화를 이루고 있습니다.",
+    "item_type": "backpack",
+    "color": "pink",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "padding",
+      "patch",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "modern",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:35:04.926Z"
+}

@@ -1,0 +1,66 @@
+{
+  "item_id": "11030150",
+  "name": "Tourist Trap Boots",
+  "metadata": {
+    "item_id": "11030150",
+    "name": "Tourist Trap Boots",
+    "release_date": "2020-10-21",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "SurvivorPass #9",
+    "game_item_id": "Item_Feet_Cowboy_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Cowboy_02"
+  },
+  "tags": {
+    "description": "These are dark brown leather cowboy boots with decorative stitching and a textured, patterned shaft. They have a classic Western design.",
+    "description_ko": "장식 스티칭과 질감 있는 패턴 샤프트가 있는 다크 브라운 가죽 카우보이 부츠입니다. 클래식한 웨스턴 디자인입니다.",
+    "item_type": "boots",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "embroidery"
+    ],
+    "accessory": [],
+    "mood": [
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:40:41.315Z"
+}

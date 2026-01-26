@@ -1,0 +1,51 @@
+{
+  "item_id": "11010143",
+  "name": "BierbankB's Shirt",
+  "metadata": {
+    "item_id": "11010143",
+    "name": "BierbankB's Shirt",
+    "release_date": "2019-05-22",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_BierbankB_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_BierbankB_01"
+  },
+  "tags": {
+    "description": "This is a black t-shirt featuring a teddy bear graphic on the front. The bear is wearing snorkeling gear and holding a red heart, adding a cute and playful element to the garment.",
+    "description_ko": "앞면에 테디베어 그래픽이 특징인 검은색 티셔츠입니다. 곰은 스노클링 장비를 착용하고 빨간색 하트를 들고 있어 의류에 귀엽고 장난스러운 요소를 더합니다.",
+    "item_type": "tshirt",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:37:49.100Z"
+}

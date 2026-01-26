@@ -1,0 +1,56 @@
+{
+  "item_id": "31050054",
+  "name": "B-3 Bomber Jacket",
+  "metadata": {
+    "item_id": "31050054",
+    "name": "B-3 Bomber Jacket",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Twitch Prime",
+    "game_item_id": "Item_Jacket_Pilot_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Pilot_01"
+  },
+  "tags": {
+    "description": "A brown leather jacket with a light gray collar. It features a regular fit with long sleeves, button closure, and patch pockets, conveying a worn and rugged style.",
+    "description_ko": "밝은 회색 칼라가 있는 갈색 가죽 재킷입니다. 롱 슬리브의 레귤러 핏, 버튼 여밈, 패치 포켓이 특징이며, 낡고 튼튼한 스타일을 전달합니다.",
+    "item_type": "jacket",
+    "color": "brown",
+    "secondary_colors": [
+      "beige",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:04:01.810Z"
+}

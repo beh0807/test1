@@ -1,0 +1,58 @@
+{
+  "item_id": "31040034",
+  "name": "Bright Idea Gloves",
+  "metadata": {
+    "item_id": "31040034",
+    "name": "Bright Idea Gloves",
+    "release_date": "2025-09-10",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2509 CN",
+    "game_item_id": "Item_Hands_E_22_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_E_22"
+  },
+  "tags": {
+    "description": "The image shows a pair of PUBG-style gloves with a yellow and black color scheme. The gloves feature a graphic pattern with the word \"DISCTR\" and a variety of symbols, including a heart, star, and cross. They also have red padding on the knuckles and fingers.",
+    "description_ko": "이미지에는 노란색과 검은색 배색의 PUBG 스타일 장갑 한 켤레가 있습니다. 이 장갑은 \"DISCTR\"이라는 단어와 하트, 별, 십자가를 포함한 다양한 기호가 있는 그래픽 패턴이 특징입니다. 또한 손가락 마디와 손가락에 빨간색 패딩이 있습니다.",
+    "item_type": "gloves",
+    "color": "yellow",
+    "secondary_colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "patch",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:01:04.100Z"
+}

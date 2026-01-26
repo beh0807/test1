@@ -1,0 +1,52 @@
+{
+  "item_id": "11020122",
+  "name": "Golf Shorts (White)",
+  "metadata": {
+    "item_id": "11020122",
+    "name": "Golf Shorts (White)",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6",
+    "game_item_id": "Item_Legs_Xmas_09_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Xmas_09"
+  },
+  "tags": {
+    "description": "These are a pair of beige, knee-length shorts. The shorts have a solid pattern and appear to be made of a rough fabric, giving them a worn and casual appearance.",
+    "description_ko": "베이지색 반바지입니다. 무릎 길이이며 단색 패턴입니다. 거친 원단으로 만들어졌으며, 낡고 캐주얼한 느낌을 줍니다.",
+    "item_type": "shorts",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:08:21.186Z"
+}

@@ -1,0 +1,65 @@
+{
+  "item_id": "11050374",
+  "name": "Deadman's Rhythm Jacket",
+  "metadata": {
+    "item_id": "11050374",
+    "name": "Deadman's Rhythm Jacket",
+    "release_date": "2025-10-15",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2510 Día de los Muertos : SurvivorPass",
+    "game_item_id": "Item_Jacket_DeadbodyMan_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_DeadbodyMan_01"
+  },
+  "tags": {
+    "description": "This black leather jacket features detailed embroidery, including red floral patterns and white horseshoe accents. The jacket has a modern cut with a retro-inspired design.",
+    "description_ko": "이 검은색 가죽 재킷은 빨간색 꽃무늬와 흰색 말발굽 장식이 포함된 섬세한 자수가 특징입니다. 이 재킷은 복고풍 디자인에서 영감을 받은 현대적인 컷을 가지고 있습니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [
+      "beige",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "floral",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "embroidery"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "elegant",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:35:30.423Z"
+}

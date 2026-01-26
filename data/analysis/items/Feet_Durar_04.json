@@ -1,0 +1,54 @@
+{
+  "item_id": "11030215",
+  "name": "Summer Sun Flip-flops",
+  "metadata": {
+    "item_id": "11030215",
+    "name": "Summer Sun Flip-flops",
+    "release_date": "2021-07-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer",
+    "game_item_id": "Item_Feet_Durar_04_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Durar_04"
+  },
+  "tags": {
+    "description": "These are a pair of beige slide sandals. The upper part of the sandals is adorned with white lace detailing, adding a delicate and stylish touch to the casual footwear.",
+    "description_ko": "베이지색 슬라이드 샌들 한 켤레입니다. 샌들 상단에는 흰색 레이스 디테일이 장식되어 있어 캐주얼한 신발에 섬세하고 세련된 느낌을 더합니다.",
+    "item_type": "sandals",
+    "color": "beige",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:44:33.656Z"
+}

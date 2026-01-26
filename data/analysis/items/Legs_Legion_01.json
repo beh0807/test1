@@ -1,0 +1,65 @@
+{
+  "item_id": "11020340",
+  "name": "\"Dead by Daylight \"\"The Legion\"\" Pants\"",
+  "metadata": {
+    "item_id": "11020340",
+    "name": "\"Dead by Daylight \"\"The Legion\"\" Pants\"",
+    "release_date": "2022-10-12",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration DEAD BY DAYLIGHT",
+    "game_item_id": "Item_Legs_Legion_01_C",
+    "category": "Multislot",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "Feet",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Legion_01"
+  },
+  "tags": {
+    "description": "These slim-fit pants feature a dark camouflage pattern and are styled with ribbed knee panels. The pants have lace-up detailing on the sides and a dirty, worn condition, suggesting a rugged, street-style aesthetic.",
+    "description_ko": "이 슬림핏 바지는 어두운 위장 패턴이 특징이며, 골지 무늬가 있는 무릎 패널로 스타일을 살렸습니다. 측면에 레이스업 디테일이 있으며 더럽고 낡은 상태로 험악한 스트리트 스타일의 미학을 보여줍니다.",
+    "item_type": "pants",
+    "color": "brown",
+    "secondary_colors": [
+      "black",
+      "green"
+    ],
+    "palette": "dark",
+    "pattern": "camouflage",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "dirty",
+    "feature": [
+      "lace",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:21:13.298Z"
+}

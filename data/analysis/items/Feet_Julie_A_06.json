@@ -1,0 +1,65 @@
+{
+  "item_id": "11030458",
+  "name": "Fairy Godmother Boots",
+  "metadata": {
+    "item_id": "11030458",
+    "name": "Fairy Godmother Boots",
+    "release_date": "2025-02-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2502 Valentine : Store",
+    "game_item_id": "Item_Feet_Julie_A_06_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Julie_A_06"
+  },
+  "tags": {
+    "description": "Pair of glossy beige heeled boots. The boots are mid-calf length with a small, block heel and a smooth, polished finish, giving them a retro style.",
+    "description_ko": "광택이 나는 베이지색 힐 부츠 한 켤레입니다. 부츠는 종아리 중간 길이이며 작은 블록 힐과 매끄럽고 윤기 있는 마감으로 복고풍 스타일을 연출합니다.",
+    "item_type": "boots",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "vinyl"
+    ],
+    "texture": "glossy",
+    "style": "formal",
+    "era": "retro",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:58:55.741Z"
+}

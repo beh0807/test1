@@ -1,0 +1,74 @@
+{
+  "item_id": "11020363",
+  "name": "17GAMING Pants",
+  "metadata": {
+    "item_id": "11020363",
+    "name": "17GAMING Pants",
+    "release_date": "2023-04-12",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2304 PGS",
+    "game_item_id": "Item_Legs_Training_13_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Training_13"
+  },
+  "tags": {
+    "description": "These are gray track pants with a subtle triangle pattern throughout. They feature an orange stripe detail along the sides and a gaming logo near the upper thigh.",
+    "description_ko": "은은한 삼각형 패턴이 전체적으로 들어간 회색 트레이닝 바지입니다. 옆면에 오렌지색 스트라이프 디테일이 있으며 허벅지 위쪽에 게임 로고가 있습니다.",
+    "item_type": "trackpants",
+    "color": "gray",
+    "secondary_colors": [
+      "orange"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:22:35.943Z"
+}

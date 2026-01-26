@@ -1,0 +1,59 @@
+{
+  "item_id": "31040007",
+  "name": "Heybox Gloves",
+  "metadata": {
+    "item_id": "31040007",
+    "name": "Heybox Gloves",
+    "release_date": "2021-10-06",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Hey Box",
+    "game_item_id": "Item_Hands_E_06_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_E_06"
+  },
+  "tags": {
+    "description": "A pair of stylish gloves featuring a vibrant purple base accented with white stripes and black protective panels. They blend a sporty aesthetic with a modern edge, enhanced by padded knuckles and a distinctive logo.",
+    "description_ko": "생동감 있는 보라색 바탕에 흰색 줄무늬와 검은색 보호 패널로 포인트를 준 스타일리시한 장갑입니다. 스포티한 미학과 현대적인 엣지가 조화를 이루며, 패딩 처리된 너클과 독특한 로고가 돋보입니다.",
+    "item_type": "gloves",
+    "color": "purple",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:59:24.667Z"
+}

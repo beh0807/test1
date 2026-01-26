@@ -1,0 +1,69 @@
+{
+  "item_id": "11030156",
+  "name": "Festive Elf Boots",
+  "metadata": {
+    "item_id": "11030156",
+    "name": "Festive Elf Boots",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Christmas",
+    "game_item_id": "Item_Feet_Iceq_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Iceq_02"
+  },
+  "tags": {
+    "description": "The image shows a pair of knee-high boots, primarily beige in color, adorned with a geometric pattern near the top. They feature fur trim at the top edge and lace-up detailing at the front, giving them a worn, vintage appearance.",
+    "description_ko": "이미지는 무릎 높이의 부츠 한 켤레를 보여줍니다. 주요 색상은 베이지색이며, 상단 근처에는 기하학적 패턴으로 장식되어 있습니다. 상단 가장자리에는 모피 트림이 있고, 앞면에는 끈으로 묶는 디테일이 있어 낡고 빈티지한 느낌을 줍니다.",
+    "item_type": "boots",
+    "color": "beige",
+    "secondary_colors": [
+      "brown",
+      "gray",
+      "ivory"
+    ],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur",
+      "leather"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "fur trim"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "fur trim",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:41:03.354Z"
+}

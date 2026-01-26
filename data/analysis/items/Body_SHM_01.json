@@ -1,0 +1,64 @@
+{
+  "item_id": "11010365",
+  "name": "Son Heung-min's Jersey",
+  "metadata": {
+    "item_id": "11010365",
+    "name": "Son Heung-min's Jersey",
+    "release_date": "2021-07-07",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Son HeungMin",
+    "game_item_id": "Item_Body_SHM_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_SHM_01"
+  },
+  "tags": {
+    "description": "This is a gray and black long-sleeved shirt with a graphic pattern. It features a crest-like emblem on the chest and a small logo on the shoulder, showcasing a sports-inspired design.",
+    "description_ko": "그래픽 패턴이 있는 회색 및 검정색 긴팔 셔츠입니다. 가슴에 문장 모양의 엠블럼과 어깨에 작은 로고가 있어 스포츠에서 영감을 받은 디자인을 보여줍니다.",
+    "item_type": "shirt",
+    "color": "gray",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "patch",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:47:43.498Z"
+}

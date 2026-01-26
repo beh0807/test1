@@ -1,0 +1,85 @@
+{
+  "item_id": "11070078",
+  "name": "Wooden Puppet Mask",
+  "metadata": {
+    "item_id": "11070078",
+    "name": "Wooden Puppet Mask",
+    "release_date": "2021-02-09",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Pinocchio",
+    "game_item_id": "Item_Mask_Pinocchio_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Pinocchio_01"
+  },
+  "tags": {
+    "description": "A wooden mask with a Pinocchio-like design features a long, straight nose, rosy cheeks, and large, glossy yellow eyes. The wood grain texture adds a realistic touch to the face's cartoonish features.",
+    "description_ko": "피노키오 디자인을 닮은 나무 마스크는 길고 곧은 코, 발그레한 뺨, 크고 윤기 있는 노란색 눈이 특징입니다. 나무결 질감은 얼굴의 만화 같은 특징에 사실적인 느낌을 더합니다.",
+    "item_type": "mask",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [],
+    "texture": "rough",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "scary"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "creepy",
+      "unique"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "discarded",
+      "value": "wood",
+      "from": "material",
+      "reason": "not in material.values (strict)"
+    },
+    {
+      "action": "proposed",
+      "value": "creepy",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "unique",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:54:11.122Z"
+}

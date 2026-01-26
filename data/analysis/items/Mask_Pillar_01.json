@@ -1,0 +1,56 @@
+{
+  "item_id": "11070071",
+  "name": "Pillar Tactical Mask",
+  "metadata": {
+    "item_id": "11070071",
+    "name": "Pillar Tactical Mask",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Mask_Pillar_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Pillar_01"
+  },
+  "tags": {
+    "description": "The image shows a black metal mask with a set of horizontal slits in the front. It has a strap that goes over the head and another around the back, suggesting it's designed to be securely worn.",
+    "description_ko": "이미지는 전면에 가로 슬릿 세트가 있는 검은색 금속 마스크를 보여줍니다. 머리 위로 지나가는 스트랩과 뒤쪽에 다른 스트랩이 있어 안전하게 착용할 수 있도록 설계되었음을 시사합니다.",
+    "item_type": "mask",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:53:47.716Z"
+}

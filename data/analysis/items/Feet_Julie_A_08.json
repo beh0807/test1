@@ -1,0 +1,68 @@
+{
+  "item_id": "11030525",
+  "name": "Romantic Flair Boots",
+  "metadata": {
+    "item_id": "11030525",
+    "name": "Romantic Flair Boots",
+    "release_date": "2026-01-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2601 Elegance : Store",
+    "game_item_id": "Item_Feet_Julie_A_08_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Julie_A_08"
+  },
+  "tags": {
+    "description": "These are a pair of retro-styled ankle boots featuring a light silver base with a stylized floral pattern in a muted lavender color. They have a slightly squared toe, a block heel, and a glossy finish, giving them a vintage yet elegant appearance.",
+    "description_ko": "이것은 복고풍 스타일의 앵클 부츠 한 켤레로, 밝은 은색 바탕에 옅은 라벤더 색상의 스타일화된 꽃무늬 패턴이 특징입니다. 약간 사각형의 발가락, 블록 힐, 광택 마감으로 빈티지하면서도 우아한 외관을 제공합니다.",
+    "item_type": "boots",
+    "color": "silver",
+    "secondary_colors": [
+      "beige",
+      "purple"
+    ],
+    "palette": "muted",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:02:47.064Z"
+}

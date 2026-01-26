@@ -1,0 +1,58 @@
+{
+  "item_id": "11030530",
+  "name": "Doctor Harbinger's Shoes",
+  "metadata": {
+    "item_id": "11030530",
+    "name": "Doctor Harbinger's Shoes",
+    "release_date": "2026-02-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2602 Spring Fest : Workshop",
+    "game_item_id": "Item_Feet_H_09_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_H_09"
+  },
+  "tags": {
+    "description": "These are a pair of dark brown, leather dress shoes in a vintage style. They feature a smooth texture and a worn condition, suggesting they have seen some use.",
+    "description_ko": "빈티지 스타일의 다크 브라운 가죽 드레스 슈즈 한 켤레입니다. 부드러운 질감과 사용감이 느껴지는 낡은 상태가 특징입니다.",
+    "item_type": "shoes",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "semi-formal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:03:04.125Z"
+}

@@ -1,0 +1,66 @@
+{
+  "item_id": "12031173",
+  "name": "Bone Dome - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031173",
+    "name": "Bone Dome - Helmet (Level 3)",
+    "release_date": "2023-10-11",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "2310 Halloween",
+    "game_item_id": "Item_Skin_Helmet_G_D_57_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_D_57"
+  },
+  "tags": {
+    "description": "This is a skull-shaped helmet, made of metal and colored in silver. It features a visor and strap, with a rough texture, displaying a horror style.",
+    "description_ko": "해골 모양의 헬멧으로, 금속 재질에 은색으로 채색되었습니다. 바이저와 스트랩이 있으며, 거친 질감에 공포 스타일을 보여줍니다.",
+    "item_type": "helmet",
+    "color": "silver",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "visor"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "visor",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:17:22.383Z"
+}

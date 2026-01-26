@@ -1,0 +1,65 @@
+{
+  "item_id": "11010188",
+  "name": "Kar98k Challenger T-shirt",
+  "metadata": {
+    "item_id": "11010188",
+    "name": "Kar98k Challenger T-shirt",
+    "release_date": "2019-10-23",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #5",
+    "game_item_id": "Item_Body_F_SunKar_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_F_SunKar_01"
+  },
+  "tags": {
+    "description": "This is a short-sleeved t-shirt with a yellow and beige camouflage pattern. It features the text \"KAR 98K\" in large, yellow, and dot-textured lettering on the front.",
+    "description_ko": "노란색과 베이지색 카모플라주 패턴의 반팔 티셔츠입니다. 앞면에는 크고 노란색의 점무늬가 있는 글자로 \"KAR 98K\"라는 텍스트가 있습니다.",
+    "item_type": "tshirt",
+    "color": "yellow",
+    "secondary_colors": [
+      "beige",
+      "blue",
+      "brown",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "camouflage",
+    "fit": "regular",
+    "neckline": "v-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:40:23.855Z"
+}

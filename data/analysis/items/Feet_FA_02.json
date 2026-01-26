@@ -1,0 +1,63 @@
+{
+  "item_id": "11030045",
+  "name": "Dragon Print Shoes",
+  "metadata": {
+    "item_id": "11030045",
+    "name": "Dragon Print Shoes",
+    "release_date": "2019-01-30",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "Lunar New Year 2019",
+    "game_item_id": "Item_Feet_FA_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_FA_02"
+  },
+  "tags": {
+    "description": "These are low-heeled, dark blue shoes with a rounded toe and gold accents. The shoes have a butterfly design on the front and floral patterns on the heel.",
+    "description_ko": "둥근 앞코와 금색 장식이 있는 로우힐의 짙은 파란색 구두입니다. 신발 앞면에는 나비 디자인이 있고 뒤꿈치에는 꽃무늬가 있습니다.",
+    "item_type": "shoes",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "formal",
+    "era": "vintage",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [
+      "embroidery"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:34:45.881Z"
+}

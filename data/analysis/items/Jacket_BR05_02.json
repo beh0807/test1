@@ -1,0 +1,52 @@
+{
+  "item_id": "31050014",
+  "name": "Escapee Jacket",
+  "metadata": {
+    "item_id": "31050014",
+    "name": "Escapee Jacket",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Sanhok",
+    "game_item_id": "Item_Jacket_BR05_02_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_BR05_02"
+  },
+  "tags": {
+    "description": "This is an orange jacket, presumably for a prisoner or a similar character. It has two patches with numbers on the chest. The jacket is worn and looks rough.",
+    "description_ko": "죄수복이나 유사한 캐릭터를 위한 것으로 추정되는 오렌지색 재킷입니다. 가슴에 번호가 적힌 패치가 두 개 있습니다. 재킷은 낡고 거칠어 보입니다.",
+    "item_type": "jacket",
+    "color": "orange",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:01:36.775Z"
+}

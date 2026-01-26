@@ -1,0 +1,63 @@
+{
+  "item_id": "11020407",
+  "name": "Guardian Angel Shorts",
+  "metadata": {
+    "item_id": "11020407",
+    "name": "Guardian Angel Shorts",
+    "release_date": "2024-01-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2401 Eclipse",
+    "game_item_id": "Item_Legs_Julie_C_05_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Julie_C_05"
+  },
+  "tags": {
+    "description": "These are white denim shorts featuring black leather straps and trim, with a gold accent along the edges. They also have a decorative eye-shaped print and a small pouch attached to the side.",
+    "description_ko": "이것은 검은색 가죽 스트랩과 트림이 특징인 흰색 데님 반바지로, 가장자리를 따라 금색 액센트가 있습니다. 또한 장식적인 눈 모양 프린트와 측면에 부착된 작은 파우치가 있습니다.",
+    "item_type": "shorts",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle",
+      "button",
+      "pocket",
+      "print",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:25:03.899Z"
+}

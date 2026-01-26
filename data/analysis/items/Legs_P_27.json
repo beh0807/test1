@@ -1,0 +1,57 @@
+{
+  "item_id": "31020103",
+  "name": "Horse King's Tiger Shorts",
+  "metadata": {
+    "item_id": "31020103",
+    "name": "Horse King's Tiger Shorts",
+    "release_date": "2024-08-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2408 OES",
+    "game_item_id": "Item_Legs_P_27_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_P_27"
+  },
+  "tags": {
+    "description": "These are black-trimmed shorts with a bold tiger face print. The tiger's vivid blue eyes and fierce expression dominate the design, creating a striking and intense look.",
+    "description_ko": "강렬한 호랑이 얼굴 프린트가 돋보이는 검은색 트리밍 반바지입니다. 호랑이의 선명한 파란 눈과 사나운 표정이 디자인을 압도하며 강렬하고 인상적인 룩을 연출합니다.",
+    "item_type": "shorts",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "orange",
+      "white"
+    ],
+    "palette": "vivid",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "scary",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:55:43.707Z"
+}

@@ -1,0 +1,59 @@
+{
+  "item_id": "11050073",
+  "name": "MET Asia Series Bomber Jacket",
+  "metadata": {
+    "item_id": "11050073",
+    "name": "MET Asia Series Bomber Jacket",
+    "release_date": "2019-06-26",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PPE 2019",
+    "game_item_id": "Item_Jacket_Bomber_07_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Bomber_07"
+  },
+  "tags": {
+    "description": "This is a black bomber jacket with shiny gold-colored sleeves and accents. It features a large, prominent patch on the chest and has a slightly worn, distressed appearance.",
+    "description_ko": "광택이 있는 금색 소매와 장식이 있는 검은색 봄버 재킷입니다. 가슴에 크고 눈에 띄는 패치가 있으며 약간 닳고 해진 외관을 특징으로 합니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "patch",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:19:21.578Z"
+}

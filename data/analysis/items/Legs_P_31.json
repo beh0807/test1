@@ -1,0 +1,81 @@
+{
+  "item_id": "11020525",
+  "name": "Romantic Flair Pants",
+  "metadata": {
+    "item_id": "11020525",
+    "name": "Romantic Flair Pants",
+    "release_date": "2026-01-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2601 Elegance : Store",
+    "game_item_id": "Item_Legs_P_31_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_P_31"
+  },
+  "tags": {
+    "description": "These are mauve, glossy leather pants with a flared leg, a black belt, and black trim around the pockets. The pants have a retro style and a slightly worn appearance.",
+    "description_ko": "이 바지는 연보라색 광택 가죽 바지로, 플레어 레그, 검은색 벨트, 주머니 주변에 검은색 트림이 있습니다. 복고풍 스타일과 약간 낡은 느낌을 줍니다.",
+    "item_type": "pants",
+    "color": "pink",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "casual",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:31:47.536Z"
+}

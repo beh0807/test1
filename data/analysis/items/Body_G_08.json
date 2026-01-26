@@ -1,0 +1,82 @@
+{
+  "item_id": "11010389",
+  "name": "Rainbow Leopard Long Sleeve",
+  "metadata": {
+    "item_id": "11010389",
+    "name": "Rainbow Leopard Long Sleeve",
+    "release_date": "2021-09-08",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Club DJ",
+    "game_item_id": "Item_Body_G_08_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_G_08"
+  },
+  "tags": {
+    "description": "This is a slim fit, long-sleeve blouse with a v-neck. The blouse has a colorful leopard print with a dark base, featuring pink, purple, yellow, green, and blue spots.",
+    "description_ko": "슬림핏의 긴팔 브이넥 블라우스입니다. 어두운 바탕에 핑크, 보라, 노랑, 초록, 파란색 점이 있는 화려한 레오파드 프린트가 특징입니다.",
+    "item_type": "blouse",
+    "color": "purple",
+    "secondary_colors": [
+      "blue",
+      "green",
+      "pink",
+      "yellow"
+    ],
+    "palette": "neon",
+    "pattern": "other",
+    "fit": "slim",
+    "neckline": "v-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "vivid"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "vivid",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:48:45.944Z"
+}

@@ -1,0 +1,64 @@
+{
+  "item_id": "31050118",
+  "name": "Aqua Assault Jacket",
+  "metadata": {
+    "item_id": "31050118",
+    "name": "Aqua Assault Jacket",
+    "release_date": "2023-11-08",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2311 PHQ",
+    "game_item_id": "Item_Jacket_Julie_A_07_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Julie_A_07"
+  },
+  "tags": {
+    "description": "This is a white coat with light blue watercolor-style patterns. The coat features a hood, long sleeves with rolled cuffs, and two flap pockets on the lower front. It presents a casual, stylish appearance.",
+    "description_ko": "이것은 옅은 파란색 수채화 스타일 패턴이 있는 흰색 코트입니다. 이 코트는 후드, 롤업 커프가 있는 긴 소매, 하단 전면에 두 개의 플랩 포켓이 특징입니다. 캐주얼하고 스타일리시한 외관을 제공합니다.",
+    "item_type": "coat",
+    "color": "white",
+    "secondary_colors": [
+      "blue"
+    ],
+    "palette": "pastel",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "hood",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:07:50.637Z"
+}

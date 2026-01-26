@@ -1,0 +1,65 @@
+{
+  "item_id": "11030167",
+  "name": "Prototype Kicks",
+  "metadata": {
+    "item_id": "11030167",
+    "name": "Prototype Kicks",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Feet_E_09_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_E_09"
+  },
+  "tags": {
+    "description": "The image showcases a pair of high-top sneakers featuring a color-block design with shades of gray, dark blue, and orange. They have light green laces and a \"Prototype Sneaker\" tag on the tongue, conveying a sporty yet stylish vibe.",
+    "description_ko": "이미지에는 회색, 짙은 파란색, 주황색 음영으로 컬러 블록 디자인이 특징인 하이탑 스니커즈 한 켤레가 있습니다. 밝은 녹색 신발끈이 있고 텅에 \"Prototype Sneaker\" 태그가 있어 스포티하면서도 스타일리시한 분위기를 연출합니다.",
+    "item_type": "sneakers",
+    "color": "blue",
+    "secondary_colors": [
+      "gray",
+      "green",
+      "orange"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:41:44.726Z"
+}

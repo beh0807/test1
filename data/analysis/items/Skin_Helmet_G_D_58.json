@@ -1,0 +1,58 @@
+{
+  "item_id": "12031171",
+  "name": "PGC 2023 Crown Jewel - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031171",
+    "name": "PGC 2023 Crown Jewel - Helmet (Level 3)",
+    "release_date": "2023-10-11",
+    "event_name": "",
+    "collection_name": "esports",
+    "comment1": "2023 PGC",
+    "game_item_id": "Item_Skin_Helmet_G_D_58_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_D_58"
+  },
+  "tags": {
+    "description": "This is a level 3 combat helmet from PUBG featuring a blue, white, and black color scheme with gold accents. It includes the PGC 2023 logo and a tinted visor.",
+    "description_ko": "이것은 금색 액센트가 있는 파란색, 흰색, 검은색 배색이 특징인 PUBG의 레벨 3 전투 헬멧입니다. PGC 2023 로고와 색조가 있는 바이저가 포함되어 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:17:15.315Z"
+}

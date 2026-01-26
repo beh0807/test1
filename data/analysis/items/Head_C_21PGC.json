@@ -1,0 +1,74 @@
+{
+  "item_id": "11060131",
+  "name": "PGC 2021 Giltslate Contagion Hat",
+  "metadata": {
+    "item_id": "11060131",
+    "name": "PGC 2021 Giltslate Contagion Hat",
+    "release_date": "2021-11-03",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PGC 2021",
+    "game_item_id": "Item_Head_C_21PGC_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_C_21PGC"
+  },
+  "tags": {
+    "description": "A black cap with a geometric pattern is shown in the image. The design includes golden accents at the side and front, giving it a stylish and modern look.",
+    "description_ko": "이미지에는 기하학적 패턴이 있는 검은색 모자가 보입니다. 디자인에는 측면과 전면에 금색 악센트가 있어 세련되고 현대적인 느낌을 줍니다.",
+    "item_type": "cap",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "modern",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:43:21.297Z"
+}

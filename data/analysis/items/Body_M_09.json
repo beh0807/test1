@@ -1,0 +1,52 @@
+{
+  "item_id": "11010309",
+  "name": "Polo Shirt (Charcoal)",
+  "metadata": {
+    "item_id": "11010309",
+    "name": "Polo Shirt (Charcoal)",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Body_M_09_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_M_09"
+  },
+  "tags": {
+    "description": "This is a dark gray polo shirt with a close-fitting silhouette. It has a classic collar, short sleeves, and a three-button placket. The fabric appears to have a subtle texture.",
+    "description_ko": "이것은 어두운 회색 폴로 셔츠로 몸에 딱 맞는 실루엣을 가지고 있습니다. 클래식 칼라, 반팔, 3버튼 플래킷이 있습니다. 원단은 미묘한 질감을 가지고 있는 것으로 보입니다.",
+    "item_type": "shirt",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:46:11.433Z"
+}

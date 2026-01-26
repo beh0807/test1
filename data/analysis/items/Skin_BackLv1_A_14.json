@@ -1,0 +1,59 @@
+{
+  "item_id": "12032197",
+  "name": "Guardian Angel Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032197",
+    "name": "Guardian Angel Backpack (Level 1)",
+    "release_date": "2024-01-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2401 Eclipse",
+    "game_item_id": "Item_Skin_BackLv1_A_14_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_A_14"
+  },
+  "tags": {
+    "description": "A white backpack with gold and black accents, featuring an angel graphic on the front and a skeleton design on the lower portion. It has padded straps and a buckle closure.",
+    "description_ko": "흰색 백팩으로 금색과 검은색 액센트가 특징이며, 앞면에는 천사 그래픽이 있고 아랫부분에는 해골 디자인이 있습니다. 패딩 스트랩과 버클 잠금 장치가 있습니다.",
+    "item_type": "backpack",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "padding",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:35:42.263Z"
+}

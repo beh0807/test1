@@ -1,0 +1,58 @@
+{
+  "item_id": "11020131",
+  "name": "Hipster Skinny Jeans",
+  "metadata": {
+    "item_id": "11020131",
+    "name": "Hipster Skinny Jeans",
+    "release_date": "2020-01-22",
+    "event_name": "store",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6",
+    "game_item_id": "Item_Legs_Jean_04_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Jean_04"
+  },
+  "tags": {
+    "description": "These are slim-fit, gray jeans with a solid pattern. They appear to be made of denim and have a modern style with a casual feel, showing a slightly worn condition with minimal features.",
+    "description_ko": "단색 패턴의 슬림핏 회색 청바지입니다. 데님 소재로 보이며, 약간 낡은 듯한 느낌을 주며 최소한의 특징만 가진 현대적인 스타일의 캐주얼한 느낌을 줍니다.",
+    "item_type": "jeans",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:08:51.618Z"
+}

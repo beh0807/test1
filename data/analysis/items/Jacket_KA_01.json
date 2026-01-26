@@ -1,0 +1,55 @@
+{
+  "item_id": "31050055",
+  "name": "Work Jacket",
+  "metadata": {
+    "item_id": "31050055",
+    "name": "Work Jacket",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Kakao Promotion",
+    "game_item_id": "Item_Jacket_KA_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_KA_01"
+  },
+  "tags": {
+    "description": "This is a short-sleeved, orange zip-up jacket with black accents on the collar, cuffs, and hem. It features a regular fit and casual style, suggesting it is a modern item in normal condition.",
+    "description_ko": "짧은 소매의 오렌지색 지퍼업 재킷으로, 칼라, 커프스, 밑단에 검은색 액센트가 있습니다. 레귤러 핏과 캐주얼 스타일이 특징이며, 상태가 양호한 현대적인 아이템임을 암시합니다.",
+    "item_type": "jacket",
+    "color": "orange",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:04:05.148Z"
+}

@@ -1,0 +1,65 @@
+{
+  "item_id": "11030416",
+  "name": "Ali the Fox Boots",
+  "metadata": {
+    "item_id": "11030416",
+    "name": "Ali the Fox Boots",
+    "release_date": "2024-08-07",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration AliTheFox",
+    "game_item_id": "Item_Feet_Ali_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Ali_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of bright red high-top sneakers with white soles and stripes. The sneakers feature a buckle strap around the ankle and are paired with rolled-down white socks.",
+    "description_ko": "이미지는 흰색 밑창과 줄무늬가 있는 밝은 빨간색 하이탑 스니커즈 한 켤레를 보여줍니다. 스니커즈는 발목 주위에 버클 스트랩이 있으며 롤다운된 흰색 양말과 함께 착용합니다.",
+    "item_type": "sneakers",
+    "color": "red",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "lace",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:56:29.177Z"
+}

@@ -1,0 +1,52 @@
+{
+  "item_id": "11030022",
+  "name": "Loafers (Brown)",
+  "metadata": {
+    "item_id": "11030022",
+    "name": "Loafers (Brown)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "FALL 2018 CRATE",
+    "game_item_id": "Item_Feet_H_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_H_03"
+  },
+  "tags": {
+    "description": "These are brown leather shoes with a glossy finish and a lace-up design. The shoes have a rounded toe and a ridged sole.",
+    "description_ko": "이 신발은 광택이 있는 마감과 레이스업 디자인이 특징인 갈색 가죽 신발입니다. 둥근 앞코와 주름진 밑창이 있습니다.",
+    "item_type": "shoes",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:33:26.921Z"
+}

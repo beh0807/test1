@@ -1,0 +1,73 @@
+{
+  "item_id": "11050049",
+  "name": "Lumi's Hoodie",
+  "metadata": {
+    "item_id": "11050049",
+    "name": "Lumi's Hoodie",
+    "release_date": "2018-12-05",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Jacket_O_Lumi_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_O_Lumi_01"
+  },
+  "tags": {
+    "description": "A hooded jacket with a lavender and pink color scheme, featuring cyan accents on the sleeves and bottom hem. The jacket has a white logo on the chest and a star graphic on the lower front, along with a front zipper closure.",
+    "description_ko": "라벤더색과 분홍색 배색의 후드 재킷으로, 소매와 밑단에 시안색으로 포인트를 주었습니다. 앞면에는 흰색 로고가 있고, 아랫부분에는 별 모양 그래픽이 있으며 앞면 지퍼로 여닫을 수 있습니다.",
+    "item_type": "jacket",
+    "color": "purple",
+    "secondary_colors": [
+      "cyan",
+      "pink"
+    ],
+    "palette": "pastel",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:17:57.436Z"
+}

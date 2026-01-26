@@ -1,0 +1,72 @@
+{
+  "item_id": "11030397",
+  "name": "Killer Kitty Shoes",
+  "metadata": {
+    "item_id": "11030397",
+    "name": "Killer Kitty Shoes",
+    "release_date": "2024-04-09",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Comic Chaos",
+    "game_item_id": "Item_Feet_BlackKitty_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BlackKitty_01"
+  },
+  "tags": {
+    "description": "These are a pair of shiny black shoes with a red bow at the front, worn with white socks featuring subtle vertical stripes. The shoes have a classic, slightly retro appearance.",
+    "description_ko": "앞면에 빨간색 리본이 달린 반짝이는 검은색 신발 한 켤레로, 미묘한 세로 줄무늬가 있는 흰색 양말과 함께 착용합니다. 신발은 고전적이고 약간 복고풍의 외관을 가지고 있습니다.",
+    "item_type": "shoes",
+    "color": "black",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "retro",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "bow"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "proposed",
+      "value": "bow",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:55:22.238Z"
+}

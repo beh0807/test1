@@ -1,0 +1,64 @@
+{
+  "item_id": "11010435",
+  "name": "Serpent Tongue Shirt",
+  "metadata": {
+    "item_id": "11010435",
+    "name": "Serpent Tongue Shirt",
+    "release_date": "2022-03-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survival Pass Punk Wave",
+    "game_item_id": "Item_Body_JL_06_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_JL_06"
+  },
+  "tags": {
+    "description": "A gray t-shirt with a slim fit features a graphic print of a snake coiled around a red rose on the front. The shirt has a round neck and short sleeves, exhibiting a casual, worn look.",
+    "description_ko": "슬림핏의 회색 티셔츠로 앞면에 붉은 장미 주위를 감싼 뱀의 그래픽 프린트가 특징입니다. 라운드넥과 반팔 소매가 있는 캐주얼하고 낡은 느낌을 주는 셔츠입니다.",
+    "item_type": "tshirt",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "green",
+      "red"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:50:05.537Z"
+}

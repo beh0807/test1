@@ -1,0 +1,59 @@
+{
+  "item_id": "11030257",
+  "name": "Santa Express Boots",
+  "metadata": {
+    "item_id": "11030257",
+    "name": "Santa Express Boots",
+    "release_date": "2021-12-01",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "Christmas 2021",
+    "game_item_id": "Item_Feet_D_04_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_D_04"
+  },
+  "tags": {
+    "description": "These are ankle-high boots with a navy blue upper, orange soles, and faux fur lining at the top. They have a lace-up front, buckle detailing on the sides, and white stitching along the edges, giving them a rugged and stylish look.",
+    "description_ko": "네이비 블루 갑피, 주황색 밑창, 상단에 인조 모피 안감이 있는 발목 높이의 부츠입니다. 앞면은 레이스업 스타일이고 측면에는 버클 디테일이 있으며 가장자리를 따라 흰색 스티치가 있어 견고하고 스타일리시한 느낌을 줍니다.",
+    "item_type": "boots",
+    "color": "blue",
+    "secondary_colors": [
+      "orange",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur",
+      "leather",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:47:00.501Z"
+}

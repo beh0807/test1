@@ -1,0 +1,73 @@
+{
+  "item_id": "11010184",
+  "name": "Badlands Royalty Shirt",
+  "metadata": {
+    "item_id": "11010184",
+    "name": "Badlands Royalty Shirt",
+    "release_date": "2019-10-23",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #5",
+    "game_item_id": "Item_Body_J_Cartel_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_J_Cartel_01"
+  },
+  "tags": {
+    "description": "This long-sleeved blouse features a turtleneck and is predominantly beige with black lace patterns and decorative amber-colored jewel accents. It evokes an elegant, stylish, and fantasy vibe.",
+    "description_ko": "이 긴팔 블라우스는 터틀넥 스타일이며, 주로 베이지색 바탕에 검은색 레이스 패턴과 장식적인 호박색 보석 장식이 특징입니다. 우아하고 스타일리시하며 판타지적인 분위기를 연출합니다.",
+    "item_type": "blouse",
+    "color": "beige",
+    "secondary_colors": [
+      "amber",
+      "black"
+    ],
+    "palette": "muted",
+    "pattern": "floral",
+    "fit": "slim",
+    "neckline": "turtleneck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "refined"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "refined",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:40:09.053Z"
+}

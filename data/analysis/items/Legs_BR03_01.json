@@ -1,0 +1,58 @@
+{
+  "item_id": "11020421",
+  "name": "Camo Hotpants",
+  "metadata": {
+    "item_id": "11020421",
+    "name": "Camo Hotpants",
+    "release_date": "2024-05-14",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "2405 PHQ",
+    "game_item_id": "Item_Legs_BR03_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR03_01"
+  },
+  "tags": {
+    "description": "These are camouflage shorts with a built-in belt. The shorts feature a green, brown, and black camouflage pattern and a metal belt.",
+    "description_ko": "카모플라쥬 반바지로 벨트가 내장되어 있습니다. 녹색, 갈색, 검은색 카모플라쥬 패턴과 금속 벨트가 특징입니다.",
+    "item_type": "shorts",
+    "color": "green",
+    "secondary_colors": [
+      "black",
+      "brown"
+    ],
+    "palette": "dark",
+    "pattern": "camouflage",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "built-in-belt",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:25:46.784Z"
+}

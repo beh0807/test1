@@ -1,0 +1,83 @@
+{
+  "item_id": "11060139",
+  "name": "Mad Love Tophat",
+  "metadata": {
+    "item_id": "11060139",
+    "name": "Mad Love Tophat",
+    "release_date": "2022-01-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Valentine",
+    "game_item_id": "Item_Head_CircusMaster_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_CircusMaster_02"
+  },
+  "tags": {
+    "description": "The image showcases a steampunk-style top hat in dark gray with a red band. The hat features a quilted pattern with a clover motif and playing cards tucked into the band, creating a whimsical yet rugged aesthetic.",
+    "description_ko": "이미지는 붉은색 밴드가 있는 짙은 회색의 스팀펑크 스타일 탑햇을 보여줍니다. 모자는 클로버 모티프가 있는 퀼트 패턴과 밴드에 끼워진 플레잉 카드가 특징이며, 기발하면서도 견고한 미학을 만듭니다.",
+    "item_type": "hat",
+    "color": "gray",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "unique"
+    ],
+    "feature": [
+      "quilted"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "proposed",
+      "value": "unique",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "quilted",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:43:46.079Z"
+}

@@ -1,0 +1,54 @@
+{
+  "item_id": "11050215",
+  "name": "Summer Button-up",
+  "metadata": {
+    "item_id": "11050215",
+    "name": "Summer Button-up",
+    "release_date": "2022-07-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "22 Summer",
+    "game_item_id": "Item_Jacket_Sanhok_Summer22A_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Sanhok_Summer22A"
+  },
+  "tags": {
+    "description": "This is a red short-sleeve shirt with a palm leaf pattern. The shirt has a collar and a button-down front and is open.",
+    "description_ko": "빨간색 바탕에 야자수 잎 패턴이 있는 반팔 셔츠입니다. 칼라와 버튼다운 스타일로 앞면이 열려 있습니다.",
+    "item_type": "blazer",
+    "color": "red",
+    "secondary_colors": [
+      "beige",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "floral",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:27:20.907Z"
+}

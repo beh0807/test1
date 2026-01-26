@@ -1,0 +1,57 @@
+{
+  "item_id": "11040023",
+  "name": "PGC 2019 Braces and Smartwatch",
+  "metadata": {
+    "item_id": "11040023",
+    "name": "PGC 2019 Braces and Smartwatch",
+    "release_date": "2019-10-23",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PGC 2019",
+    "game_item_id": "Item_Hands_19PGC_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_19PGC_01"
+  },
+  "tags": {
+    "description": "The image showcases a pair of futuristic-looking gauntlets in dark gray leather. One gauntlet features a red and silver circular device on the upper wrist, labeled \"PGC 2019\". Both gauntlets have a geometric pattern on the lower forearm, giving them an armored appearance.",
+    "description_ko": "이미지는 어두운 회색 가죽으로 만들어진 미래적인 건틀릿 한 쌍을 보여줍니다. 한쪽 건틀릿은 \"PGC 2019\"라고 적힌 빨간색과 은색의 원형 장치가 손목 윗부분에 있습니다. 두 건틀릿 모두 아래팔 부분에 기하학적 패턴이 있어 갑옷 같은 느낌을 줍니다.",
+    "item_type": "gauntlet",
+    "color": "gray",
+    "secondary_colors": [
+      "red",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:04:28.489Z"
+}

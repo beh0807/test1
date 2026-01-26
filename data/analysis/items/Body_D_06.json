@@ -1,0 +1,60 @@
+{
+  "item_id": "11010117",
+  "name": "East Erangel Police Shirt",
+  "metadata": {
+    "item_id": "11010117",
+    "name": "East Erangel Police Shirt",
+    "release_date": "2019-01-30",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "EAST ERANGEL POLICE CRATE",
+    "game_item_id": "Item_Body_D_06_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_D_06"
+  },
+  "tags": {
+    "description": "This is a long-sleeved, blue police shirt from PUBG, complete with a tie, patches on the chest and arm, and visible pockets. The shirt looks slightly worn, giving it a sense of realism and use.",
+    "description_ko": "이것은 PUBG의 긴팔 파란색 경찰 셔츠로, 넥타이, 가슴과 팔에 패치가 달려 있고, 눈에 띄는 주머니가 있습니다. 셔츠는 약간 닳아 보여 현실감과 사용감을 더합니다.",
+    "item_type": "shirt",
+    "color": "blue",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "patch",
+      "pocket"
+    ],
+    "accessory": [
+      "badge",
+      "tie"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:36:16.304Z"
+}

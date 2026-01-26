@@ -1,0 +1,54 @@
+{
+  "item_id": "11030157",
+  "name": "Stay Frosty Shoes",
+  "metadata": {
+    "item_id": "11030157",
+    "name": "Stay Frosty Shoes",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Christmas",
+    "game_item_id": "Item_Feet_SnowMan_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_SnowMan_01"
+  },
+  "tags": {
+    "description": "The image showcases two distinct footwear items: a worn black leather boot with visible eyelets and a red knitted sock peeking out, and a fanciful red leather elf boot paired with a white sock decorated with snowflake patterns. Both items exhibit a worn texture, suggesting use in a rugged environment.",
+    "description_ko": "이미지에는 두 가지 뚜렷한 신발 아이템이 전시되어 있습니다. 눈에 띄는 아일릿이 있는 닳은 검은색 가죽 부츠와 빨간색 니트 양말이 살짝 보이고, 눈송이 패턴으로 장식된 흰색 양말과 짝을 이룬 화려한 빨간색 가죽 엘프 부츠가 있습니다. 두 아이템 모두 거친 질감을 나타내며 험한 환경에서의 사용을 암시합니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "knit",
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:41:09.126Z"
+}

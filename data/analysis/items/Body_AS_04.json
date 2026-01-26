@@ -1,0 +1,74 @@
+{
+  "item_id": "31019942",
+  "name": "Legendary League Basketball Shirt",
+  "metadata": {
+    "item_id": "31019942",
+    "name": "Legendary League Basketball Shirt",
+    "release_date": "2022-09-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2209 OES",
+    "game_item_id": "Item_Body_AS_04_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_AS_04"
+  },
+  "tags": {
+    "description": "This is an orange t-shirt with a \"Marshall\" basketball graphic design on the front, featuring a basketball, stars, and the words \"Legendary League Athletics.\" It also comes with three layered gold and silver chains.",
+    "description_ko": "이것은 앞면에 농구공, 별, \"Legendary League Athletics\"라는 단어가 특징인 \"Marshall\" 농구 그래픽 디자인이 있는 주황색 티셔츠입니다. 또한 3개의 레이어드 골드 및 실버 체인이 함께 제공됩니다.",
+    "item_type": "tshirt",
+    "color": "orange",
+    "secondary_colors": [
+      "brown",
+      "gold",
+      "silver",
+      "teal"
+    ],
+    "palette": "vintage",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [
+      "chain",
+      "necklace"
+    ],
+    "mood": [
+      "active",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:48:54.049Z"
+}

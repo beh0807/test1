@@ -1,0 +1,52 @@
+{
+  "item_id": "11010053",
+  "name": "ZeratoR's Shirt",
+  "metadata": {
+    "item_id": "11010053",
+    "name": "ZeratoR's Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_ZeratoR_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_ZeratoR_01"
+  },
+  "tags": {
+    "description": "A green t-shirt featuring a circular logo with a stylized letter 'Z' in white and black. The shirt has a regular fit, short sleeves, and a round neckline, presenting a casual and slightly worn appearance.",
+    "description_ko": "녹색 티셔츠로 흰색과 검정색의 스타일리시한 'Z' 글자가 있는 원형 로고가 특징입니다. 레귤러 핏, 반팔, 라운드넥으로 캐주얼하면서도 약간 낡은 느낌을 줍니다.",
+    "item_type": "tshirt",
+    "color": "green",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:32:19.714Z"
+}

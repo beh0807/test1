@@ -1,0 +1,60 @@
+{
+  "item_id": "11050329",
+  "name": "Cyber Skull Chest Gear",
+  "metadata": {
+    "item_id": "11050329",
+    "name": "Cyber Skull Chest Gear",
+    "release_date": "2024-09-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2409 Skin Workshop",
+    "game_item_id": "Item_Jacket_CyberSkull_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_CyberSkull_01"
+  },
+  "tags": {
+    "description": "This is a futuristic purple hoodie jacket with armored plating across the chest and shoulders. The jacket features blue and yellow cable details and metallic accents, giving it a sci-fi combat aesthetic.",
+    "description_ko": "미래적인 느낌의 퍼플 후드 재킷으로, 가슴과 어깨에 갑옷 플레이트가 장착되어 있습니다. 파란색과 노란색 케이블 디테일과 메탈릭 액센트가 있어 SF 전투 스타일의 미학을 보여줍니다.",
+    "item_type": "jacket",
+    "color": "purple",
+    "secondary_colors": [
+      "black",
+      "silver",
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "hood",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:32:56.529Z"
+}

@@ -1,0 +1,75 @@
+{
+  "item_id": "12031219",
+  "name": "Painless and Stainless - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031219",
+    "name": "Painless and Stainless - Helmet (Level 2)",
+    "release_date": "2025-04-09",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2504 Contender : Workshop",
+    "game_item_id": "Item_Skin_Helmet_Pillar_28_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Pillar_28"
+  },
+  "tags": {
+    "description": "This is a black helmet with a red metal face mask, silver visor, and a red letter 'J' on the side. The helmet has a sleek, modern design with a few vents and adjustment straps.",
+    "description_ko": "빨간색 금속 안면 마스크, 은색 바이저, 옆면에 빨간색 글자 'J'가 있는 검은색 헬멧입니다. 헬멧은 몇 개의 통풍구와 조절 스트랩이 있는 세련되고 현대적인 디자인을 가지고 있습니다.",
+    "item_type": "helmet",
+    "color": "black",
+    "secondary_colors": [
+      "red",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "face mask"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "face mask",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:20:04.763Z"
+}

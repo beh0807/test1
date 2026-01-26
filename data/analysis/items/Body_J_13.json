@@ -1,0 +1,65 @@
+{
+  "item_id": "31019927",
+  "name": "\"Orbital Vanguard \"\"Cadet Blue\"\" Uniform\"",
+  "metadata": {
+    "item_id": "31019927",
+    "name": "\"Orbital Vanguard \"\"Cadet Blue\"\" Uniform\"",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Co-Makerting",
+    "game_item_id": "Item_Body_J_13_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_J_13"
+  },
+  "tags": {
+    "description": "This is a blue long-sleeved shirt with black accents on the shoulders and sides, and silver accents at the end of the sleeves. A white emblem is placed on the upper chest, and a white stripe runs along the front.",
+    "description_ko": "어깨와 옆면에 검은색 액센트가 있고 소매 끝에 은색 액센트가 있는 파란색 긴팔 셔츠입니다. 흰색 엠블럼이 가슴 윗부분에 배치되어 있고, 흰색 줄무늬가 앞면을 따라 이어져 있습니다.",
+    "item_type": "shirt",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "silver",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:48:23.741Z"
+}

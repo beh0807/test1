@@ -1,0 +1,63 @@
+{
+  "item_id": "31010059",
+  "name": "HUYA T-shirt",
+  "metadata": {
+    "item_id": "31010059",
+    "name": "HUYA T-shirt",
+    "release_date": "2019-02-27",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Body_CHHalf_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_CHHalf_01"
+  },
+  "tags": {
+    "description": "This is a gray t-shirt with a round neckline and short sleeves. It features a graphic print of a cartoonish yellow monster holding a gun, set against a red star background.",
+    "description_ko": "라운드 넥과 짧은 소매가 있는 회색 티셔츠입니다. 빨간 별 배경에 총을 들고 있는 만화 스타일의 노란색 괴물 그래픽 프린트가 특징입니다.",
+    "item_type": "tshirt",
+    "color": "gray",
+    "secondary_colors": [
+      "red",
+      "yellow"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:46:53.224Z"
+}

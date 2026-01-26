@@ -1,0 +1,65 @@
+{
+  "item_id": "11030497",
+  "name": "The Bad Hare Sneakers",
+  "metadata": {
+    "item_id": "11030497",
+    "name": "The Bad Hare Sneakers",
+    "release_date": "2025-09-10",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2509 Thanksgiving Bunny : Store",
+    "game_item_id": "Item_Feet_DustWalker_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_DustWalker_03"
+  },
+  "tags": {
+    "description": "A pair of futuristic high-top sneakers featuring a gray and black upper with a distinctive purple sole. The design includes sock-like ankle cuffs and a streamlined, geometric aesthetic.",
+    "description_ko": "미래적인 하이탑 스니커즈로, 회색과 검정색 갑피와 독특한 보라색 밑창이 특징입니다. 디자인에는 양말과 같은 발목 커프스와 유선형의 기하학적 미학이 포함되어 있습니다.",
+    "item_type": "sneakers",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "purple"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "modern",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:01:07.401Z"
+}

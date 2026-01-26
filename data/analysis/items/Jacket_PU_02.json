@@ -1,0 +1,57 @@
+{
+  "item_id": "31050045",
+  "name": "PLAYERUNKNOWN'S Trenchcoat",
+  "metadata": {
+    "item_id": "31050045",
+    "name": "PLAYERUNKNOWN'S Trenchcoat",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Kakao Promotion",
+    "game_item_id": "Item_Jacket_PU_02_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_PU_02"
+  },
+  "tags": {
+    "description": "This is a long, black coat with a hood, appearing to be made of leather. It features buttons, badges, and a design that suggests a rugged, military-inspired style.",
+    "description_ko": "가죽으로 보이는 후드가 달린 긴 검은색 코트입니다. 단추, 배지, 그리고 견고한 군대 스타일에서 영감을 받은 디자인이 특징입니다.",
+    "item_type": "coat",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "hood",
+      "patch"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:03:28.566Z"
+}

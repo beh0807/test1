@@ -1,0 +1,61 @@
+{
+  "item_id": "11030121",
+  "name": "Ice Queen Boots",
+  "metadata": {
+    "item_id": "11030121",
+    "name": "Ice Queen Boots",
+    "release_date": "2020-04-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Feet_Iceq_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Iceq_01"
+  },
+  "tags": {
+    "description": "A pair of cream-colored knee-high boots with faux fur trim around the opening and lace-up detailing on the front. The boots have a slight heel and appear worn, suggesting a vintage or rugged style.",
+    "description_ko": "크림색 무릎 높이 부츠 한 켤레로, 입구 주변에 인조 모피 트림이 있고 앞면에 끈으로 묶는 디테일이 있습니다. 부츠는 약간의 굽이 있으며 낡아 보이며 빈티지하거나 견고한 스타일을 암시합니다.",
+    "item_type": "boots",
+    "color": "cream",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur",
+      "leather"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:39:02.038Z"
+}

@@ -1,0 +1,57 @@
+{
+  "item_id": "11040085",
+  "name": "Moon Lizard's Gloves",
+  "metadata": {
+    "item_id": "11040085",
+    "name": "Moon Lizard's Gloves",
+    "release_date": "2022-05-11",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survival Pass Galaxy Squad",
+    "game_item_id": "Item_Hands_Lizard_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Lizard_01"
+  },
+  "tags": {
+    "description": "Black leather gloves feature bandage-wrapped fingers and wrists, complemented by yellow stitching and distinctive screw-head detailing on the knuckles. The gloves convey a rugged, survivalist aesthetic.",
+    "description_ko": "검은색 가죽 장갑은 붕대로 감싼 손가락과 손목, 노란색 스티칭, 너클 부분의 독특한 스크류 헤드 디테일이 특징입니다. 장갑은 견고하고 생존주의적인 미학을 전달합니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "beige",
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:08:06.375Z"
+}

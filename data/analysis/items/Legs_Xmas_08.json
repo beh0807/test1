@@ -1,0 +1,64 @@
+{
+  "item_id": "11020113",
+  "name": "Sunflake Pants",
+  "metadata": {
+    "item_id": "11020113",
+    "name": "Sunflake Pants",
+    "release_date": "2019-10-23",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #5",
+    "game_item_id": "Item_Legs_Xmas_08_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Xmas_08"
+  },
+  "tags": {
+    "description": "These are slim-fit pants with a unique floral pattern in beige, light blue, and orange hues. The design adds a retro vibe to the modern silhouette, suitable for a casual yet stylish look.",
+    "description_ko": "베이지색, 하늘색, 주황색 색조의 독특한 플로럴 패턴이 돋보이는 슬림핏 바지입니다. 이 디자인은 현대적인 실루엣에 복고풍 분위기를 더하며 캐주얼하면서도 스타일리시한 룩에 적합합니다.",
+    "item_type": "pants",
+    "color": "beige",
+    "secondary_colors": [
+      "blue",
+      "orange"
+    ],
+    "palette": "muted",
+    "pattern": "floral",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:07:48.676Z"
+}

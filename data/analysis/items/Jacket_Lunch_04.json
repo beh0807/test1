@@ -1,0 +1,64 @@
+{
+  "item_id": "11050225",
+  "name": "MIXI's Hoodie",
+  "metadata": {
+    "item_id": "11050225",
+    "name": "MIXI's Hoodie",
+    "release_date": "2022-09-07",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "VN Streamer",
+    "game_item_id": "Item_Jacket_Lunch_04_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Lunch_04"
+  },
+  "tags": {
+    "description": "This is a sleeveless hoodie vest. It is black with white and gold accents, and has a logo on the chest. The hood has decorative gold leaf-like structures.",
+    "description_ko": "민소매 후드 조끼입니다. 검정색에 흰색과 금색 악센트가 있으며 가슴에 로고가 있습니다. 후드에는 장식용 금색 잎 모양 구조가 있습니다.",
+    "item_type": "vest",
+    "color": "black",
+    "secondary_colors": [
+      "gold",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:27:46.081Z"
+}

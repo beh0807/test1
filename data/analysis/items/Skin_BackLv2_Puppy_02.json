@@ -1,0 +1,57 @@
+{
+  "item_id": "12032222",
+  "name": "Paw Pals Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032222",
+    "name": "Paw Pals Backpack (Level 2)",
+    "release_date": "2024-08-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2408 PupsPlushBag: Store",
+    "game_item_id": "Item_Skin_BackLv2_Puppy_02_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_Puppy_02"
+  },
+  "tags": {
+    "description": "A cute beige backpack with a white puppy plush peeking out of the top opening. The backpack features contrasting brown and green sections, including a front pocket labeled 'Puppy 9' with a bone-shaped tag.",
+    "description_ko": "귀여운 베이지색 백팩으로 흰색 강아지 플러시가 상단 입구에서 엿보입니다. 이 백팩은 뼈 모양 태그가 달린 'Puppy 9'라고 표시된 앞주머니를 포함하여 대비되는 갈색과 녹색 섹션이 특징입니다.",
+    "item_type": "backpack",
+    "color": "beige",
+    "secondary_colors": [
+      "brown",
+      "green",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:37:11.019Z"
+}

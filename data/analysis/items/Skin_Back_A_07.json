@@ -1,0 +1,74 @@
+{
+  "item_id": "12032208",
+  "name": "PUBG x NewJeans Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032208",
+    "name": "PUBG x NewJeans Backpack (Level 3)",
+    "release_date": "2024-06-12",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration NewJeans",
+    "game_item_id": "Item_Skin_Back_A_07_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Back_A_07"
+  },
+  "tags": {
+    "description": "This is a pink PUBG backpack with light blue accents and a cute, playful design. It features multiple pockets with buckle closures, small white wings on the sides, and a bunny charm.",
+    "description_ko": "밝은 파스텔 톤의 핑크색 배낭으로 가볍고 귀여운 스타일입니다. 버클 여밈이 있는 여러 개의 포켓, 측면의 작은 흰색 날개, 토끼 장식이 특징입니다.",
+    "item_type": "backpack",
+    "color": "pink",
+    "secondary_colors": [
+      "blue",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "padding",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:36:21.841Z"
+}

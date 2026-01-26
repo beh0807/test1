@@ -1,0 +1,70 @@
+{
+  "item_id": "11020477",
+  "name": "Undercover Assistant Bottoms",
+  "metadata": {
+    "item_id": "11020477",
+    "name": "Undercover Assistant Bottoms",
+    "release_date": "2025-04-09",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2504 Contender : Workshop",
+    "game_item_id": "Item_Legs_CasualSchool_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_CasualSchool_01"
+  },
+  "tags": {
+    "description": "The image showcases gray track pants with a plaid navy skirt attached at the waist. The track pants feature white stripes down the sides, with blue accents at the lower legs.",
+    "description_ko": "이미지는 허리에 플리드 네이비 스커트가 부착된 회색 트랙 팬츠를 보여줍니다. 트랙 팬츠는 측면에 흰색 줄무늬가 있고, 다리 아래쪽에 파란색 액센트가 있습니다.",
+    "item_type": "trackpants",
+    "color": "gray",
+    "secondary_colors": [
+      "blue",
+      "navy",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:29:02.194Z"
+}

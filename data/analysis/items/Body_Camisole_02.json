@@ -1,0 +1,56 @@
+{
+  "item_id": "11010421",
+  "name": "APEACH's Nightie",
+  "metadata": {
+    "item_id": "11010421",
+    "name": "APEACH's Nightie",
+    "release_date": "2021-12-01",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "KAKAO FRIENDS",
+    "game_item_id": "Item_Body_Camisole_02_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Camisole_02"
+  },
+  "tags": {
+    "description": "This is a pink mini dress featuring an all-over pattern of cartoon peaches. The dress has delicate white lace trim and thin white straps, giving it a casual and cute appearance.",
+    "description_ko": "분홍색 미니 드레스로, 만화 복숭아 패턴이 전체적으로 디자인되어 있습니다. 섬세한 흰색 레이스 장식과 얇은 흰색 스트랩이 있어 캐주얼하고 귀여운 느낌을 줍니다.",
+    "item_type": "dress",
+    "color": "pink",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "square-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace",
+      "print",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:49:36.845Z"
+}

@@ -1,0 +1,53 @@
+{
+  "item_id": "11040055",
+  "name": "El Solitario Biker Gloves",
+  "metadata": {
+    "item_id": "11040055",
+    "name": "El Solitario Biker Gloves",
+    "release_date": "2021-06-02",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "ElSolitario",
+    "game_item_id": "Item_Hands_ElSolitario_A_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_ElSolitario_A_01"
+  },
+  "tags": {
+    "description": "The image showcases a pair of beige leather gloves, designed for wear on the hands, adorned with a distinctive running dog emblem on the back of one glove. These gloves have a durable construction, suitable for various activities.",
+    "description_ko": "이미지에는 손에 착용하도록 디자인된 베이지색 가죽 장갑 한 켤레가 있으며, 한쪽 장갑 등 부분에는 독특한 달리는 개 문양이 장식되어 있습니다. 이 장갑은 다양한 활동에 적합한 내구성이 뛰어난 구조를 가지고 있습니다.",
+    "item_type": "gloves",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:06:21.157Z"
+}

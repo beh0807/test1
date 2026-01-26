@@ -1,0 +1,53 @@
+{
+  "item_id": "11010213",
+  "name": "Lightcrest Tang Shirt",
+  "metadata": {
+    "item_id": "11010213",
+    "name": "Lightcrest Tang Shirt",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6",
+    "game_item_id": "Item_Body_CO_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_CO_02"
+  },
+  "tags": {
+    "description": "This is a short-sleeved shirt with a tan-colored base and black patterned designs. The shirt has a traditional Asian-inspired look, featuring knotted button closures down the front and a stand-up collar.",
+    "description_ko": "이 셔츠는 황갈색 바탕에 검은색 패턴 디자인이 있는 반소매 셔츠입니다. 앞면에 매듭 단추 클로저와 스탠드업 칼라가 특징인 전통적인 아시아 스타일입니다.",
+    "item_type": "shirt",
+    "color": "beige",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:41:52.998Z"
+}

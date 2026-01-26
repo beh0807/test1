@@ -1,0 +1,59 @@
+{
+  "item_id": "11070024",
+  "name": "Full Beard (Red)",
+  "metadata": {
+    "item_id": "11070024",
+    "name": "Full Beard (Red)",
+    "release_date": "2019-01-17",
+    "event_name": "survivorpass_console",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (Console)",
+    "game_item_id": "Item_Mask_Beard_02_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Beard_02"
+  },
+  "tags": {
+    "description": "A large, artificial beard with a black outline on a blue background. The beard is light brown and yellow and is made to look realistic with a thick, bushy texture.",
+    "description_ko": "파란색 배경에 검은색 윤곽선이 있는 크고 인공적인 수염입니다. 수염은 밝은 갈색과 노란색이며 두껍고 덥수룩한 질감으로 현실적으로 보이도록 만들어졌습니다.",
+    "item_type": "mask",
+    "color": "brown",
+    "secondary_colors": [
+      "yellow"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "fantasy",
+    "era": "medieval",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:51:11.059Z"
+}

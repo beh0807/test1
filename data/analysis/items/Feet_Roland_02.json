@@ -1,0 +1,80 @@
+{
+  "item_id": "11030091",
+  "name": "Tenebres Boots",
+  "metadata": {
+    "item_id": "11030091",
+    "name": "Tenebres Boots",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6",
+    "game_item_id": "Item_Feet_Roland_02_C",
+    "category": "Feet",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Roland_02"
+  },
+  "tags": {
+    "description": "The image showcases a pair of olive-green military-style boots, featuring a high-top design with multiple eyelets and sturdy laces. The boots are detailed with a subtle logo patch on the upper part and have a rugged sole, suggesting durability and combat readiness.",
+    "description_ko": "이미지는 올리브 그린 색상의 군용 스타일 부츠 한 켤레를 보여줍니다. 하이탑 디자인에 여러 개의 아일렛과 튼튼한 끈이 특징입니다. 부츠는 상단에 미묘한 로고 패치로 장식되어 있으며 내구성과 전투 준비성을 암시하는 견고한 밑창을 가지고 있습니다.",
+    "color": "green",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "lace",
+      "padding"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "tough"
+    ],
+    "item_type": [
+      "boots"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "tough",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "boots",
+      "from": "item_type",
+      "reason": "not in item_type.Legs"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:37:26.694Z"
+}

@@ -1,0 +1,61 @@
+{
+  "item_id": "11020336",
+  "name": "McLaren Leggings",
+  "metadata": {
+    "item_id": "11020336",
+    "name": "McLaren Leggings",
+    "release_date": "2022-09-07",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "McLaren highest package",
+    "game_item_id": "Item_Legs_Leggings_24_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Leggings_24"
+  },
+  "tags": {
+    "description": "The image shows gray leggings with an orange stripe down the side featuring the McLaren logo. The leggings have a slim fit and appear to be made of a material that gives them a slight sheen.",
+    "description_ko": "이미지에는 McLaren 로고가 있는 주황색 줄무늬가 측면에 있는 회색 레깅스가 표시됩니다. 레깅스는 슬림핏이며 약간의 광택을 주는 소재로 만들어진 것 같습니다.",
+    "item_type": "leggings",
+    "color": "gray",
+    "secondary_colors": [
+      "orange"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:20:58.149Z"
+}

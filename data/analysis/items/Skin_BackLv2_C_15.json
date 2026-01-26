@@ -1,0 +1,61 @@
+{
+  "item_id": "12032190",
+  "name": "Marked for Death Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032190",
+    "name": "Marked for Death Backpack (Level 2)",
+    "release_date": "2023-10-11",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2310 Halloween",
+    "game_item_id": "Item_Skin_BackLv2_C_15_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_C_15"
+  },
+  "tags": {
+    "description": "This is a black backpack with brown straps and accents, featuring a circular orange graphic on the front. It is embellished with metal studs and includes a zippered pocket on the lower front, creating a rugged, worn aesthetic.",
+    "description_ko": "검정색 백팩으로 갈색 스트랩과 액센트가 있으며, 전면에 원형 주황색 그래픽이 특징입니다. 금속 스터드로 장식되어 있으며 하단 전면에 지퍼 포켓이 있어 거칠고 낡은 미학을 연출합니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "brown",
+      "orange"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "pocket",
+      "rivet",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:35:15.251Z"
+}

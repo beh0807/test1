@@ -1,0 +1,73 @@
+{
+  "item_id": "11060072",
+  "name": "Ribboned Straw Hat (Blue)",
+  "metadata": {
+    "item_id": "11060072",
+    "name": "Ribboned Straw Hat (Blue)",
+    "release_date": "2020-06-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer Set",
+    "game_item_id": "Item_Head_Summer20_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Summer20_02"
+  },
+  "tags": {
+    "description": "This is a straw hat with a wide brim. It features a red band around the crown and a teal bow tied at the side, adding a pop of color to the natural straw texture.",
+    "description_ko": "챙이 넓은 밀짚모자입니다. 크라운에는 빨간색 띠가 둘러져 있고, 옆면에는 청록색 리본이 묶여 있어 자연스러운 밀짚 질감에 색상 포인트를 더했습니다.",
+    "item_type": "hat",
+    "color": "beige",
+    "secondary_colors": [
+      "blue",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "band",
+      "bow"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "band",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "bow",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:40:15.558Z"
+}

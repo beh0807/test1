@@ -1,0 +1,61 @@
+{
+  "item_id": "31020033",
+  "name": "Connect Camo Pants",
+  "metadata": {
+    "item_id": "31020033",
+    "name": "Connect Camo Pants",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Gamescom 2018",
+    "game_item_id": "Item_Legs_L_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_L_03"
+  },
+  "tags": {
+    "description": "These are gray camouflage pants with black padded knee reinforcements and red strap details near the waist. They appear to be designed for combat or tactical use.",
+    "description_ko": "회색 위장 무늬 바지이며, 검은색 패딩 무릎 보호대와 허리 근처에 빨간색 스트랩 디테일이 있습니다. 전투 또는 전술용으로 디자인된 것으로 보입니다.",
+    "item_type": "pants",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "camouflage",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "buckle",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:51:49.407Z"
+}

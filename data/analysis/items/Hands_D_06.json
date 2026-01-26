@@ -1,0 +1,56 @@
+{
+  "item_id": "11040048",
+  "name": "Street Beat Gloves",
+  "metadata": {
+    "item_id": "11040048",
+    "name": "Street Beat Gloves",
+    "release_date": "2021-01-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "graffiti",
+    "game_item_id": "Item_Hands_D_06_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_D_06"
+  },
+  "tags": {
+    "description": "The image shows a pair of fingerless gloves in blue and black. The gloves feature a blue back and finger section with black leather padding on the palm and back of the hand.",
+    "description_ko": "이미지에는 파란색과 검은색의 핑거리스 장갑 한 켤레가 보입니다. 이 장갑은 손바닥과 손등에 검은색 가죽 패딩이 덧대어진 파란색 등과 손가락 부분을 특징으로 합니다.",
+    "item_type": "gloves",
+    "color": "blue",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:05:57.814Z"
+}

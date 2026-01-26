@@ -1,0 +1,63 @@
+{
+  "item_id": "11040179",
+  "name": "Mrs. Fix It Gloves",
+  "metadata": {
+    "item_id": "11040179",
+    "name": "Mrs. Fix It Gloves",
+    "release_date": "2025-06-11",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2506 Service : Store",
+    "game_item_id": "Item_Hands_Puppet_06_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Puppet_06"
+  },
+  "tags": {
+    "description": "The image shows a pair of brown leather gloves with black palms. They feature two buckled straps on the wrists and a printed logo that reads 'Castello Autohaus' on the back of the hand.",
+    "description_ko": "이미지는 검은색 손바닥이 있는 한 쌍의 갈색 가죽 장갑을 보여줍니다. 손목에는 버클이 달린 스트랩 두 개가 있고 손등에는 'Castello Autohaus'라는 로고가 인쇄되어 있습니다.",
+    "item_type": "gloves",
+    "color": "brown",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:13:34.043Z"
+}

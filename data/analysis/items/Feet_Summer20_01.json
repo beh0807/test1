@@ -1,0 +1,65 @@
+{
+  "item_id": "11030127",
+  "name": "Polka Dot Summer Flippy Floppies",
+  "metadata": {
+    "item_id": "11030127",
+    "name": "Polka Dot Summer Flippy Floppies",
+    "release_date": "2020-06-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer Set",
+    "game_item_id": "Item_Feet_Summer20_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Summer20_01"
+  },
+  "tags": {
+    "description": "A pair of black flip-flops, each adorned with a white bow featuring black polka dots, gives off a casual and cute vibe. The overall design is simple yet stylish, perfect for relaxed outings.",
+    "description_ko": "검은색 쪼리 한 켤레로, 각각 검은색 물방울 무늬가 있는 흰색 리본으로 장식되어 있어 캐주얼하고 귀여운 분위기를 연출합니다. 전체적인 디자인은 심플하면서도 스타일리시하여 편안한 외출에 적합합니다.",
+    "item_type": "sandals",
+    "color": "black",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "dot",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "bow"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "bow",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:39:22.379Z"
+}

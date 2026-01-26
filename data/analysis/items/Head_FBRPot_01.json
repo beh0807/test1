@@ -1,0 +1,56 @@
+{
+  "item_id": "11060058",
+  "name": "Quickchug Handlebar Helmet",
+  "metadata": {
+    "item_id": "11060058",
+    "name": "Quickchug Handlebar Helmet",
+    "release_date": "2020-03-18",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "FBR - Warrior",
+    "game_item_id": "Item_Head_FBRPot_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_FBRPot_01"
+  },
+  "tags": {
+    "description": "A gray military helmet has a can holder on either side, each containing a blue and silver energy drink. The helmet has a worn and dirty appearance, suggesting heavy use and a rugged, military style.",
+    "description_ko": "회색 군용 헬멧 양쪽에 캔 홀더가 있으며, 각 홀더에는 파란색과 은색 에너지 드링크가 들어 있습니다. 헬멧은 마모되고 더러워진 외관을 가지고 있어 거친 군대 스타일의 모습을 보여줍니다.",
+    "item_type": "hat",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "blue",
+      "silver"
+    ],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "dirty",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:39:31.482Z"
+}

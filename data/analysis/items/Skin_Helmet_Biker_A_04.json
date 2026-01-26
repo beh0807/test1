@@ -1,0 +1,70 @@
+{
+  "item_id": "12031003",
+  "name": "Leather Racer - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031003",
+    "name": "Leather Racer - Helmet (Level 1)",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Skin_Helmet_Biker_A_04_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_A_04"
+  },
+  "tags": {
+    "description": "This is a brown leather helmet with ear flaps and a small visor. It features a logo patch on the side and a vintage style.",
+    "description_ko": "귀덮개와 작은 챙이 달린 갈색 가죽 헬멧입니다. 측면에 로고 패치가 있으며 빈티지 스타일이 특징입니다.",
+    "item_type": "helmet",
+    "color": "brown",
+    "secondary_colors": [
+      "beige",
+      "black",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "padding",
+      "patch",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:07:26.491Z"
+}

@@ -1,0 +1,68 @@
+{
+  "item_id": "11050289",
+  "name": "Rondo Royalty Suit Jacket",
+  "metadata": {
+    "item_id": "11050289",
+    "name": "Rondo Royalty Suit Jacket",
+    "release_date": "2023-12-06",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Rondo",
+    "game_item_id": "Item_Jacket_suit_02_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_suit_02"
+  },
+  "tags": {
+    "description": "This is a black blazer with a floral design, featuring red and purple flowers. It is worn over a white collared shirt and gray tie, giving it a formal yet stylish appearance.",
+    "description_ko": "레드와 퍼플 플라워 디자인이 돋보이는 블랙 블레이저입니다. 흰색 칼라 셔츠와 회색 넥타이 위에 착용하여 포멀하면서도 스타일리시한 느낌을 줍니다.",
+    "item_type": "blazer",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "purple",
+      "red",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "floral",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "print"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:30:44.025Z"
+}

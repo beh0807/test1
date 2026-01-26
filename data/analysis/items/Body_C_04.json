@@ -1,0 +1,66 @@
+{
+  "item_id": "11010001",
+  "name": "Bloody Tank Top (White)",
+  "metadata": {
+    "item_id": "11010001",
+    "name": "Bloody Tank Top (White)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Used on Pioneer crate",
+    "game_item_id": "Item_Body_C_04_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_C_04"
+  },
+  "tags": {
+    "description": "A dirty and worn beige tank top with blood splatters. It has a round neckline and sleeveless design. A gold arrowhead necklace is worn with it.",
+    "description_ko": "피 얼룩이 있는 더럽고 낡은 베이지색 탱크탑입니다. 둥근 네크라인에 민소매 디자인입니다. 금색 화살촉 목걸이를 착용하고 있습니다.",
+    "item_type": "tanktop",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "bloody",
+    "feature": [],
+    "accessory": [
+      "necklace"
+    ],
+    "mood": [
+      "combat",
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "worn"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "worn",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:28:08.212Z"
+}

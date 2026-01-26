@@ -1,0 +1,66 @@
+{
+  "item_id": "31080001",
+  "name": "Rose-tinted Glasses",
+  "metadata": {
+    "item_id": "31080001",
+    "name": "Rose-tinted Glasses",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Sanhok",
+    "game_item_id": "Item_Eyes_I_02_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_I_02"
+  },
+  "tags": {
+    "description": "The red-tinted sunglasses feature a classic aviator shape with a thin metal frame. The lenses have a deep red hue, giving them a bold and retro look.",
+    "description_ko": "빨간색으로 착색된 선글라스는 얇은 금속 프레임의 클래식한 비행가 모양이 특징입니다. 렌즈는 짙은 붉은색 색조를 띠고 있어 대담하고 복고풍적인 느낌을 줍니다.",
+    "item_type": "sunglasses",
+    "color": "red",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:15:10.715Z"
+}

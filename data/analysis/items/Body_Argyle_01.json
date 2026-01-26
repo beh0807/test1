@@ -1,0 +1,81 @@
+{
+  "item_id": "11010696",
+  "name": "Romantic Flair Top",
+  "metadata": {
+    "item_id": "11010696",
+    "name": "Romantic Flair Top",
+    "release_date": "2026-01-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2601 Elegance : Store",
+    "game_item_id": "Item_Body_Argyle_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Argyle_01"
+  },
+  "tags": {
+    "description": "This is a navy argyle pattern vest with a white frilly left side and a flower embellishment on the right, cinched at the waist with a black belt. It has a semi-formal and elegant style.",
+    "description_ko": "네이비 아가일 패턴 조끼로, 왼쪽은 흰색 프릴로 장식되어 있고 오른쪽에는 꽃 장식이 달려 있으며, 허리에는 검은색 벨트로 포인트를 주었습니다. 세미 정장 스타일의 우아한 디자인입니다.",
+    "item_type": "blouse",
+    "color": "navy",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "check",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "retro",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "buckle",
+      "frill"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "chic"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "chic",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:01:21.173Z"
+}

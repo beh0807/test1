@@ -1,0 +1,55 @@
+{
+  "item_id": "11060011",
+  "name": "Cowboy Hat (Brown)",
+  "metadata": {
+    "item_id": "11060011",
+    "name": "Cowboy Hat (Brown)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "BOX6( MILITIA CRATE)",
+    "game_item_id": "Item_Head_Cow_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Cow_01"
+  },
+  "tags": {
+    "description": "A brown leather cowboy hat with a classic, wide-brimmed shape. The hat features a neutral-colored band around the base of the crown and appears to be worn, giving it a rugged aesthetic.",
+    "description_ko": "넓은 챙이 있는 클래식한 모양의 갈색 가죽 카우보이 모자입니다. 모자 크라운 밑부분에는 중립적인 색상의 띠가 있으며, 닳아 보여서 튼튼한 미적 감각을 줍니다.",
+    "item_type": "hat",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt"
+    ],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:37:00.303Z"
+}

@@ -1,0 +1,65 @@
+{
+  "item_id": "11060163",
+  "name": "Cat Burglar Cap",
+  "metadata": {
+    "item_id": "11060163",
+    "name": "Cat Burglar Cap",
+    "release_date": "2022-11-09",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "22 Black Friday",
+    "game_item_id": "Item_Head_Wasteland_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Wasteland_02"
+  },
+  "tags": {
+    "description": "This is a black knit cat ear beanie with decorative steampunk goggles featuring brown tinted lenses and a leather strap. The beanie has pointed cat ears and an overall worn look.",
+    "description_ko": "이것은 검은색 니트 고양이 귀 비니로, 갈색 색조 렌즈와 가죽 스트랩이 있는 장식적인 스팀펑크 고글이 특징입니다. 비니에는 뾰족한 고양이 귀가 달려 있으며 전체적으로 낡은 느낌을 줍니다.",
+    "item_type": "hat",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit",
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "punk",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "goggles"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "goggles",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:45:07.511Z"
+}

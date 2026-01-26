@@ -1,0 +1,75 @@
+{
+  "item_id": "11070127",
+  "name": "Cuddle Punk Mask",
+  "metadata": {
+    "item_id": "11070127",
+    "name": "Cuddle Punk Mask",
+    "release_date": "2023-05-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2305 PastelGoth",
+    "game_item_id": "Item_Mask_PastelPink_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_PastelPink_01"
+  },
+  "tags": {
+    "description": "This is a blue PUBG game item mask with cat-themed designs on its circular air filters and colorful embellishments like stars and polka dots. It includes a pink strap.",
+    "description_ko": "이것은 원형 공기 필터에 고양이 테마 디자인과 별, 물방울 무늬와 같은 다채로운 장식이 있는 파란색 PUBG 게임 아이템 마스크입니다. 핑크색 스트랩이 달려 있습니다.",
+    "item_type": "mask",
+    "color": "blue",
+    "secondary_colors": [
+      "pink",
+      "white",
+      "yellow"
+    ],
+    "palette": "pastel",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:57:38.082Z"
+}

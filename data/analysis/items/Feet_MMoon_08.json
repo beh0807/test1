@@ -1,0 +1,70 @@
+{
+  "item_id": "11030353",
+  "name": "Deckhand Sneakers",
+  "metadata": {
+    "item_id": "11030353",
+    "name": "Deckhand Sneakers",
+    "release_date": "2023-07-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Marine Look",
+    "game_item_id": "Item_Feet_MMoon_08_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_MMoon_08"
+  },
+  "tags": {
+    "description": "These are white high-top sneakers featuring a distinctive barber pole stripe pattern in red and blue. They have a lace-up closure and a rubber sole, giving them a casual and retro style.",
+    "description_ko": "이것은 빨간색과 파란색의 독특한 이발소 기둥 줄무늬 패턴이 특징인 흰색 하이탑 스니커즈입니다. 끈으로 묶는 스타일과 고무 밑창이 있어 캐주얼하고 복고풍 스타일을 연출합니다.",
+    "item_type": "sneakers",
+    "color": "white",
+    "secondary_colors": [
+      "blue",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:52:41.229Z"
+}

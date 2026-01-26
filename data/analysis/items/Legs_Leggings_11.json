@@ -1,0 +1,60 @@
+{
+  "item_id": "11020236",
+  "name": "Striped Pajama Pants",
+  "metadata": {
+    "item_id": "11020236",
+    "name": "Striped Pajama Pants",
+    "release_date": "2021-04-28",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pajama",
+    "game_item_id": "Item_Legs_Leggings_11_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Leggings_11"
+  },
+  "tags": {
+    "description": "These are slim-fit leggings with a striped pattern in beige, green, and red. They have a modern, casual style and appear to be in worn condition.",
+    "description_ko": "베이지색, 녹색, 빨간색 줄무늬 패턴이 있는 슬림핏 레깅스입니다. 현대적인 캐주얼 스타일이며 마모된 상태로 보입니다.",
+    "item_type": "leggings",
+    "color": "beige",
+    "secondary_colors": [
+      "green",
+      "red"
+    ],
+    "palette": "muted",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:15:13.388Z"
+}

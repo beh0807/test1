@@ -1,0 +1,58 @@
+{
+  "item_id": "11050028",
+  "name": "Erangel Biker Jacket",
+  "metadata": {
+    "item_id": "11050028",
+    "name": "Erangel Biker Jacket",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Regular Supply System 1809",
+    "game_item_id": "Item_Jacket_T_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_T_01"
+  },
+  "tags": {
+    "description": "This is a blue and white racing jacket from PUBG. It features racing-style graphics, a front zipper closure, long sleeves, and a collar. The jacket appears worn with a distressed texture.",
+    "description_ko": "이것은 PUBG의 파란색과 흰색 레이싱 재킷입니다. 레이싱 스타일 그래픽, 앞면 지퍼 잠금, 긴 소매 및 칼라가 특징입니다. 재킷은 낡은 질감으로 보입니다.",
+    "item_type": "jacket",
+    "color": "blue",
+    "secondary_colors": [
+      "gray",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "patch",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:16:47.100Z"
+}

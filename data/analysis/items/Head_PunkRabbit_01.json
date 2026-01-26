@@ -1,0 +1,81 @@
+{
+  "item_id": "11060238",
+  "name": "The Bad Hare Mask",
+  "metadata": {
+    "item_id": "11060238",
+    "name": "The Bad Hare Mask",
+    "release_date": "2025-09-10",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2509 Thanksgiving Bunny : Store",
+    "game_item_id": "Item_Head_PunkRabbit_01_C",
+    "category": "Multislot",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "Mask",
+    "constraint_slotnames_hide": "Eyes",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_PunkRabbit_01"
+  },
+  "tags": {
+    "description": "A stylized white rabbit head mask made of polygonal shapes, featuring a wireframe pattern and round black sunglasses. It has a modern, geometric design.",
+    "description_ko": "다각형 모양으로 만들어진 세련된 흰색 토끼 머리 마스크로, 와이어프레임 패턴과 둥근 검은색 선글라스가 특징입니다. 현대적인 기하학적 디자인입니다.",
+    "item_type": "bandana",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rigid",
+    "style": "sci-fi",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "geometric"
+    ],
+    "accessory": [
+      "sunglasses"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "modern",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "proposed",
+      "value": "geometric",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "sunglasses",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:48:33.529Z"
+}

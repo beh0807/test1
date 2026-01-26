@@ -1,0 +1,65 @@
+{
+  "item_id": "11010155",
+  "name": "Polka Dot Crop Top (Red)",
+  "metadata": {
+    "item_id": "11010155",
+    "name": "Polka Dot Crop Top (Red)",
+    "release_date": "2019-06-26",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "Seasonal Items 2019 Summer",
+    "game_item_id": "Item_Body_Summer19_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Summer19_01"
+  },
+  "tags": {
+    "description": "This is a red bra with white polka dots. It has a small white ribbon in the center. The bra has a black outline and is in a worn condition.",
+    "description_ko": "흰색 물방울 무늬가 있는 빨간색 브래지어입니다. 중앙에 작은 흰색 리본이 달려 있습니다. 브래지어는 검은색 윤곽선이 있으며 마모된 상태입니다.",
+    "item_type": "tanktop",
+    "color": "red",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "dot",
+    "fit": null,
+    "neckline": null,
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:38:32.257Z"
+}

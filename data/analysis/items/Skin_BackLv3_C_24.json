@@ -1,0 +1,57 @@
+{
+  "item_id": "32031043",
+  "name": "LFLong's Backpack (Level 3)",
+  "metadata": {
+    "item_id": "32031043",
+    "name": "LFLong's Backpack (Level 3)",
+    "release_date": "2024-09-04",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Collaboration StreamerLFLong",
+    "game_item_id": "Item_Skin_BackLv3_C_24_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_C_24"
+  },
+  "tags": {
+    "description": "This is a black and gold backpack featuring an ornate, abstract graphic pattern that resembles flames or stylized floral elements. It has black straps and visible zippers.",
+    "description_ko": "불꽃이나 스타일화된 꽃 요소와 유사한 화려하고 추상적인 그래픽 패턴이 특징인 검은색과 금색 배낭입니다. 검은색 스트랩과 눈에 띄는 지퍼가 있습니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:18:39.967Z"
+}

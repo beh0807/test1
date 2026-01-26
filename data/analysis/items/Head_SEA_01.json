@@ -1,0 +1,63 @@
+{
+  "item_id": "31060017",
+  "name": "SEA Champ Training Snapback",
+  "metadata": {
+    "item_id": "31060017",
+    "name": "SEA Champ Training Snapback",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Head_SEA_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_SEA_01"
+  },
+  "tags": {
+    "description": "This is a black snapback cap with a white rectangular patch on the front featuring the \"PUBG\" logo. The cap has a flat brim and a slightly worn texture, giving it a casual, street style.",
+    "description_ko": "이것은 앞면에 \"PUBG\" 로고가 있는 흰색 사각형 패치가 있는 검은색 스냅백 모자입니다. 모자는 평평한 챙과 약간 닳은 질감을 가지고 있어 캐주얼한 스트리트 스타일을 연출합니다.",
+    "item_type": "cap",
+    "color": "black",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:10:54.672Z"
+}

@@ -1,0 +1,57 @@
+{
+  "item_id": "11020117",
+  "name": "Halifax's Pants",
+  "metadata": {
+    "item_id": "11020117",
+    "name": "Halifax's Pants",
+    "release_date": "2019-11-20",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Legs_K_Halifax_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_K_Halifax_01"
+  },
+  "tags": {
+    "description": "These are red and black plaid cargo pants, featuring black padding on the knees, one with a graphic design of a red maple leaf inside a white letter H on a black square. The pants have a regular fit, a black belt with a silver buckle, and multiple pockets.",
+    "description_ko": "이것은 빨간색과 검은색 격자 무늬 카고 바지로, 무릎에 검은색 패딩이 있고, 그 중 하나는 검은색 사각형 위에 흰색 문자 H 안에 빨간색 단풍잎이 있는 그래픽 디자인이 특징입니다. 이 바지는 레귤러 핏이며, 은색 버클이 달린 검은색 벨트와 여러 개의 주머니가 있습니다.",
+    "item_type": "cargo-pants",
+    "color": "red",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "check",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle",
+      "padding",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:08:03.074Z"
+}

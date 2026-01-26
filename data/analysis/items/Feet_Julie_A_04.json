@@ -1,0 +1,53 @@
+{
+  "item_id": "31030048",
+  "name": "Kitty Cat Attack Boots",
+  "metadata": {
+    "item_id": "31030048",
+    "name": "Kitty Cat Attack Boots",
+    "release_date": "2023-12-06",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2312 PHQ",
+    "game_item_id": "Item_Feet_Julie_A_04_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Julie_A_04"
+  },
+  "tags": {
+    "description": "These are white boots with pink accents and a low heel. The boots feature a cat graphic on the side of one boot and hearts on the other.",
+    "description_ko": "분홍색 액센트와 낮은 굽이 있는 흰색 부츠입니다. 한쪽 부츠 옆면에는 고양이 그래픽이 있고 다른 쪽에는 하트가 있습니다.",
+    "item_type": "boots",
+    "color": "white",
+    "secondary_colors": [
+      "pink"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:58:26.392Z"
+}

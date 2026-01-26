@@ -1,0 +1,59 @@
+{
+  "item_id": "31019925",
+  "name": "\"Orbital Vanguard \"\"Cadet Red\"\" Uniform\"",
+  "metadata": {
+    "item_id": "31019925",
+    "name": "\"Orbital Vanguard \"\"Cadet Red\"\" Uniform\"",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Co-Makerting",
+    "game_item_id": "Item_Body_J_11_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_J_11"
+  },
+  "tags": {
+    "description": "This is a red, black, and white long-sleeved shirt with a high collar. It features silver accents on the sleeves and a logo on the chest.",
+    "description_ko": "높은 칼라가 있는 빨간색, 검은색, 흰색 긴팔 셔츠입니다. 소매에 은색 액센트가 있고 가슴에 로고가 있습니다.",
+    "item_type": "shirt",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "silver",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:48:16.783Z"
+}

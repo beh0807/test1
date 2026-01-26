@@ -1,0 +1,69 @@
+{
+  "item_id": "11060116",
+  "name": "PCS4 Mesh Cap (White)",
+  "metadata": {
+    "item_id": "11060116",
+    "name": "PCS4 Mesh Cap (White)",
+    "release_date": "2021-06-02",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PCS4",
+    "game_item_id": "Item_Head_Julie_PCS4_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Julie_PCS4_01"
+  },
+  "tags": {
+    "description": "This is a light gray cap with a woven texture and a graphic pattern on the brim. It has a PUBG Continental Series patch on the side and features blue and yellow accents along the brim's edge.",
+    "description_ko": "짜임새 있는 질감의 밝은 회색 모자로 챙 부분에 그래픽 패턴이 있습니다. 옆면에는 PUBG Continental Series 패치가 있으며 챙 가장자리를 따라 파란색과 노란색 액센트가 있습니다.",
+    "item_type": "cap",
+    "color": "gray",
+    "secondary_colors": [
+      "blue",
+      "yellow"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rigid",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:42:37.652Z"
+}

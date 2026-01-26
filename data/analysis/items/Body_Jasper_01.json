@@ -1,0 +1,68 @@
+{
+  "item_id": "11010277",
+  "name": "Manhunter Safari Jacket",
+  "metadata": {
+    "item_id": "11010277",
+    "name": "Manhunter Safari Jacket",
+    "release_date": "2020-10-21",
+    "event_name": "store",
+    "collection_name": "pass",
+    "comment1": "SurvivorPass #9",
+    "game_item_id": "Item_Body_Jasper_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Jasper_01"
+  },
+  "tags": {
+    "description": "This is a beige, long-sleeve shirt with a button-down front and a collar. It features a military style with straps, a belt, and pockets. A necklace is worn underneath the shirt.",
+    "description_ko": "이것은 베이지색 긴팔 셔츠로 앞면은 버튼으로 잠그고 칼라가 있습니다. 스트랩, 벨트 및 포켓이 있는 밀리터리 스타일이 특징입니다. 셔츠 아래에 목걸이를 착용합니다.",
+    "item_type": "shirt",
+    "color": "beige",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "button",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [
+      "necklace"
+    ],
+    "mood": [
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:44:59.768Z"
+}

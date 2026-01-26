@@ -1,0 +1,62 @@
+{
+  "item_id": "11030370",
+  "name": "PGC 2023 Empress's Long Boots",
+  "metadata": {
+    "item_id": "11030370",
+    "name": "PGC 2023 Empress's Long Boots",
+    "release_date": "2023-10-11",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "2023 PGC",
+    "game_item_id": "Item_Feet_PGCF_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_PGCF_01"
+  },
+  "tags": {
+    "description": "These are high-heeled thigh-high black leather boots. The boots have button detailing and a decorative geometric design at the top.",
+    "description_ko": "하이힐 허벅지 높이의 검은색 가죽 부츠입니다. 부츠에는 버튼 디테일과 상단에 장식적인 기하학적 디자인이 있습니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:53:41.465Z"
+}

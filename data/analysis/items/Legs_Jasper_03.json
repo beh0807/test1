@@ -1,0 +1,59 @@
+{
+  "item_id": "11020291",
+  "name": "Wild Cat Pants",
+  "metadata": {
+    "item_id": "11020291",
+    "name": "Wild Cat Pants",
+    "release_date": "2022-01-12",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "New Tiger",
+    "game_item_id": "Item_Legs_Jasper_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Jasper_03"
+  },
+  "tags": {
+    "description": "These are blue cargo pants with white accents, featuring multiple pockets, straps around the thighs, and rolled-up cuffs. The pants appear durable and ready for action, suitable for a rugged or utilitarian style.",
+    "description_ko": "파란색 카고 바지로, 흰색 액센트가 있고 여러 개의 포켓과 허벅지 주변의 스트랩, 롤업된 커프스가 특징입니다. 이 바지는 튼튼해 보이며 활동적인 스타일이나 실용적인 스타일에 적합합니다.",
+    "item_type": "cargo-pants",
+    "color": "blue",
+    "secondary_colors": [
+      "gray",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "pocket",
+      "roll-up",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:18:21.318Z"
+}

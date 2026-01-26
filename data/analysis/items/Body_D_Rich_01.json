@@ -1,0 +1,55 @@
+{
+  "item_id": "11010144",
+  "name": "D__Rich's Shirt",
+  "metadata": {
+    "item_id": "11010144",
+    "name": "D__Rich's Shirt",
+    "release_date": "2019-05-22",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_D_Rich_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_D_Rich_01"
+  },
+  "tags": {
+    "description": "This is a gray t-shirt with a gamer-themed graphic on the front. The graphic features a face made of game controller elements, with red hair, controller-shaped eyes, and a wide smile of rectangular teeth.",
+    "description_ko": "전면에 게이머 테마 그래픽이 있는 회색 티셔츠입니다. 이 그래픽은 빨간 머리, 컨트롤러 모양의 눈, 직사각형 이빨의 넓은 미소를 가진 게임 컨트롤러 요소로 만들어진 얼굴을 특징으로 합니다.",
+    "item_type": "tshirt",
+    "color": "gray",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:37:53.179Z"
+}

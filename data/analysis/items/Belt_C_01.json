@@ -1,0 +1,77 @@
+{
+  "item_id": "11090002",
+  "name": "Battle Belt",
+  "metadata": {
+    "item_id": "11090002",
+    "name": "Battle Belt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "BOX6(MILITIA CRATE)",
+    "game_item_id": "Item_Belt_C_01_C",
+    "category": "Belt",
+    "preview_category": "BELT",
+    "equipslot_id": "Belt",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Belt_C_01"
+  },
+  "tags": {
+    "description": "This is a brown leather utility belt designed for carrying equipment. It features a pouch attached to the side and is secured with adjustable straps and metal buckles, giving off a rugged, practical appearance.",
+    "description_ko": "이것은 장비 운반용으로 설계된 갈색 가죽 유틸리티 벨트입니다. 측면에 파우치가 부착되어 있으며 조절 가능한 스트랩과 금속 버클로 고정되어 있어 견고하고 실용적인 느낌을 줍니다.",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "practical"
+    ],
+    "item_type": [
+      "Utility Belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "practical",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "Utility Belt",
+      "from": "item_type",
+      "reason": "not in item_type.Belt"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:06:59.650Z"
+}

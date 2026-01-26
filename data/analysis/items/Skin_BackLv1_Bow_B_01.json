@@ -1,0 +1,84 @@
+{
+  "item_id": "12032037",
+  "name": "Carrionette Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032037",
+    "name": "Carrionette Backpack (Level 1)",
+    "release_date": "2020-09-16",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2020",
+    "game_item_id": "Item_Skin_BackLv1_Bow_B_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_Bow_B_01"
+  },
+  "tags": {
+    "description": "The backpack has a pastel goth aesthetic, featuring pink and gray stripes, a large gray bow, and lace trim. The backpack shows signs of wear with some dark splatters.",
+    "description_ko": "이 백팩은 파스텔 고스 미학을 가지고 있으며, 분홍색과 회색 줄무늬, 큰 회색 리본, 레이스 트림이 특징입니다. 백팩은 약간의 어두운 얼룩과 함께 사용감이 있습니다.",
+    "item_type": "backpack",
+    "color": "pink",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "pastel",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace",
+      "strap"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "bow"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "bow",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:26:06.336Z"
+}

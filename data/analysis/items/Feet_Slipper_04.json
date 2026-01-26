@@ -1,0 +1,62 @@
+{
+  "item_id": "11030055",
+  "name": "Flip Flop Sandals",
+  "metadata": {
+    "item_id": "11030055",
+    "name": "Flip Flop Sandals",
+    "release_date": "2019-06-26",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "Seasonal Items 2019 Summer",
+    "game_item_id": "Item_Feet_Slipper_04_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Slipper_04"
+  },
+  "tags": {
+    "description": "A pair of green and beige flip-flops with a cork-like sole and a green strap. The flip-flops have a casual style and appear to be comfortable.",
+    "description_ko": "코르크 느낌의 밑창과 녹색 스트랩이 있는 녹색 및 베이지색 쪼리 한 켤레입니다. 이 쪼리는 캐주얼한 스타일이며 편안해 보입니다.",
+    "item_type": "sandals",
+    "color": "green",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:35:23.001Z"
+}

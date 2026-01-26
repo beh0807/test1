@@ -1,0 +1,50 @@
+{
+  "item_id": "11080110",
+  "name": "Medusa's Earrings",
+  "metadata": {
+    "item_id": "11080110",
+    "name": "Medusa's Earrings",
+    "release_date": "2025-01-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2501 Spring Fest : Workshop",
+    "game_item_id": "Item_Eyes_Medusa_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Medusa_01"
+  },
+  "tags": {
+    "description": "The item is a pair of snake-shaped glasses crafted in gold, featuring detailed scale patterns and a striking cobra design, adding a touch of extravagance.",
+    "description_ko": "이 아이템은 금으로 제작된 뱀 모양의 안경으로, 섬세한 비늘 패턴과 인상적인 코브라 디자인이 특징이며, 화려함을 더합니다.",
+    "item_type": "glasses",
+    "color": "gold",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "elegant",
+      "scary",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:05:57.246Z"
+}

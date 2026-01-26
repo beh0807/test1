@@ -1,0 +1,60 @@
+{
+  "item_id": "11050171",
+  "name": "B.A.S.A. Bunny Jacket",
+  "metadata": {
+    "item_id": "11050171",
+    "name": "B.A.S.A. Bunny Jacket",
+    "release_date": "2021-09-08",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Thanksgiving Rabbit",
+    "game_item_id": "Item_Jacket_RabbitC_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_RabbitC_01"
+  },
+  "tags": {
+    "description": "This is a short, quilted jacket with a hood and bunny ears. The jacket has a pastel, holographic effect and a fluffy white trim around the hood.",
+    "description_ko": "토끼 귀가 달린 후드가 달린 짧고 퀼팅된 재킷입니다. 재킷은 파스텔톤의 홀로그램 효과가 있으며 후드 주위에 푹신한 흰색 트림이 있습니다.",
+    "item_type": "jacket",
+    "color": "silver",
+    "secondary_colors": [
+      "blue",
+      "pink",
+      "purple",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "other",
+    "fit": "cropped",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fur",
+      "special"
+    ],
+    "texture": "fluffy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "padding",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:24:58.988Z"
+}

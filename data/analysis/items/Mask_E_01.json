@@ -1,0 +1,64 @@
+{
+  "item_id": "11070006",
+  "name": "Vintage Gas Mask",
+  "metadata": {
+    "item_id": "11070006",
+    "name": "Vintage Gas Mask",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "BOX6( MILITIA CRATE)",
+    "game_item_id": "Item_Mask_E_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_E_01"
+  },
+  "tags": {
+    "description": "The image shows a green military-style gas mask. It features a rounded facepiece with two circular lenses, a cylindrical filter attached to the bottom, and adjustable straps for securing it to the head.",
+    "description_ko": "이미지는 녹색 밀리터리 스타일의 방독면을 보여줍니다. 둥근 형태의 안면부와 두 개의 원형 렌즈, 하단에 부착된 원통형 필터, 머리에 고정할 수 있는 조절 가능한 스트랩이 특징입니다.",
+    "item_type": "gasmask",
+    "color": "green",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "horror",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:50:13.049Z"
+}

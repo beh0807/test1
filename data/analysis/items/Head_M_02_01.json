@@ -1,0 +1,67 @@
+{
+  "item_id": "11060121",
+  "name": "Large Brim Sun Hat",
+  "metadata": {
+    "item_id": "11060121",
+    "name": "Large Brim Sun Hat",
+    "release_date": "2021-07-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer",
+    "game_item_id": "Item_Head_M_02_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_M_02_01"
+  },
+  "tags": {
+    "description": "The image shows a beige straw hat with a wide brim, adorned with a gray band around the crown. Its design is simple and elegant, offering a classic look.",
+    "description_ko": "이미지는 넓은 챙이 달린 베이지색 밀짚모자를 보여주며, 왕관 주위에 회색 밴드로 장식되어 있습니다. 디자인은 단순하고 우아하며 클래식한 느낌을 줍니다.",
+    "item_type": "hat",
+    "color": "beige",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": null,
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "band"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "band",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:42:54.019Z"
+}

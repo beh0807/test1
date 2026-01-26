@@ -1,0 +1,58 @@
+{
+  "item_id": "11010083",
+  "name": "Long Sleeved Turtleneck (Burgundy)",
+  "metadata": {
+    "item_id": "11010083",
+    "name": "Long Sleeved Turtleneck (Burgundy)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "FALL 2018 CRATE",
+    "game_item_id": "Item_Body_J_03_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_J_03"
+  },
+  "tags": {
+    "description": "A red knit turtleneck shirt with long sleeves. The shirt has a slim fit and a soft, textured appearance, suitable for casual wear.",
+    "description_ko": "긴소매가 있는 빨간색 니트 터틀넥 셔츠입니다. 슬림핏에 부드러운 질감으로 캐주얼하게 입기 좋습니다.",
+    "item_type": "shirt",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "turtleneck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:34:11.266Z"
+}

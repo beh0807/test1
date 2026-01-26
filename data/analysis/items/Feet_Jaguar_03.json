@@ -1,0 +1,70 @@
+{
+  "item_id": "11030476",
+  "name": "Mr. Fix It Boots",
+  "metadata": {
+    "item_id": "11030476",
+    "name": "Mr. Fix It Boots",
+    "release_date": "2025-06-11",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2506 Service : Store",
+    "game_item_id": "Item_Feet_Jaguar_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Jaguar_03"
+  },
+  "tags": {
+    "description": "These are brown military-style boots with yellow and red laces. The boots have a thick, layered sole with a red stripe, and they appear worn and dirty.",
+    "description_ko": "노란색과 빨간색 끈이 달린 갈색 밀리터리 스타일 부츠입니다. 부츠는 빨간색 줄무늬가 있는 두꺼운 레이어드 밑창을 가지고 있으며, 낡고 더러워 보입니다.",
+    "item_type": "boots",
+    "color": "brown",
+    "secondary_colors": [
+      "red",
+      "white",
+      "yellow"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "dirty"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "dirty",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:59:58.220Z"
+}

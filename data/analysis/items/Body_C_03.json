@@ -1,0 +1,63 @@
+{
+  "item_id": "11010008",
+  "name": "Dirty Tank Top (Gray)",
+  "metadata": {
+    "item_id": "11010008",
+    "name": "Dirty Tank Top (Gray)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Used on XB/Pioneer crate",
+    "game_item_id": "Item_Body_C_03_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_C_03"
+  },
+  "tags": {
+    "description": "This is a worn, dark gray tank top with some discoloration. It also features a simple metal necklace with a golden pendant, suggesting a casual and slightly rugged style.",
+    "description_ko": "낡고 어두운 회색의 민소매 상의이며 약간의 변색이 있습니다. 또한 단순한 금속 목걸이와 금색 펜던트가 있어 캐주얼하고 약간 튼튼한 스타일을 연출합니다.",
+    "item_type": "tanktop",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "distressed"
+    ],
+    "accessory": [
+      "necklace"
+    ],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:28:30.342Z"
+}

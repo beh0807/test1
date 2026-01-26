@@ -1,0 +1,54 @@
+{
+  "item_id": "11050059",
+  "name": "Sosnovka Military Jacket",
+  "metadata": {
+    "item_id": "11050059",
+    "name": "Sosnovka Military Jacket",
+    "release_date": "2019-02-27",
+    "event_name": "",
+    "collection_name": "ranked",
+    "comment1": "Season 2 Reward",
+    "game_item_id": "Item_Jacket_Pilot_02_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Pilot_02"
+  },
+  "tags": {
+    "description": "This is a worn-looking beige jacket, likely leather, with a military-inspired style. It features a patch on the sleeve and multiple pockets, suggesting a rugged and functional design.",
+    "description_ko": "낡아 보이는 베이지색 재킷으로, 가죽 재질인 것 같으며 밀리터리 스타일에서 영감을 받았습니다. 소매에는 패치가 있고 여러 개의 주머니가 있어 튼튼하고 기능적인 디자인을 보여줍니다.",
+    "item_type": "jacket",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "patch",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:18:29.121Z"
+}

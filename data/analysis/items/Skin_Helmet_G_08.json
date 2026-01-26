@@ -1,0 +1,57 @@
+{
+  "item_id": "32031002",
+  "name": "Premiere Helmet (Level 3)",
+  "metadata": {
+    "item_id": "32031002",
+    "name": "Premiere Helmet (Level 3)",
+    "release_date": "2020-04-28",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "",
+    "game_item_id": "Item_Skin_Helmet_G_08_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_08"
+  },
+  "tags": {
+    "description": "A red PUBG combat helmet with a gray visor and the Nvidia GeForce logo on the side. The helmet has a worn, dirty texture, giving it a rugged and combat-ready appearance.",
+    "description_ko": "회색 바이저와 Nvidia GeForce 로고가 측면에 있는 빨간색 PUBG 전투 헬멧입니다. 헬멧은 낡고 더러운 질감으로 험준하고 전투 준비가 된 외관을 제공합니다.",
+    "item_type": "combat-helmet",
+    "color": "red",
+    "secondary_colors": [
+      "gray",
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:16:15.440Z"
+}

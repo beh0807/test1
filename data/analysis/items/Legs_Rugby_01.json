@@ -1,0 +1,59 @@
+{
+  "item_id": "11020323",
+  "name": "Desert Enforcer Pants",
+  "metadata": {
+    "item_id": "11020323",
+    "name": "Desert Enforcer Pants",
+    "release_date": "2022-07-13",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2207 Skin Workshop",
+    "game_item_id": "Item_Legs_Rugby_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Rugby_01"
+  },
+  "tags": {
+    "description": "Distressed dark gray cargo pants feature knee pads, various pockets, and a belt with a buckle, suggesting a rugged and practical design.",
+    "description_ko": "무릎 보호대, 다양한 포켓, 버클이 달린 벨트가 특징인 디스트레스 다크 그레이 카고 바지로, 튼튼하고 실용적인 디자인을 보여줍니다.",
+    "item_type": "cargo-pants",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "fabric",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "belt",
+      "buckle",
+      "padding",
+      "patch",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:20:12.511Z"
+}

@@ -1,0 +1,54 @@
+{
+  "item_id": "11040077",
+  "name": "Mint Chip Gloves",
+  "metadata": {
+    "item_id": "11040077",
+    "name": "Mint Chip Gloves",
+    "release_date": "2022-02-16",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2022 White Day",
+    "game_item_id": "Item_Hands_Sailor_03_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Sailor_03"
+  },
+  "tags": {
+    "description": "The image shows a pair of fingerless gloves. The gloves are teal with black trim and feature a button closure at the wrist. The gloves have a modern style and appear to be in new condition.",
+    "description_ko": "이미지에는 손가락이 없는 장갑 한 켤레가 있습니다. 장갑은 청록색이며 검은색 트림이 있고 손목에 버튼 잠금 장치가 있습니다. 장갑은 현대적인 스타일이며 새것과 같은 상태로 보입니다.",
+    "item_type": "gloves",
+    "color": "teal",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:07:38.590Z"
+}

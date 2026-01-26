@@ -1,0 +1,67 @@
+{
+  "item_id": "11020037",
+  "name": "ZeratoR's Pleated Skirt",
+  "metadata": {
+    "item_id": "11020037",
+    "name": "ZeratoR's Pleated Skirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Legs_BR07_ZeratoR_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR07_ZeratoR_01"
+  },
+  "tags": {
+    "description": "This is a grey pleated mini skirt with an all-over graphic pattern. It features a vibrant green trim at the hem, adding a pop of color.",
+    "description_ko": "전체적인 그래픽 패턴이 있는 회색 플리츠 미니스커트입니다. 밑단에 강렬한 녹색 트림이 있어 컬러감을 더했습니다.",
+    "item_type": "skirt",
+    "color": "gray",
+    "secondary_colors": [
+      "green"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "pleated"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "pleated",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:03:30.687Z"
+}

@@ -1,0 +1,68 @@
+{
+  "item_id": "11080103",
+  "name": "ZERO-G Medium Grade Specs",
+  "metadata": {
+    "item_id": "11080103",
+    "name": "ZERO-G Medium Grade Specs",
+    "release_date": "2024-09-04",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2409 SurvivorPass : Zero Gravity",
+    "game_item_id": "Item_Eyes_Rann_02_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Rann_02"
+  },
+  "tags": {
+    "description": "The image depicts a pair of futuristic, beige goggles with integrated headset. The goggles feature white graphic detailing and an attached silver and black headset.",
+    "description_ko": "이미지는 헤드셋이 통합된 미래적인 베이지색 고글을 묘사합니다. 고글은 흰색 그래픽 디테일과 부착된 은색 및 검은색 헤드셋이 특징입니다.",
+    "item_type": "goggles",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "orange",
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "special"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "integrated headset"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "integrated headset",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:05:35.374Z"
+}

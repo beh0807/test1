@@ -1,0 +1,55 @@
+{
+  "item_id": "11050086",
+  "name": "Badlands Leather Vest",
+  "metadata": {
+    "item_id": "11050086",
+    "name": "Badlands Leather Vest",
+    "release_date": "2019-10-23",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #5",
+    "game_item_id": "Item_Jacket_Hardy_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Hardy_01"
+  },
+  "tags": {
+    "description": "This is a gray leather vest with a red collar, featuring a front zipper closure, multiple visible seams and pockets. It has a rough texture and a rugged, combat-ready aesthetic.",
+    "description_ko": "레드 칼라가 돋보이는 회색 가죽 조끼입니다. 앞면 지퍼 잠금, 눈에 띄는 여러 개의 솔기 및 주머니가 특징입니다. 거친 질감과 튼튼하고 전투에 대비한 미학을 가지고 있습니다.",
+    "item_type": "vest",
+    "color": "gray",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "sleeveless",
+    "material": [
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:20:11.064Z"
+}

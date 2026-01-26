@@ -1,0 +1,52 @@
+{
+  "item_id": "11020440",
+  "name": "Blooming Blue Bikini Bottom",
+  "metadata": {
+    "item_id": "11020440",
+    "name": "Blooming Blue Bikini Bottom",
+    "release_date": "2024-07-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2407 Oriental Beachwear : Store",
+    "game_item_id": "Item_Legs_Swimsuit24_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Swimsuit24_01"
+  },
+  "tags": {
+    "description": "These are shorts with a white base color and a detailed blue floral pattern, trimmed with solid blue at the hem. The shorts have a comfortable, slightly loose fit.",
+    "description_ko": "흰색 바탕에 섬세한 파란색 꽃무늬가 있고, 밑단은 단색 파란색으로 장식된 반바지입니다. 편안하고 약간 넉넉한 핏입니다.",
+    "item_type": "shorts",
+    "color": "blue",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "floral",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:26:51.583Z"
+}

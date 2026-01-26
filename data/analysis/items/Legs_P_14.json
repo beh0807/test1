@@ -1,0 +1,72 @@
+{
+  "item_id": "11020166",
+  "name": "Her Galaxy Shorts",
+  "metadata": {
+    "item_id": "11020166",
+    "name": "Her Galaxy Shorts",
+    "release_date": "2020-07-22",
+    "event_name": "store",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #8",
+    "game_item_id": "Item_Legs_P_14_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_P_14"
+  },
+  "tags": {
+    "description": "The image showcases purple shorts with a pink waistband and trim. They feature a \"SPACE\" logo print and a drawstring, giving them a sporty casual look.",
+    "description_ko": "이미지는 핑크색 허리 밴드와 트림이 있는 보라색 반바지를 보여줍니다. \"SPACE\" 로고 프린트와 드로스트링이 있어 스포티한 캐주얼룩을 연출합니다.",
+    "item_type": "shorts",
+    "color": "purple",
+    "secondary_colors": [
+      "beige",
+      "pink"
+    ],
+    "palette": "muted",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "drawstring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "drawstring",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:11:09.934Z"
+}

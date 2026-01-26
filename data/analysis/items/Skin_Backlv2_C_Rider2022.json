@@ -1,0 +1,58 @@
+{
+  "item_id": "12032118",
+  "name": "Bunny Express Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032118",
+    "name": "Bunny Express Backpack (Level 2)",
+    "release_date": "2022-04-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2022-04 Mayday",
+    "game_item_id": "Item_Skin_Backlv2_C_Rider2022_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Backlv2_C_Rider2022"
+  },
+  "tags": {
+    "description": "This is a black backpack with orange accents and silver trim, featuring a 'Bunny Express' logo. The backpack has a boxy shape with padded shoulder straps and a reinforced structure.",
+    "description_ko": "'Bunny Express' 로고가 특징인 주황색 액센트와 은색 트림이 있는 검은색 백팩입니다. 이 백팩은 패딩 처리된 숄더 스트랩과 강화된 구조를 갖춘 박시한 모양입니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "orange",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:30:54.858Z"
+}

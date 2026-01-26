@@ -1,0 +1,65 @@
+{
+  "item_id": "11020475",
+  "name": "Minx Mandy's Shorts",
+  "metadata": {
+    "item_id": "11020475",
+    "name": "Minx Mandy's Shorts",
+    "release_date": "2025-03-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2503 Magical : Store",
+    "game_item_id": "Item_Legs_CatGirl_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_CatGirl_02"
+  },
+  "tags": {
+    "description": "These are light blue denim shorts with a yellow and dark yellow chevron striped waistband. They have a white lace trim at the hem and a black tail-like attachment at the back.",
+    "description_ko": "밝은 파란색 데님 반바지로 노란색과 진한 노란색 셰브론 스트라이프 허리 밴드가 있습니다. 밑단에 흰색 레이스 장식이 있고 뒤쪽에 검은색 꼬리 모양의 부착물이 있습니다.",
+    "item_type": "shorts",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "white",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:28:56.044Z"
+}

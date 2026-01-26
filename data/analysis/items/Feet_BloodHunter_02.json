@@ -1,0 +1,68 @@
+{
+  "item_id": "11030242",
+  "name": "Demon Hunter Boots",
+  "metadata": {
+    "item_id": "11030242",
+    "name": "Demon Hunter Boots",
+    "release_date": "2021-10-06",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2021",
+    "game_item_id": "Item_Feet_BloodHunter_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BloodHunter_02"
+  },
+  "tags": {
+    "description": "A pair of dark brown leather boots with knee-high shafts. They feature several straps with buckles, giving them a rugged and practical look.",
+    "description_ko": "무릎 높이의 어두운 갈색 가죽 부츠 한 켤레입니다. 버클이 달린 여러 개의 스트랩이 있어 튼튼하고 실용적인 느낌을 줍니다.",
+    "item_type": "boots",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "practical"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "practical",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:46:07.384Z"
+}

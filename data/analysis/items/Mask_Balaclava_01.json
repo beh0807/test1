@@ -1,0 +1,55 @@
+{
+  "item_id": "11070144",
+  "name": "W.I.A Hidden Pink Rabbit Balaclava",
+  "metadata": {
+    "item_id": "11070144",
+    "name": "W.I.A Hidden Pink Rabbit Balaclava",
+    "release_date": "2024-04-09",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration WIA",
+    "game_item_id": "Item_Mask_Balaclava_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Balaclava_01"
+  },
+  "tags": {
+    "description": "The item is a black knit balaclava with two long, light pink, plush bunny ears attached at the top. The balaclava has eye holes with decorative stitching around them.",
+    "description_ko": "이 아이템은 검은색 니트 바라클라바이며, 상단에 긴 연분홍색 봉제 토끼 귀가 두 개 달려 있습니다. 바라클라바에는 눈구멍이 있으며, 주변에 장식 스티칭이 있습니다.",
+    "item_type": "balaclava",
+    "color": "black",
+    "secondary_colors": [
+      "pink"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur",
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:58:37.190Z"
+}

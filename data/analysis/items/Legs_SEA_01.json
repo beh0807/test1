@@ -1,0 +1,70 @@
+{
+  "item_id": "31020046",
+  "name": "SEA Champ Training Pants",
+  "metadata": {
+    "item_id": "31020046",
+    "name": "SEA Champ Training Pants",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Legs_SEA_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_SEA_01"
+  },
+  "tags": {
+    "description": "These are black cropped trackpants featuring a PUBG logo on the left leg and a white stripe down the sides with repeating text. The pants have an elastic waistband and a loose fit.",
+    "description_ko": "왼쪽 다리에 PUBG 로고가 있고 옆면에 반복되는 텍스트가 있는 흰색 스트라이프가 있는 검은색 크롭 트랙팬츠입니다. 바지는 신축성 있는 허리 밴드와 루즈 핏을 가지고 있습니다.",
+    "item_type": "trackpants",
+    "color": "black",
+    "secondary_colors": [
+      "white",
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": "cropped",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:52:26.755Z"
+}

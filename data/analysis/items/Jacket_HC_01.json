@@ -1,0 +1,77 @@
+{
+  "item_id": "11050089",
+  "name": "Black Spider Leather Jacket",
+  "metadata": {
+    "item_id": "11050089",
+    "name": "Black Spider Leather Jacket",
+    "release_date": "2019-10-23",
+    "event_name": "",
+    "collection_name": "ranked",
+    "comment1": "Season #5",
+    "game_item_id": "Item_Jacket_HC_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_HC_01"
+  },
+  "tags": {
+    "description": "This is a black leather jacket with a punk style. It features a studded shoulder pad and wrist cuff, multiple buckles, and a faded, worn texture, creating a rugged and survival-ready appearance.",
+    "description_ko": "펑크 스타일의 검은색 가죽 재킷입니다. 스터드 장식의 어깨 패드와 손목 커프, 여러 개의 버클, 바래고 닳은 듯한 질감이 특징이며, 험악하고 생존에 적합한 외관을 연출합니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "buckle",
+      "pocket",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "shoulder pad"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "shoulder pad",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:20:22.572Z"
+}

@@ -1,0 +1,49 @@
+{
+  "item_id": "11080084",
+  "name": "Snow Slick Glasses",
+  "metadata": {
+    "item_id": "11080084",
+    "name": "Snow Slick Glasses",
+    "release_date": "2022-12-06",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survior Pass: Vikendi Reborn",
+    "game_item_id": "Item_Eyes_Winter_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Winter_01"
+  },
+  "tags": {
+    "description": "These are black-framed sunglasses with a rectangular lens shape. They feature a classic and understated design, suitable for everyday wear.",
+    "description_ko": "검정색 프레임에 직사각형 렌즈 모양의 선글라스입니다. 클래식하고 절제된 디자인으로 일상복에 적합합니다.",
+    "item_type": "sunglasses",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:04:35.731Z"
+}

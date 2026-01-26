@@ -1,0 +1,62 @@
+{
+  "item_id": "31020084",
+  "name": "6th Anniversary Shorts",
+  "metadata": {
+    "item_id": "31020084",
+    "name": "6th Anniversary Shorts",
+    "release_date": "2023-03-15",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "PHQ 6st Event",
+    "game_item_id": "Item_Legs_Julie_C_04_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Julie_C_04"
+  },
+  "tags": {
+    "description": "These are two-tone shorts with a beige high-waist and black shorts. They have a tan leather belt and suspender-like straps, along with a small pouch on the side and a metal ring hanging from the front.",
+    "description_ko": "베이지색 하이웨이스트와 검은색 반바지가 있는 투톤 반바지입니다. 황갈색 가죽 벨트와 멜빵 같은 스트랩이 있고, 옆면에 작은 파우치가 있으며, 앞면에 금속 링이 걸려 있습니다.",
+    "item_type": "shorts",
+    "color": "black",
+    "secondary_colors": [
+      "beige",
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle",
+      "built-in-belt",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:54:40.182Z"
+}

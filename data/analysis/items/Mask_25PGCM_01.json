@@ -1,0 +1,55 @@
+{
+  "item_id": "11070166",
+  "name": "PGC 2025 Night Vanguard Mask",
+  "metadata": {
+    "item_id": "11070166",
+    "name": "PGC 2025 Night Vanguard Mask",
+    "release_date": "2025-11-05",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2511 PGC : Pick'em",
+    "game_item_id": "Item_Mask_25PGCM_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_25PGCM_01"
+  },
+  "tags": {
+    "description": "This is a futuristic mask featuring a golden faceplate with a black, geometrically designed frame. The mask appears rigid and designed for combat.",
+    "description_ko": "미래적인 마스크로, 금색 얼굴판과 기하학적으로 디자인된 검은색 프레임이 특징입니다. 이 마스크는 딱딱하고 전투용으로 디자인된 것 같습니다.",
+    "item_type": "mask",
+    "color": "gold",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:59:49.404Z"
+}

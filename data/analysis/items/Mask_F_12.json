@@ -1,0 +1,51 @@
+{
+  "item_id": "31070024",
+  "name": "Cute Kitty Mask",
+  "metadata": {
+    "item_id": "31070024",
+    "name": "Cute Kitty Mask",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Gamer Community CN",
+    "game_item_id": "Item_Mask_F_12_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_F_12"
+  },
+  "tags": {
+    "description": "This is a light pink facemask with a cartoonish design featuring a protruding tongue on one side and a swirl where an eye would be on the other. It has black ear straps and a soft, fabric texture.",
+    "description_ko": "밝은 분홍색 마스크로, 한쪽에는 혀를 내민 만화 캐릭터 디자인이 있고 다른 쪽에는 눈이 있는 자리에 소용돌이 모양이 있습니다. 검은색 귀걸이가 달려 있고 부드러운 천 질감입니다.",
+    "item_type": "mask",
+    "color": "pink",
+    "secondary_colors": [],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:14:23.157Z"
+}

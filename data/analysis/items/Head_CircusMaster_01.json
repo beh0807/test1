@@ -1,0 +1,77 @@
+{
+  "item_id": "11060112",
+  "name": "Ringmaster's Tophat",
+  "metadata": {
+    "item_id": "11060112",
+    "name": "Ringmaster's Tophat",
+    "release_date": "2021-04-28",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Circus",
+    "game_item_id": "Item_Head_CircusMaster_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_CircusMaster_01"
+  },
+  "tags": {
+    "description": "A purple and gold top hat with triangle design. The gold trim features intricate patterns and jeweled accents, giving the hat a vintage or fantasy appearance.",
+    "description_ko": "보라색과 금색의 탑 햇으로 삼각형 디자인이 특징입니다. 금색 장식은 복잡한 패턴과 보석 장식으로 장식되어 있어 모자에 빈티지 또는 판타지 분위기를 더합니다.",
+    "item_type": "hat",
+    "color": "purple",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "formal",
+    "era": "vintage",
+    "formality": "formal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "trim"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "trim",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:42:27.210Z"
+}

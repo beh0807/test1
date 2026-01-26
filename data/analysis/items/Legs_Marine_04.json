@@ -1,0 +1,54 @@
+{
+  "item_id": "11020281",
+  "name": "Plaid Sugarplum Skirt",
+  "metadata": {
+    "item_id": "11020281",
+    "name": "Plaid Sugarplum Skirt",
+    "release_date": "2021-12-01",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Christmas 2021",
+    "game_item_id": "Item_Legs_Marine_04_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Marine_04"
+  },
+  "tags": {
+    "description": "This is a short red skirt featuring a plaid pattern with black, yellow, and white accents. It has a casual style and is appropriate for modern wear.",
+    "description_ko": "검정색, 노란색, 흰색 악센트가 있는 격자 무늬가 특징인 짧은 빨간색 스커트입니다. 캐주얼 스타일이며 현대적인 착용에 적합합니다.",
+    "item_type": "skirt",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "white",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "check",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:17:47.314Z"
+}

@@ -1,0 +1,80 @@
+{
+  "item_id": "11010496",
+  "name": "Phoenix Top",
+  "metadata": {
+    "item_id": "11010496",
+    "name": "Phoenix Top",
+    "release_date": "2023-01-18",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "SPRING FEST 2023: Skin Workshop",
+    "game_item_id": "Item_Body_Jujak_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Jujak_01"
+  },
+  "tags": {
+    "description": "A reddish-brown knit tank top with a high turtleneck collar, featuring a front zipper with a circular pull. The top has cutouts at the chest and comes with detached gold-colored metal arm cuffs, offering a futuristic and edgy look.",
+    "description_ko": "높은 터틀넥 칼라가 있는 적갈색 니트 탱크 탑으로, 원형 풀이 달린 전면 지퍼가 특징입니다. 가슴 부분에 컷아웃이 있고 분리 가능한 금색 금속 팔 커프스가 함께 제공되어 미래적이고 엣지있는 룩을 연출합니다.",
+    "item_type": "tanktop",
+    "color": "brown",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": "turtleneck",
+    "sleeve": "sleeveless",
+    "material": [
+      "knit",
+      "metal"
+    ],
+    "texture": "soft",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "cutout"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "removed",
+      "value": "null",
+      "from": "accessory",
+      "reason": "empty/none value"
+    },
+    {
+      "action": "moved",
+      "value": "futuristic",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "proposed",
+      "value": "cutout",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:52:43.340Z"
+}

@@ -1,0 +1,57 @@
+{
+  "item_id": "11080122",
+  "name": "Wild in Style Earrings",
+  "metadata": {
+    "item_id": "11080122",
+    "name": "Wild in Style Earrings",
+    "release_date": "2025-08-13",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2508 minority : Survivorpass",
+    "game_item_id": "Item_Eyes_NW_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_NW_01"
+  },
+  "tags": {
+    "description": "The image features two golden-colored goggles with a distinctive ribbed design. They give off a luxurious and somewhat retro vibe.",
+    "description_ko": "이미지는 독특한 골이 있는 디자인의 금색 고글 두 개를 특징으로 합니다. 고급스럽고 약간 복고풍의 분위기를 풍깁니다.",
+    "item_type": "goggles",
+    "color": "gold",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "retro",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:06:34.725Z"
+}

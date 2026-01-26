@@ -1,0 +1,57 @@
+{
+  "item_id": "31040023",
+  "name": "Happy 7th Anniversary Gloves",
+  "metadata": {
+    "item_id": "31040023",
+    "name": "Happy 7th Anniversary Gloves",
+    "release_date": "2024-03-13",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "2403 7th Anniversary : OES",
+    "game_item_id": "Item_Hands_E_10_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_E_10"
+  },
+  "tags": {
+    "description": "The image showcases a pair of gloves primarily colored in black and yellow, designed with padded sections and silver stripes. The gloves appear sturdy and well-made, indicating possible use in protective gear.",
+    "description_ko": "이미지에는 검정색과 노란색을 주요 색상으로 사용하여 패딩 처리된 부분과 은색 줄무늬로 디자인된 한 쌍의 장갑이 있습니다. 이 장갑은 튼튼하고 잘 만들어진 것으로 보이며 보호 장비에 사용될 가능성이 있음을 나타냅니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "silver",
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:00:20.032Z"
+}

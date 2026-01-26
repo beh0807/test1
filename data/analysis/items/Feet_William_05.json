@@ -1,0 +1,66 @@
+{
+  "item_id": "11030177",
+  "name": "Street Beat Shoes",
+  "metadata": {
+    "item_id": "11030177",
+    "name": "Street Beat Shoes",
+    "release_date": "2021-01-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "graffiti",
+    "game_item_id": "Item_Feet_William_05_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_William_05"
+  },
+  "tags": {
+    "description": "The image features a pair of well-worn sneakers in light blue and gray, accented with purple laces and sole trim. The shoes have a rugged, sporty look with a thick sole and durable construction.",
+    "description_ko": "이미지는 옅은 파란색과 회색으로 된 낡은 운동화 한 켤레를 보여줍니다. 보라색 끈과 밑창 장식이 포인트입니다. 이 신발은 두꺼운 밑창과 튼튼한 구조로 견고하고 스포티한 느낌을 줍니다.",
+    "item_type": "sneakers",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "purple"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": null,
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:42:19.768Z"
+}

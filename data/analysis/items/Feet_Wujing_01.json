@@ -1,0 +1,58 @@
+{
+  "item_id": "11030385",
+  "name": "Sha Wujing's Shoes",
+  "metadata": {
+    "item_id": "11030385",
+    "name": "Sha Wujing's Shoes",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : WORKSHOP",
+    "game_item_id": "Item_Feet_Wujing_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Wujing_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of futuristic sneakers in purple and black with a white sole. One sneaker has a coiled orange cord around the ankle, while the other is worn with a black sock featuring 'Journey' and 'Run Runner' texts.",
+    "description_ko": "이미지에는 흰색 밑창이 있는 보라색과 검은색의 미래적인 스니커즈 한 켤레가 있습니다. 한쪽 스니커즈는 발목에 오렌지색 코드가 감겨 있고 다른 스니커즈는 'Journey' 및 'Run Runner' 텍스트가 있는 검은색 양말과 함께 착용합니다.",
+    "item_type": "sneakers",
+    "color": "purple",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber",
+      "suede"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:54:40.723Z"
+}

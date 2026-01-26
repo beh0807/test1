@@ -1,0 +1,61 @@
+{
+  "item_id": "11020294",
+  "name": "Bad to the Bone Pants",
+  "metadata": {
+    "item_id": "11020294",
+    "name": "Bad to the Bone Pants",
+    "release_date": "2022-03-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survival Pass Punk Wave",
+    "game_item_id": "Item_Legs_Carol_04_C",
+    "category": "Multislot",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "Feet",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Carol_04"
+  },
+  "tags": {
+    "description": "These are black, slim-fit jeans with an attached holster on the left thigh and integrated knee pads. They feature a button-up fly and are accented with a studded belt.",
+    "description_ko": "왼쪽 허벅지에 부착된 홀스터와 통합된 무릎 보호대가 특징인 블랙 슬림핏 청바지입니다. 단추로 여미는 스타일이며 스터드 벨트로 포인트를 주었습니다.",
+    "item_type": "jeans",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "belt",
+      "buckle",
+      "built-in-belt",
+      "button",
+      "distressed",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:18:31.614Z"
+}

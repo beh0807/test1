@@ -1,0 +1,67 @@
+{
+  "item_id": "12032012",
+  "name": "Camouflage Resistance Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032012",
+    "name": "Camouflage Resistance Backpack (Level 3)",
+    "release_date": "2019-07-24",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #4",
+    "game_item_id": "Item_Skin_BackLV3_A_02_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLV3_A_02"
+  },
+  "tags": {
+    "description": "This is a military-style backpack with a camouflage pattern in shades of gray, black, and beige. It features multiple pockets and straps, with a sturdy, rugged design suitable for combat or survival situations.",
+    "description_ko": "이것은 회색, 검정색, 베이지색 음영으로 위장 패턴이 있는 밀리터리 스타일의 배낭입니다. 여러 개의 주머니와 스트랩이 있으며 전투나 생존 상황에 적합한 튼튼하고 견고한 디자인이 특징입니다.",
+    "item_type": "backpack",
+    "color": "gray",
+    "secondary_colors": [
+      "beige",
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "camouflage",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:24:33.958Z"
+}

@@ -1,0 +1,85 @@
+{
+  "item_id": "11050111",
+  "name": "Dinoland Apron (Green)",
+  "metadata": {
+    "item_id": "11050111",
+    "name": "Dinoland Apron (Green)",
+    "release_date": "2020-04-22",
+    "event_name": "survivorpass_console",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Jacket_Butcher_02_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Butcher_02"
+  },
+  "tags": {
+    "description": "This is a distressed 'Dino Land' worker's outfit featuring an orange, polka-dot top paired with a green apron and a brown belt. The outfit has a worn and dirty appearance, suggesting it's been used in a rugged environment.",
+    "description_ko": "이것은 'Dino Land' 직원의 옷으로, 오렌지색 물방울 무늬 상의와 녹색 앞치마, 갈색 벨트가 짝을 이루고 있습니다. 이 옷은 낡고 더러운 외관을 가지고 있어 험한 환경에서 사용되었음을 암시합니다.",
+    "color": "green",
+    "secondary_colors": [
+      "brown",
+      "orange"
+    ],
+    "palette": "muted",
+    "pattern": "dot",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "dirty"
+    ],
+    "item_type": [
+      "null"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "dirty",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "null",
+      "from": "item_type",
+      "reason": "not in item_type.Outer"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:21:40.523Z"
+}

@@ -1,0 +1,58 @@
+{
+  "item_id": "11010508",
+  "name": "Guilty as Charged Top",
+  "metadata": {
+    "item_id": "11010508",
+    "name": "Guilty as Charged Top",
+    "release_date": "2023-04-12",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass: Bank Robber",
+    "game_item_id": "Item_Body_Robberies_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Robberies_01"
+  },
+  "tags": {
+    "description": "This torso item features a black and white striped long-sleeve top with a black denim overall-style short romper. The romper has a 'GUILTY' print with numbers, distressed details, and button accents on the straps.",
+    "description_ko": "이 토르소 아이템은 검은색 데님 오버롤 스타일의 짧은 롬퍼와 함께 검은색과 흰색 줄무늬 긴소매 상의가 특징입니다. 롬퍼에는 숫자와 함께 'GUILTY' 프린트, 디스트레스 디테일 및 스트랩의 버튼 액센트가 있습니다.",
+    "item_type": "shirt",
+    "color": "black",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "denim",
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "distressed",
+      "print",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:52:57.978Z"
+}

@@ -1,0 +1,81 @@
+{
+  "item_id": "32031041",
+  "name": "Yellow Horns - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "32031041",
+    "name": "Yellow Horns - Helmet (Level 2)",
+    "release_date": "2024-09-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2409 CN",
+    "game_item_id": "Item_Skin_Helmet_F_51_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_51"
+  },
+  "tags": {
+    "description": "This is a blue denim helmet with yellow stripes and horns. It has a 'The Bison' logo on the side, white trim and straps, and is designed in a retro style.",
+    "description_ko": "노란색 줄무늬와 뿔이 달린 파란색 데님 헬멧입니다. 측면에 'The Bison' 로고가 있고, 흰색 트림과 스트랩이 있으며, 복고풍 스타일로 디자인되었습니다.",
+    "item_type": "helmet",
+    "color": "blue",
+    "secondary_colors": [
+      "white",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "rugged"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "horn"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "proposed",
+      "value": "horn",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:18:32.771Z"
+}

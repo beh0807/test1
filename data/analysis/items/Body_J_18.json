@@ -1,0 +1,50 @@
+{
+  "item_id": "11010437",
+  "name": "Sleek Punk Top",
+  "metadata": {
+    "item_id": "11010437",
+    "name": "Sleek Punk Top",
+    "release_date": "2022-03-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survival Pass Punk Wave",
+    "game_item_id": "Item_Body_J_18_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_J_18"
+  },
+  "tags": {
+    "description": "This is a long-sleeved black turtleneck top with a slim fit and a textured, woven appearance. The top appears to be in new condition and has a glossy look.",
+    "description_ko": "슬림핏의 질감 있는 짜임새가 특징인 블랙 터틀넥 긴팔 상의입니다. 새것과 같은 상태이며 광택이 있습니다.",
+    "item_type": "blouse",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "slim",
+    "neckline": "turtleneck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "glossy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:50:13.116Z"
+}

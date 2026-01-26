@@ -1,0 +1,69 @@
+{
+  "item_id": "12032239",
+  "name": "Tactical Rugged Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032239",
+    "name": "Tactical Rugged Backpack (Level 3)",
+    "release_date": "2024-12-04",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2412 TacticalMaid : Store",
+    "game_item_id": "Item_Skin_BackLv3_D_08_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_D_08"
+  },
+  "tags": {
+    "description": "This is a gray backpack with a distinctive design. It features a plaid-like pattern on the main body and straps with red and white stripes, accented by gold buckles. The front is adorned with a decorative lacing and a leather-like panel.",
+    "description_ko": "독특한 디자인의 회색 백팩입니다. 주요 몸체와 스트랩에는 체크무늬와 유사한 패턴이 있으며, 빨간색과 흰색 줄무늬가 있고 금색 버클로 강조되어 있습니다. 앞면은 장식적인 레이싱과 가죽 느낌의 패널로 장식되어 있습니다.",
+    "item_type": "backpack",
+    "color": "gray",
+    "secondary_colors": [
+      "gold",
+      "red",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:38:14.250Z"
+}

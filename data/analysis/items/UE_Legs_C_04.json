@@ -1,0 +1,57 @@
+{
+  "item_id": "1708013",
+  "name": "Combat Pants (Blue)",
+  "metadata": {
+    "item_id": "1708013",
+    "name": "Combat Pants (Blue)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "",
+    "game_item_id": "Item_UE_Legs_C_04_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "UE_Legs_C_04"
+  },
+  "tags": {
+    "description": "The image shows a pair of denim cargo pants in a muted blue color with a slim fit. The pants have a built-in black belt with a silver buckle and a pocket on the right thigh, giving them a utilitarian look.",
+    "description_ko": "이미지는 슬림핏의 차분한 블루 색상의 데님 카고 바지를 보여줍니다. 바지에는 은색 버클이 달린 검은색 벨트가 내장되어 있으며 오른쪽 허벅지에 주머니가 있어 실용적인 느낌을 줍니다.",
+    "item_type": "cargo-pants",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle",
+      "built-in-belt",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:43:37.637Z"
+}

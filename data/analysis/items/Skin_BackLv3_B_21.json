@@ -1,0 +1,88 @@
+{
+  "item_id": "12032247",
+  "name": "Mindy Loves Mandy Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032247",
+    "name": "Mindy Loves Mandy Backpack (Level 3)",
+    "release_date": "2025-03-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2503 Magical : Store",
+    "game_item_id": "Item_Skin_BackLv3_B_21_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_B_21"
+  },
+  "tags": {
+    "description": "This is a pink backpack designed with a cute and playful aesthetic. It features a large bow with a bell, lace-up detailing on the front, and gold star accents, giving it a fantasy and stylish appearance.",
+    "description_ko": "귀엽고 장난기 넘치는 미학으로 디자인된 핑크색 백팩입니다. 큰 리본과 종, 앞면의 레이스업 디테일, 금색 별 장식이 특징이며 판타지적이면서도 스타일리시한 느낌을 줍니다.",
+    "item_type": "backpack",
+    "color": "pink",
+    "secondary_colors": [
+      "gold",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "lace",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful"
+    ],
+    "accessory": [
+      "bow",
+      "bell"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "bow",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "bell",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:38:43.395Z"
+}

@@ -1,0 +1,55 @@
+{
+  "item_id": "31050079",
+  "name": "Bilibili Biker Jacket",
+  "metadata": {
+    "item_id": "31050079",
+    "name": "Bilibili Biker Jacket",
+    "release_date": "2021-02-09",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Jiscar",
+    "game_item_id": "Item_Jacket_Jiscar_09_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Jiscar_09"
+  },
+  "tags": {
+    "description": "This is a light blue and white bomber jacket from PUBG Battlegrounds. It features a white lower section with a circuit board pattern and a blue top section, adorned with the game's logo on the back and a cartoon TV with the word \"LIVE\".",
+    "description_ko": "이 제품은 PUBG 배틀그라운드의 라이트 블루 및 화이트 봄버 재킷입니다. 하단은 흰색 바탕에 회로 기판 패턴이 있고 상단은 파란색이며, 뒷면에는 게임 로고와 \"LIVE\"라는 단어가 있는 만화 TV가 장식되어 있습니다.",
+    "item_type": "jacket",
+    "color": "blue",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "pocket",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:05:29.293Z"
+}

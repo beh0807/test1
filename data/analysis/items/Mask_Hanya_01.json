@@ -1,0 +1,79 @@
+{
+  "item_id": "11070162",
+  "name": "Blood Demon Mask",
+  "metadata": {
+    "item_id": "11070162",
+    "name": "Blood Demon Mask",
+    "release_date": "2025-05-14",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2505 AsianDemon : SurvivorPass",
+    "game_item_id": "Item_Mask_Hanya_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Hanya_01"
+  },
+  "tags": {
+    "description": "A red Oni mask with protruding horns and sharp teeth, designed in a polygonal style. It has a fierce expression and a dark, dramatic look.",
+    "description_ko": "뿔과 날카로운 이빨이 돋보이는 빨간색 도깨비 마스크로, 다각형 스타일로 디자인되었습니다. 험악한 표정과 어둡고 극적인 외관이 특징입니다.",
+    "item_type": "mask",
+    "color": "red",
+    "secondary_colors": [
+      "beige",
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "scary"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "horns"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "horns",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:59:36.994Z"
+}

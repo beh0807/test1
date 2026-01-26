@@ -1,0 +1,81 @@
+{
+  "item_id": "11010695",
+  "name": "Suave Charismatic Shirt",
+  "metadata": {
+    "item_id": "11010695",
+    "name": "Suave Charismatic Shirt",
+    "release_date": "2026-01-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2601 Elegance : Store",
+    "game_item_id": "Item_Body_DukeBlouse_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_DukeBlouse_01"
+  },
+  "tags": {
+    "description": "This is a silver shirt with long sleeves and a prominent frill down the front. It has a black collar and what appears to be a loosely tied scarf or necktie, giving it a retro or stage performer look.",
+    "description_ko": "이 셔츠는 긴소매의 은색 셔츠로, 앞면에 눈에 띄는 프릴이 달려 있습니다. 검은색 칼라와 느슨하게 묶은 스카프 또는 넥타이처럼 보이는 것이 있어 복고풍 또는 무대 공연자 스타일을 연출합니다.",
+    "item_type": "shirt",
+    "color": "silver",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "satin"
+    ],
+    "texture": "glossy",
+    "style": "formal",
+    "era": "retro",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "frill"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "stage"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "stage",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:01:17.969Z"
+}

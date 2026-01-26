@@ -1,0 +1,51 @@
+{
+  "item_id": "11060019",
+  "name": "Bloody Nurse Cap",
+  "metadata": {
+    "item_id": "11060019",
+    "name": "Bloody Nurse Cap",
+    "release_date": "2018-10-24",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2018",
+    "game_item_id": "Item_Head_NS_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_NS_01"
+  },
+  "tags": {
+    "description": "The image showcases a bloody white hood. The hood has an off-white fabric with smeared and splattered bloodstains, giving it a horror-themed appearance.",
+    "description_ko": "이미지는 피투성이의 흰색 두건을 보여줍니다. 두건은 얼룩진 핏자국이 묻은 흰색 원단으로 만들어져 공포 테마의 느낌을 줍니다.",
+    "item_type": "hood",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "bloody",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:37:25.043Z"
+}

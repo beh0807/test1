@@ -1,0 +1,63 @@
+{
+  "item_id": "11030338",
+  "name": "Lucky Bandit Shoes",
+  "metadata": {
+    "item_id": "11030338",
+    "name": "Lucky Bandit Shoes",
+    "release_date": "2023-04-12",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass: Bank Robber",
+    "game_item_id": "Item_Feet_RobMan_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_RobMan_01"
+  },
+  "tags": {
+    "description": "A pair of brown leather dress shoes with black socks. The shoes have a classic, formal style and appear to be in good condition.",
+    "description_ko": "검은색 양말과 함께 갈색 가죽 드레스 슈즈 한 켤레입니다. 클래식하고 포멀한 스타일의 신발이며 상태가 양호해 보입니다.",
+    "item_type": "shoes",
+    "color": "brown",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "formal",
+    "condition": "normal",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:51:46.153Z"
+}

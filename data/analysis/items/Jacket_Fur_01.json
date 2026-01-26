@@ -1,0 +1,52 @@
+{
+  "item_id": "11050047",
+  "name": "Heavy Fur Coat (Striped)",
+  "metadata": {
+    "item_id": "11050047",
+    "name": "Heavy Fur Coat (Striped)",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Jacket_Fur_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Fur_01"
+  },
+  "tags": {
+    "description": "This is a brown fur coat featuring long sleeves and a hood. The coat appears fluffy and soft, suggesting warmth and comfort.",
+    "description_ko": "긴 소매와 후드가 달린 갈색 모피 코트입니다. 코트는 푹신하고 부드러워 보이며 따뜻함과 편안함을 제공합니다.",
+    "item_type": "coat",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "oversized",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:17:50.167Z"
+}

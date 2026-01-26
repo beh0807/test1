@@ -1,0 +1,70 @@
+{
+  "item_id": "11030033",
+  "name": "Felt Winter Boots (Brown)",
+  "metadata": {
+    "item_id": "11030033",
+    "name": "Felt Winter Boots (Brown)",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Feet_Russia_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Russia_02"
+  },
+  "tags": {
+    "description": "The image shows a pair of worn, brown, knee-high boots with fur trim at the top. The boots appear to be made of leather and have a thick, possibly rubber, sole.",
+    "description_ko": "이미지는 낡은 갈색 무릎 높이의 부츠 한 켤레를 보여줍니다. 부츠는 가죽으로 만들어진 것으로 보이며 두꺼운 고무 밑창이 있습니다.",
+    "item_type": "boots",
+    "color": "brown",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur",
+      "leather",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "fur trim"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "fur trim",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:34:02.884Z"
+}

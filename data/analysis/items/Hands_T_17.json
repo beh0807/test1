@@ -1,0 +1,56 @@
+{
+  "item_id": "31040020",
+  "name": "Red Velvet Survivor Gloves",
+  "metadata": {
+    "item_id": "31040020",
+    "name": "Red Velvet Survivor Gloves",
+    "release_date": "2023-09-06",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2309 OES",
+    "game_item_id": "Item_Hands_T_17_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_T_17"
+  },
+  "tags": {
+    "description": "The image showcases a pair of gloves in dark red and black. The right glove features a red leather palm and fingers with black, armored knuckle and finger protectors. The left glove is plain dark red leather.",
+    "description_ko": "이미지는 짙은 빨간색과 검은색 장갑 한 켤레를 보여줍니다. 오른쪽 장갑은 빨간색 가죽 손바닥과 손가락이 특징이며 검은색 갑옷 너클과 손가락 보호대가 있습니다. 왼쪽 장갑은 평범한 짙은 빨간색 가죽입니다.",
+    "item_type": "gloves",
+    "color": "red",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:00:09.179Z"
+}

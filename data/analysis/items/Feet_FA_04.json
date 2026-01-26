@@ -1,0 +1,68 @@
+{
+  "item_id": "11030181",
+  "name": "Sweet Flats",
+  "metadata": {
+    "item_id": "11030181",
+    "name": "Sweet Flats",
+    "release_date": "2021-02-09",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "WhiteDay",
+    "game_item_id": "Item_Feet_FA_04_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_FA_04"
+  },
+  "tags": {
+    "description": "These are a pair of pink shoes with a distinctive checkered pattern. They have a low heel and a glossy finish, giving them a retro and formal appearance.",
+    "description_ko": "체크무늬가 돋보이는 핑크색 신발 한 켤레입니다. 낮은 굽과 광택 마감으로 복고풍의 격식 있는 느낌을 줍니다.",
+    "item_type": "shoes",
+    "color": "pink",
+    "secondary_colors": [
+      "black",
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "retro",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:42:33.678Z"
+}

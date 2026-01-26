@@ -1,0 +1,56 @@
+{
+  "item_id": "11030208",
+  "name": "Dinoland Mascot Feet (Blue)",
+  "metadata": {
+    "item_id": "11030208",
+    "name": "Dinoland Mascot Feet (Blue)",
+    "release_date": "2021-07-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN PC Cafe Event",
+    "game_item_id": "Item_Feet_Dino_05_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Dino_05"
+  },
+  "tags": {
+    "description": "These are light blue monstrous claw-shaped footwear with white claws. They appear padded and potentially offer some protection.",
+    "description_ko": "밝은 파란색의 괴물 발톱 모양 신발로, 흰색 발톱이 달려 있습니다. 패딩 처리되어 있으며 어느 정도의 보호 기능을 제공할 수 있습니다.",
+    "item_type": "shoes",
+    "color": "blue",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:44:09.912Z"
+}

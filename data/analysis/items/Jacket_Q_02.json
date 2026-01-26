@@ -1,0 +1,59 @@
+{
+  "item_id": "31050024",
+  "name": "Connect Camo Jacket",
+  "metadata": {
+    "item_id": "31050024",
+    "name": "Connect Camo Jacket",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Gamescom 2018",
+    "game_item_id": "Item_Jacket_Q_02_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Q_02"
+  },
+  "tags": {
+    "description": "This is a black windbreaker jacket with digital camouflage detailing on the upper chest and shoulders. It features red accents, long sleeves with red stripes, a hood, and a front pocket, suggesting a modern, street style garment.",
+    "description_ko": "이것은 검은색 윈드브레이커 재킷으로, 가슴과 어깨 윗부분에 디지털 위장 무늬 디테일이 있습니다. 빨간색 액센트, 빨간색 줄무늬가 있는 긴 소매, 후드 및 앞면 포켓이 특징이며, 현대적인 스트리트 스타일 의류임을 암시합니다.",
+    "item_type": "windbreaker",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "camouflage",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:02:10.180Z"
+}

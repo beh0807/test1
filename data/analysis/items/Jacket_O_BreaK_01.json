@@ -1,0 +1,65 @@
+{
+  "item_id": "11050094",
+  "name": "BreaK's Hoodie",
+  "metadata": {
+    "item_id": "11050094",
+    "name": "BreaK's Hoodie",
+    "release_date": "2019-11-20",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Jacket_O_BreaK_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_O_BreaK_01"
+  },
+  "tags": {
+    "description": "This is a black zip-up hoodie with a striking graphic print on the front. The print features a stylized bear with yellow and orange gradient, and other geometric shapes. The sleeves also have similar smaller graphic elements on the cuffs.",
+    "description_ko": "전면에 인상적인 그래픽 프린트가 있는 검은색 지퍼업 후드티입니다. 프린트는 노란색과 주황색 그라데이션이 있는 스타일화된 곰과 다른 기하학적 모양을 특징으로 합니다. 소매에도 커프에 유사한 더 작은 그래픽 요소가 있습니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [
+      "orange",
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "three-quarter",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "print",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:20:40.075Z"
+}

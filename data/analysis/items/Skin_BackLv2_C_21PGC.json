@@ -1,0 +1,71 @@
+{
+  "item_id": "12032101",
+  "name": "PGC 2021 Contingent Chaos Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032101",
+    "name": "PGC 2021 Contingent Chaos Backpack (Level 2)",
+    "release_date": "2021-11-03",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PGC 2021",
+    "game_item_id": "Item_Skin_BackLv2_C_21PGC_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_C_21PGC"
+  },
+  "tags": {
+    "description": "This is a black and white backpack with gold accents. The white flap has a gold geometric swirl, and the black areas are patterned with gold lines in an art deco style. It has multiple straps and a small tag on the front.",
+    "description_ko": "금색 장식이 있는 검은색과 흰색 배낭입니다. 흰색 덮개에는 금색 기하학적 소용돌이가 있고 검은색 영역은 아르데코 스타일의 금색 선으로 패턴화되어 있습니다. 여러 개의 스트랩과 전면에 작은 태그가 있습니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "gold",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:29:54.767Z"
+}

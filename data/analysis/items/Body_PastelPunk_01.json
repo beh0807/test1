@@ -1,0 +1,65 @@
+{
+  "item_id": "11010593",
+  "name": "Not in the Mood Shirt and Shorts",
+  "metadata": {
+    "item_id": "11010593",
+    "name": "Not in the Mood Shirt and Shorts",
+    "release_date": "2024-06-12",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "SurvivorPass : Grunge Queen",
+    "game_item_id": "Item_Body_PastelPunk_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_PastelPunk_01"
+  },
+  "tags": {
+    "description": "A gray tank top featuring a \"Rest in Love Streetwear\" graphic and worn with a black choker necklace with key pendant. The outfit is completed with pink and black plaid shorts.",
+    "description_ko": "\"Rest in Love Streetwear\" 그래픽이 특징인 회색 탱크탑과 키 펜던트가 달린 검은색 초커 목걸이가 함께 착용되었습니다. 핑크색과 검은색 격자 무늬 반바지로 의상이 완성되었습니다.",
+    "item_type": "tanktop",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "pink"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [
+      "necklace"
+    ],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:57:32.519Z"
+}

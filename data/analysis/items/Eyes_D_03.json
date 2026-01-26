@@ -1,0 +1,50 @@
+{
+  "item_id": "11080006",
+  "name": "Protective Glasses",
+  "metadata": {
+    "item_id": "11080006",
+    "name": "Protective Glasses",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box1",
+    "game_item_id": "Item_Eyes_D_03_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_D_03"
+  },
+  "tags": {
+    "description": "These are red-framed sunglasses with dark lenses. They have a slightly futuristic look with their thin, angular frame and dark tint.",
+    "description_ko": "어두운 렌즈가 달린 빨간색 프레임 선글라스입니다. 얇고 각진 프레임과 어두운 색조로 약간 미래적인 느낌을 줍니다.",
+    "item_type": "sunglasses",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:00:37.463Z"
+}

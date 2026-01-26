@@ -1,0 +1,58 @@
+{
+  "item_id": "11030261",
+  "name": "RYAN's Slippers",
+  "metadata": {
+    "item_id": "11030261",
+    "name": "RYAN's Slippers",
+    "release_date": "2021-12-01",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "KAKAO FRIENDS",
+    "game_item_id": "Item_Feet_Ryan_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Ryan_01"
+  },
+  "tags": {
+    "description": "A pair of orange slippers designed to resemble a bear's face with small ears, black eyes, a thick eyebrow, and a white muzzle. The slippers have a soft, textured appearance.",
+    "description_ko": "작은 귀, 검은 눈, 굵은 눈썹, 흰색 총구를 가진 곰의 얼굴을 닮은 디자인의 주황색 슬리퍼 한 켤레입니다. 슬리퍼는 부드러운 질감 있는 외관을 가지고 있습니다.",
+    "item_type": "sandals",
+    "color": "orange",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:47:13.731Z"
+}

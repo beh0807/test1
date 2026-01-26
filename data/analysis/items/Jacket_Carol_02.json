@@ -1,0 +1,74 @@
+{
+  "item_id": "11050387",
+  "name": "Snowbound Jacket",
+  "metadata": {
+    "item_id": "11050387",
+    "name": "Snowbound Jacket",
+    "release_date": "2025-12-03",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2512 Erangel Subzero : SurvivorPass",
+    "game_item_id": "Item_Jacket_Carol_02_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Carol_02"
+  },
+  "tags": {
+    "description": "This is a navy blue quilted jacket with black leather shoulder pads and wrist straps. The jacket has a high collar, long sleeves, and a unique harness-like strap system across the chest, giving it a sci-fi military look.",
+    "description_ko": "검은색 가죽 숄더 패드와 손목 스트랩이 있는 남색 퀼트 재킷입니다. 재킷은 하이 칼라, 긴 소매, 가슴을 가로지르는 독특한 하니스 스타일 스트랩 시스템이 있어 SF 밀리터리룩을 연출합니다.",
+    "item_type": "jacket",
+    "color": "blue",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "buckle",
+      "padding",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "quilted"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "quilted",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:35:56.025Z"
+}

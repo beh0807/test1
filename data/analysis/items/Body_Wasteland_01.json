@@ -1,0 +1,71 @@
+{
+  "item_id": "11010461",
+  "name": "Wasteland Top",
+  "metadata": {
+    "item_id": "11010461",
+    "name": "Wasteland Top",
+    "release_date": "2022-07-13",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Deston Pass",
+    "game_item_id": "Item_Body_Wasteland_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Wasteland_01"
+  },
+  "tags": {
+    "description": "This is a dark gray and gold armored vest with metal accents, chains, and a red hook. It is accessorized with wristbands and has a worn, rugged appearance, indicative of a combat-heavy environment.",
+    "description_ko": "진회색과 금색 갑옷 조끼로, 금속 장식, 체인, 빨간색 후크가 달려 있습니다. 팔찌로 장식되어 있으며 전투가 심한 환경을 나타내는 닳고 험한 외관을 가지고 있습니다.",
+    "item_type": "tanktop",
+    "color": "gray",
+    "secondary_colors": [
+      "gold",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "padding",
+      "rivet"
+    ],
+    "accessory": [
+      "band",
+      "chain"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:51:04.051Z"
+}

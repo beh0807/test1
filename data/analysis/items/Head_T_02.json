@@ -1,0 +1,64 @@
+{
+  "item_id": "11060044",
+  "name": "Swashbuckler Bandana",
+  "metadata": {
+    "item_id": "11060044",
+    "name": "Swashbuckler Bandana",
+    "release_date": "2019-09-25",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2019",
+    "game_item_id": "Item_Head_T_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_T_02"
+  },
+  "tags": {
+    "description": "A red bandana with a dark red map-like pattern printed on it, featuring metal hoops as a decorative element. It has a casual, worn look, suggesting a rugged or survival style.",
+    "description_ko": "어두운 빨간색 지도 모양 패턴이 프린트된 빨간색 반다나이며, 금속 후프가 장식 요소로 사용되었습니다. 캐주얼하고 낡은 느낌으로, 거칠거나 생존 스타일을 암시합니다.",
+    "item_type": "bandana",
+    "color": "red",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:38:45.159Z"
+}

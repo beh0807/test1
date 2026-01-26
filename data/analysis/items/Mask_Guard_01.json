@@ -1,0 +1,64 @@
+{
+  "item_id": "11070077",
+  "name": "King's Guard Mask",
+  "metadata": {
+    "item_id": "11070077",
+    "name": "King's Guard Mask",
+    "release_date": "2021-01-13",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "King and Guard",
+    "game_item_id": "Item_Mask_Guard_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Guard_01"
+  },
+  "tags": {
+    "description": "A silver-colored mask with a smiling face, featuring decorative cutouts around the eyes and mouth to create the smile effect. It has a floral emblem on its forehead and two dangling rope-like tassels on either side of the mask.",
+    "description_ko": "웃는 얼굴 모양을 한 은색 마스크로, 눈과 입 주위에 장식적인 컷아웃이 있어 미소 효과를 연출합니다. 이마에는 꽃무늬 문양이 있고 마스크 양쪽에는 로프 모양의 술 두 개가 매달려 있습니다.",
+    "item_type": "mask",
+    "color": "silver",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "scary",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "tassel"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "tassel",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:54:07.699Z"
+}

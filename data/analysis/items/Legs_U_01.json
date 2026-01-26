@@ -1,0 +1,54 @@
+{
+  "item_id": "11020047",
+  "name": "Born to Survive Shorts",
+  "metadata": {
+    "item_id": "11020047",
+    "name": "Born to Survive Shorts",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "FALL 2018 CRATE",
+    "game_item_id": "Item_Legs_U_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_U_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of dark gray sports shorts with attached black leggings. The shorts have an orange graphic design on the side, featuring the words \"BORN TO SURVIVE\" and arrow motifs.",
+    "description_ko": "이미지에는 검은색 레깅스가 부착된 어두운 회색 스포츠 반바지가 있습니다. 반바지 옆면에는 \"BORN TO SURVIVE\"라는 문구와 화살표 모티프가 특징인 주황색 그래픽 디자인이 있습니다.",
+    "item_type": "leggings",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "orange"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:04:04.892Z"
+}

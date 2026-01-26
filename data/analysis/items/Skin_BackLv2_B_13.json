@@ -1,0 +1,67 @@
+{
+  "item_id": "12032259",
+  "name": "PNC 2025 Power Up Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032259",
+    "name": "PNC 2025 Power Up Backpack (Level 2)",
+    "release_date": "2025-07-09",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2507 PNC : Pick'em",
+    "game_item_id": "Item_Skin_BackLv2_B_13_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_B_13"
+  },
+  "tags": {
+    "description": "This is a purple and grey PUBG backpack with an orange accent. It features a geometric pattern and a logo. It has a buckle, straps, and zippers.",
+    "description_ko": "보라색과 회색이 섞인 PUBG 백팩으로, 주황색 액센트가 특징입니다. 기하학적 패턴과 로고가 있으며, 버클, 스트랩, 지퍼가 있습니다.",
+    "item_type": "backpack",
+    "color": "purple",
+    "secondary_colors": [
+      "grey",
+      "orange"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:39:26.969Z"
+}

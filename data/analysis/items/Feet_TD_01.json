@@ -1,0 +1,54 @@
+{
+  "item_id": "11030071",
+  "name": "Metallic Boots (Silver)",
+  "metadata": {
+    "item_id": "11030071",
+    "name": "Metallic Boots (Silver)",
+    "release_date": "2019-08-27",
+    "event_name": "store",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #4",
+    "game_item_id": "Item_Feet_TD_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_TD_01"
+  },
+  "tags": {
+    "description": "The image features a pair of silver ankle boots with a rugged style. They have a lace-up closure, a chunky heel with a textured design, and a thick, light brown sole.",
+    "description_ko": "이미지는 튼튼한 스타일의 은색 앵클 부츠 한 켤레를 보여줍니다. 끈으로 묶는 형태이며, 질감 있는 디자인의 두툼한 힐과 두꺼운 밝은 갈색 밑창이 특징입니다.",
+    "item_type": "boots",
+    "color": "silver",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:36:18.696Z"
+}

@@ -1,0 +1,52 @@
+{
+  "item_id": "11030244",
+  "name": "Silent Knight Boots",
+  "metadata": {
+    "item_id": "11030244",
+    "name": "Silent Knight Boots",
+    "release_date": "2021-10-06",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2021",
+    "game_item_id": "Item_Feet_IronHead_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_IronHead_02"
+  },
+  "tags": {
+    "description": "These are a pair of brown leather knee-high boots with lace-up detailing. They appear to be worn and have a vintage style.",
+    "description_ko": "레이스업 디테일이 있는 갈색 가죽 니하이 부츠 한 켤레입니다. 낡아 보이며 빈티지 스타일입니다.",
+    "item_type": "boots",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:46:13.677Z"
+}

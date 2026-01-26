@@ -1,0 +1,88 @@
+{
+  "item_id": "11060240",
+  "name": "G-DRAGON's Stage Crown",
+  "metadata": {
+    "item_id": "11060240",
+    "name": "G-DRAGON's Stage Crown",
+    "release_date": "2025-09-10",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration G-Dragon",
+    "game_item_id": "Item_Head_POW_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_POW_01"
+  },
+  "tags": {
+    "description": "A red and silver crown adorned with gemstones and floral accents, suggesting a regal or fantasy-themed accessory, with a decorative, ornamental design.",
+    "description_ko": "보석과 꽃무늬 장식으로 장식된 빨간색과 은색 왕관으로, 왕족 또는 판타지 테마 액세서리를 연상시키며 장식적인 디자인이 돋보입니다.",
+    "color": "red",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "bright",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "enamel",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "fantasy",
+    "era": "medieval",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "decorative",
+      "regal"
+    ],
+    "feature": [
+      "gemstone"
+    ],
+    "item_type": [
+      "crown"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "decorative",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "regal",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "gemstone",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "crown",
+      "from": "item_type",
+      "reason": "not in item_type.Head"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:48:40.451Z"
+}

@@ -1,0 +1,53 @@
+{
+  "item_id": "11050301",
+  "name": "Zhu Bajie's Jacket",
+  "metadata": {
+    "item_id": "11050301",
+    "name": "Zhu Bajie's Jacket",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : WORKSHOP",
+    "game_item_id": "Item_Jacket_Bajie_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Bajie_01"
+  },
+  "tags": {
+    "description": "This is a yellow vinyl trench coat. It features decorative sword-shaped toggles, a waist belt, and a glossy texture, presenting a stylish yet unusual outerwear option.",
+    "description_ko": "노란색 비닐 트렌치 코트입니다. 장식용 칼 모양 토글, 허리 벨트, 광택 있는 질감이 특징이며, 스타일리시하면서도 특이한 외투 옵션을 제공합니다.",
+    "item_type": "coat",
+    "color": "yellow",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "vinyl"
+    ],
+    "texture": "glossy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:31:25.355Z"
+}

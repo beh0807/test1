@@ -1,0 +1,55 @@
+{
+  "item_id": "11050334",
+  "name": "Fuzzy Friends Hoodie (Blue)",
+  "metadata": {
+    "item_id": "11050334",
+    "name": "Fuzzy Friends Hoodie (Blue)",
+    "release_date": "2024-10-10",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2410 SurvivorPass : Bedtime Beasts",
+    "game_item_id": "Item_Jacket_HoodiePajama_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_HoodiePajama_01"
+  },
+  "tags": {
+    "description": "This is a white and blue hooded outer garment made of a fluffy material. It features long sleeves with blue cuffs, a blue ribbon at the neck, and pointed ears on the hood, giving it a cute, animal-like appearance.",
+    "description_ko": "폭신한 소재로 만들어진 흰색과 파란색 후드 아우터입니다. 파란색 커프스가 있는 긴 소매, 목 부분에 파란색 리본, 후드에 뾰족한 귀가 달려 있어 귀여운 동물 같은 느낌을 줍니다.",
+    "item_type": "coat",
+    "color": "white",
+    "secondary_colors": [
+      "blue"
+    ],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": "oversized",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:33:15.439Z"
+}

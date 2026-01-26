@@ -1,0 +1,73 @@
+{
+  "item_id": "11010415",
+  "name": "Crimson Hex's Top",
+  "metadata": {
+    "item_id": "11010415",
+    "name": "Crimson Hex's Top",
+    "release_date": "2021-11-03",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Black Friday",
+    "game_item_id": "Item_Body_P_03_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_P_03"
+  },
+  "tags": {
+    "description": "This is a red leather corset top with black side panels, featuring a lace-up front and studded detailing along the straps and bust line. The corset has a rigid, structured look, designed for a slim fit.",
+    "description_ko": "레이스업 앞면과 스트랩 및 가슴 라인을 따라 스터드 장식이 있는 검은색 측면 패널이 있는 빨간색 가죽 코르셋 탑입니다. 코르셋은 슬림핏을 위해 디자인된 견고하고 구조적인 외관을 가지고 있습니다.",
+    "item_type": "blouse",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "silver"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": "sleeveless",
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:49:22.557Z"
+}

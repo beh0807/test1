@@ -1,0 +1,76 @@
+{
+  "item_id": "11010552",
+  "name": "Forbidden Flare Dress",
+  "metadata": {
+    "item_id": "11010552",
+    "name": "Forbidden Flare Dress",
+    "release_date": "2023-12-06",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Rondo",
+    "game_item_id": "Item_Body_CNonePiece_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_CNonePiece_01"
+  },
+  "tags": {
+    "description": "This is a navy blue halter-style dress with a high collar and silver trim. It features a traditional Chinese knot closure and decorative side slits revealing a floral-patterned fabric underneath.",
+    "description_ko": "하이 칼라와 은색 트림이 있는 네이비 블루 홀터 스타일 드레스입니다. 전통적인 중국 매듭 클로저와 꽃무늬 원단이 드러나는 장식적인 옆트임이 특징입니다.",
+    "item_type": "dress",
+    "color": "navy",
+    "secondary_colors": [
+      "beige",
+      "gold",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "floral",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "trim"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "trim",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:56:01.618Z"
+}

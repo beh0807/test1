@@ -1,0 +1,53 @@
+{
+  "item_id": "11010092",
+  "name": "Xargon's Shirt",
+  "metadata": {
+    "item_id": "11010092",
+    "name": "Xargon's Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_Xargon0731_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Xargon0731_01"
+  },
+  "tags": {
+    "description": "This is a black t-shirt featuring a large white circular logo with a stylized \"X\" in the center. The shirt appears to be a regular fit and has short sleeves, suitable for casual wear.",
+    "description_ko": "이것은 중앙에 스타일화된 \"X\"가 있는 큰 흰색 원형 로고가 특징인 검은색 티셔츠입니다. 셔츠는 레귤러 핏이며 캐주얼 웨어에 적합한 반팔이 있습니다.",
+    "item_type": "tshirt",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:34:45.923Z"
+}

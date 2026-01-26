@@ -1,0 +1,58 @@
+{
+  "item_id": "12032174",
+  "name": "WackyJacky101's Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032174",
+    "name": "WackyJacky101's Backpack (Level 3)",
+    "release_date": "2023-05-17",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Collaboration Wackyjacky",
+    "game_item_id": "Item_Skin_BackLv3_C_18_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_C_18"
+  },
+  "tags": {
+    "description": "This is a blue camouflage backpack featuring a side pocket with a gold zipper and a small black and gold wallet attached to it. The backpack has adjustable gray straps and a modern style.",
+    "description_ko": "골드 지퍼가 달린 옆면 포켓과 작은 블랙 앤 골드 지갑이 부착된 파란색 위장 백팩입니다. 백팩에는 조절 가능한 회색 스트랩이 있으며 현대적인 스타일입니다.",
+    "item_type": "backpack",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "camouflage",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:34:16.802Z"
+}

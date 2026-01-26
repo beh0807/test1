@@ -1,0 +1,74 @@
+{
+  "item_id": "11080074",
+  "name": "Desert Grifter Goggles",
+  "metadata": {
+    "item_id": "11080074",
+    "name": "Desert Grifter Goggles",
+    "release_date": "2022-07-13",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Deston Pass",
+    "game_item_id": "Item_Eyes_Iceq_02_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Iceq_02"
+  },
+  "tags": {
+    "description": "These are steampunk-style goggles with circular lenses that transition through green, blue, and purple hues. They feature a brass-colored frame adorned with spikes and are attached to a black adjustable strap.",
+    "description_ko": "녹색, 파란색, 보라색 색조로 변환되는 원형 렌즈가 있는 스팀펑크 스타일 고글입니다. 스파이크로 장식된 황동색 프레임이 특징이며 검은색 조절 가능한 스트랩에 부착되어 있습니다.",
+    "item_type": "goggles",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "gold",
+      "green",
+      "purple"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal",
+      "rubber",
+      "special"
+    ],
+    "texture": null,
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "spikes"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "spikes",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:04:04.730Z"
+}

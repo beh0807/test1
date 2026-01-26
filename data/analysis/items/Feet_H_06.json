@@ -1,0 +1,68 @@
+{
+  "item_id": "11030083",
+  "name": "Badlands Royalty Wingtip Shoes",
+  "metadata": {
+    "item_id": "11030083",
+    "name": "Badlands Royalty Wingtip Shoes",
+    "release_date": "2019-10-23",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #5",
+    "game_item_id": "Item_Feet_H_06_C",
+    "category": "Feet",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_H_06"
+  },
+  "tags": {
+    "description": "These are a pair of black and gold dress shoes. They have a classic brogue design and are constructed from leather.",
+    "description_ko": "이것은 검은색과 금색 드레스 슈즈 한 켤레입니다. 클래식한 브로그 디자인이며 가죽으로 제작되었습니다.",
+    "item_type": "pants",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "formal",
+    "condition": "normal",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:36:58.347Z"
+}

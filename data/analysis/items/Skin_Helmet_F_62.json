@@ -1,0 +1,87 @@
+{
+  "item_id": "12031265",
+  "name": "Death to Metal - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031265",
+    "name": "Death to Metal - Helmet (Level 2)",
+    "release_date": "2025-10-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2510 Contender : Workshop",
+    "game_item_id": "Item_Skin_Helmet_F_62_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_62"
+  },
+  "tags": {
+    "description": "A rusty metal helmet with spikes, decorated with rivets and a skull graphic. It features a leather-like interior and a chin strap secured with a chain and a padlock, creating a rugged and intimidating look.",
+    "description_ko": "녹슨 금속 헬멧으로 스파이크가 있으며, 리벳과 해골 그래픽으로 장식되어 있습니다. 가죽 같은 내부와 사슬과 자물쇠로 고정된 턱 끈이 있어 험악하고 위협적인 느낌을 줍니다.",
+    "item_type": "combat-helmet",
+    "color": "brown",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "rivet"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "spike"
+    ],
+    "accessory": [
+      "padlock"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "spike",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "padlock",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:22:50.032Z"
+}

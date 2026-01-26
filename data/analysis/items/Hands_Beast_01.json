@@ -1,0 +1,51 @@
+{
+  "item_id": "11040031",
+  "name": "Route Warrior Gloves",
+  "metadata": {
+    "item_id": "11040031",
+    "name": "Route Warrior Gloves",
+    "release_date": "2020-04-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Hands_Beast_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Beast_01"
+  },
+  "tags": {
+    "description": "The image showcases fingerless gloves in a dark gray color, resembling rough stone or rock texture with visible cracks and lines, suggesting a rugged or primitive style. They appear worn and ready for combat, offering hand protection while allowing finger dexterity.",
+    "description_ko": "이미지는 어두운 회색의 핑거리스 장갑을 보여줍니다. 거친 돌 또는 바위 질감과 유사하며 눈에 띄는 균열과 선이 있어 험악하거나 원시적인 스타일을 암시합니다. 닳고 전투 준비가 된 것처럼 보이며 손재주를 허용하면서 손 보호 기능을 제공합니다.",
+    "item_type": "gloves",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:04:59.206Z"
+}

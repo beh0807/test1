@@ -1,0 +1,57 @@
+{
+  "item_id": "11050323",
+  "name": "Ali the Fox Hoodie and Purse",
+  "metadata": {
+    "item_id": "11050323",
+    "name": "Ali the Fox Hoodie and Purse",
+    "release_date": "2024-08-07",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration AliTheFox",
+    "game_item_id": "Item_Jacket_Ali_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Ali_01"
+  },
+  "tags": {
+    "description": "The image showcases a salmon-colored hoodie with white stripes on the sleeves and a round, yellow graphic featuring the text \"Ali the Fox\" on the front. A small, cloud-shaped white bag with a smiling face hangs from a brown strap over the hoodie.",
+    "description_ko": "이미지는 소매에 흰색 줄무늬가 있는 연어색 후드티를 보여주며, 앞면에는 \"Ali the Fox\"라는 텍스트가 있는 둥근 노란색 그래픽이 있습니다. 웃는 얼굴이 있는 작은 구름 모양의 흰색 가방이 후드티 위에 갈색 스트랩으로 걸려 있습니다.",
+    "item_type": "jacket",
+    "color": "red",
+    "secondary_colors": [
+      "white",
+      "yellow"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "oversized",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket",
+      "print",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:32:38.334Z"
+}

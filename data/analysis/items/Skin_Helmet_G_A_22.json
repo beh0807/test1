@@ -1,0 +1,69 @@
+{
+  "item_id": "32031003",
+  "name": "Son Heung-min - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "32031003",
+    "name": "Son Heung-min - Helmet (Level 3)",
+    "release_date": "2021-07-07",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Son HeungMin",
+    "game_item_id": "Item_Skin_Helmet_G_A_22_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_A_22"
+  },
+  "tags": {
+    "description": "This is a black tactical helmet with a graphic pattern and a visor. It has a futuristic sci-fi style and looks armored and rugged, designed for combat.",
+    "description_ko": "그래픽 패턴과 바이저가 있는 검은색 전술 헬멧입니다. 미래적인 SF 스타일이며 전투를 위해 설계된 갑옷과 튼튼해 보입니다.",
+    "item_type": "tactical-helmet",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "brown",
+      "gray",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:16:19.079Z"
+}

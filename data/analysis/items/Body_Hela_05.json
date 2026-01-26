@@ -1,0 +1,52 @@
+{
+  "item_id": "31019930",
+  "name": "Heartwarming Sweater",
+  "metadata": {
+    "item_id": "31019930",
+    "name": "Heartwarming Sweater",
+    "release_date": "2022-02-16",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2022-02 OES",
+    "game_item_id": "Item_Body_Hela_05_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Hela_05"
+  },
+  "tags": {
+    "description": "This is a pink long-sleeve shirt featuring a ribbed texture and a pattern of small white hearts. It has a V-neck and appears to be made of a soft knit material, giving off a comfortable and cute vibe.",
+    "description_ko": "작은 하트 패턴이 있는 분홍색 긴소매 셔츠입니다. 리브 조직 질감이 특징이며 V넥입니다. 부드러운 니트 소재로 제작되어 편안하고 귀여운 분위기를 연출합니다.",
+    "item_type": "shirt",
+    "color": "pink",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "dot",
+    "fit": "regular",
+    "neckline": "v-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:48:36.188Z"
+}

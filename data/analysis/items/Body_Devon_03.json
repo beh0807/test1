@@ -1,0 +1,53 @@
+{
+  "item_id": "11010369",
+  "name": "Summer Sun Top",
+  "metadata": {
+    "item_id": "11010369",
+    "name": "Summer Sun Top",
+    "release_date": "2021-07-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer",
+    "game_item_id": "Item_Body_Devon_03_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Devon_03"
+  },
+  "tags": {
+    "description": "A white tank top with lace trim on the chest and bottom. The tank top features thin straps and a soft texture, giving it a comfortable and casual look.",
+    "description_ko": "가슴과 하단에 레이스 트림이 있는 흰색 탱크탑입니다. 가는 끈과 부드러운 질감이 특징이며 편안하고 캐주얼한 느낌을 줍니다.",
+    "item_type": "tanktop",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:47:58.358Z"
+}

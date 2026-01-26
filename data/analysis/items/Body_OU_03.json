@@ -1,0 +1,67 @@
+{
+  "item_id": "11010302",
+  "name": "Dress Shirt and Tie (Blue)",
+  "metadata": {
+    "item_id": "11010302",
+    "name": "Dress Shirt and Tie (Blue)",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Body_OU_03_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_OU_03"
+  },
+  "tags": {
+    "description": "A long-sleeved blue shirt with the sleeves rolled up to the elbows and a gray tie. The shirt appears to be made of denim and has two breast pockets with flaps.",
+    "description_ko": "팔꿈치까지 소매를 걷어 올린 긴팔 파란색 셔츠에 회색 넥타이를 매치했습니다. 셔츠는 데님으로 만들어진 것으로 보이며 플랩이 달린 가슴 포켓이 두 개 있습니다.",
+    "item_type": "shirt",
+    "color": "blue",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "denim",
+      "fabric"
+    ],
+    "texture": "rigid",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "pocket",
+      "roll-up"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:45:56.478Z"
+}

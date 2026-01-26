@@ -1,0 +1,62 @@
+{
+  "item_id": "11010459",
+  "name": "Netenho's Sweatshirt",
+  "metadata": {
+    "item_id": "11010459",
+    "name": "Netenho's Sweatshirt",
+    "release_date": "2022-06-08",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Netenho",
+    "game_item_id": "Item_Body_Cheer_10_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Cheer_10"
+  },
+  "tags": {
+    "description": "This is a black sweatshirt featuring a golden dragon graphic on the front and sleeves, with a golden border at the bottom. The sweater has a V-neck and long sleeves.",
+    "description_ko": "검은색 스웨트셔츠로, 앞면과 소매에 금색 용 그래픽이 있고 하단에 금색 테두리가 있습니다. 스웨터는 V넥과 긴 소매가 있습니다.",
+    "item_type": "sweatshirt",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "v-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:50:55.876Z"
+}

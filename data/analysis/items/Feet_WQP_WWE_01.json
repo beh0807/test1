@@ -1,0 +1,78 @@
+{
+  "item_id": "11030087",
+  "name": "Lucha Royale Wrestler Boots",
+  "metadata": {
+    "item_id": "11030087",
+    "name": "Lucha Royale Wrestler Boots",
+    "release_date": "2019-10-23",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #5",
+    "game_item_id": "Item_Feet_WQP_WWE_01_C",
+    "category": "Feet",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_WQP_WWE_01"
+  },
+  "tags": {
+    "description": "A pair of red, knee-high leather boots with gold accents and laces. The boots have a cuffed top with gold lining and are decorated with numerous gold studs.",
+    "description_ko": "금색 장식과 끈이 있는 빨간색 무릎 높이 가죽 부츠 한 켤레입니다. 부츠는 금색 안감으로 커프스 탑이 있고 수많은 금색 스터드로 장식되어 있습니다.",
+    "color": "red",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "vivid",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "lace",
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "cuff"
+    ],
+    "item_type": [
+      "null"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "cuff",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "null",
+      "from": "item_type",
+      "reason": "not in item_type.Legs"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:37:12.738Z"
+}

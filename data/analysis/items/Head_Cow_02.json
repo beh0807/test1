@@ -1,0 +1,73 @@
+{
+  "item_id": "11060012",
+  "name": "Cowboy Hat (White)",
+  "metadata": {
+    "item_id": "11060012",
+    "name": "Cowboy Hat (White)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "BOX6( MILITIA CRATE)",
+    "game_item_id": "Item_Head_Cow_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Cow_02"
+  },
+  "tags": {
+    "description": "The image shows a light beige cowboy hat. It features a wide brim and a brown hat band, giving it a classic Western style.",
+    "description_ko": "이미지는 밝은 베이지색 카우보이 모자를 보여줍니다. 넓은 챙과 갈색 모자 밴드가 특징이며, 클래식한 웨스턴 스타일을 연출합니다.",
+    "item_type": "hat",
+    "color": "beige",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "wide brim"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "wide brim",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:37:03.000Z"
+}

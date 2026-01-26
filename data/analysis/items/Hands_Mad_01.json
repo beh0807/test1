@@ -1,0 +1,55 @@
+{
+  "item_id": "11040037",
+  "name": "Mad's Gloves",
+  "metadata": {
+    "item_id": "11040037",
+    "name": "Mad's Gloves",
+    "release_date": "2020-07-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #8",
+    "game_item_id": "Item_Hands_Mad_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Mad_01"
+  },
+  "tags": {
+    "description": "These fingerless gloves feature a dark gray color with a mesh palm design incorporating the \"XS Sports\" logo. They have a green accent band around the wrist and are in a worn condition, suggesting use in rugged activities.",
+    "description_ko": "이 벙어리 장갑은 짙은 회색이며, \"XS Sports\" 로고가 통합된 메시 손바닥 디자인이 특징입니다. 손목 주위에 녹색 액센트 밴드가 있으며 험한 활동에서 사용되었음을 암시하는 마모된 상태입니다.",
+    "item_type": "gloves",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "green"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:05:19.446Z"
+}

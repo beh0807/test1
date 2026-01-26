@@ -1,0 +1,61 @@
+{
+  "item_id": "11010069",
+  "name": "Ko0416's Shirt",
+  "metadata": {
+    "item_id": "11010069",
+    "name": "Ko0416's Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_Ko0416_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Ko0416_01"
+  },
+  "tags": {
+    "description": "This is a white t-shirt with a graphic print on the front. The print features two chicks in a nest above the letters 'KO' in a brown, handwritten-style font, giving the shirt a casual, worn look.",
+    "description_ko": "이것은 앞면에 그래픽 프린트가 있는 흰색 티셔츠입니다. 프린트에는 갈색 손글씨 스타일 글꼴로 된 'KO'라는 글자 위에 둥지에 있는 두 마리의 병아리가 있어 티셔츠에 캐주얼하고 낡은 느낌을 줍니다.",
+    "item_type": "tshirt",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:33:20.825Z"
+}

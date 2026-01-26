@@ -1,0 +1,78 @@
+{
+  "item_id": "31070016",
+  "name": "Jiscar Mask",
+  "metadata": {
+    "item_id": "31070016",
+    "name": "Jiscar Mask",
+    "release_date": "2020-09-16",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Jiscar",
+    "game_item_id": "Item_Mask_Jiscar_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Jiscar_01"
+  },
+  "tags": {
+    "description": "The image features a futuristic mask resembling a pair of metal-framed sunglasses with horizontal bars instead of lenses, and a large piece of yellow cheese attached to the center of the frame, covering the nose area.",
+    "description_ko": "이미지는 렌즈 대신 수평 막대가 있는 금속 프레임 선글라스와 유사한 미래형 마스크와 코 부분을 덮는 프레임 중앙에 부착된 큰 노란색 치즈 조각이 특징입니다.",
+    "item_type": "mask",
+    "color": "yellow",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "weird",
+      "humorous",
+      "unique"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "weird",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "humorous",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "unique",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:13:59.875Z"
+}

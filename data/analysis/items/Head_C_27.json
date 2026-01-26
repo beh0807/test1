@@ -1,0 +1,61 @@
+{
+  "item_id": "31060041",
+  "name": "Legendary Lid",
+  "metadata": {
+    "item_id": "31060041",
+    "name": "Legendary Lid",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : OES",
+    "game_item_id": "Item_Head_C_27_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_C_27"
+  },
+  "tags": {
+    "description": "This is a blue denim baseball cap with \"An Awakened Journey\" embroidered in white on the front. The cap has a worn texture with frayed edges, giving it a rugged, casual appearance.",
+    "description_ko": "이것은 앞면에 흰색으로 \"An Awakened Journey\"가 자수된 파란색 데님 야구 모자입니다. 모자는 가장자리가 닳아 해진 질감으로, 튼튼하고 캐주얼한 느낌을 줍니다.",
+    "item_type": "cap",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "distressed",
+      "embroidery"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:12:12.124Z"
+}

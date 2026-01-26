@@ -1,0 +1,65 @@
+{
+  "item_id": "11050363",
+  "name": "GPT 2025 Four Angry Men Jacket",
+  "metadata": {
+    "item_id": "11050363",
+    "name": "GPT 2025 Four Angry Men Jacket",
+    "release_date": "2025-08-13",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2508 GPT1 : Store",
+    "game_item_id": "Item_Jacket_PJ_10_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_PJ_10"
+  },
+  "tags": {
+    "description": "This is a white hooded jacket with gold accents, featuring an asymmetrical front closure and various decorative elements such as a panda patch, bamboo print, and Asian-style writing. The jacket has a modern, stylish design, suitable for a casual yet distinctive look.",
+    "description_ko": "이것은 금색 액센트가 있는 흰색 후드 재킷으로, 비대칭 앞면 여밈과 팬더 패치, 대나무 프린트, 아시아 스타일 글쓰기와 같은 다양한 장식 요소가 특징입니다. 이 재킷은 캐주얼하면서도 독특한 룩에 어울리는 현대적이고 세련된 디자인을 가지고 있습니다.",
+    "item_type": "jacket",
+    "color": "white",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "bright",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "hood",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:34:50.770Z"
+}

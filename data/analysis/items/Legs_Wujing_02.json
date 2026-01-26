@@ -1,0 +1,75 @@
+{
+  "item_id": "11020529",
+  "name": "Rodeo Rattler Pants",
+  "metadata": {
+    "item_id": "11020529",
+    "name": "Rodeo Rattler Pants",
+    "release_date": "2026-01-07",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2601 Off Range : SurvivorPass",
+    "game_item_id": "Item_Legs_Wujing_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Wujing_02"
+  },
+  "tags": {
+    "description": "These are distressed denim shorts in a gray color with large, frayed holes on the front. They feature a silver chain accessory attached at the waist and appear worn and rugged.",
+    "description_ko": "앞면에 큰 구멍이 있고 가장자리가 해진 회색 디스트레스드 데님 반바지입니다. 허리에는 은색 체인 액세서리가 부착되어 있으며 낡고 험악한 느낌을 줍니다.",
+    "item_type": "shorts",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "torn",
+    "feature": [
+      "distressed",
+      "pocket"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "worn"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "worn",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:32:00.513Z"
+}

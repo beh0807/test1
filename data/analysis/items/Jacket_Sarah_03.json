@@ -1,0 +1,62 @@
+{
+  "item_id": "11050159",
+  "name": "Sleeping Queen Pajama Top",
+  "metadata": {
+    "item_id": "11050159",
+    "name": "Sleeping Queen Pajama Top",
+    "release_date": "2021-04-28",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pajama",
+    "game_item_id": "Item_Jacket_Sarah_03_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Sarah_03"
+  },
+  "tags": {
+    "description": "A glossy, maroon robe with silver trim around the edges. The robe has a short length and is designed to be worn as outerwear.",
+    "description_ko": "광택이 나는 마룬 색상의 로브로, 가장자리에 은색 트림이 있습니다. 로브는 짧은 길이이며 겉옷으로 입도록 디자인되었습니다.",
+    "item_type": "coat",
+    "color": "red",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "vivid",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "three-quarter",
+    "material": [
+      "satin"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:24:21.202Z"
+}

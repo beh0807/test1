@@ -1,0 +1,63 @@
+{
+  "item_id": "11050191",
+  "name": "Mad Love Jacket",
+  "metadata": {
+    "item_id": "11050191",
+    "name": "Mad Love Jacket",
+    "release_date": "2022-01-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Valentine",
+    "game_item_id": "Item_Jacket_Xmas_04_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Xmas_04"
+  },
+  "tags": {
+    "description": "A black leather coat with a red lining and cuffs, adorned with an embossed spade pattern. The coat features a single spade on the collar and what appears to be a decorative arrow near the pocket.",
+    "description_ko": "검은색 가죽 코트로, 빨간색 안감과 커프스가 있으며, 스페이드 패턴이 엠보싱으로 장식되어 있습니다. 코트에는 칼라에 스페이드 문양이 하나 있고, 주머니 근처에 장식용 화살표가 있습니다.",
+    "item_type": "coat",
+    "color": "black",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:26:04.402Z"
+}

@@ -1,0 +1,58 @@
+{
+  "item_id": "12031157",
+  "name": "Mad Science - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031157",
+    "name": "Mad Science - Helmet (Level 3)",
+    "release_date": "2023-03-15",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Mad Scientist",
+    "game_item_id": "Item_Skin_Helmet_G_D_49_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_D_49"
+  },
+  "tags": {
+    "description": "This is a sci-fi style helmet, predominantly white with gray accents, featuring a dark visor and intricate detailing on the sides and front. It appears to be a combat helmet, likely from a video game or fantasy setting.",
+    "description_ko": "이 헬멧은 공상 과학 스타일이며, 주로 흰색이고 회색 액센트가 있으며, 어두운 바이저와 측면과 전면에 복잡한 디테일이 특징입니다. 비디오 게임이나 판타지 설정에서 나올 법한 전투 헬멧으로 보입니다.",
+    "item_type": "combat-helmet",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:16:25.766Z"
+}

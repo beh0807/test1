@@ -1,0 +1,64 @@
+{
+  "item_id": "11010457",
+  "name": "Desperado Shirt",
+  "metadata": {
+    "item_id": "11010457",
+    "name": "Desperado Shirt",
+    "release_date": "2022-06-08",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "High Noon",
+    "game_item_id": "Item_Body_PU_13_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_PU_13"
+  },
+  "tags": {
+    "description": "This is a color-blocked shirt featuring a blue upper and gray lower section, separated by a golden trim. It has a button-down design, chest pockets, and golden accents on the button line, along with a golden decorative emblem on the sleeve.",
+    "description_ko": "이 셔츠는 파란색 상단과 회색 하단으로 분리된 컬러 블록 디자인을 특징으로 하며, 금색 트림으로 구분됩니다. 버튼다운 디자인, 가슴 포켓, 버튼 라인의 금색 액센트, 소매의 금색 장식 엠블럼이 특징입니다.",
+    "item_type": "shirt",
+    "color": "blue",
+    "secondary_colors": [
+      "gold",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "three-quarter",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:50:49.187Z"
+}

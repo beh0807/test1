@@ -1,0 +1,50 @@
+{
+  "item_id": "11070022",
+  "name": "Red Nose",
+  "metadata": {
+    "item_id": "11070022",
+    "name": "Red Nose",
+    "release_date": "2018-12-05",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "Christmas 2018",
+    "game_item_id": "Item_Mask_Onose_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Onose_01"
+  },
+  "tags": {
+    "description": "A red mask, the image is of a round glossy surface. The mask appears to be made of a shiny material.  ",
+    "description_ko": "빨간색 마스크로, 둥글고 광택이 나는 표면을 보여주는 이미지입니다. 마스크는 반짝이는 소재로 만들어진 것으로 보입니다.",
+    "item_type": "mask",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:51:03.920Z"
+}

@@ -1,0 +1,62 @@
+{
+  "item_id": "11020032",
+  "name": "Fringed Hotpants",
+  "metadata": {
+    "item_id": "11020032",
+    "name": "Fringed Hotpants",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "AVIATOR CRATE",
+    "game_item_id": "Item_Legs_P_06_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_P_06"
+  },
+  "tags": {
+    "description": "Distressed denim shorts with a row of five buttons down the front. The shorts have a light blue wash with significant rips and tears, giving them a worn and edgy appearance.",
+    "description_ko": "전면에 5개의 버튼이 있는 디스트레스드 데님 반바지입니다. 밝은 파란색 워싱에 눈에 띄는 찢김과 닳은 듯한 느낌을 주는 반바지입니다.",
+    "item_type": "shorts",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "torn",
+    "feature": [
+      "button",
+      "distressed"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:03:15.012Z"
+}

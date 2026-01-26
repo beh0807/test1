@@ -1,0 +1,49 @@
+{
+  "item_id": "11030259",
+  "name": "APEACH's Slippers",
+  "metadata": {
+    "item_id": "11030259",
+    "name": "APEACH's Slippers",
+    "release_date": "2021-12-01",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "KAKAO FRIENDS",
+    "game_item_id": "Item_Feet_Apeach_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Apeach_01"
+  },
+  "tags": {
+    "description": "The image features a pair of light pink slippers with cartoon faces on the top. The slippers have a rounded shape and appear to be made of a soft material.",
+    "description_ko": "이미지에는 상단에 만화 얼굴이 있는 연한 분홍색 슬리퍼 한 켤레가 있습니다. 슬리퍼는 둥근 모양이며 부드러운 소재로 만들어진 것으로 보입니다.",
+    "item_type": "sandals",
+    "color": "pink",
+    "secondary_colors": [],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:47:06.745Z"
+}

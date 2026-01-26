@@ -1,0 +1,69 @@
+{
+  "item_id": "12031125",
+  "name": "B.Duck - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031125",
+    "name": "B.Duck - Helmet (Level 3)",
+    "release_date": "2022-05-11",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Bduck",
+    "game_item_id": "Item_Skin_Helmet_G_35_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_35"
+  },
+  "tags": {
+    "description": "The PUBG combat helmet is designed to resemble a yellow rubber duck, complete with sunglasses and the inscription \"B. DUCK\". It features a brown band adorned with orange triangles, giving it a playful yet tactical appearance.",
+    "description_ko": "PUBG 전투 헬멧은 노란색 고무 오리처럼 디자인되었으며, 선글라스와 \"B. DUCK\" 문구가 특징입니다. 주황색 삼각형으로 장식된 갈색 밴드가 있어 장난스러우면서도 전술적인 외관을 제공합니다.",
+    "item_type": "combat-helmet",
+    "color": "yellow",
+    "secondary_colors": [
+      "brown",
+      "orange"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "cute",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "sunglasses"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "sunglasses",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:14:29.533Z"
+}

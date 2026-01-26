@@ -1,0 +1,64 @@
+{
+  "item_id": "31050077",
+  "name": "pigff's Biker Jacket",
+  "metadata": {
+    "item_id": "31050077",
+    "name": "pigff's Biker Jacket",
+    "release_date": "2020-12-16",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "jiscar",
+    "game_item_id": "Item_Jacket_Jiscar_08_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Jiscar_08"
+  },
+  "tags": {
+    "description": "This is a neon green and gray jacket from the PUBG game. It features a circuit board pattern on the gray sections and 'pigff' printed on the back.",
+    "description_ko": "PUBG 게임에 등장하는 네온 그린 및 회색 재킷입니다. 회색 부분에는 회로 기판 패턴이 있으며 뒷면에는 'pigff'가 인쇄되어 있습니다.",
+    "item_type": "jacket",
+    "color": "green",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "neon",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sci-fi",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:05:25.365Z"
+}

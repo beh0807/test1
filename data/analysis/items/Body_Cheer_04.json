@@ -1,0 +1,55 @@
+{
+  "item_id": "11010397",
+  "name": "Commando Sweatshirt",
+  "metadata": {
+    "item_id": "11010397",
+    "name": "Commando Sweatshirt",
+    "release_date": "2021-10-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Freshhood",
+    "game_item_id": "Item_Body_Cheer_04_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Cheer_04"
+  },
+  "tags": {
+    "description": "This is a black and purple sweatshirt featuring a graphic pattern on the chest and long sleeves. The sweatshirt also has the 'freshhoops' logo on the chest.",
+    "description_ko": "가슴에 그래픽 패턴이 있고 긴 소매가 있는 검은색과 보라색 스웨트셔츠입니다. 스웨트셔츠 가슴에는 'freshhoops' 로고도 있습니다.",
+    "item_type": "sweatshirt",
+    "color": "black",
+    "secondary_colors": [
+      "pink",
+      "purple"
+    ],
+    "palette": "vivid",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:49:00.981Z"
+}

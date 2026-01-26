@@ -1,0 +1,60 @@
+{
+  "item_id": "11030510",
+  "name": "Plungerman's Shoes",
+  "metadata": {
+    "item_id": "11030510",
+    "name": "Plungerman's Shoes",
+    "release_date": "2025-10-15",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Skibidi Toilet : EventPass",
+    "game_item_id": "Item_Feet_CameraMan_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_CameraMan_01"
+  },
+  "tags": {
+    "description": "Pair of dark brown leather dress shoes with lace-up closures. The shoes have a classic formal style and appear to be in normal condition.",
+    "description_ko": "어두운 갈색 가죽 소재의 레이스업 드레스 슈즈 한 켤레입니다. 클래식한 포멀 스타일이며, 상태는 보통으로 보입니다.",
+    "item_type": "shoes",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "formal",
+    "condition": "normal",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:01:57.204Z"
+}

@@ -1,0 +1,64 @@
+{
+  "item_id": "11070039",
+  "name": "Black Spider Mask",
+  "metadata": {
+    "item_id": "11070039",
+    "name": "Black Spider Mask",
+    "release_date": "2019-10-23",
+    "event_name": "",
+    "collection_name": "ranked",
+    "comment1": "Season #5",
+    "game_item_id": "Item_Mask_Biker_05_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Biker_05"
+  },
+  "tags": {
+    "description": "This is a black facemask featuring a detailed white spiderweb pattern covering the front. The mask appears to be made of a flexible, slightly glossy material, suitable for providing concealment and a touch of gothic style.",
+    "description_ko": "전면에 섬세한 흰색 거미줄 패턴이 덮여 있는 검은색 안면 마스크입니다. 마스크는 유연하고 약간 광택이 있는 소재로 제작되어 은폐 효과와 고딕 스타일을 연출하는 데 적합해 보입니다.",
+    "item_type": "mask",
+    "color": "black",
+    "secondary_colors": [
+      "silver",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "glossy",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "scary",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:52:03.487Z"
+}

@@ -1,0 +1,63 @@
+{
+  "item_id": "11070075",
+  "name": "Street Beat Mask",
+  "metadata": {
+    "item_id": "11070075",
+    "name": "Street Beat Mask",
+    "release_date": "2021-01-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "graffiti",
+    "game_item_id": "Item_Mask_F_08_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_F_08"
+  },
+  "tags": {
+    "description": "The PUBG item is a facemask with a black trim. The mask features a blue graffiti-style graphic pattern with yellow accents.",
+    "description_ko": "PUBG 아이템은 검은색 테두리가 있는 안면 마스크입니다. 마스크는 노란색 악센트가 있는 파란색 낙서 스타일의 그래픽 패턴이 특징입니다.",
+    "item_type": "facemask",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:54:00.907Z"
+}

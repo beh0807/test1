@@ -1,0 +1,60 @@
+{
+  "item_id": "11040130",
+  "name": "Bunny Bandit Gloves",
+  "metadata": {
+    "item_id": "11040130",
+    "name": "Bunny Bandit Gloves",
+    "release_date": "2023-09-06",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "23 Thanksgiving Day",
+    "game_item_id": "Item_Hands_Phoenix_04_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Phoenix_04"
+  },
+  "tags": {
+    "description": "The image showcases a pair of black, glossy gloves extending from circular fur-lined openings. They appear long and sleek, suggesting a dramatic or fantasy aesthetic.",
+    "description_ko": "이미지는 원형의 털 안감 입구에서 뻗어 나온 한 쌍의 검은색 광택 장갑을 보여줍니다. 길고 매끄러운 외관은 극적이거나 판타지적인 미학을 암시합니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur",
+      "vinyl"
+    ],
+    "texture": "glossy",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "elegant",
+      "scary",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:10:43.785Z"
+}

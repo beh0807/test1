@@ -1,0 +1,69 @@
+{
+  "item_id": "11030389",
+  "name": "Bloody Sneakers",
+  "metadata": {
+    "item_id": "11030389",
+    "name": "Bloody Sneakers",
+    "release_date": "2024-05-14",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "2405 PHQ",
+    "game_item_id": "Item_Feet_BR01_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BR01_01"
+  },
+  "tags": {
+    "description": "A pair of worn white sneakers, featuring a thick sole and a velcro strap closure. The shoes are heavily stained with what appears to be blood, suggesting a rugged or combat-heavy use.",
+    "description_ko": "두꺼운 밑창과 벨크로 스트랩 잠금 장치가 특징인 낡은 흰색 운동화 한 켤레입니다. 신발은 피로 보이는 얼룩이 심하게 묻어 있어 험하거나 전투적인 용도로 사용되었음을 시사합니다.",
+    "item_type": "sneakers",
+    "color": "white",
+    "secondary_colors": [
+      "beige",
+      "red"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "bloody",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "dirty"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "dirty",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:54:54.099Z"
+}

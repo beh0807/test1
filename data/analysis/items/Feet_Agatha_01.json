@@ -1,0 +1,65 @@
+{
+  "item_id": "11030469",
+  "name": "Chrono Cadet Boots",
+  "metadata": {
+    "item_id": "11030469",
+    "name": "Chrono Cadet Boots",
+    "release_date": "2025-04-09",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2504 SurvivorPass : Steampunk Revival",
+    "game_item_id": "Item_Feet_Agatha_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Agatha_01"
+  },
+  "tags": {
+    "description": "A pair of knee-high, white leather boots featuring a gold-tone quilted design at the toe, buckle straps, and tiered accents along the lower portion. The top of each boot is adorned with gold-tone chains.",
+    "description_ko": "발가락 부분에 금색 퀼팅 디자인, 버클 스트랩, 그리고 하단 부분에 계단식 액센트가 특징인 무릎 높이의 흰색 가죽 부츠 한 켤레입니다. 각 부츠의 상단은 금색 체인으로 장식되어 있습니다.",
+    "item_type": "boots",
+    "color": "white",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "buckle"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:59:33.513Z"
+}

@@ -1,0 +1,72 @@
+{
+  "item_id": "12033005",
+  "name": "PCS6 Brushstroke Vest (Level 2)",
+  "metadata": {
+    "item_id": "12033005",
+    "name": "PCS6 Brushstroke Vest (Level 2)",
+    "release_date": "2022-03-16",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PCS6",
+    "game_item_id": "Item_Skin_Armor_D_Skin_A_22PCS_C",
+    "category": "EquipSkin",
+    "preview_category": "VEST",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Armor_D_Skin_A_22PCS"
+  },
+  "tags": {
+    "description": "This is a gray tactical vest with camouflage patterns and neon yellow accents, equipped with pockets and pouches, secured by a zipper and buckle, presenting a military-inspired design.",
+    "description_ko": "회색 위장 패턴과 네온 옐로우 액센트가 있는 전술 조끼입니다. 포켓과 파우치가 장착되어 있고, 지퍼와 버클로 고정되어 있어 밀리터리 스타일 디자인을 연출합니다.",
+    "color": "gray",
+    "secondary_colors": [
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "camouflage",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "padding",
+      "patch",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "Vest"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "Vest",
+      "from": "item_type",
+      "reason": "not in item_type.Vest"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:42:15.136Z"
+}

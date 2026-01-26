@@ -1,0 +1,58 @@
+{
+  "item_id": "11060027",
+  "name": "Ushanka (Tan)",
+  "metadata": {
+    "item_id": "11060027",
+    "name": "Ushanka (Tan)",
+    "release_date": "2018-12-19",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "MailRu Promotion",
+    "game_item_id": "Item_Head_Russia_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Russia_01"
+  },
+  "tags": {
+    "description": "This is a gray Ushanka hat with a prominent brown star badge on the front flap. The hat features fur on the exterior and a leather-like material on the sides.",
+    "description_ko": "회색 우샨카 모자로, 앞면 덮개에 눈에 띄는 갈색 별 배지가 있습니다. 모자는 외부에는 모피, 측면에는 가죽과 유사한 소재가 특징입니다.",
+    "item_type": "hat",
+    "color": "gray",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur",
+      "leather"
+    ],
+    "texture": "fluffy",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "combat",
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:37:46.215Z"
+}

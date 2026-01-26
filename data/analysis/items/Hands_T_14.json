@@ -1,0 +1,60 @@
+{
+  "item_id": "11040128",
+  "name": "SONIQS Gloves",
+  "metadata": {
+    "item_id": "11040128",
+    "name": "SONIQS Gloves",
+    "release_date": "2023-07-12",
+    "event_name": "",
+    "collection_name": "esports",
+    "comment1": "PGS2",
+    "game_item_id": "Item_Hands_T_14_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_T_14"
+  },
+  "tags": {
+    "description": "The image shows a pair of vibrant teal and silver gloves, possibly intended for sports or combat. The design incorporates black padding and a glossy finish, suggesting a futuristic or sci-fi aesthetic.",
+    "description_ko": "이미지는 스포츠나 전투용으로 보이는 선명한 청록색과 은색 장갑 한 켤레를 보여줍니다. 디자인에는 검은색 패딩과 광택이 통합되어 있어 미래적이거나 SF적인 미학을 보여줍니다.",
+    "item_type": "gloves",
+    "color": "teal",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "silver"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal",
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:10:36.480Z"
+}

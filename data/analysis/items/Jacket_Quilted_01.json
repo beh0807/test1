@@ -1,0 +1,55 @@
+{
+  "item_id": "11050163",
+  "name": "Quilted Jacket",
+  "metadata": {
+    "item_id": "11050163",
+    "name": "Quilted Jacket",
+    "release_date": "2021-07-07",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Retro",
+    "game_item_id": "Item_Jacket_Quilted_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Quilted_01"
+  },
+  "tags": {
+    "description": "The image showcases a mustard-yellow jacket featuring a quilted diamond pattern. The jacket has a full-length zipper, rib-knit cuffs, and appears to be in worn condition, contributing to its vintage style.",
+    "description_ko": "이미지는 다이아몬드 퀼트 패턴이 특징인 머스타드 옐로우 재킷을 보여줍니다. 재킷은 전체 길이 지퍼, 골지 니트 커프스가 있으며 빈티지 스타일을 연출하는 낡은 상태로 보입니다.",
+    "item_type": "jacket",
+    "color": "yellow",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "pocket",
+      "quilting",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "comfortable",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:24:31.045Z"
+}

@@ -1,0 +1,50 @@
+{
+  "item_id": "11070120",
+  "name": "Guilty as Charged Balaclava",
+  "metadata": {
+    "item_id": "11070120",
+    "name": "Guilty as Charged Balaclava",
+    "release_date": "2023-04-12",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass: Bank Robber",
+    "game_item_id": "Item_Mask_TW_03_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_TW_03"
+  },
+  "tags": {
+    "description": "A yellow balaclava with a ribbed knit texture covers the entire head, leaving openings only for the eyes and mouth. The mask appears new and unused, giving it a clean look.",
+    "description_ko": "골지 니트 질감의 노란색 발라클라바가 머리 전체를 덮고 있으며 눈과 입 부분만 개방되어 있습니다. 마스크는 새것처럼 보이며 깨끗한 느낌을 줍니다.",
+    "item_type": "balaclava",
+    "color": "yellow",
+    "secondary_colors": [],
+    "palette": "neon",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:57:14.458Z"
+}

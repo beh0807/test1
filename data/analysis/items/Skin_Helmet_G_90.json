@@ -1,0 +1,57 @@
+{
+  "item_id": "12031237",
+  "name": "PNC 2025 010 - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031237",
+    "name": "PNC 2025 010 - Helmet (Level 3)",
+    "release_date": "2025-07-09",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2507 PNC : Pick'em",
+    "game_item_id": "Item_Skin_Helmet_G_90_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_90"
+  },
+  "tags": {
+    "description": "This is a level 3 PUBG helmet with a beige base color, featuring orange and green stripes on the top and a green visor. It has the text \"PNC 2025\" printed on the front.",
+    "description_ko": "이것은 베이지색 바탕색을 가진 PUBG 3레벨 헬멧으로, 상단에 주황색과 녹색 줄무늬가 있고 녹색 바이저가 특징입니다. 앞면에는 \"PNC 2025\"라는 텍스트가 인쇄되어 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "beige",
+    "secondary_colors": [
+      "green",
+      "orange"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:21:08.651Z"
+}

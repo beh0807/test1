@@ -1,0 +1,70 @@
+{
+  "item_id": "12031031",
+  "name": "Enemy Mined Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031031",
+    "name": "Enemy Mined Helmet (Level 1)",
+    "release_date": "2020-04-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Skin_Helmet_Biker_A_A_10_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_A_A_10"
+  },
+  "tags": {
+    "description": "The image showcases a worn and rusty motorcycle helmet. The helmet is black with brown rust patches and decorated with protruding spikes, giving it a menacing appearance. It features leather ear coverings and a fabric chin strap, with a logo visible on the side partially covered by a bandaged wrap.",
+    "description_ko": "이미지는 낡고 녹슨 오토바이 헬멧을 보여줍니다. 헬멧은 검은색 바탕에 갈색 녹 얼룩이 있으며 튀어나온 스파이크로 장식되어 있어 위협적인 외관을 가지고 있습니다. 가죽 귀 덮개와 천 턱 끈이 특징이며, 옆면에는 붕대 랩으로 부분적으로 가려진 로고가 보입니다.",
+    "item_type": "motorcycle-helmet",
+    "color": "black",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "spike"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "spike",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:09:04.273Z"
+}

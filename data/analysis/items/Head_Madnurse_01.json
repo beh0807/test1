@@ -1,0 +1,54 @@
+{
+  "item_id": "11060170",
+  "name": "Mad Nurse's Hat",
+  "metadata": {
+    "item_id": "11060170",
+    "name": "Mad Nurse's Hat",
+    "release_date": "2023-03-15",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Mad Scientist",
+    "game_item_id": "Item_Head_Madnurse_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Madnurse_01"
+  },
+  "tags": {
+    "description": "This is a teal and white cap with the words \"William's MEDICAL CENTER\" written in green on the front. The cap appears to have a mesh lining.",
+    "description_ko": "이것은 앞면에 녹색으로 \"William's MEDICAL CENTER\"라는 단어가 쓰여 있는 청록색과 흰색 모자입니다. 모자 안감은 망사로 되어 있는 것 같습니다.",
+    "item_type": "cap",
+    "color": "white",
+    "secondary_colors": [
+      "teal"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:45:31.082Z"
+}

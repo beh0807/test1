@@ -1,0 +1,71 @@
+{
+  "item_id": "11060148",
+  "name": "Spring Evening Hat",
+  "metadata": {
+    "item_id": "11060148",
+    "name": "Spring Evening Hat",
+    "release_date": "2022-05-11",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Flowering",
+    "game_item_id": "Item_Head_Fedora_04_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Fedora_04"
+  },
+  "tags": {
+    "description": "A dark blue fedora hat with a textured finish and a shiny black band around the base of the crown. The hat has a classic shape with a slightly downturned brim and a dented crown, presenting a somewhat formal yet stylish appearance.",
+    "description_ko": "어두운 파란색 페도라 모자로 질감 있는 마감과 크라운 밑 부분에 반짝이는 검은색 밴드가 있습니다. 모자는 약간 아래로 향한 챙과 움푹 들어간 크라운이 있는 클래식한 모양으로 다소 포멀하면서도 세련된 느낌을 줍니다.",
+    "item_type": "hat",
+    "color": "blue",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "band"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "band",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:44:17.990Z"
+}

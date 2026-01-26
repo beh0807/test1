@@ -1,0 +1,59 @@
+{
+  "item_id": "12032021",
+  "name": "Seafire Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032021",
+    "name": "Seafire Backpack (Level 2)",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6",
+    "game_item_id": "Item_Skin_Back_F_04_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Back_F_04"
+  },
+  "tags": {
+    "description": "This is a vintage-style backpack with a red-brown leather exterior and beige canvas accents. It features riveted details, a buckle closure, and a geometric pattern on the front.",
+    "description_ko": "레드-브라운 가죽 외장과 베이지색 캔버스 액센트가 있는 빈티지 스타일의 백팩입니다. 리벳 디테일, 버클 잠금 장치 및 전면에 기하학적 패턴이 특징입니다.",
+    "item_type": "backpack",
+    "color": "brown",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "pocket",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:25:07.571Z"
+}

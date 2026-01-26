@@ -1,0 +1,62 @@
+{
+  "item_id": "11050317",
+  "name": "Chillin on the Nile Shirt",
+  "metadata": {
+    "item_id": "11050317",
+    "name": "Chillin on the Nile Shirt",
+    "release_date": "2024-05-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2405 Egypt : Store",
+    "game_item_id": "Item_Jacket_Sanhok_10_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Sanhok_10"
+  },
+  "tags": {
+    "description": "This is a short-sleeved shirt with vertical stripes in gold and black, featuring a unique zigzag pattern within the gold stripes. The shirt is open at the front, revealing buttons.",
+    "description_ko": "골드와 블랙 세로 스트라이프가 있는 반팔 셔츠로, 골드 스트라이프 내부에 독특한 지그재그 패턴이 특징입니다. 셔츠 앞면은 오픈형이며 단추가 보입니다.",
+    "item_type": "blazer",
+    "color": "gold",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:32:14.920Z"
+}

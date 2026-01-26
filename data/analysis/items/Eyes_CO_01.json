@@ -1,0 +1,51 @@
+{
+  "item_id": "31080003",
+  "name": "Traditional Glasses (Round)",
+  "metadata": {
+    "item_id": "31080003",
+    "name": "Traditional Glasses (Round)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Eyes_CO_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_CO_01"
+  },
+  "tags": {
+    "description": "These are round-framed sunglasses with black lenses and a silver frame. They have a vintage or retro style and appear to be in new condition.",
+    "description_ko": "검은색 렌즈와 은색 프레임이 있는 둥근 프레임 선글라스입니다. 빈티지 또는 레트로 스타일이며 새것 같습니다.",
+    "item_type": "sunglasses",
+    "color": "black",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:15:16.386Z"
+}

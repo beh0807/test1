@@ -1,0 +1,56 @@
+{
+  "item_id": "11040049",
+  "name": "Red's Gloves",
+  "metadata": {
+    "item_id": "11040049",
+    "name": "Red's Gloves",
+    "release_date": "2021-02-09",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "valentine",
+    "game_item_id": "Item_Hands_Redhood_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Redhood_01"
+  },
+  "tags": {
+    "description": "Brown leather fingerless gloves with a strap and metal ring detail. The gloves have a worn appearance, adding to their rugged style.",
+    "description_ko": "스트랩과 금속 링 디테일이 있는 갈색 가죽 핑거리스 장갑입니다. 장갑은 낡은 외관을 가지고 있어 견고한 스타일을 더합니다.",
+    "item_type": "gloves",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:06:00.893Z"
+}

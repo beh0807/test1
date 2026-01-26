@@ -1,0 +1,78 @@
+{
+  "item_id": "12032119",
+  "name": "Bunny Express Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032119",
+    "name": "Bunny Express Backpack (Level 3)",
+    "release_date": "2022-04-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2022-04 Mayday",
+    "game_item_id": "Item_Skin_Backlv3_C_Rider2022_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Backlv3_C_Rider2022"
+  },
+  "tags": {
+    "description": "This is a purple and black backpack with the words 'Bunny Express' and a rabbit logo on the top. The backpack features a combination of glossy black leather and purple honeycomb patterned fabric, with a small purple pocket on the side, adjustable straps, and buckle details.",
+    "description_ko": "상단에 'Bunny Express'라는 문구와 토끼 로고가 있는 보라색과 검은색 배낭입니다. 이 배낭은 광택 있는 검은색 가죽과 보라색 벌집 무늬 원단이 조합되어 있으며, 옆면에 작은 보라색 주머니, 조절 가능한 스트랩, 버클 디테일이 특징입니다.",
+    "item_type": "backpack",
+    "color": "purple",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "adjustable straps"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "adjustable straps",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:30:58.933Z"
+}

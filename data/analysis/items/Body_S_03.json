@@ -1,0 +1,57 @@
+{
+  "item_id": "11010131",
+  "name": "Sweater and Dress Shirt (Blue)",
+  "metadata": {
+    "item_id": "11010131",
+    "name": "Sweater and Dress Shirt (Blue)",
+    "release_date": "2019-03-27",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS WILD CARD",
+    "game_item_id": "Item_Body_S_03_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_S_03"
+  },
+  "tags": {
+    "description": "This is a long-sleeved blue knit sweater with a v-neck design, layered over a button-down shirt with a red and blue checkered pattern peeking out at the collar, cuffs, and hem. A small circular patch is visible on the chest.",
+    "description_ko": "V넥 디자인의 긴소매 파란색 니트 스웨터로, 칼라, 커프스 및 밑단에서 빨간색과 파란색 체크무늬가 엿보이는 단추형 셔츠 위에 레이어드했습니다. 가슴에 작은 원형 패치가 보입니다.",
+    "item_type": "shirt",
+    "color": "blue",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": "regular",
+    "neckline": "v-neck",
+    "sleeve": "three-quarter",
+    "material": [
+      "fabric",
+      "knit"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "patch",
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:37:05.637Z"
+}

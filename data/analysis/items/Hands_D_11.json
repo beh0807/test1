@@ -1,0 +1,56 @@
+{
+  "item_id": "11040093",
+  "name": "PCS7 Gloves",
+  "metadata": {
+    "item_id": "11040093",
+    "name": "PCS7 Gloves",
+    "release_date": "2022-09-07",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PCS7",
+    "game_item_id": "Item_Hands_D_11_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_D_11"
+  },
+  "tags": {
+    "description": "The image shows a pair of fingerless gloves with a gray and black abstract pattern. The gloves feature padded knuckles and a cutout on the back of the hand, suggesting a design for protection and flexibility.",
+    "description_ko": "이미지는 회색과 검은색 추상 패턴이 있는 손가락 없는 장갑 한 켤레를 보여줍니다. 이 장갑은 패딩 처리된 너클과 손등의 컷아웃이 특징이며 보호와 유연성을 위한 디자인을 제시합니다.",
+    "item_type": "gloves",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:08:33.855Z"
+}

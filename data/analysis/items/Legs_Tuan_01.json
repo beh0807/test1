@@ -1,0 +1,67 @@
+{
+  "item_id": "11020156",
+  "name": "TuanTuan's Shorts",
+  "metadata": {
+    "item_id": "11020156",
+    "name": "TuanTuan's Shorts",
+    "release_date": "2020-05-20",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "CNstreamer",
+    "game_item_id": "Item_Legs_Tuan_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Tuan_01"
+  },
+  "tags": {
+    "description": "These are pink shorts with a pattern of pig faces and the name 'TUAN' printed on the lower part. The shorts have a gray waistband and drawstrings.",
+    "description_ko": "분홍색 반바지로 돼지 얼굴 패턴과 하단에 'TUAN'이라는 이름이 인쇄되어 있습니다. 반바지는 회색 허리 밴드와 드로스트링이 있습니다.",
+    "item_type": "shorts",
+    "color": "pink",
+    "secondary_colors": [
+      "gray",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "drawstring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "drawstring",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:10:35.225Z"
+}

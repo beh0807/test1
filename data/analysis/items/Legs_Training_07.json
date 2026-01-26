@@ -1,0 +1,60 @@
+{
+  "item_id": "11020320",
+  "name": "SanYang's Sweatpants",
+  "metadata": {
+    "item_id": "11020320",
+    "name": "SanYang's Sweatpants",
+    "release_date": "2022-06-08",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "CN Sanyang",
+    "game_item_id": "Item_Legs_Training_07_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Training_07"
+  },
+  "tags": {
+    "description": "These are blue trackpants with a wolf cartoon logo on the upper right thigh. The pants have a comfortable, casual style with a drawstring waist.",
+    "description_ko": "오른쪽 허벅지 위쪽에 늑대 만화 로고가 있는 파란색 트랙 팬츠입니다. 편안하고 캐주얼한 스타일로 드로스트링 허리가 있습니다.",
+    "item_type": "trackpants",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:20:01.656Z"
+}

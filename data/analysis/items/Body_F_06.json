@@ -1,0 +1,67 @@
+{
+  "item_id": "11010021",
+  "name": "Polka Dot T-shirt",
+  "metadata": {
+    "item_id": "11010021",
+    "name": "Polka Dot T-shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box3",
+    "game_item_id": "Item_Body_F_06_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_F_06"
+  },
+  "tags": {
+    "description": "This is a black t-shirt with beige polka dots. It has a v-neck and short sleeves, presenting a casual and slightly retro look.",
+    "description_ko": "베이지색 물방울 무늬가 있는 검정색 티셔츠입니다. 브이넥과 반팔 소매가 있어 캐주얼하면서도 약간 복고풍의 느낌을 줍니다.",
+    "item_type": "tshirt",
+    "color": "black",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "midtone",
+    "pattern": "dot",
+    "fit": "regular",
+    "neckline": "v-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:30:30.108Z"
+}

@@ -1,0 +1,79 @@
+{
+  "item_id": "11080118",
+  "name": "PNC 2025 Power Up Glasses",
+  "metadata": {
+    "item_id": "11080118",
+    "name": "PNC 2025 Power Up Glasses",
+    "release_date": "2025-07-09",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2507 PNC : Pick'em",
+    "game_item_id": "Item_Eyes_25PNCM_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_25PNCM_01"
+  },
+  "tags": {
+    "description": "These are futuristic goggles with a silver frame and blue tinted lenses that display digital information. A black flag with a gold star and purple stripe hangs in the center.",
+    "description_ko": "미래적인 고글로, 은색 프레임과 디지털 정보를 표시하는 푸른색 렌즈가 특징입니다. 중앙에는 금색 별과 보라색 줄무늬가 있는 검은색 깃발이 달려 있습니다.",
+    "item_type": "goggles",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "purple",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "special"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "digital display"
+    ],
+    "accessory": [
+      "flag"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "digital display",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "flag",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:06:22.878Z"
+}

@@ -1,0 +1,56 @@
+{
+  "item_id": "11010538",
+  "name": "Skol Sweatshirt",
+  "metadata": {
+    "item_id": "11010538",
+    "name": "Skol Sweatshirt",
+    "release_date": "2023-08-09",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2308 Viking",
+    "game_item_id": "Item_Body_SweatshirtCrop_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_SweatshirtCrop_01"
+  },
+  "tags": {
+    "description": "This is a cropped, long-sleeve sweatshirt with a round neckline. It features beige body, green and black sleeves, and a Nordic heritage shield graphic on the front, creating a stylish medieval-inspired look.",
+    "description_ko": "라운드 네크라인의 크롭 기장 긴팔 스웨트셔츠입니다. 베이지색 몸통, 녹색과 검은색 소매, 그리고 전면에 노르딕 헤리티지 방패 그래픽이 특징으로, 스타일리시한 중세풍 룩을 연출합니다.",
+    "item_type": "sweatshirt",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "green"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "cropped",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "medieval",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:54:09.220Z"
+}

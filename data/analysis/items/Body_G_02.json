@@ -1,0 +1,58 @@
+{
+  "item_id": "11010012",
+  "name": "Long Sleeved T-shirt (Light Blue)",
+  "metadata": {
+    "item_id": "11010012",
+    "name": "Long Sleeved T-shirt (Light Blue)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box1",
+    "game_item_id": "Item_Body_G_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_G_02"
+  },
+  "tags": {
+    "description": "A simple, light blue long-sleeved t-shirt with a round neck. The shirt has a slim fit and a plain design, suggesting a casual and comfortable feel.",
+    "description_ko": "라운드넥의 심플한 연한 하늘색 긴팔 티셔츠입니다. 슬림핏에 평범한 디자인으로 캐주얼하고 편안한 느낌을 줍니다.",
+    "item_type": "tshirt",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:28:41.813Z"
+}

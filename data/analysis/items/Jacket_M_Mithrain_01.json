@@ -1,0 +1,63 @@
+{
+  "item_id": "11050083",
+  "name": "Mithrain's Varsity Jacket",
+  "metadata": {
+    "item_id": "11050083",
+    "name": "Mithrain's Varsity Jacket",
+    "release_date": "2019-09-25",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Jacket_M_Mithrain_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_M_Mithrain_01"
+  },
+  "tags": {
+    "description": "This is a black bomber jacket with a regular fit, featuring long sleeves with a red checker pattern on the lower arms and a button-up front. The jacket appears to be worn and has a street style.",
+    "description_ko": "레귤러 핏의 블랙 봄버 재킷으로, 팔꿈치 아래 부분에 레드 체크 패턴이 있는 긴소매와 단추로 여미는 앞면이 특징입니다. 이 재킷은 착용감이 있으며 스트리트 스타일을 가지고 있습니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "check",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:19:59.916Z"
+}

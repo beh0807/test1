@@ -1,0 +1,74 @@
+{
+  "item_id": "11020515",
+  "name": "Brazen Bandit Pants",
+  "metadata": {
+    "item_id": "11020515",
+    "name": "Brazen Bandit Pants",
+    "release_date": "2025-11-05",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2511 Robber : Store",
+    "game_item_id": "Item_Legs_Diesel_06_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Diesel_06"
+  },
+  "tags": {
+    "description": "Gray jeans with white stitching details creating a paneled effect, featuring a 'CAPTAIN' branded waistband. The pants have a slightly relaxed fit and are designed in a street style.",
+    "description_ko": "회색 청바지로, 흰색 스티칭 디테일이 패널 효과를 내고 있으며, 'CAPTAIN' 브랜드의 허리 밴드가 특징입니다. 약간 편안한 핏으로 디자인되었으며 스트리트 스타일입니다.",
+    "item_type": "jeans",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "stitching"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "stitching",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:31:14.813Z"
+}

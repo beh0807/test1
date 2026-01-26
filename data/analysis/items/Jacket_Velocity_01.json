@@ -1,0 +1,73 @@
+{
+  "item_id": "11050359",
+  "name": "Mister Bugatti Jacket",
+  "metadata": {
+    "item_id": "11050359",
+    "name": "Mister Bugatti Jacket",
+    "release_date": "2025-08-13",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Bugatti",
+    "game_item_id": "Item_Jacket_Velocity_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Velocity_01"
+  },
+  "tags": {
+    "description": "This is a Bugatti-themed jacket with black sleeves and a cream-colored body. It features red, white, and blue stripe detailing, a Bugatti logo patch, and a small zip pocket on the front.",
+    "description_ko": "이것은 검은색 소매와 크림색 몸체를 가진 부가티 테마 재킷입니다. 빨간색, 흰색, 파란색 스트라이프 디테일, 부가티 로고 패치 및 전면에 작은 지퍼 포켓이 있습니다.",
+    "item_type": "jacket",
+    "color": "cream",
+    "secondary_colors": [
+      "black",
+      "blue",
+      "red",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "patch",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:34:36.068Z"
+}

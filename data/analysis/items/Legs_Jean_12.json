@@ -1,0 +1,61 @@
+{
+  "item_id": "11020265",
+  "name": "Slim Jeans (Blue)",
+  "metadata": {
+    "item_id": "11020265",
+    "name": "Slim Jeans (Blue)",
+    "release_date": "2021-09-08",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Club DJ",
+    "game_item_id": "Item_Legs_Jean_12_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Jean_12"
+  },
+  "tags": {
+    "description": "These are a pair of blue denim jeans with a slim fit. They feature a classic five-pocket design and are made of durable denim fabric.",
+    "description_ko": "슬림핏의 푸른색 데님 청바지입니다. 클래식한 5포켓 디자인이 특징이며, 튼튼한 데님 소재로 제작되었습니다.",
+    "item_type": "jeans",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:16:55.316Z"
+}

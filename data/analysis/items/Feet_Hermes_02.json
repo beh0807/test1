@@ -1,0 +1,72 @@
+{
+  "item_id": "11030449",
+  "name": "Winged Wonderwear Shoes",
+  "metadata": {
+    "item_id": "11030449",
+    "name": "Winged Wonderwear Shoes",
+    "release_date": "2025-01-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2501 Spring Fest : Workshop",
+    "game_item_id": "Item_Feet_Hermes_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Hermes_02"
+  },
+  "tags": {
+    "description": "A pair of golden high-top sneakers with small wings attached to the sides, giving them a fantastical, speed-enhancing appearance. They feature straps and detailed lacing.",
+    "description_ko": "작은 날개가 옆면에 부착되어 있어 환상적인 속도 향상 효과를 내는 황금색 하이탑 스니커즈 한 켤레입니다. 스트랩과 섬세한 레이싱이 특징입니다.",
+    "item_type": "sneakers",
+    "color": "gold",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "unique"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "unique",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:58:24.892Z"
+}

@@ -1,0 +1,64 @@
+{
+  "item_id": "12031025",
+  "name": "Inky Tenebres - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031025",
+    "name": "Inky Tenebres - Helmet (Level 2)",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6",
+    "game_item_id": "Item_Skin_Helmet_F_10_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_10"
+  },
+  "tags": {
+    "description": "This is a combat helmet featuring a black matte finish adorned with a stylized golden serpent design. It has a standard olive green strap system.",
+    "description_ko": "검은색 무광 마감에 스타일리시한 황금 뱀 디자인으로 장식된 전투 헬멧입니다. 표준 올리브 그린 스트랩 시스템이 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "black",
+    "secondary_colors": [
+      "beige",
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:08:43.204Z"
+}

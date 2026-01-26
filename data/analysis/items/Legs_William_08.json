@@ -1,0 +1,59 @@
+{
+  "item_id": "11020369",
+  "name": "WackyJacky101's Pants",
+  "metadata": {
+    "item_id": "11020369",
+    "name": "WackyJacky101's Pants",
+    "release_date": "2023-05-17",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Collaboration Wackyjacky",
+    "game_item_id": "Item_Legs_William_08_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_William_08"
+  },
+  "tags": {
+    "description": "These are dark gray pants with gold accents. They feature a quilted pattern on one side, a knee pad with a gold design, and gold piping down the side seam. The pants have a slim fit and are designed in a sci-fi style.",
+    "description_ko": "금색 액센트가 있는 짙은 회색 바지입니다. 한쪽 면에 퀼팅 패턴, 금색 디자인의 무릎 패드, 옆 솔기 아래로 금색 파이핑이 특징입니다. 슬림핏의 바지로 SF 스타일로 디자인되었습니다.",
+    "item_type": "pants",
+    "color": "gray",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "padding",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:22:56.528Z"
+}

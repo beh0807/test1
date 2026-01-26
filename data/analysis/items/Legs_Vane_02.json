@@ -1,0 +1,71 @@
+{
+  "item_id": "11020218",
+  "name": "Spiked Sweetness Pants",
+  "metadata": {
+    "item_id": "11020218",
+    "name": "Spiked Sweetness Pants",
+    "release_date": "2021-02-09",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "WhiteDay",
+    "game_item_id": "Item_Legs_Vane_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Vane_02"
+  },
+  "tags": {
+    "description": "These are slim-fit pink jeans with a slight glossy texture. The jeans feature a light-colored belt with a dark buckle and have a modern style.",
+    "description_ko": "약간 광택이 있는 슬림핏 핑크색 청바지입니다. 청바지는 어두운 버클이 달린 밝은 색 벨트가 특징이며 현대적인 스타일을 가지고 있습니다.",
+    "item_type": "jeans",
+    "color": "pink",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "glossy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:14:10.333Z"
+}

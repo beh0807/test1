@@ -1,0 +1,67 @@
+{
+  "item_id": "11040003",
+  "name": "Fingerless Gloves (Camo)",
+  "metadata": {
+    "item_id": "11040003",
+    "name": "Fingerless Gloves (Camo)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box2",
+    "game_item_id": "Item_Hands_D_03_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_D_03"
+  },
+  "tags": {
+    "description": "These are fingerless gloves featuring a camouflage pattern in gray, beige, and black tones. They have padded knuckle protection and an adjustable wrist strap, designed for tactical or military use.",
+    "description_ko": "회색, 베이지색, 검은색 톤의 위장 패턴이 특징인 핑거리스 장갑입니다. 너클 보호를 위한 패딩 처리와 조절 가능한 손목 스트랩이 있으며 전술 또는 군사 용도로 설계되었습니다.",
+    "item_type": "gloves",
+    "color": "gray",
+    "secondary_colors": [
+      "beige",
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "camouflage",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:03:22.817Z"
+}

@@ -1,0 +1,56 @@
+{
+  "item_id": "11070135",
+  "name": "PGC 2023 Emperor's Thorn Mask",
+  "metadata": {
+    "item_id": "11070135",
+    "name": "PGC 2023 Emperor's Thorn Mask",
+    "release_date": "2023-10-11",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "2023 PGC",
+    "game_item_id": "Item_Mask_PGCM_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_PGCM_01"
+  },
+  "tags": {
+    "description": "A mask with a striking design, featuring sharp, curved golden accents that give it a menacing appearance. The mask also incorporates a dark blue fabric base that contours the face, creating a sleek yet rugged look, perfect for a character with a bold and edgy style.",
+    "description_ko": "강렬한 디자인의 마스크로, 날카롭고 곡선 형태의 금색 장식이 특징이며 위협적인 외관을 연출합니다. 마스크는 또한 얼굴 윤곽을 따라가는 짙은 파란색 천 소재 베이스를 통합하여 대담하고 세련된 스타일을 가진 캐릭터에 완벽한 매끄럽고 견고한 느낌을 만들어냅니다.",
+    "item_type": "mask",
+    "color": "gold",
+    "secondary_colors": [
+      "blue"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "fantasy",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:58:06.323Z"
+}

@@ -1,0 +1,58 @@
+{
+  "item_id": "12032123",
+  "name": "Cosmic News Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032123",
+    "name": "Cosmic News Backpack (Level 3)",
+    "release_date": "2022-05-11",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survival Pass Galaxy Squad",
+    "game_item_id": "Item_Skin_BackLv3_B_13_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_B_13"
+  },
+  "tags": {
+    "description": "A futuristic sci-fi backpack in bright green and silver, featuring a light display panel. The backpack has multiple pockets, straps, and a sturdy build.",
+    "description_ko": "밝은 녹색과 은색으로 이루어진 미래적인 공상과학 백팩으로, 라이트 디스플레이 패널이 특징입니다. 이 백팩은 여러 개의 주머니, 스트랩 및 튼튼한 구조를 가지고 있습니다.",
+    "item_type": "backpack",
+    "color": "green",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "neon",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "nylon",
+      "special"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:31:12.955Z"
+}

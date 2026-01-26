@@ -1,0 +1,62 @@
+{
+  "item_id": "12031234",
+  "name": "PNC 2025 007 - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031234",
+    "name": "PNC 2025 007 - Helmet (Level 3)",
+    "release_date": "2025-07-09",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2507 PNC : Pick'em",
+    "game_item_id": "Item_Skin_Helmet_G_87_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_87"
+  },
+  "tags": {
+    "description": "A red PUBG Level 3 helmet with white stripe accents and the text \"PNC 2025\" printed on the front. It has a black visor and shows signs of wear and tear.",
+    "description_ko": "흰색 줄무늬 액센트와 앞면에 \"PNC 2025\" 텍스트가 인쇄된 빨간색 PUBG 레벨 3 헬멧입니다. 검은색 바이저가 있으며 마모 흔적이 보입니다.",
+    "item_type": "combat-helmet",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:20:57.985Z"
+}

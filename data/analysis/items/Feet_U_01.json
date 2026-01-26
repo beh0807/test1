@@ -1,0 +1,59 @@
+{
+  "item_id": "11030034",
+  "name": "Snowmobile Racer Boots",
+  "metadata": {
+    "item_id": "11030034",
+    "name": "Snowmobile Racer Boots",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Feet_U_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_U_01"
+  },
+  "tags": {
+    "description": "These are a pair of worn, black leather ankle boots with a decorative buckle strap and faux fur trim around the ankle. They have a short block heel and a side zipper.",
+    "description_ko": "이것은 닳고 해진 검은색 가죽 앵클 부츠 한 켤레로, 장식용 버클 스트랩과 발목 주위에 인조 모피 트리밍이 있습니다. 짧은 블록 힐과 옆면 지퍼가 있습니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur",
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:34:06.623Z"
+}

@@ -1,0 +1,79 @@
+{
+  "item_id": "11050190",
+  "name": "Battle-hardened Legacy Jacket",
+  "metadata": {
+    "item_id": "11050190",
+    "name": "Battle-hardened Legacy Jacket",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Legacy Reward",
+    "game_item_id": "Item_Jacket_Legacy_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Legacy_01"
+  },
+  "tags": {
+    "description": "This is a dark green leather biker jacket with a cropped fit and studded collar. It has white skeleton rib graphics and a patch on the arm.",
+    "description_ko": "크롭 핏과 스터드 칼라가 있는 다크 그린 가죽 바이커 재킷입니다. 흰색 해골 갈비뼈 그래픽과 팔에 패치가 있습니다.",
+    "item_type": "jacket",
+    "color": "green",
+    "secondary_colors": [
+      "brown",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "cropped",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "patch",
+      "rivet",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:26:00.978Z"
+}

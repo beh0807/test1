@@ -1,0 +1,61 @@
+{
+  "item_id": "11010485",
+  "name": "Wastepunk Top",
+  "metadata": {
+    "item_id": "11010485",
+    "name": "Wastepunk Top",
+    "release_date": "2022-11-09",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2211 Skin Workshop",
+    "game_item_id": "Item_Body_KikiGirl_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_KikiGirl_01"
+  },
+  "tags": {
+    "description": "The image showcases a brown leather armor top with metal shoulder and arm guards. The armor is layered over a gray long-sleeve shirt, creating a rugged and combat-ready aesthetic suitable for a medieval or fantasy setting.",
+    "description_ko": "이미지에는 금속 어깨 및 팔 보호대가 있는 갈색 가죽 갑옷 상의가 나와 있습니다. 갑옷은 회색 긴팔 셔츠 위에 겹쳐져 중세 또는 판타지 배경에 적합한 견고하고 전투 준비가 된 미학을 연출합니다.",
+    "item_type": "blouse",
+    "color": "brown",
+    "secondary_colors": [
+      "gray",
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "fantasy",
+    "era": "medieval",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "buckle",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:52:11.499Z"
+}

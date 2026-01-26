@@ -1,0 +1,56 @@
+{
+  "item_id": "11010554",
+  "name": "Rondo Royalty Dress Top",
+  "metadata": {
+    "item_id": "11010554",
+    "name": "Rondo Royalty Dress Top",
+    "release_date": "2023-12-06",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Rondo",
+    "game_item_id": "Item_Body_Elf_04_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Elf_04"
+  },
+  "tags": {
+    "description": "This is a red, cropped blouse with long, flared sleeves that feature white crane embroidery with gold detailing. The blouse has a v-neckline and a wrap-front design, presenting an elegant yet stylish look.",
+    "description_ko": "흰색 학 자수와 금색 디테일이 특징인 긴 플레어 소매가 있는 빨간색 크롭 블라우스입니다. 블라우스는 V넥과 랩 프론트 디자인으로 우아하면서도 스타일리시한 룩을 연출합니다.",
+    "item_type": "blouse",
+    "color": "red",
+    "secondary_colors": [
+      "gold",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "cropped",
+    "neckline": "v-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "embroidery"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:56:05.261Z"
+}

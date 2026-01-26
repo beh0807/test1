@@ -1,0 +1,64 @@
+{
+  "item_id": "31050093",
+  "name": "Razer Jacket",
+  "metadata": {
+    "item_id": "31050093",
+    "name": "Razer Jacket",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Razer",
+    "game_item_id": "Item_Jacket_Q_06_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Q_06"
+  },
+  "tags": {
+    "description": "This is a black and green windbreaker with a dot pattern on the upper portion and the word \"RAZER\" printed down the sleeves. It features a half-zip closure, a front pocket, and a green-lined hood, presenting a modern, sporty look.",
+    "description_ko": "이것은 검은색과 녹색 윈드브레이커로, 상단에는 도트 패턴이 있고 소매에는 \"RAZER\"라는 단어가 인쇄되어 있습니다. 하프 지퍼 클로저, 앞면 포켓, 녹색 안감 후드가 특징이며, 현대적이고 스포티한 룩을 연출합니다.",
+    "item_type": "windbreaker",
+    "color": "black",
+    "secondary_colors": [
+      "green"
+    ],
+    "palette": "dark",
+    "pattern": "dot",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:06:31.577Z"
+}

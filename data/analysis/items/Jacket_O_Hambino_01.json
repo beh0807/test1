@@ -1,0 +1,56 @@
+{
+  "item_id": "11050096",
+  "name": "hambinooo's Hoodie",
+  "metadata": {
+    "item_id": "11050096",
+    "name": "hambinooo's Hoodie",
+    "release_date": "2019-11-20",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Jacket_O_Hambino_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_O_Hambino_01"
+  },
+  "tags": {
+    "description": "This is a gray hooded jacket with pink accents and splatter-style graphics. The jacket features a white zipper closure and short sleeves with pink ribbed cuffs.",
+    "description_ko": "핑크색 액센트와 스플래터 스타일 그래픽이 있는 회색 후드 재킷입니다. 이 재킷은 흰색 지퍼 클로저와 핑크색 리브 커프스가 있는 반소매가 특징입니다.",
+    "item_type": "jacket",
+    "color": "gray",
+    "secondary_colors": [
+      "pink"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:20:47.044Z"
+}

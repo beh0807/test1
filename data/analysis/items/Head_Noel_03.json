@@ -1,0 +1,80 @@
+{
+  "item_id": "31060054",
+  "name": "Little Helper Nightcap",
+  "metadata": {
+    "item_id": "31060054",
+    "name": "Little Helper Nightcap",
+    "release_date": "2025-12-03",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2512 OES",
+    "game_item_id": "Item_Head_Noel_03_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Noel_03"
+  },
+  "tags": {
+    "description": "The image features a whimsical elf hat, traditionally associated with Christmas. The hat is crafted from a soft green fabric with a pointed tip, complemented by a red fur trim and a matching pom-pom at the tip.",
+    "description_ko": "이미지에는 크리스마스와 전통적으로 관련된 기발한 엘프 모자가 있습니다. 이 모자는 부드러운 녹색 천으로 만들어졌으며 뾰족한 팁이 있고 빨간색 털 장식과 팁에 어울리는 퐁퐁이 있습니다.",
+    "item_type": "hat",
+    "color": "green",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "fur"
+    ],
+    "texture": "soft",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "festive",
+      "playful"
+    ],
+    "feature": [
+      "pom-pom"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "festive",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "pom-pom",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:12:57.337Z"
+}

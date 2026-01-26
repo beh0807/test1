@@ -1,0 +1,62 @@
+{
+  "item_id": "11070011",
+  "name": "Killer Clown Mask",
+  "metadata": {
+    "item_id": "11070011",
+    "name": "Killer Clown Mask",
+    "release_date": "2018-10-24",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2018",
+    "game_item_id": "Item_Mask_Clown_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Clown_01"
+  },
+  "tags": {
+    "description": "This is a creepy clown mask. The mask is white with a large red nose and red circles on the cheeks. It features an unsettling grin with sharp, jagged teeth and piercing yellow eyes, giving it a scary appearance.",
+    "description_ko": "소름 끼치는 광대 마스크입니다. 이 마스크는 흰색 바탕에 커다란 빨간 코와 빨간 볼이 특징입니다. 날카롭고 들쭉날쭉한 이빨과 꿰뚫어 보는 듯한 노란색 눈이 섬뜩한 미소를 지으며 무서운 모습을 연출합니다.",
+    "item_type": "mask",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "red"
+    ],
+    "palette": "bright",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "rigid",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:50:29.406Z"
+}

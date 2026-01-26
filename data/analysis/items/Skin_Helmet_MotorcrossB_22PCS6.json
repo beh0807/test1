@@ -1,0 +1,76 @@
+{
+  "item_id": "12031115",
+  "name": "PCS6 Brushstroke Biker - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031115",
+    "name": "PCS6 Brushstroke Biker - Helmet (Level 1)",
+    "release_date": "2022-03-16",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PCS6",
+    "game_item_id": "Item_Skin_Helmet_MotorcrossB_22PCS6_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_MotorcrossB_22PCS6"
+  },
+  "tags": {
+    "description": "This is a white and gray motorcycle helmet with yellow accents and goggles. The helmet has a gray visor and a strap across the back with \"PCS 6\" in gray and yellow.",
+    "description_ko": "흰색과 회색 오토바이 헬멧으로, 노란색 액센트와 고글이 있습니다. 헬멧에는 회색 바이저가 있고 뒤쪽에는 회색과 노란색으로 \"PCS 6\"이 적힌 스트랩이 있습니다.",
+    "item_type": "motorcycle-helmet",
+    "color": "white",
+    "secondary_colors": [
+      "gray",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "dirty",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "visor"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "discarded",
+      "value": "plastic",
+      "from": "material",
+      "reason": "not in material.values (strict)"
+    },
+    {
+      "action": "proposed",
+      "value": "visor",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:13:55.836Z"
+}

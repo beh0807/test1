@@ -1,0 +1,70 @@
+{
+  "item_id": "11020048",
+  "name": "Killer Clown Pants",
+  "metadata": {
+    "item_id": "11020048",
+    "name": "Killer Clown Pants",
+    "release_date": "2018-10-24",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2018",
+    "game_item_id": "Item_Legs_Clown_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Clown_01"
+  },
+  "tags": {
+    "description": "These are cropped pants with a unique harlequin pattern in purple, orange, and blue diamonds. They feature a textured waistband and frilled cuffs at the bottom, giving them a retro and slightly clownish appearance.",
+    "description_ko": "보라색, 주황색, 파란색 다이아몬드 무늬가 독특한 할리퀸 패턴의 크롭트 팬츠입니다. 텍스처가 있는 허리 밴드와 프릴 커프가 특징이며, 레트로하고 약간 광대 같은 느낌을 줍니다.",
+    "item_type": "pants",
+    "color": "purple",
+    "secondary_colors": [
+      "blue",
+      "orange"
+    ],
+    "palette": "muted",
+    "pattern": "check",
+    "fit": "cropped",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "frill"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:04:08.392Z"
+}

@@ -1,0 +1,66 @@
+{
+  "item_id": "31019984",
+  "name": "Skibidi Toilet Shirt and Tie",
+  "metadata": {
+    "item_id": "31019984",
+    "name": "Skibidi Toilet Shirt and Tie",
+    "release_date": "2025-09-10",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Skibidi Toilet : OES",
+    "game_item_id": "Item_Body_OU_04_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_OU_04"
+  },
+  "tags": {
+    "description": "This is a black, long-sleeved shirt with a red tie. The shirt has a collar and two chest pockets, and a logo is visible on the left sleeve. The tie has a unique pattern with a silver tie clip.",
+    "description_ko": "이것은 빨간색 넥타이가 있는 검정색 긴팔 셔츠입니다. 셔츠에는 칼라와 두 개의 가슴 포켓이 있고 왼쪽 소매에 로고가 보입니다. 넥타이는 독특한 패턴을 가지고 있으며 은색 넥타이 핀이 있습니다.",
+    "item_type": "shirt",
+    "color": "black",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "three-quarter",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:50:27.819Z"
+}

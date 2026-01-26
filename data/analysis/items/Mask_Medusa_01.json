@@ -1,0 +1,50 @@
+{
+  "item_id": "11070152",
+  "name": "Medusa's Mask",
+  "metadata": {
+    "item_id": "11070152",
+    "name": "Medusa's Mask",
+    "release_date": "2025-01-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2501 Spring Fest : Workshop",
+    "game_item_id": "Item_Mask_Medusa_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Medusa_01"
+  },
+  "tags": {
+    "description": "The image shows a golden mask, reminiscent of a stylized serpent or mythical creature. It features geometric, honeycomb-like textures and sharp, fang-like protrusions, with wing-like embellishments near the temple.",
+    "description_ko": "이미지는 스타일화된 뱀이나 신화 속 생물을 연상시키는 금색 마스크를 보여줍니다. 기하학적인 벌집 모양의 텍스처와 날카로운 송곳니 모양의 돌출부가 특징이며, 관자놀이 부근에는 날개 모양의 장식이 있습니다.",
+    "item_type": "mask",
+    "color": "gold",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "fantasy",
+    "era": "medieval",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "scary",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:59:05.155Z"
+}

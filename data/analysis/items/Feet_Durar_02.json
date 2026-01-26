@@ -1,0 +1,49 @@
+{
+  "item_id": "11030143",
+  "name": "Flower Child Slippers",
+  "metadata": {
+    "item_id": "11030143",
+    "name": "Flower Child Slippers",
+    "release_date": "2020-09-16",
+    "event_name": "",
+    "collection_name": "pass",
+    "comment1": "Xbox Game Pass Ultimate",
+    "game_item_id": "Item_Feet_Durar_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Durar_02"
+  },
+  "tags": {
+    "description": "The image displays a pair of green striped sandals, showing a simple, casual style. They appear to be well-worn, suggesting frequent use.",
+    "description_ko": "이미지는 단순하고 캐주얼한 스타일을 보여주는 녹색 줄무늬 샌들 한 켤레를 보여줍니다. 자주 사용한 듯 닳아 보입니다.",
+    "item_type": "sandals",
+    "color": "green",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "rigid",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:40:15.972Z"
+}

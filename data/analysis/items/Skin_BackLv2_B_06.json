@@ -1,0 +1,58 @@
+{
+  "item_id": "12032194",
+  "name": "PGC 2023 Crown Jewel Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032194",
+    "name": "PGC 2023 Crown Jewel Backpack (Level 2)",
+    "release_date": "2023-10-11",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "2023 PGC",
+    "game_item_id": "Item_Skin_BackLv2_B_06_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_B_06"
+  },
+  "tags": {
+    "description": "This is a blue and gold backpack, likely from the game PUBG. It has a logo on the front, buckles, and zippers.",
+    "description_ko": "파란색과 금색 배낭으로, PUBG 게임에서 나온 것 같습니다. 앞면에 로고, 버클, 지퍼가 있습니다.",
+    "item_type": "backpack",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:35:30.558Z"
+}

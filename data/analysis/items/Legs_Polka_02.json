@@ -1,0 +1,67 @@
+{
+  "item_id": "11020201",
+  "name": "Dress Slacks (Dark Indigo)",
+  "metadata": {
+    "item_id": "11020201",
+    "name": "Dress Slacks (Dark Indigo)",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Legs_Polka_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Polka_02"
+  },
+  "tags": {
+    "description": "These are high-waisted, wide-leg slacks in a dark gray color with a subtle textured appearance. They feature a built-in belt and have a vintage or retro style.",
+    "description_ko": "다크 그레이 색상의 하이 웨이스트 와이드 레그 슬랙스이며, 은은한 질감의 외관을 가지고 있습니다. 벨트가 내장되어 있으며 빈티지 또는 레트로 스타일입니다.",
+    "item_type": "slacks",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "formal",
+    "era": "vintage",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "built-in-belt"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:13:08.567Z"
+}

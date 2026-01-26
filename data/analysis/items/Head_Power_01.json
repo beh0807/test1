@@ -1,0 +1,67 @@
+{
+  "item_id": "31060052",
+  "name": "G-DRAGON's Ball Cap and Scarf",
+  "metadata": {
+    "item_id": "31060052",
+    "name": "G-DRAGON's Ball Cap and Scarf",
+    "release_date": "2025-09-10",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration G-Dragon",
+    "game_item_id": "Item_Head_Power_01_C",
+    "category": "Multislot",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "Mask",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Power_01"
+  },
+  "tags": {
+    "description": "The image displays a beige cap with the word \"POWER\" embroidered in multicolored letters. It features a black bill and is adorned with a green, pink, and white patterned scarf tied around it. The scarf adds a vibrant and stylish accent to the cap.",
+    "description_ko": "이미지는 여러 가지 색상의 글자로 \"POWER\"라는 단어가 수놓아진 베이지색 모자를 보여줍니다. 검은색 챙이 있고 녹색, 분홍색, 흰색 패턴의 스카프가 묶여 장식되어 있습니다. 스카프는 모자에 생생하고 세련된 액센트를 더합니다.",
+    "item_type": "cap",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "green",
+      "pink",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "embroidery"
+    ],
+    "accessory": [
+      "scarf"
+    ],
+    "mood": [
+      "active",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:12:50.682Z"
+}

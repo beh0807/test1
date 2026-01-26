@@ -1,0 +1,64 @@
+{
+  "item_id": "11010129",
+  "name": "Floral Print Corset",
+  "metadata": {
+    "item_id": "11010129",
+    "name": "Floral Print Corset",
+    "release_date": "2019-03-27",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS WILD CARD",
+    "game_item_id": "Item_Body_P_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_P_02"
+  },
+  "tags": {
+    "description": "A vintage-style floral bralette with a cream base and pink rose pattern. It features a cropped length, thick straps, and button detailing on the front, finished with a maroon knit hem.",
+    "description_ko": "크림색 바탕에 분홍색 장미 패턴이 있는 빈티지 스타일의 플로럴 브라렛입니다. 크롭 길이, 두꺼운 스트랩, 앞면의 버튼 디테일이 특징이며, 마룬 색상의 니트 밑단으로 마무리되었습니다.",
+    "item_type": "tanktop",
+    "color": "beige",
+    "secondary_colors": [
+      "brown",
+      "pink"
+    ],
+    "palette": "vintage",
+    "pattern": "floral",
+    "fit": "cropped",
+    "neckline": null,
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:36:57.964Z"
+}

@@ -1,0 +1,84 @@
+{
+  "item_id": "11010231",
+  "name": "Awful Good Vest (Gold)",
+  "metadata": {
+    "item_id": "11010231",
+    "name": "Awful Good Vest (Gold)",
+    "release_date": "2020-03-18",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "FBR - Paladin",
+    "game_item_id": "Item_Body_FBRChokki_02_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_FBRChokki_02"
+  },
+  "tags": {
+    "description": "This is a golden puffer vest with black and metallic accents, including armored sleeves and a belt. The vest has a distinctive logo on the chest and black trimming around the collar, creating a rugged yet stylish look.",
+    "description_ko": "가슴에 독특한 로고가 있고 칼라 주위에 검은색 트림이 있는 금색 퀼팅 조끼입니다. 갑옷 소매와 벨트를 포함한 검은색과 금속성 악센트가 있습니다. 험악하면서도 스타일리시한 룩을 연출합니다.",
+    "color": "gold",
+    "secondary_colors": [
+      "black",
+      "silver"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "leather",
+      "metal",
+      "nylon"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "belt",
+      "buckle",
+      "padding",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ],
+    "item_type": [
+      "null"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "null",
+      "from": "item_type",
+      "reason": "not in item_type.Torso"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:42:49.892Z"
+}

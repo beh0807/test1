@@ -1,0 +1,66 @@
+{
+  "item_id": "12032166",
+  "name": "Mad Science Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032166",
+    "name": "Mad Science Backpack (Level 1)",
+    "release_date": "2023-03-15",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Mad Scientist",
+    "game_item_id": "Item_Skin_BackLv1_A_12_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_A_12"
+  },
+  "tags": {
+    "description": "The white backpack features a patch with a black and white mouse design, along with the number '07' printed on the lower front. It has multiple straps, zippers, and padding for comfort.",
+    "description_ko": "흰색 백팩은 흑백 쥐 디자인 패치와 하단 전면에 숫자 '07'이 프린트되어 있습니다. 여러 개의 스트랩, 지퍼 및 편안함을 위한 패딩이 있습니다.",
+    "item_type": "backpack",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "rigid",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "padding",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "active",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:33:46.409Z"
+}

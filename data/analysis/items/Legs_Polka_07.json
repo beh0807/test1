@@ -1,0 +1,75 @@
+{
+  "item_id": "31020077",
+  "name": "Lipovka Slacks",
+  "metadata": {
+    "item_id": "31020077",
+    "name": "Lipovka Slacks",
+    "release_date": "2022-09-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2209 OES",
+    "game_item_id": "Item_Legs_Polka_07_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Polka_07"
+  },
+  "tags": {
+    "description": "These are high-waisted, wide-legged blue pants with a light brown belt and a tan stripe down the side of each leg. The stripe features \"LIPOVKA\" lettering repeatedly down the side, and the cuffs are rolled up.",
+    "description_ko": "이것은 허리선이 높고 통이 넓은 파란색 바지로, 밝은 갈색 벨트와 각 다리 옆면에 황갈색 줄무늬가 있습니다. 줄무늬에는 \"LIPOVKA\"라는 글자가 반복적으로 적혀 있으며, 밑단은 말려 있습니다.",
+    "item_type": "pants",
+    "color": "blue",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:54:13.732Z"
+}

@@ -1,0 +1,70 @@
+{
+  "item_id": "11040113",
+  "name": "Sky Captain Gloves",
+  "metadata": {
+    "item_id": "11040113",
+    "name": "Sky Captain Gloves",
+    "release_date": "2023-04-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2304 SteamPunk",
+    "game_item_id": "Item_Hands_Isaac_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Isaac_01"
+  },
+  "tags": {
+    "description": "These are brown leather gloves with gold metal accents, featuring a design with cut-outs at the wrist and circular and rectangular metal adornments. The gloves give off a rugged and somewhat vintage aesthetic.",
+    "description_ko": "갈색 가죽 장갑으로, 손목 부분에 컷아웃 디자인이 있고 원형 및 직사각형 금속 장식이 특징이며, 금색 금속 장식으로 포인트를 주었습니다. 이 장갑은 견고하면서도 빈티지한 미학을 풍깁니다.",
+    "item_type": "gloves",
+    "color": "brown",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "cut-out"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "cut-out",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:09:44.175Z"
+}

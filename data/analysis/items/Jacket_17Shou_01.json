@@ -1,0 +1,65 @@
+{
+  "item_id": "11050143",
+  "name": "17SHOU's Hoodie",
+  "metadata": {
+    "item_id": "11050143",
+    "name": "17SHOU's Hoodie",
+    "release_date": "2020-12-16",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "CN Streamer",
+    "game_item_id": "Item_Jacket_17Shou_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_17Shou_01"
+  },
+  "tags": {
+    "description": "This is a red hoodie with black printed patterns and a large white \"1SHOU\" graphic on the front. It features a hood with matching patterns, and white stripes with \"1SHOU\" text on the sleeves, blending streetwear style with a bold, graphic design.",
+    "description_ko": "이것은 앞면에 검은색 프린트 패턴과 큰 흰색 \"1SHOU\" 그래픽이 있는 빨간색 후드티입니다. 후드에는 동일한 패턴이 있으며 소매에는 \"1SHOU\" 텍스트가 있는 흰색 줄무늬가 있어 스트리트웨어 스타일과 대담하고 그래픽적인 디자인이 조화를 이룹니다.",
+    "item_type": "jacket",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": "oversized",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:23:24.098Z"
+}

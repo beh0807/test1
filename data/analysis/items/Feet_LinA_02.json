@@ -1,0 +1,66 @@
+{
+  "item_id": "11030253",
+  "name": "Jeremy Lin Kicks",
+  "metadata": {
+    "item_id": "11030253",
+    "name": "Jeremy Lin Kicks",
+    "release_date": "2021-12-01",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Jeremy Lin",
+    "game_item_id": "Item_Feet_LinA_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_LinA_02"
+  },
+  "tags": {
+    "description": "These are colorful tie-dye sports sneakers, with a low-cut design and pink laces. They come with white socks. The shoes feature a thick white sole, adding to their sporty appearance.",
+    "description_ko": "화려한 홀치기 염색 스포츠 스니커즈로, 로우컷 디자인에 핑크색 끈이 있습니다. 흰색 양말이 함께 제공됩니다. 신발은 두꺼운 흰색 밑창이 특징이며, 스포티한 외관을 더합니다.",
+    "item_type": "sneakers",
+    "color": "green",
+    "secondary_colors": [
+      "blue",
+      "pink",
+      "purple",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:46:45.524Z"
+}

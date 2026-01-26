@@ -1,0 +1,63 @@
+{
+  "item_id": "11030505",
+  "name": "Marigold Mayhem Boots",
+  "metadata": {
+    "item_id": "11030505",
+    "name": "Marigold Mayhem Boots",
+    "release_date": "2025-10-15",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2510 Día de los Muertos : SurvivorPass",
+    "game_item_id": "Item_Feet_Rider2022_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Rider2022_03"
+  },
+  "tags": {
+    "description": "These are red, over-the-knee sock boots with a cable knit texture and a cream-colored geometric pattern around the top. They appear to be retro style.",
+    "description_ko": "케이블 니트 질감과 상단에 크림색 기하학적 패턴이 있는 빨간색 오버 니삭스 부츠입니다. 복고풍 스타일로 보입니다.",
+    "item_type": "boots",
+    "color": "red",
+    "secondary_colors": [
+      "cream"
+    ],
+    "palette": "midtone",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "retro",
+    "era": "retro",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "discarded",
+      "value": "geometric",
+      "from": "pattern",
+      "reason": "not in pattern.values (strict)"
+    },
+    {
+      "action": "discarded",
+      "value": "casual",
+      "from": "formality",
+      "reason": "not in formality.values (strict)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:01:40.848Z"
+}

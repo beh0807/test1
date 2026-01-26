@@ -1,0 +1,69 @@
+{
+  "item_id": "12031062",
+  "name": "Shark Bite - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031062",
+    "name": "Shark Bite - Helmet (Level 1)",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Skin_Helmet_Biker_D_02_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_D_02"
+  },
+  "tags": {
+    "description": "The helmet features a gray camouflage pattern with a full face shield. Its design includes a shark mouth graphic on the side and a textured vent on top, providing a balance of military aesthetics and aggressive style.",
+    "description_ko": "헬멧은 회색 위장 패턴과 전체 얼굴 보호막이 특징입니다. 측면에는 상어 입 그래픽이 있고 상단에는 질감 있는 통풍구가 있어 밀리터리 미학과 공격적인 스타일의 균형을 제공합니다.",
+    "item_type": "motorcycle-helmet",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "camouflage",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "scary",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "vent"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "vent",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:10:53.639Z"
+}

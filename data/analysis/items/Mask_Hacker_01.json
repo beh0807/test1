@@ -1,0 +1,53 @@
+{
+  "item_id": "11070147",
+  "name": "Edge Runner Mask",
+  "metadata": {
+    "item_id": "11070147",
+    "name": "Edge Runner Mask",
+    "release_date": "2024-05-14",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Off the Grid",
+    "game_item_id": "Item_Mask_Hacker_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Hacker_01"
+  },
+  "tags": {
+    "description": "This is a sci-fi style black mask with blue chevron details. The mask appears to be armored and features several mechanical details, suggesting a futuristic or combat-ready design.",
+    "description_ko": "파란색 쉐브론 디테일이 있는 SF 스타일의 검은색 마스크입니다. 마스크는 장갑으로 보이며 여러 기계적 디테일을 특징으로 하여 미래적이거나 전투 준비가 된 디자인을 제안합니다.",
+    "item_type": "mask",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:58:47.775Z"
+}

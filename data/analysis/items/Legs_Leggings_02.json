@@ -1,0 +1,75 @@
+{
+  "item_id": "31020034",
+  "name": "PGI Sporty Leggings",
+  "metadata": {
+    "item_id": "31020034",
+    "name": "PGI Sporty Leggings",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "esports",
+    "comment1": "PGI 2018",
+    "game_item_id": "Item_Legs_Leggings_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Leggings_02"
+  },
+  "tags": {
+    "description": "The leggings are primarily gray with black and red color-blocking on the left leg. A red stripe with \"GLOBAL INVITATIONAL\" text vertically runs down the right leg.",
+    "description_ko": "레깅스는 주로 회색이며, 왼쪽 다리에 검은색과 빨간색의 컬러 블로킹이 있습니다. 오른쪽 다리에는 \"GLOBAL INVITATIONAL\" 텍스트가 세로로 적힌 빨간색 줄무늬가 있습니다.",
+    "item_type": "leggings",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:51:52.411Z"
+}

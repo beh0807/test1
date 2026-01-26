@@ -1,0 +1,67 @@
+{
+  "item_id": "11050330",
+  "name": "PNC 2024 Jacket",
+  "metadata": {
+    "item_id": "11050330",
+    "name": "PNC 2024 Jacket",
+    "release_date": "2024-09-04",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "2409 Esports : Store",
+    "game_item_id": "Item_Jacket_24PNCSuit_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_24PNCSuit_01"
+  },
+  "tags": {
+    "description": "This is a futuristic-looking racing jacket with a white and black color scheme, accented by red and blue details. It features the acronym 'PNC2024' and a checkered pattern on the collar, giving it a modern and sporty appeal.",
+    "description_ko": "미래적인 느낌의 레이싱 재킷으로, 흰색과 검은색 배색에 빨간색과 파란색 디테일로 포인트를 주었습니다. 'PNC2024' 약자와 칼라 부분의 체크무늬가 특징이며, 현대적이고 스포티한 매력을 더합니다.",
+    "item_type": "jacket",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "blue",
+      "red"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sci-fi",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:33:00.746Z"
+}

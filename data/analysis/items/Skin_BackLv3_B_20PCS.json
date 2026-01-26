@@ -1,0 +1,59 @@
+{
+  "item_id": "12032049",
+  "name": "PCS3 Golden Flurry Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032049",
+    "name": "PCS3 Golden Flurry Backpack (Level 3)",
+    "release_date": "2020-10-21",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "PCS 3",
+    "game_item_id": "Item_Skin_BackLv3_B_20PCS_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_B_20PCS"
+  },
+  "tags": {
+    "description": "This is a PUBG Continental Series 3 themed backpack. It features a blue, black, and yellow tiger stripe pattern, with silver and gold accents, and includes the PUBG Continental Series 3 logo on the front.",
+    "description_ko": "이것은 PUBG Continental Series 3 테마의 백팩입니다. 파란색, 검은색, 노란색 호랑이 줄무늬 패턴이 특징이며, 은색과 금색 액센트가 있고, 앞면에는 PUBG Continental Series 3 로고가 있습니다.",
+    "item_type": "backpack",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "silver",
+      "yellow"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "patch",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:26:47.429Z"
+}

@@ -1,0 +1,64 @@
+{
+  "item_id": "11060144",
+  "name": "Grim Officer's Cap",
+  "metadata": {
+    "item_id": "11060144",
+    "name": "Grim Officer's Cap",
+    "release_date": "2022-03-16",
+    "event_name": "",
+    "collection_name": "pass",
+    "comment1": "Survival Pass Punk Wave",
+    "game_item_id": "Item_Head_OU_05_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_OU_05"
+  },
+  "tags": {
+    "description": "This is a dark gray leather cap with a chain accessory. The cap has a distressed, worn look, giving it a rugged and edgy style, typical of military or punk aesthetics.",
+    "description_ko": "체인 장식이 있는 짙은 회색 가죽 모자입니다. 이 모자는 낡고 닳은 듯한 느낌을 주어 거칠고 엣지있는 스타일을 연출하며, 밀리터리 또는 펑크 미학의 특징을 보여줍니다.",
+    "item_type": "cap",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "distressed"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:44:04.672Z"
+}

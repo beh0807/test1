@@ -1,0 +1,75 @@
+{
+  "item_id": "11010297",
+  "name": "Cow Print Twisty Top (Black)",
+  "metadata": {
+    "item_id": "11010297",
+    "name": "Cow Print Twisty Top (Black)",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "NewYear",
+    "game_item_id": "Item_Body_Sanhok_05_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Sanhok_05"
+  },
+  "tags": {
+    "description": "This is a short-sleeved, cropped shirt with a collar and a tie at the front. It features a black and white cow print pattern and has buttons down the front.",
+    "description_ko": "앞면에 칼라와 묶는 끈이 있는 반팔 크롭 셔츠입니다. 흑백 소 무늬 패턴이 특징이며 앞면에 단추가 있습니다.",
+    "item_type": "shirt",
+    "color": "white",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "tie",
+      "cropped"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "tie",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "cropped",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:45:39.287Z"
+}

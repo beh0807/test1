@@ -1,0 +1,56 @@
+{
+  "item_id": "12032092",
+  "name": "Playday Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032092",
+    "name": "Playday Backpack (Level 1)",
+    "release_date": "2021-08-04",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "School",
+    "game_item_id": "Item_Skin_BackLv1_B_07_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_B_07"
+  },
+  "tags": {
+    "description": "A children's backpack with a beige base color is adorned with patterns of various vehicles like cars, planes, and motorcycles. It features blue accents on the straps and flap, and includes a transparent pocket.",
+    "description_ko": "베이지색 바탕색의 어린이용 백팩으로, 자동차, 비행기, 오토바이 등 다양한 탈것 패턴으로 장식되어 있습니다. 스트랩과 덮개 부분에 파란색 액센트가 있으며 투명 포켓이 있습니다.",
+    "item_type": "backpack",
+    "color": "beige",
+    "secondary_colors": [
+      "blue"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rigid",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "pocket",
+      "print",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "plain"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:29:23.123Z"
+}

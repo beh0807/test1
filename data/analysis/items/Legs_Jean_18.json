@@ -1,0 +1,72 @@
+{
+  "item_id": "11020298",
+  "name": "Punk Rock Pants",
+  "metadata": {
+    "item_id": "11020298",
+    "name": "Punk Rock Pants",
+    "release_date": "2022-03-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survival Pass Punk Wave",
+    "game_item_id": "Item_Legs_Jean_18_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Jean_18"
+  },
+  "tags": {
+    "description": "These are black leather punk style pants featuring white graphic prints, a studded belt, and rivets along the side. The pants have a slim fit and are designed to convey an edgy, rebellious aesthetic.",
+    "description_ko": "흰색 그래픽 프린트, 스터드 벨트, 옆면의 리벳이 특징인 검은색 가죽 펑크 스타일 바지입니다. 슬림핏의 바지로 엣지있고 반항적인 미학을 전달하도록 디자인되었습니다.",
+    "item_type": "pants",
+    "color": "black",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "built-in-belt",
+      "patch",
+      "print",
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "rebellious"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "rebellious",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:18:45.727Z"
+}

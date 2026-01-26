@@ -1,0 +1,52 @@
+{
+  "item_id": "31070020",
+  "name": "BLACKPINK Headmic",
+  "metadata": {
+    "item_id": "31070020",
+    "name": "BLACKPINK Headmic",
+    "release_date": "2021-08-04",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "BLACKPINK",
+    "game_item_id": "Item_Mask_Mic_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Mic_01"
+  },
+  "tags": {
+    "description": "The image showcases a black and white headset with a microphone. The headset features a frame that wraps around the head, with the microphone extending from one side.",
+    "description_ko": "이미지는 마이크가 달린 흑백 헤드셋을 보여줍니다. 헤드셋은 머리 주위를 감싸는 프레임을 특징으로 하며 마이크는 한쪽에서 확장됩니다.",
+    "item_type": "mask",
+    "color": "white",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:14:09.349Z"
+}

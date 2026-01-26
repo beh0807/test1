@@ -1,0 +1,59 @@
+{
+  "item_id": "31020105",
+  "name": "First Jump Pants",
+  "metadata": {
+    "item_id": "31020105",
+    "name": "First Jump Pants",
+    "release_date": "2025-01-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2501 PHQ",
+    "game_item_id": "Item_Legs_Rapture_09_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Rapture_09"
+  },
+  "tags": {
+    "description": "Gray cargo pants with \"BATTLE GROUNDS\" lettering on the front. These pants have reinforced knee pads with orange accents, pockets, and a worn, combat-ready appearance.",
+    "description_ko": "전면에 \"BATTLE GROUNDS\" 레터링이 있는 회색 카고 바지입니다. 이 바지는 주황색 액센트가 있는 강화된 무릎 보호대, 주머니가 있으며, 낡고 전투 준비가 된 모습입니다.",
+    "item_type": "cargo-pants",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "orange"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "fabric"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "padding",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:55:50.722Z"
+}

@@ -1,0 +1,71 @@
+{
+  "item_id": "11060203",
+  "name": "HYEIN's PUBG x NewJeans Beanie",
+  "metadata": {
+    "item_id": "11060203",
+    "name": "HYEIN's PUBG x NewJeans Beanie",
+    "release_date": "2024-06-12",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration NewJeans",
+    "game_item_id": "Item_Head_NJHI_01_C",
+    "category": "Multislot",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "Mask",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_NJHI_01"
+  },
+  "tags": {
+    "description": "A cute knitted hat with cat ears and pom-poms. The hat has pink and brown stripes, cat ear accents, and a star-shaped embellishment on the front.",
+    "description_ko": "고양이 귀와 폼폼이 장식된 귀여운 니트 모자입니다. 모자는 핑크색과 갈색 줄무늬로 되어 있으며, 고양이 귀 장식과 앞면에 별 모양 장식이 있습니다.",
+    "item_type": "hat",
+    "color": "pink",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "pastel",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "pom-pom",
+      "ears"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "pom-pom",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "ears",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:46:46.992Z"
+}

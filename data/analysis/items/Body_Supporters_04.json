@@ -1,0 +1,60 @@
+{
+  "item_id": "31019955",
+  "name": "Year of the Dragon Top",
+  "metadata": {
+    "item_id": "31019955",
+    "name": "Year of the Dragon Top",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : OES",
+    "game_item_id": "Item_Body_Supporters_04_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Supporters_04"
+  },
+  "tags": {
+    "description": "This is a black, cropped baseball shirt featuring the text \"An Awakened Journey\" in a colorful, stylized font across the chest. The shirt has a v-neckline, short sleeves with red trim, and button-down front.",
+    "description_ko": "가슴에 다채롭고 스타일리시한 글꼴로 \"An Awakened Journey\"라는 텍스트가 특징인 검은색 크롭 야구 셔츠입니다. 셔츠는 브이넥, 빨간색 트림이 있는 반소매, 앞면 버튼이 있습니다.",
+    "item_type": "shirt",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "v-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:49:18.803Z"
+}

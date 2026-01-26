@@ -1,0 +1,62 @@
+{
+  "item_id": "11010098",
+  "name": "thz_tv's Champion Tank",
+  "metadata": {
+    "item_id": "11010098",
+    "name": "thz_tv's Champion Tank",
+    "release_date": "2018-11-07",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_C_THZ_TV_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_C_THZ_TV_01"
+  },
+  "tags": {
+    "description": "This is a sleeveless tank top with a colorblock design, featuring a burgundy upper portion and a black lower section. A white skull graphic is prominently displayed on the chest, adding a horror style.",
+    "description_ko": "이것은 민소매 탱크 탑으로, 버건디 상단 부분과 블랙 하단 섹션이 있는 컬러블록 디자인이 특징입니다. 가슴에 흰색 해골 그래픽이 눈에 띄게 표시되어 호러 스타일을 더합니다.",
+    "item_type": "tanktop",
+    "color": "red",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "scary"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:35:07.472Z"
+}

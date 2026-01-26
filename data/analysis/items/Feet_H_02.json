@@ -1,0 +1,54 @@
+{
+  "item_id": "11030009",
+  "name": "Dress Shoes (Brown)",
+  "metadata": {
+    "item_id": "11030009",
+    "name": "Dress Shoes (Brown)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box3",
+    "game_item_id": "Item_Feet_H_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_H_02"
+  },
+  "tags": {
+    "description": "A pair of brown leather shoes. These shoes have a classic formal style with lace-up closure, and they appear to be slightly worn, adding a touch of ruggedness to their otherwise refined look.",
+    "description_ko": "갈색 가죽 신발 한 켤레입니다. 이 신발은 끈으로 묶는 클래식한 정장 스타일이며 약간 닳아 보이며, 세련된 외관에 약간의 견고함을 더합니다.",
+    "item_type": "shoes",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:32:45.221Z"
+}

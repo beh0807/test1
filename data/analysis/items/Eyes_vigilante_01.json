@@ -1,0 +1,53 @@
+{
+  "item_id": "11080060",
+  "name": "Vigilante Mask",
+  "metadata": {
+    "item_id": "11080060",
+    "name": "Vigilante Mask",
+    "release_date": "2021-06-02",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Vigilantes",
+    "game_item_id": "Item_Eyes_vigilante_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_vigilante_01"
+  },
+  "tags": {
+    "description": "A sleek, black mask with a subtle hexagonal pattern covers the eye area, complemented by two detached hexagonal rings with golden edges. The mask has a futuristic and stylish appearance.",
+    "description_ko": "매끄러운 검은색 마스크가 눈 부분을 덮고 있으며, 은은한 육각형 패턴이 돋보입니다. 두 개의 분리된 육각형 링이 금색 가장자리로 장식되어 있습니다. 미래지향적이면서도 스타일리시한 외관을 가지고 있습니다.",
+    "item_type": "glasses",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:03:19.744Z"
+}

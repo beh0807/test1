@@ -1,0 +1,55 @@
+{
+  "item_id": "31060011",
+  "name": "Black Beanie and Headphones",
+  "metadata": {
+    "item_id": "31060011",
+    "name": "Black Beanie and Headphones",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Gamescom 2018",
+    "game_item_id": "Item_Head_D_05_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_D_05"
+  },
+  "tags": {
+    "description": "A black knit beanie with integrated red headphones. The headphones have a glossy finish and a detailed circular design on the earcups, adding a tech-inspired aesthetic.",
+    "description_ko": "검은색 니트 비니에 빨간색 헤드폰이 통합되어 있습니다. 헤드폰은 광택이 있는 마감 처리와 이어컵에 섬세한 원형 디자인이 있어 기술적인 미학을 더합니다.",
+    "item_type": "hat",
+    "color": "black",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:10:36.551Z"
+}

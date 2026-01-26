@@ -1,0 +1,59 @@
+{
+  "item_id": "11080087",
+  "name": "Detective Glasses",
+  "metadata": {
+    "item_id": "11080087",
+    "name": "Detective Glasses",
+    "release_date": "2023-04-12",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass: Bank Robber",
+    "game_item_id": "Item_Eyes_Winter_02_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Winter_02"
+  },
+  "tags": {
+    "description": "The image shows a pair of rectangular sunglasses with a glossy black frame and gray lenses. The glasses have gold detailing at the nose bridge and hinges, giving them a vintage-inspired look.",
+    "description_ko": "이미지에는 광택이 있는 검은색 프레임과 회색 렌즈가 있는 직사각형 선글라스 한 쌍이 있습니다. 안경은 코 다리와 경첩에 금색 디테일이 있어 빈티지한 느낌을 줍니다.",
+    "item_type": "sunglasses",
+    "color": "black",
+    "secondary_colors": [
+      "gold",
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "vintage",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "discarded",
+      "value": "casual",
+      "from": "formality",
+      "reason": "not in formality.values (strict)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:04:44.560Z"
+}

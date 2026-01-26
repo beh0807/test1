@@ -1,0 +1,58 @@
+{
+  "item_id": "11030020",
+  "name": "Blue Biker Boots",
+  "metadata": {
+    "item_id": "11030020",
+    "name": "Blue Biker Boots",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Regular Supply System 1809",
+    "game_item_id": "Item_Feet_T_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_T_01"
+  },
+  "tags": {
+    "description": "The image features a pair of dark blue tactical boots. They have a high-top design with black laces, a textured upper, and a rugged sole, suggesting durability and functionality.",
+    "description_ko": "이미지는 진한 파란색의 전술 부츠 한 켤레를 보여줍니다. 검은색 끈, 질감이 있는 갑피, 견고한 밑창이 있는 하이탑 디자인으로 내구성과 기능성을 암시합니다.",
+    "item_type": "boots",
+    "color": "blue",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:33:20.328Z"
+}

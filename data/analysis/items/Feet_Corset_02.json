@@ -1,0 +1,65 @@
+{
+  "item_id": "11030311",
+  "name": "Cat Burglar Boots",
+  "metadata": {
+    "item_id": "11030311",
+    "name": "Cat Burglar Boots",
+    "release_date": "2022-11-09",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "22 Black Friday",
+    "game_item_id": "Item_Feet_Corset_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Corset_02"
+  },
+  "tags": {
+    "description": "These are knee-high black leather boots with gold accents on the toes. They feature intricate lacing and a zipper on the side, creating a stylish and edgy look.",
+    "description_ko": "발가락 부분에 금색 장식이 있는 무릎 높이의 검은색 가죽 부츠입니다. 복잡한 레이스와 측면 지퍼가 특징이며 스타일리시하고 엣지있는 룩을 연출합니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:50:10.087Z"
+}

@@ -1,0 +1,76 @@
+{
+  "item_id": "12031144",
+  "name": "PGC 2022 Tac-Tech - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031144",
+    "name": "PGC 2022 Tac-Tech - Helmet (Level 3)",
+    "release_date": "2022-10-12",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "PGC 2022",
+    "game_item_id": "Item_Skin_Helmet_G_C_42_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_C_42"
+  },
+  "tags": {
+    "description": "This is a tactical helmet with a dark gray geometric pattern on the upper part and a purple visor and lower face guard. The helmet has a sci-fi military style.",
+    "description_ko": "상단에 짙은 회색 기하학적 패턴이 있고 보라색 바이저와 하단 안면 가드가 있는 전술 헬멧입니다. 헬멧은 SF 밀리터리 스타일입니다.",
+    "item_type": "tactical-helmet",
+    "color": "purple",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "visor"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "visor",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:15:39.283Z"
+}

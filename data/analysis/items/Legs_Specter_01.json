@@ -1,0 +1,59 @@
+{
+  "item_id": "11020521",
+  "name": "Black Ice Pants",
+  "metadata": {
+    "item_id": "11020521",
+    "name": "Black Ice Pants",
+    "release_date": "2025-12-03",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2512 Erangel Subzero : SurvivorPass",
+    "game_item_id": "Item_Legs_Specter_01_C",
+    "category": "Multislot",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "Feet",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Specter_01"
+  },
+  "tags": {
+    "description": "These are gray denim shorts with thigh-high black leather boots that have armored knee pads and a lace-up design on the upper part of the boot.",
+    "description_ko": "허벅지까지 올라오는 검은색 가죽 부츠와 갑옷 무릎 패드가 있고 부츠 윗부분에 끈으로 묶는 디자인이 있는 회색 데님 반바지입니다.",
+    "item_type": "pants",
+    "color": "gray",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "lace",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:31:34.325Z"
+}

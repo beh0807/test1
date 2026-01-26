@@ -1,0 +1,64 @@
+{
+  "item_id": "11010697",
+  "name": "Suave Romantic Shirt",
+  "metadata": {
+    "item_id": "11010697",
+    "name": "Suave Romantic Shirt",
+    "release_date": "2026-01-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2601 Elegance : Store",
+    "game_item_id": "Item_Body_DukeBlouse_02_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_DukeBlouse_02"
+  },
+  "tags": {
+    "description": "This is a shiny silver ruffled shirt with a blue tie, designed with a retro or fantasy style. It has long sleeves with cuffed ends.",
+    "description_ko": "레트로 또는 판타지 스타일로 디자인된 반짝이는 은색 러플 셔츠에 파란색 넥타이가 있습니다. 커프스 끝단이 있는 긴 소매가 있습니다.",
+    "item_type": "shirt",
+    "color": "silver",
+    "secondary_colors": [
+      "black",
+      "blue"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "satin"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "retro",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "frill"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:01:24.497Z"
+}

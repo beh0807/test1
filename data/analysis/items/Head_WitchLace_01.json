@@ -1,0 +1,65 @@
+{
+  "item_id": "11060187",
+  "name": "Miss Malice Hat",
+  "metadata": {
+    "item_id": "11060187",
+    "name": "Miss Malice Hat",
+    "release_date": "2023-10-11",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2310 Halloween",
+    "game_item_id": "Item_Head_WitchLace_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_WitchLace_01"
+  },
+  "tags": {
+    "description": "A black witch hat with a tall, pointed crown and a wide, floppy brim. The hat appears to be made of a soft, draping fabric and has a matte texture.",
+    "description_ko": "높고 뾰족한 크라운과 넓고 헐렁한 챙이 있는 검은색 마녀 모자입니다. 모자는 부드럽고 드레이핑되는 원단으로 만들어진 것처럼 보이며 무광택 질감을 가지고 있습니다.",
+    "item_type": "hat",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "horror",
+    "era": "medieval",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "scary"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:46:06.634Z"
+}

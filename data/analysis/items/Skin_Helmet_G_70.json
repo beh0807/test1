@@ -1,0 +1,72 @@
+{
+  "item_id": "12031201",
+  "name": "Heart Huntress - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031201",
+    "name": "Heart Huntress - Helmet (Level 3)",
+    "release_date": "2024-10-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2410 Succubus : Store",
+    "game_item_id": "Item_Skin_Helmet_G_70_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_70"
+  },
+  "tags": {
+    "description": "A red combat helmet with two small horns, black, angled eye designs on the front, and a faded black \"X\" on the top. It has a blood-stained appearance on the lower portion.",
+    "description_ko": "작은 뿔 두 개가 달린 빨간색 전투 헬멧으로, 앞면에는 검은색의 각진 눈 디자인이 있고 윗부분에는 희미한 검은색 \"X\" 표시가 있습니다. 하단 부분에는 피로 얼룩진 듯한 모습이 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "red",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "bloody",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "horns"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "horns",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:19:01.205Z"
+}

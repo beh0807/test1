@@ -1,0 +1,80 @@
+{
+  "item_id": "11030359",
+  "name": "Skol Sneakers",
+  "metadata": {
+    "item_id": "11030359",
+    "name": "Skol Sneakers",
+    "release_date": "2023-08-09",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2308 Viking",
+    "game_item_id": "Item_Feet_BR02_15_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BR02_15"
+  },
+  "tags": {
+    "description": "This is a pair of red high-top sneakers featuring white laces and white soles. The sneakers have various white symbols printed across the red canvas, giving them a unique and somewhat mystical look.",
+    "description_ko": "흰색 끈과 흰색 밑창이 특징인 빨간색 하이탑 스니커즈입니다. 스니커즈는 빨간색 캔버스 전체에 다양한 흰색 기호가 인쇄되어 있어 독특하고 다소 신비로운 느낌을 줍니다.",
+    "item_type": "sneakers",
+    "color": "red",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "unique"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "unique",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:53:03.607Z"
+}

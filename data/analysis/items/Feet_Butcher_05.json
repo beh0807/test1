@@ -1,0 +1,83 @@
+{
+  "item_id": "11030373",
+  "name": "Snowy Stroll Boots",
+  "metadata": {
+    "item_id": "11030373",
+    "name": "Snowy Stroll Boots",
+    "release_date": "2023-12-06",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2312 Christmas",
+    "game_item_id": "Item_Feet_Butcher_05_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Butcher_05"
+  },
+  "tags": {
+    "description": "A pair of worn brown leather boots with reindeer-patterned socks. The socks have a red nose and a scarf with a bell.",
+    "description_ko": "사슴 무늬 양말이 달린 낡은 갈색 가죽 부츠 한 켤레입니다. 양말에는 빨간 코와 방울이 달린 스카프가 있습니다.",
+    "item_type": "boots",
+    "color": "brown",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "festive"
+    ],
+    "accessory": [
+      "bell"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "festive",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "bell",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:53:57.980Z"
+}

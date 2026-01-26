@@ -1,0 +1,59 @@
+{
+  "item_id": "11020470",
+  "name": "Damsel in Distress Skirt",
+  "metadata": {
+    "item_id": "11020470",
+    "name": "Damsel in Distress Skirt",
+    "release_date": "2025-02-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2502 Valentine : Store",
+    "game_item_id": "Item_Legs_MuchaA_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_MuchaA_02"
+  },
+  "tags": {
+    "description": "A gray, flared mini skirt with a high, fitted waist. The skirt has a subtly textured fabric and a flirty, casual look.",
+    "description_ko": "높은 허리 라인에 플레어 미니 스커트입니다. 은은한 텍스처의 소재로 제작되었으며, 발랄하고 캐주얼한 느낌을 줍니다.",
+    "item_type": "skirt",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:28:38.948Z"
+}

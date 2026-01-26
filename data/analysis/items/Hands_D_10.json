@@ -1,0 +1,52 @@
+{
+  "item_id": "31040010",
+  "name": "Hot Pockets Camo Gloves",
+  "metadata": {
+    "item_id": "31040010",
+    "name": "Hot Pockets Camo Gloves",
+    "release_date": "2022-02-16",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "NA-HP",
+    "game_item_id": "Item_Hands_D_10_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_D_10"
+  },
+  "tags": {
+    "description": "These are red leather fingerless gloves with a gold band at the wrist. The gloves appear worn and have a glossy texture.",
+    "description_ko": "손목에 금색 밴드가 있는 빨간색 가죽 핑거리스 장갑입니다. 장갑은 닳아 보이며 광택이 있습니다.",
+    "item_type": "gloves",
+    "color": "red",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "vivid",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:59:34.172Z"
+}

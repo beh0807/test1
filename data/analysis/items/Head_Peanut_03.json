@@ -1,0 +1,51 @@
+{
+  "item_id": "31060057",
+  "name": "Awkward Smile Beanie",
+  "metadata": {
+    "item_id": "31060057",
+    "name": "Awkward Smile Beanie",
+    "release_date": "2026-01-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2601 PHQ",
+    "game_item_id": "Item_Head_Peanut_03_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Peanut_03"
+  },
+  "tags": {
+    "description": "The image showcases a light gray knit beanie with a prominent rectangular patch displaying 'XXX' in a darker shade. The beanie features a classic, ribbed knit texture, providing a soft and comfortable appearance.",
+    "description_ko": "이미지는 'XXX'가 더 어두운 색조로 표시된 눈에 띄는 직사각형 패치가 있는 밝은 회색 니트 비니를 보여줍니다. 비니는 부드럽고 편안한 느낌을 주는 클래식한 골지 니트 질감이 특징입니다.",
+    "item_type": "hat",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:13:07.724Z"
+}

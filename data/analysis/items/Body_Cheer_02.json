@@ -1,0 +1,62 @@
+{
+  "item_id": "11010212",
+  "name": "Jamila Sweater",
+  "metadata": {
+    "item_id": "11010212",
+    "name": "Jamila Sweater",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6",
+    "game_item_id": "Item_Body_Cheer_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Cheer_02"
+  },
+  "tags": {
+    "description": "This is a knitted sweater with a v-neck and long sleeves. The main color of the sweater is beige, and it has black stripes on the sleeves, neckline, and cuffs. The sweater appears to be in worn condition, giving it a vintage look.",
+    "description_ko": "V넥과 긴소매가 있는 니트 스웨터입니다. 스웨터의 주요 색상은 베이지색이며 소매, 네크라인, 커프스에 검은색 줄무늬가 있습니다. 스웨터는 낡은 상태로 보이며 빈티지한 느낌을 줍니다.",
+    "item_type": "sweatshirt",
+    "color": "beige",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": "v-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:41:49.494Z"
+}

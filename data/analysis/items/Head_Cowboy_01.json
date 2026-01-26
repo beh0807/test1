@@ -1,0 +1,62 @@
+{
+  "item_id": "31060016",
+  "name": "Gunslinger's Formal Hat",
+  "metadata": {
+    "item_id": "31060016",
+    "name": "Gunslinger's Formal Hat",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Twitch Prime",
+    "game_item_id": "Item_Head_Cowboy_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Cowboy_01"
+  },
+  "tags": {
+    "description": "This is a black cowboy hat with a purple band around the crown. The hat has a classic Western style and appears to be made of a stiff material.",
+    "description_ko": "검은색 카우보이 모자로, 크라운 부분에 보라색 밴드가 둘러져 있습니다. 클래식한 웨스턴 스타일이며, 뻣뻣한 소재로 만들어진 것으로 보입니다.",
+    "item_type": "hat",
+    "color": "black",
+    "secondary_colors": [
+      "purple"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rigid",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:10:51.709Z"
+}

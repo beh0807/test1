@@ -1,0 +1,55 @@
+{
+  "item_id": "12031199",
+  "name": "ZERO-G - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031199",
+    "name": "ZERO-G - Helmet (Level 3)",
+    "release_date": "2024-09-04",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2409 SurvivorPass : Zero Gravity",
+    "game_item_id": "Item_Skin_Helmet_G_67_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_67"
+  },
+  "tags": {
+    "description": "This is a level 3 tactical helmet from the PUBG game. It is primarily gray, with a multi-layered visor, and features subtle blue accents. The helmet exhibits a worn texture, suggesting battle usage.",
+    "description_ko": "이것은 PUBG 게임에 등장하는 레벨 3 전술 헬멧입니다. 주로 회색이며 다층 바이저가 특징이며 은은한 파란색 액센트가 있습니다. 헬멧은 전투 사용을 암시하는 마모된 질감을 보여줍니다.",
+    "item_type": "tactical-helmet",
+    "color": "gray",
+    "secondary_colors": [
+      "blue"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:18:54.151Z"
+}

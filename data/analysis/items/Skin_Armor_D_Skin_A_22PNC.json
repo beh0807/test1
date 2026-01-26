@@ -1,0 +1,78 @@
+{
+  "item_id": "12033006",
+  "name": "PNC 2022 Tech Vest (Level 2)",
+  "metadata": {
+    "item_id": "12033006",
+    "name": "PNC 2022 Tech Vest (Level 2)",
+    "release_date": "2022-06-08",
+    "event_name": "",
+    "collection_name": "esports",
+    "comment1": "PNC",
+    "game_item_id": "Item_Skin_Armor_D_Skin_A_22PNC_C",
+    "category": "EquipSkin",
+    "preview_category": "VEST",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Armor_D_Skin_A_22PNC"
+  },
+  "tags": {
+    "description": "The PUBG Nations Cup Thailand 2022 Vest is a navy tactical vest featuring multiple pouches, a front zipper closure, and white and gold accents. The vest is designed with the 'PUBG Nations Cup Thailand 2022' logo on the chest.",
+    "description_ko": "PUBG Nations Cup Thailand 2022 조끼는 네이비 색상의 전술 조끼로, 여러 개의 파우치, 앞면 지퍼 잠금, 흰색 및 금색 액센트가 특징입니다. 조끼는 가슴에 'PUBG Nations Cup Thailand 2022' 로고가 디자인되어 있습니다.",
+    "color": "navy",
+    "secondary_colors": [
+      "gold",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "Vest"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "Vest",
+      "from": "item_type",
+      "reason": "not in item_type.Vest"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:42:18.910Z"
+}

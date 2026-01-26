@@ -1,0 +1,53 @@
+{
+  "item_id": "11030129",
+  "name": "Retro Summer Flippers",
+  "metadata": {
+    "item_id": "11030129",
+    "name": "Retro Summer Flippers",
+    "release_date": "2020-06-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer Set",
+    "game_item_id": "Item_Feet_flipper_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_flipper_02"
+  },
+  "tags": {
+    "description": "The image shows a pair of diving fins, featuring a black foot pocket and a tan-colored blade. The fins appear well-used and ready for underwater exploration.",
+    "description_ko": "이미지에는 검은색 발 주머니와 황갈색 날이 특징인 한 쌍의 다이빙 오리발이 보입니다. 오리발은 사용감이 좋고 수중 탐험을 위한 준비가 된 것 같습니다.",
+    "item_type": "shoes",
+    "color": "black",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:39:28.449Z"
+}

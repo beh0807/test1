@@ -1,0 +1,70 @@
+{
+  "item_id": "11010119",
+  "name": "Dragon Print Tang (Red)",
+  "metadata": {
+    "item_id": "11010119",
+    "name": "Dragon Print Tang (Red)",
+    "release_date": "2019-01-30",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "Lunar New Year 2019",
+    "game_item_id": "Item_Body_Dragon_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Dragon_01"
+  },
+  "tags": {
+    "description": "A red martial arts shirt with golden accents, featuring a stand collar, gold Chinese knot buttons, and a black dragon-patterned belt. The sleeves are short with decorative gold geometric patterns, and a gold dragon design is embroidered on the upper left side.",
+    "description_ko": "붉은색 무술 셔츠로, 금색 장식이 돋보입니다. 스탠드 칼라와 금색 차이나 매듭 단추가 있으며, 검은색 용 무늬 벨트가 있습니다. 소매는 짧고 장식적인 금색 기하학적 무늬가 있으며, 상단 왼쪽에는 금색 용 디자인이 자수되어 있습니다.",
+    "item_type": "shirt",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "vivid",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "button",
+      "embroidery"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:36:23.726Z"
+}

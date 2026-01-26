@@ -1,0 +1,76 @@
+{
+  "item_id": "12033001",
+  "name": "PGI.S Tactical Vest (Level 2)",
+  "metadata": {
+    "item_id": "12033001",
+    "name": "PGI.S Tactical Vest (Level 2)",
+    "release_date": "2021-01-13",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "PGI",
+    "game_item_id": "Item_Skin_Armor_D_Skin_A_01_C",
+    "category": "EquipSkin",
+    "preview_category": "VEST",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Armor_D_Skin_A_01"
+  },
+  "tags": {
+    "description": "This is a grey camouflage tactical vest with black leather trim and pockets. It features pouches, a zipper closure, and a \"PGI 2021\" patch, suggesting a military or survivalist style.",
+    "description_ko": "검은색 가죽 트림과 주머니가 달린 회색 위장 전술 조끼입니다. 파우치, 지퍼 잠금, \"PGI 2021\" 패치가 특징이며 밀리터리 또는 생존주의 스타일을 암시합니다.",
+    "color": "gray",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "camouflage",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle",
+      "padding",
+      "patch",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "Vest"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "Vest",
+      "from": "item_type",
+      "reason": "not in item_type.Vest"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:42:00.283Z"
+}

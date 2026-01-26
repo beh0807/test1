@@ -1,0 +1,55 @@
+{
+  "item_id": "11030374",
+  "name": "Sandstorm Sentinel Boots",
+  "metadata": {
+    "item_id": "11030374",
+    "name": "Sandstorm Sentinel Boots",
+    "release_date": "2023-12-06",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2312 Workshop",
+    "game_item_id": "Item_Feet_Mark_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Mark_01"
+  },
+  "tags": {
+    "description": "The image showcases a pair of beige, sci-fi style boots. They feature a thick, layered sole, strap details, and a worn appearance, suggesting durability and functionality in a futuristic or rugged setting.",
+    "description_ko": "이미지는 베이지색의 SF 스타일 부츠 한 켤레를 보여줍니다. 두꺼운 레이어드 솔, 스트랩 디테일, 그리고 닳은 듯한 외관이 특징이며 미래적이거나 험한 환경에서의 내구성과 기능성을 암시합니다.",
+    "item_type": "boots",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:54:01.507Z"
+}

@@ -1,0 +1,68 @@
+{
+  "item_id": "12032213",
+  "name": "Asphalt Ace Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032213",
+    "name": "Asphalt Ace Backpack (Level 2)",
+    "release_date": "2024-07-10",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "2407 Lamborghini : Workshop",
+    "game_item_id": "Item_Skin_BackLv2_Driver_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_Driver_01"
+  },
+  "tags": {
+    "description": "This is a modern-styled backpack featuring a sleek, aerodynamic design with a black carbon fiber texture and yellow accents. It has a hard-shell exterior, leather straps, and a small logo on the top.",
+    "description_ko": "검은색 탄소 섬유 질감과 노란색 액센트가 특징인 매끄럽고 공기역학적인 디자인의 현대적인 스타일의 백팩입니다. 하드쉘 외관, 가죽 스트랩, 상단에 작은 로고가 있습니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "special"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "accessory",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:36:40.440Z"
+}

@@ -1,0 +1,54 @@
+{
+  "item_id": "31030041",
+  "name": "86 Adventure Shoes",
+  "metadata": {
+    "item_id": "31030041",
+    "name": "86 Adventure Shoes",
+    "release_date": "2022-11-09",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2211 OES",
+    "game_item_id": "Item_Feet_BR01_09_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BR01_09"
+  },
+  "tags": {
+    "description": "The image showcases a pair of neon green sports sneakers, accented with black stripes and soles. These shoes have a streamlined design with subtle perforations for ventilation, suggesting a blend of style and functionality.",
+    "description_ko": "이미지는 네온 그린 색상의 스포츠 스니커즈 한 켤레를 보여주며, 검은색 줄무늬와 밑창으로 강조되어 있습니다. 이 신발은 스타일과 기능성을 결합한 것으로 보이는 통풍을 위한 미세한 구멍이 있는 유선형 디자인을 가지고 있습니다.",
+    "item_type": "sneakers",
+    "color": "green",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "neon",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:58:03.881Z"
+}

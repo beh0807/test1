@@ -1,0 +1,72 @@
+{
+  "item_id": "11020174",
+  "name": "Flower Child Pants",
+  "metadata": {
+    "item_id": "11020174",
+    "name": "Flower Child Pants",
+    "release_date": "2020-09-16",
+    "event_name": "",
+    "collection_name": "pass",
+    "comment1": "Xbox Game Pass Ultimate",
+    "game_item_id": "Item_Legs_P_15_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_P_15"
+  },
+  "tags": {
+    "description": "These are blue flared jeans with a distressed, worn look. They have a brown belt and feature a tear on one leg.",
+    "description_ko": "찢어진 듯한 워싱이 돋보이는 나팔 청바지입니다. 갈색 벨트가 있으며 한쪽 다리에 찢어진 디테일이 있습니다.",
+    "item_type": "jeans",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rigid",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "distressed"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:11:37.937Z"
+}

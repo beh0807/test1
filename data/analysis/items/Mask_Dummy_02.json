@@ -1,0 +1,53 @@
+{
+  "item_id": "11070083",
+  "name": "PCS5 Gunmetal Grit Mask",
+  "metadata": {
+    "item_id": "11070083",
+    "name": "PCS5 Gunmetal Grit Mask",
+    "release_date": "2021-09-08",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "PCS5",
+    "game_item_id": "Item_Mask_Dummy_02_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Dummy_02"
+  },
+  "tags": {
+    "description": "A shiny, silver mask with a humanoid face shape. It appears to have buckle straps for securing it to the head. The mask has a distressed, possibly bloody texture on the upper left portion of the face.",
+    "description_ko": "인간형 얼굴 모양의 반짝이는 은색 마스크입니다. 머리에 고정하기 위한 버클 스트랩이 있는 것으로 보입니다. 마스크는 얼굴 왼쪽 상단에 손상되고 피 묻은 질감이 있습니다.",
+    "item_type": "mask",
+    "color": "silver",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "bloody",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:54:46.224Z"
+}

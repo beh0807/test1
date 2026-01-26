@@ -1,0 +1,55 @@
+{
+  "item_id": "11020008",
+  "name": "Combat Pants (Blue)",
+  "metadata": {
+    "item_id": "11020008",
+    "name": "Combat Pants (Blue)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box2",
+    "game_item_id": "Item_Legs_C_04_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_C_04"
+  },
+  "tags": {
+    "description": "These are blue cargo pants made of denim material, featuring a slim fit and a built-in black belt. They have a pocket on the side of the right leg and an overall rugged, combat style.",
+    "description_ko": "데님 소재로 만들어진 슬림핏의 파란색 카고 바지로, 검은색 벨트가 내장되어 있습니다. 오른쪽 다리 옆면에 주머니가 있으며 전체적으로 튼튼하고 전투적인 스타일입니다.",
+    "item_type": "cargo-pants",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "built-in-belt",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:02:02.626Z"
+}

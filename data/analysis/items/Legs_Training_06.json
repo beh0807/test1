@@ -1,0 +1,62 @@
+{
+  "item_id": "11020318",
+  "name": "Netenho's Sweatpants",
+  "metadata": {
+    "item_id": "11020318",
+    "name": "Netenho's Sweatpants",
+    "release_date": "2022-06-08",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Netenho",
+    "game_item_id": "Item_Legs_Training_06_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Training_06"
+  },
+  "tags": {
+    "description": "These black trackpants feature a gold dragon graphic on the side. They have a sporty style with an elastic waistband and cuffs, and are suitable for casual wear.",
+    "description_ko": "이 검은색 트랙팬츠는 옆면에 금색 용 그래픽이 특징입니다. 스포티한 스타일로, 허리 밴드와 커프스가 탄력 있으며 캐주얼하게 착용하기에 적합합니다.",
+    "item_type": "trackpants",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:19:54.819Z"
+}

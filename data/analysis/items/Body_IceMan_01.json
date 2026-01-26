@@ -1,0 +1,65 @@
+{
+  "item_id": "11010700",
+  "name": "Absolute Zero's Shirt",
+  "metadata": {
+    "item_id": "11010700",
+    "name": "Absolute Zero's Shirt",
+    "release_date": "2026-02-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2602 Spring Fest : Workshop",
+    "game_item_id": "Item_Body_IceMan_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_IceMan_01"
+  },
+  "tags": {
+    "description": "This is a white long-sleeved shirt featuring a high collar with a prominent silver chain and buckle. The shirt has decorative buttons at the top and buckle detailing on the cuffs, giving it a stylish, edgy appearance.",
+    "description_ko": "돋보이는 은색 체인과 버클이 달린 높은 칼라가 특징인 흰색 긴팔 셔츠입니다. 셔츠 상단에는 장식용 버튼이 있고 커프스에는 버클 디테일이 있어 스타일리시하고 엣지있는 느낌을 줍니다.",
+    "item_type": "shirt",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "button"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:01:35.662Z"
+}

@@ -1,0 +1,59 @@
+{
+  "item_id": "12032132",
+  "name": "Desert Grifter Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032132",
+    "name": "Desert Grifter Backpack (Level 2)",
+    "release_date": "2022-07-13",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Deston Pass",
+    "game_item_id": "Item_Skin_BackLv2_C_09_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_C_09"
+  },
+  "tags": {
+    "description": "This is a level 1 backpack skin in PUBG. It features a leopard print and a black leather upper with the number 51 spray-painted on it in white.",
+    "description_ko": "이것은 PUBG의 레벨 1 백팩 스킨입니다. 표범 무늬와 흰색으로 숫자 51이 스프레이 페인트로 칠해진 검은색 가죽 갑피가 특징입니다.",
+    "item_type": "backpack",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "dot",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:31:43.699Z"
+}

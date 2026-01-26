@@ -1,0 +1,55 @@
+{
+  "item_id": "31050076",
+  "name": "BBY's Biker Jacket",
+  "metadata": {
+    "item_id": "31050076",
+    "name": "BBY's Biker Jacket",
+    "release_date": "2020-12-16",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "jiscar",
+    "game_item_id": "Item_Jacket_Jiscar_07_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Jiscar_07"
+  },
+  "tags": {
+    "description": "This is a bomber jacket that features a purple and black color scheme with a circuit board pattern on the lower portion and sleeves. The jacket has a sporty and futuristic appearance, typical of in-game cosmetic items.",
+    "description_ko": "보라색과 검은색 배색에 하단 부분과 소매에 회로 기판 패턴이 있는 봄버 재킷입니다. 이 재킷은 게임 내 꾸미기 아이템의 전형적인 스포티하고 미래적인 외관을 가지고 있습니다.",
+    "item_type": "jacket",
+    "color": "purple",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:05:21.628Z"
+}

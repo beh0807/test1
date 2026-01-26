@@ -1,0 +1,70 @@
+{
+  "item_id": "11010637",
+  "name": "Fairy Godmother Dress",
+  "metadata": {
+    "item_id": "11010637",
+    "name": "Fairy Godmother Dress",
+    "release_date": "2025-02-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2502 Valentine : Store",
+    "game_item_id": "Item_Body_Folddress_02_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Folddress_02"
+  },
+  "tags": {
+    "description": "This is a beige dress featuring a detailed graphic of a woman with turquoise hair surrounded by floral elements in a vintage art nouveau style. The dress has short sleeves, a V-neck, and a belt around the waist.",
+    "description_ko": "빈티지 아르누보 스타일로 터키석 머리를 가진 여성과 꽃 요소가 세밀하게 그려진 베이지색 드레스입니다. 짧은 소매, V넥, 허리 벨트가 있습니다.",
+    "item_type": "dress",
+    "color": "beige",
+    "secondary_colors": [
+      "green",
+      "pink"
+    ],
+    "palette": "vintage",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "v-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "vintage",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:59:17.710Z"
+}

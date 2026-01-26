@@ -1,0 +1,63 @@
+{
+  "item_id": "11020022",
+  "name": "Leather Bootcut Pants",
+  "metadata": {
+    "item_id": "11020022",
+    "name": "Leather Bootcut Pants",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "BOX6(MILITIA CRATE)",
+    "game_item_id": "Item_Legs_P_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_P_02"
+  },
+  "tags": {
+    "description": "These are black, glossy leather pants with a flared leg and studded detailing along the sides. The pants feature a white belt with metal studs, adding a punk-inspired touch.",
+    "description_ko": "광택이 있는 검은색 가죽 바지로, 나팔바지 스타일이며 옆면에 스터드 장식이 있습니다. 흰색 벨트와 금속 스터드가 있어 펑크 스타일의 느낌을 더합니다.",
+    "item_type": "pants",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "built-in-belt",
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:02:44.056Z"
+}

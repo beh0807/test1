@@ -1,0 +1,54 @@
+{
+  "item_id": "11030038",
+  "name": "Bertsi",
+  "metadata": {
+    "item_id": "11030038",
+    "name": "Bertsi",
+    "release_date": "2018-12-19",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "MailRu Promotion",
+    "game_item_id": "Item_Feet_Russia_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Russia_01"
+  },
+  "tags": {
+    "description": "These are tall, rugged brown boots, appearing well-worn with a slightly dirty texture. They feature a solid construction, suggesting durability and functionality for outdoor use.",
+    "description_ko": "이것은 키가 크고 튼튼한 갈색 부츠로, 약간 더러운 질감으로 닳은 듯한 모습입니다. 견고한 구조로 되어 있어 야외 사용에 적합한 내구성과 기능성을 제공합니다.",
+    "item_type": "boots",
+    "color": "brown",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur",
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:34:20.974Z"
+}

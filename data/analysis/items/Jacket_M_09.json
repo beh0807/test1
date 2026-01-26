@@ -1,0 +1,63 @@
+{
+  "item_id": "31050150",
+  "name": "Fired Up Jacket",
+  "metadata": {
+    "item_id": "31050150",
+    "name": "Fired Up Jacket",
+    "release_date": "2025-05-14",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2505 OES",
+    "game_item_id": "Item_Jacket_M_09_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_M_09"
+  },
+  "tags": {
+    "description": "This is a black bomber jacket with red flame graphics on the sleeves and front. It features a button-up closure and ribbed cuffs and hem.",
+    "description_ko": "소매와 앞면에 붉은색 불꽃 그래픽이 있는 검은색 폭격기 재킷입니다. 버튼업 여밈과 골지 커프스 및 밑단이 특징입니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:09:30.417Z"
+}

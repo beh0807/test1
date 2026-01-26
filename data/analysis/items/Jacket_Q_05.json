@@ -1,0 +1,80 @@
+{
+  "item_id": "31050092",
+  "name": "Fan-tastic Jacket",
+  "metadata": {
+    "item_id": "31050092",
+    "name": "Fan-tastic Jacket",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Amazon prime",
+    "game_item_id": "Item_Jacket_Q_05_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Q_05"
+  },
+  "tags": {
+    "description": "This is a color block jacket featuring a gradient from purple to teal at the top and white at the bottom. It has a half zipper and a hood, with a crown logo on the front.",
+    "description_ko": "이 제품은 상단에 보라색에서 청록색으로 그라데이션이 있고 하단에 흰색이 있는 컬러 블록 재킷입니다. 하프 지퍼와 후드가 있으며 앞면에 왕관 로고가 있습니다.",
+    "item_type": "windbreaker",
+    "color": "purple",
+    "secondary_colors": [
+      "teal",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:06:27.647Z"
+}

@@ -1,0 +1,56 @@
+{
+  "item_id": "11050256",
+  "name": "Fluffy Demon Jacket",
+  "metadata": {
+    "item_id": "11050256",
+    "name": "Fluffy Demon Jacket",
+    "release_date": "2023-05-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2305 PastelGoth",
+    "game_item_id": "Item_Jacket_Julie_A_06_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Julie_A_06"
+  },
+  "tags": {
+    "description": "This is a purple fluffy jacket with black vinyl accents and a hood featuring horns. It has a cute but edgy style, highlighted by a skeleton bunny plush attached to the front.",
+    "description_ko": "뿔이 달린 후드가 달린 검은색 비닐 액센트가 있는 보라색 솜털 재킷입니다. 앞면에 해골 토끼 인형이 달려 있어 귀엽지만 엣지있는 스타일을 강조합니다.",
+    "item_type": "jacket",
+    "color": "purple",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fur",
+      "vinyl"
+    ],
+    "texture": "fluffy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:29:12.436Z"
+}

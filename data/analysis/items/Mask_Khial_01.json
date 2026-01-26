@@ -1,0 +1,57 @@
+{
+  "item_id": "11070049",
+  "name": "Tenebres Mask",
+  "metadata": {
+    "item_id": "11070049",
+    "name": "Tenebres Mask",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass# 6",
+    "game_item_id": "Item_Mask_Khial_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Khial_01"
+  },
+  "tags": {
+    "description": "A gray fabric hood and a beige gas mask with a black visor, secured with black straps, giving off a rugged and survivalist vibe.",
+    "description_ko": "검은색 바이저가 달린 베이지색 방독면과 검은색 스트랩으로 고정된 회색 패브릭 후드로, 험하고 생존주의적인 분위기를 풍깁니다.",
+    "item_type": "gasmask",
+    "color": "gray",
+    "secondary_colors": [
+      "beige",
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": "hood",
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:52:33.953Z"
+}

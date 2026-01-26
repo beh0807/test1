@@ -1,0 +1,65 @@
+{
+  "item_id": "11020108",
+  "name": "Black Spider Leather Pants",
+  "metadata": {
+    "item_id": "11020108",
+    "name": "Black Spider Leather Pants",
+    "release_date": "2019-10-23",
+    "event_name": "",
+    "collection_name": "ranked",
+    "comment1": "Season #5",
+    "game_item_id": "Item_Legs_PU_05_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_PU_05"
+  },
+  "tags": {
+    "description": "The image showcases black leather pants with a brown belt. The pants feature spiderweb graphics on the upper thighs and straps with rivets around the lower legs, giving them a punk and edgy look.",
+    "description_ko": "이미지는 갈색 벨트가 달린 검은색 가죽 바지를 보여줍니다. 바지는 허벅지 위쪽에 거미줄 그래픽이 있고 다리 아래쪽에 리벳이 박힌 스트랩이 있어 펑크하고 엣지있는 룩을 연출합니다.",
+    "item_type": "pants",
+    "color": "black",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "rigid",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "pocket",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:07:31.496Z"
+}

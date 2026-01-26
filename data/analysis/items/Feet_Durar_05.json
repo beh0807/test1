@@ -1,0 +1,61 @@
+{
+  "item_id": "11030216",
+  "name": "Neon Flip-flops",
+  "metadata": {
+    "item_id": "11030216",
+    "name": "Neon Flip-flops",
+    "release_date": "2021-07-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer",
+    "game_item_id": "Item_Feet_Durar_05_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Durar_05"
+  },
+  "tags": {
+    "description": "The image shows a pair of simple blue flip-flops with pink straps. They have a worn appearance.",
+    "description_ko": "이미지는 핑크색 스트랩이 달린 단순한 파란색 플립플롭 한 켤레를 보여줍니다. 낡은 외관을 가지고 있습니다.",
+    "item_type": "sandals",
+    "color": "blue",
+    "secondary_colors": [
+      "pink"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:44:36.569Z"
+}

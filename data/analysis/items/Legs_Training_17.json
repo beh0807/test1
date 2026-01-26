@@ -1,0 +1,56 @@
+{
+  "item_id": "11020389",
+  "name": "Rune Raider Pants",
+  "metadata": {
+    "item_id": "11020389",
+    "name": "Rune Raider Pants",
+    "release_date": "2023-08-09",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2308 Viking",
+    "game_item_id": "Item_Legs_Training_17_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Training_17"
+  },
+  "tags": {
+    "description": "These black leather trackpants feature decorative gold-colored Norse-inspired patterns around the waist, down the side, and at the ankles. The pants are tied at the waist with a patterned fabric tie.",
+    "description_ko": "이 검은색 가죽 트레이닝 바지는 허리, 옆면, 발목 주위에 장식적인 금색 노르드 스타일 패턴이 특징입니다. 바지는 허리에 무늬가 있는 천으로 묶여 있습니다.",
+    "item_type": "trackpants",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "built-in-belt"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:24:04.870Z"
+}

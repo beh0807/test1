@@ -1,0 +1,57 @@
+{
+  "item_id": "11050172",
+  "name": "Moon Rabbit Jacket",
+  "metadata": {
+    "item_id": "11050172",
+    "name": "Moon Rabbit Jacket",
+    "release_date": "2021-09-08",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Thanksgiving Rabbit",
+    "game_item_id": "Item_Jacket_RabbitD_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_RabbitD_01"
+  },
+  "tags": {
+    "description": "This black cropped jacket features a hood with bunny ear accents and blue trim along the zippers and edges. The jacket has a sci-fi design with 'E' logo detail and straps on the sleeves.",
+    "description_ko": "이 검은색 크롭 재킷은 토끼 귀 장식이 있는 후드와 지퍼 및 가장자리를 따라 파란색 트림이 특징입니다. 재킷은 'E' 로고 디테일과 소매의 스트랩이 있는 SF 디자인입니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "cropped",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:25:02.993Z"
+}

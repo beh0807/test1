@@ -1,0 +1,51 @@
+{
+  "item_id": "11020353",
+  "name": "Azure Dragon Pants",
+  "metadata": {
+    "item_id": "11020353",
+    "name": "Azure Dragon Pants",
+    "release_date": "2023-01-18",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "SPRING FEST 2023: Skin Workshop",
+    "game_item_id": "Item_Legs_T_05_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_T_05"
+  },
+  "tags": {
+    "description": "These are black leather leggings featuring reflective white graphic designs along the sides of the legs, offering a futuristic and edgy aesthetic.",
+    "description_ko": "옆면에 반사되는 흰색 그래픽 디자인이 특징인 블랙 가죽 레깅스로 미래적이고 엣지있는 미학을 제공합니다.",
+    "item_type": "leggings",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "special"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:21:58.589Z"
+}

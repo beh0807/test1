@@ -1,0 +1,65 @@
+{
+  "item_id": "31050073",
+  "name": "Qi'e Biker Jacket",
+  "metadata": {
+    "item_id": "31050073",
+    "name": "Qi'e Biker Jacket",
+    "release_date": "2020-11-18",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Jiscar",
+    "game_item_id": "Item_Jacket_Jiscar_04_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Jiscar_04"
+  },
+  "tags": {
+    "description": "This is a blue and gray jacket with long sleeves. It features a prominent 'JISCAR' logo on the chest and a circuit board pattern, blending modern aesthetics with a slightly retro vibe.",
+    "description_ko": "긴소매의 파란색과 회색 재킷입니다. 가슴에 눈에 띄는 'JISCAR' 로고와 회로 기판 패턴이 특징이며, 현대적인 미학과 약간의 복고풍 분위기가 조화를 이루고 있습니다.",
+    "item_type": "jacket",
+    "color": "blue",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "pocket",
+      "print",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "modern",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:05:09.492Z"
+}

@@ -1,0 +1,57 @@
+{
+  "item_id": "11010052",
+  "name": "Sleeveless Cheetah Top",
+  "metadata": {
+    "item_id": "11010052",
+    "name": "Sleeveless Cheetah Top",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Regular Supply System 1809",
+    "game_item_id": "Item_Body_SL_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_SL_01"
+  },
+  "tags": {
+    "description": "This is a black tank top with a graphic print. The print features a snarling leopard, two revolvers, and the words \"FASTER\" and \"BEHIND BARS\". The shirt appears worn and rugged, giving it a street style.",
+    "description_ko": "검은색 탱크탑으로 그래픽 프린트가 특징입니다. 프린트에는 으르렁거리는 표범, 두 개의 리볼버, 그리고 \"FASTER\"와 \"BEHIND BARS\"라는 단어가 있습니다. 셔츠는 낡고 험악해 보이며, 스트리트 스타일을 연출합니다.",
+    "item_type": "tanktop",
+    "color": "black",
+    "secondary_colors": [
+      "beige",
+      "red",
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "v-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:32:15.556Z"
+}

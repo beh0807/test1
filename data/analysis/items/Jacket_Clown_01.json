@@ -1,0 +1,76 @@
+{
+  "item_id": "11050037",
+  "name": "Killer Clown Suit",
+  "metadata": {
+    "item_id": "11050037",
+    "name": "Killer Clown Suit",
+    "release_date": "2018-10-24",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2018",
+    "game_item_id": "Item_Jacket_Clown_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Clown_01"
+  },
+  "tags": {
+    "description": "This outer garment features a clown-like aesthetic with a plaid pattern in beige, red, and gray. It has a ruffled collar and button-like accents, along with layered sleeves and a red belt.",
+    "description_ko": "이 아우터는 베이지색, 빨간색, 회색의 격자 무늬가 있는 광대 같은 미학을 특징으로 합니다. 주름 장식이 있는 칼라와 단추 모양의 액센트, 레이어드 슬리브와 빨간색 벨트가 있습니다.",
+    "item_type": "coat",
+    "color": "beige",
+    "secondary_colors": [
+      "gray",
+      "red"
+    ],
+    "palette": "muted",
+    "pattern": "check",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "scary"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:17:17.521Z"
+}

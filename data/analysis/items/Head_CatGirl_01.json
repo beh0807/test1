@@ -1,0 +1,61 @@
+{
+  "item_id": "11060227",
+  "name": "Minx Mindy's Headband",
+  "metadata": {
+    "item_id": "11060227",
+    "name": "Minx Mindy's Headband",
+    "release_date": "2025-03-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2503 Magical : Store",
+    "game_item_id": "Item_Head_CatGirl_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_CatGirl_01"
+  },
+  "tags": {
+    "description": "A pair of black and white cat ears, fluffy and textured, with pink inner ear details. They give a cute and fantasy-like vibe.",
+    "description_ko": "복슬복슬한 질감의 검은색과 흰색 고양이 귀 한 쌍이며, 귀 안쪽은 핑크색으로 장식되어 있습니다. 귀엽고 판타지적인 분위기를 연출합니다.",
+    "item_type": "headband",
+    "color": "black",
+    "secondary_colors": [
+      "pink",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:47:57.862Z"
+}

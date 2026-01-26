@@ -1,0 +1,67 @@
+{
+  "item_id": "11020052",
+  "name": "Dahmien7's Champion Shorts",
+  "metadata": {
+    "item_id": "11020052",
+    "name": "Dahmien7's Champion Shorts",
+    "release_date": "2018-11-07",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Legs_BR03_Dahmien7_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR03_Dahmien7_01"
+  },
+  "tags": {
+    "description": "These are blue denim shorts with black diagonal stripes on the sides. The shorts have a black belt with silver buckle and eyelets.",
+    "description_ko": "옆면에 검은색 대각선 줄무늬가 있는 파란색 데님 반바지입니다. 반바지에는 은색 버클과 아일렛이 있는 검은색 벨트가 있습니다.",
+    "item_type": "shorts",
+    "color": "blue",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "buckle",
+      "built-in-belt"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:04:21.804Z"
+}

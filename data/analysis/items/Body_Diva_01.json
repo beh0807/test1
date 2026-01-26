@@ -1,0 +1,78 @@
+{
+  "item_id": "11010524",
+  "name": "Beach Babe Operator Top",
+  "metadata": {
+    "item_id": "11010524",
+    "name": "Beach Babe Operator Top",
+    "release_date": "2023-06-14",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Water Festival",
+    "game_item_id": "Item_Body_Diva_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Diva_01"
+  },
+  "tags": {
+    "description": "This is a gray, cropped shirt with short sleeves. It has a small collar and a zipper down the front. The shirt features a fish-scale textured panel at the bust and a chain necklace. A black chain belt is included.",
+    "description_ko": "회색 크롭 셔츠로, 반팔입니다. 작은 칼라와 앞면에 지퍼가 있습니다. 가슴 부분에는 물고기 비늘 텍스처 패널이 있고 체인 목걸이가 특징입니다. 검은색 체인 벨트가 포함되어 있습니다.",
+    "item_type": "shirt",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "cropped",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "zipper"
+    ],
+    "accessory": [
+      "chain",
+      "necklace"
+    ],
+    "mood": [
+      "active",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:53:36.639Z"
+}

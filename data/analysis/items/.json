@@ -1,0 +1,70 @@
+{
+  "item_id": "11010104",
+  "name": "The Joker's Night Club Outfit",
+  "metadata": {
+    "item_id": "11010104",
+    "name": "The Joker's Night Club Outfit",
+    "release_date": "2018-11-07",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "DC 2018",
+    "game_item_id": "Item_Body_Joker_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Body",
+    "constraint_slotnames_block": "\"Outer",
+    "constraint_slotnames_hide": "Hands",
+    "analytic_category": "Legs",
+    "item_type": "Feet\"",
+    "base_name": ""
+  },
+  "tags": {
+    "description": "This is a stylish semi-formal attire consisting of a gray blazer with black lapels, a red collared shirt underneath, and black dress pants. The outfit is completed with black leather shoes, providing a sleek and modern look.",
+    "description_ko": "검은색 라펠이 달린 회색 블레이저, 안에 빨간색 칼라 셔츠, 검은색 정장 바지로 구성된 세련된 세미 정장 복장입니다. 블랙 가죽 신발로 의상이 완성되어 매끄럽고 현대적인 느낌을 줍니다.",
+    "item_type": "shirt",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "modern",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:35:30.199Z"
+}

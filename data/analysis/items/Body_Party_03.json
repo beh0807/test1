@@ -1,0 +1,82 @@
+{
+  "item_id": "11010264",
+  "name": "Nightclub Dress (White)",
+  "metadata": {
+    "item_id": "11010264",
+    "name": "Nightclub Dress (White)",
+    "release_date": "2020-08-19",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Chinese Valentine Day",
+    "game_item_id": "Item_Body_Party_03_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Party_03"
+  },
+  "tags": {
+    "description": "This is a beige semi-formal dress with white floral lace embroidery. The dress is sleeveless and features a V-neckline. A pearl necklace is placed above the dress.",
+    "description_ko": "흰색 꽃무늬 레이스 자수가 있는 베이지색 세미 정장 드레스입니다. 민소매에 V넥 디자인이며, 진주 목걸이가 드레스 위에 놓여 있습니다.",
+    "item_type": "dress",
+    "color": "beige",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "floral",
+    "fit": "slim",
+    "neckline": "v-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "embroidery",
+      "lace"
+    ],
+    "accessory": [
+      "necklace"
+    ],
+    "mood": [
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "semi-formal"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "discarded",
+      "value": "lace",
+      "from": "material",
+      "reason": "not in material.values (strict)"
+    },
+    {
+      "action": "proposed",
+      "value": "semi-formal",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:44:34.511Z"
+}

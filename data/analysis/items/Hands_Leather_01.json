@@ -1,0 +1,50 @@
+{
+  "item_id": "11040042",
+  "name": "Holiday Gloves",
+  "metadata": {
+    "item_id": "11040042",
+    "name": "Holiday Gloves",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Christmas",
+    "game_item_id": "Item_Hands_Leather_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Leather_01"
+  },
+  "tags": {
+    "description": "A pair of smooth, dark red leather gloves with a glossy texture, appearing stylish and elegant. They are designed in a modern style and appear to be in new condition.",
+    "description_ko": "매끄럽고 진한 적색 가죽 장갑 한 쌍으로, 윤기있는 질감이 특징이며 스타일리시하고 우아해 보입니다. 현대적인 스타일로 디자인되었으며 새것과 같은 상태입니다.",
+    "item_type": "gloves",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:05:37.486Z"
+}

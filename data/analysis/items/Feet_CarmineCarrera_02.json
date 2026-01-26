@@ -1,0 +1,54 @@
+{
+  "item_id": "11030513",
+  "name": "Porsche Offtrack Shoes",
+  "metadata": {
+    "item_id": "11030513",
+    "name": "Porsche Offtrack Shoes",
+    "release_date": "2025-11-05",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "2508 Bugatti : Workshop",
+    "game_item_id": "Item_Feet_CarmineCarrera_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_CarmineCarrera_02"
+  },
+  "tags": {
+    "description": "These are a pair of white high-top sneakers featuring black and red stripe accents. One shoe has the word \"PORSCHE\" printed on the side.",
+    "description_ko": "검은색과 빨간색 줄무늬 액센트가 특징인 흰색 하이탑 스니커즈입니다. 한쪽 신발 옆면에는 \"PORSCHE\"라는 단어가 인쇄되어 있습니다.",
+    "item_type": "sneakers",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "red"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:02:06.947Z"
+}

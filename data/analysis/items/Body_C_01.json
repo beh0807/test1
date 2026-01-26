@@ -1,0 +1,67 @@
+{
+  "item_id": "11010006",
+  "name": "Dirty Tank Top (White)",
+  "metadata": {
+    "item_id": "11010006",
+    "name": "Dirty Tank Top (White)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box1",
+    "game_item_id": "Item_Body_C_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_C_01"
+  },
+  "tags": {
+    "description": "A dirty white tank top with blood splatter on the front. The tank top has a classic sleeveless design and appears worn.",
+    "description_ko": "앞면에 핏자국이 묻어 있는 더러운 흰색 탱크 탑입니다. 클래식한 민소매 디자인이며 낡아 보입니다.",
+    "item_type": "tanktop",
+    "color": "white",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "bloody",
+    "feature": [
+      "distressed"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "worn"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "worn",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:28:24.657Z"
+}

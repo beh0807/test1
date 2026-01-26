@@ -1,0 +1,60 @@
+{
+  "item_id": "12032179",
+  "name": "Bon Voyage Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032179",
+    "name": "Bon Voyage Backpack (Level 3)",
+    "release_date": "2023-07-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Marine Look",
+    "game_item_id": "Item_Skin_BackLv3_C_19_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_C_19"
+  },
+  "tags": {
+    "description": "This is a blue and white striped backpack with a nautical theme. It features a small pocket with a gold anchor patch and red accents on the bottom and straps.",
+    "description_ko": "이것은 해상 테마의 파란색과 흰색 줄무늬 백팩입니다. 금색 앵커 패치가 달린 작은 주머니와 하단 및 스트랩에 빨간색 액센트가 있습니다.",
+    "item_type": "backpack",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "red",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:34:34.692Z"
+}

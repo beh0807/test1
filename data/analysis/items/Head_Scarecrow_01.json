@@ -1,0 +1,52 @@
+{
+  "item_id": "11060047",
+  "name": "Scarecrow Hat",
+  "metadata": {
+    "item_id": "11060047",
+    "name": "Scarecrow Hat",
+    "release_date": "2019-09-25",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2019",
+    "game_item_id": "Item_Head_Scarecrow_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Scarecrow_01"
+  },
+  "tags": {
+    "description": "The image shows a scarecrow hat with a dark gray, conical crown, adorned with a tan band. Straw extends from beneath the brim, creating a rustic, horror-themed appearance.",
+    "description_ko": "이미지는 어두운 회색의 원뿔형 크라운과 황갈색 밴드로 장식된 허수아비 모자를 보여줍니다. 챙 아래에서 짚이 뻗어 나와 소박하고 공포스러운 테마의 외관을 연출합니다.",
+    "item_type": "hat",
+    "color": "gray",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "plain",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:38:52.365Z"
+}

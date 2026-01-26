@@ -1,0 +1,68 @@
+{
+  "item_id": "12032156",
+  "name": "Flannel Bear Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032156",
+    "name": "Flannel Bear Backpack (Level 3)",
+    "release_date": "2022-12-06",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survior Pass: Vikendi Reborn",
+    "game_item_id": "Item_Skin_BackLv3_C_16_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_C_16"
+  },
+  "tags": {
+    "description": "This is a red and green plaid backpack with gold zippers and brown straps. It features a small patch with a teddy bear face on the front pocket.",
+    "description_ko": "골드 지퍼와 갈색 스트랩이 달린 빨간색과 녹색 격자 무늬 백팩입니다. 앞면 주머니에 곰돌이 얼굴이 있는 작은 패치가 특징입니다.",
+    "item_type": "backpack",
+    "color": "red",
+    "secondary_colors": [
+      "brown",
+      "green"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "patch",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:33:11.339Z"
+}

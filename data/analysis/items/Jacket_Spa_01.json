@@ -1,0 +1,62 @@
+{
+  "item_id": "31050021",
+  "name": "Robe",
+  "metadata": {
+    "item_id": "31050021",
+    "name": "Robe",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Twitch Prime",
+    "game_item_id": "Item_Jacket_Spa_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Spa_01"
+  },
+  "tags": {
+    "description": "The image shows a gray robe with purple accents and a light green neck pillow. It features a belt and a Twitch logo on the chest.",
+    "description_ko": "이미지는 보라색 액센트가 있는 회색 로브와 밝은 녹색 목 베개를 보여줍니다. 벨트와 가슴에 Twitch 로고가 특징입니다.",
+    "item_type": "coat",
+    "color": "gray",
+    "secondary_colors": [
+      "green",
+      "purple"
+    ],
+    "palette": "muted",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:01:59.772Z"
+}

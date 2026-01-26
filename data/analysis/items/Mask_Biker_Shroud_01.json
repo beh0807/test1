@@ -1,0 +1,56 @@
+{
+  "item_id": "11070010",
+  "name": "shroud's Cloth Mask",
+  "metadata": {
+    "item_id": "11070010",
+    "name": "shroud's Cloth Mask",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Mask_Biker_Shroud_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Biker_Shroud_01"
+  },
+  "tags": {
+    "description": "A black PUBG facemask features a stylized white skull-like graphic with blue accents near the eye area. The mask has a slightly wrinkled texture, suggesting a rugged or worn appearance, set against a stark black background.",
+    "description_ko": "검은색 PUBG 안면 마스크는 눈 부근에 파란색 액센트가 있는 스타일화된 흰색 해골 모양의 그래픽이 특징입니다. 마스크는 약간 주름진 질감을 가지고 있어 강인하거나 낡은 느낌을 주며 강렬한 검은색 배경을 가지고 있습니다.",
+    "item_type": "mask",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:50:25.476Z"
+}

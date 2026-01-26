@@ -1,0 +1,63 @@
+{
+  "item_id": "11060138",
+  "name": "Royal Flush Beret",
+  "metadata": {
+    "item_id": "11060138",
+    "name": "Royal Flush Beret",
+    "release_date": "2022-01-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Valentine",
+    "game_item_id": "Item_Head_Beret_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Beret_02"
+  },
+  "tags": {
+    "description": "This is a beret with a black and red checkerboard pattern that includes symbols for hearts, spades, diamonds, and clubs. It also features a black band with the gold lettering \"Queen of Hearts\".",
+    "description_ko": "하트, 스페이드, 다이아몬드, 클럽 기호가 포함된 검정색과 빨간색의 체커보드 패턴이 있는 베레모입니다. 또한 \"Queen of Hearts\"라는 금색 글자가 새겨진 검은색 밴드가 특징입니다.",
+    "item_type": "beret",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:43:42.305Z"
+}

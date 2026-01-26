@@ -1,0 +1,60 @@
+{
+  "item_id": "11010680",
+  "name": "PGC 2025 Night Vanguard Turtleneck",
+  "metadata": {
+    "item_id": "11010680",
+    "name": "PGC 2025 Night Vanguard Turtleneck",
+    "release_date": "2025-11-05",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2511 PGC : Pick'em",
+    "game_item_id": "Item_Body_25PGCM_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_25PGCM_01"
+  },
+  "tags": {
+    "description": "This is a black turtleneck sweater with a harness over it. The sweater has leather sleeves and a graphic design on the front. The harness has a buckle in the front and straps over the shoulders.",
+    "description_ko": "검은색 터틀넥 스웨터 위에 하네스가 있는 디자인입니다. 스웨터는 가죽 소매로 되어 있으며 앞면에 그래픽 디자인이 있습니다. 하네스는 앞면에 버클이 있고 어깨에 끈이 있습니다.",
+    "item_type": "sweatshirt",
+    "color": "black",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "turtleneck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "knit",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "buckle",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:00:52.885Z"
+}

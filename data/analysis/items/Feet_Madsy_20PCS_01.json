@@ -1,0 +1,57 @@
+{
+  "item_id": "11030136",
+  "name": "PCS2 Fast Rotate Kicks",
+  "metadata": {
+    "item_id": "11030136",
+    "name": "PCS2 Fast Rotate Kicks",
+    "release_date": "2020-08-19",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PCS 2020 - 2",
+    "game_item_id": "Item_Feet_Madsy_20PCS_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Madsy_20PCS_01"
+  },
+  "tags": {
+    "description": "These are white and gold futuristic-style shoes with black accents. They feature a sock-like upper, gold metallic detailing around the sole, and a unique orange loop design on one of the shoes.",
+    "description_ko": "흰색과 금색의 미래적인 스타일의 신발로, 검은색 액센트가 있습니다. 양말과 같은 갑피, 솔 주변의 금색 금속 디테일, 신발 중 하나에 독특한 오렌지색 루프 디자인이 특징입니다.",
+    "item_type": "shoes",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "orange"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:39:52.055Z"
+}

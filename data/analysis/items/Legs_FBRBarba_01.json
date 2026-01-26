@@ -1,0 +1,70 @@
+{
+  "item_id": "11020137",
+  "name": "Tattered Explorer Shorts",
+  "metadata": {
+    "item_id": "11020137",
+    "name": "Tattered Explorer Shorts",
+    "release_date": "2020-03-18",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "FBR - Warrior",
+    "game_item_id": "Item_Legs_FBRBarba_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_FBRBarba_01"
+  },
+  "tags": {
+    "description": "Brown cargo shorts with an integrated leather belt featuring metal grommets and a silver buckle. The shorts have a regular fit, pockets on the sides and thighs, and a worn appearance.",
+    "description_ko": "금속 아일렛과 은색 버클이 달린 가죽 벨트가 통합된 갈색 카고 반바지입니다. 반바지는 레귤러 핏이며, 측면과 허벅지에 주머니가 있고, 낡은 느낌을 줍니다.",
+    "item_type": "shorts",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "built-in-belt",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "cargo"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "cargo",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:09:27.862Z"
+}

@@ -1,0 +1,56 @@
+{
+  "item_id": "11040044",
+  "name": "Skullface Stunt Gloves",
+  "metadata": {
+    "item_id": "11040044",
+    "name": "Skullface Stunt Gloves",
+    "release_date": "2020-11-18",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Dirt Bike",
+    "game_item_id": "Item_Hands_Stunt_02_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Stunt_02"
+  },
+  "tags": {
+    "description": "A pair of black gloves with a skeletal design, featuring bone prints on the back. The gloves have a form-fitting design, ideal for combat or stylish survival wear.",
+    "description_ko": "뼈 프린트가 있는 해골 디자인의 검은색 장갑 한 켤레입니다. 이 장갑은 전투나 스타일리시한 생존복에 이상적인 폼 피팅 디자인을 가지고 있습니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "beige",
+      "ivory"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "scary",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:05:44.293Z"
+}

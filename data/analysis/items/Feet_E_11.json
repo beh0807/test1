@@ -1,0 +1,63 @@
+{
+  "item_id": "11030184",
+  "name": "Legend Status Shoes",
+  "metadata": {
+    "item_id": "11030184",
+    "name": "Legend Status Shoes",
+    "release_date": "2021-02-09",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Basketball",
+    "game_item_id": "Item_Feet_E_11_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_E_11"
+  },
+  "tags": {
+    "description": "The image showcases a pair of red high-top sneakers with a white sole. The shoes have a quilted design on the sides and are laced up with matching red laces, presenting a sporty yet stylish appearance.",
+    "description_ko": "이미지는 흰색 밑창이 있는 빨간색 하이탑 스니커즈 한 켤레를 보여줍니다. 신발은 옆면에 퀼트 디자인이 있고 같은 빨간색 끈으로 묶여 있어 스포티하면서도 스타일리시한 외관을 보여줍니다.",
+    "item_type": "sneakers",
+    "color": "red",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:42:43.537Z"
+}

@@ -1,0 +1,56 @@
+{
+  "item_id": "12032214",
+  "name": "DNW PGC 2023 Champion Edition Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032214",
+    "name": "DNW PGC 2023 Champion Edition Backpack (Level 3)",
+    "release_date": "2024-08-07",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2408 Esports Champion",
+    "game_item_id": "Item_Skin_BackLv3_B_19_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_B_19"
+  },
+  "tags": {
+    "description": "This is a black backpack with a striking golden tiger stripe pattern. The backpack features multiple pockets and buckle straps, with a small paw print detail on some of the buckles.",
+    "description_ko": "눈에 띄는 금색 호랑이 줄무늬 패턴이 있는 검은색 백팩입니다. 이 백팩은 여러 개의 주머니와 버클 스트랩이 특징이며 일부 버클에는 작은 발자국 모양이 있습니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "nylon"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:36:43.931Z"
+}

@@ -1,0 +1,60 @@
+{
+  "item_id": "12032043",
+  "name": "Volcanic Ash Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032043",
+    "name": "Volcanic Ash Backpack (Level 1)",
+    "release_date": "2020-10-21",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "SurvivorPass #9",
+    "game_item_id": "Item_Skin_BackLv1_A_05_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_A_05"
+  },
+  "tags": {
+    "description": "This is a tactical backpack in a muted color palette with a distinctive blend of beige, white, and gray colors, featuring a unique graphic pattern. It has black accents and straps, giving it a rugged and utilitarian aesthetic.",
+    "description_ko": "베이지색, 흰색, 회색이 독특하게 혼합된 독특한 그래픽 패턴이 특징인 차분한 색상 팔레트의 전술 백팩입니다. 블랙 액센트와 스트랩이 있어 견고하고 실용적인 미학을 제공합니다.",
+    "item_type": "backpack",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:26:27.429Z"
+}

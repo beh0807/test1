@@ -1,0 +1,68 @@
+{
+  "item_id": "31060012",
+  "name": "Explorer Hat",
+  "metadata": {
+    "item_id": "31060012",
+    "name": "Explorer Hat",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Twitch Prime",
+    "game_item_id": "Item_Head_Jungle_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Jungle_01"
+  },
+  "tags": {
+    "description": "A khaki-colored pith helmet with a purple band featuring the Twitch logo wrapped around it. The hat has a brown leather strap and metallic accents.",
+    "description_ko": "Twitch 로고가 있는 보라색 밴드가 둘러진 카키색 피스 헬멧입니다. 모자에는 갈색 가죽 스트랩과 금속 장식이 있습니다.",
+    "item_type": "hat",
+    "color": "beige",
+    "secondary_colors": [
+      "brown",
+      "purple"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "plain",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:10:39.521Z"
+}

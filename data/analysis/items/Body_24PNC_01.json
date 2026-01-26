@@ -1,0 +1,56 @@
+{
+  "item_id": "11010613",
+  "name": "PNC 2024 Gameday Skirt and Top",
+  "metadata": {
+    "item_id": "11010613",
+    "name": "PNC 2024 Gameday Skirt and Top",
+    "release_date": "2024-09-04",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "2409 Esports : Store",
+    "game_item_id": "Item_Body_24PNC_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_24PNC_01"
+  },
+  "tags": {
+    "description": "This is a sporty, form-fitting dress with a black leather bodice accented by a white and blue racing stripe with \"PNC CUP 2024\" branding. The skirt is half checkerboard and half black with a \"PNC 2024\" logo, featuring a red-trimmed zipper closure.",
+    "description_ko": "이 옷은 스포티하고 몸에 꼭 맞는 드레스로, 검은색 가죽 몸통과 흰색 및 파란색 레이싱 스트라이프로 강조되어 있으며 \"PNC CUP 2024\" 브랜딩이 되어 있습니다. 스커트는 절반은 체커보드 무늬이고 절반은 \"PNC 2024\" 로고가 있는 검은색이며, 빨간색 테두리가 있는 지퍼 클로저가 특징입니다.",
+    "item_type": "dress",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "sleeveless",
+    "material": [
+      "leather",
+      "vinyl"
+    ],
+    "texture": "glossy",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:58:22.206Z"
+}

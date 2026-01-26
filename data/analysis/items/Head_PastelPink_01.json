@@ -1,0 +1,62 @@
+{
+  "item_id": "11060172",
+  "name": "Cuddle Punk Bow",
+  "metadata": {
+    "item_id": "11060172",
+    "name": "Cuddle Punk Bow",
+    "release_date": "2023-05-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2305 PastelGoth",
+    "game_item_id": "Item_Head_PastelPink_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_PastelPink_01"
+  },
+  "tags": {
+    "description": "This is a pink headband with a large bow and decorative hearts. The hearts are pastel-colored and add a whimsical touch to the accessory.",
+    "description_ko": "큰 리본과 장식용 하트가 달린 핑크색 머리띠입니다. 하트는 파스텔 색상이며 액세서리에 기발한 느낌을 더합니다.",
+    "item_type": "headband",
+    "color": "pink",
+    "secondary_colors": [],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "bow"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "bow",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:45:37.184Z"
+}

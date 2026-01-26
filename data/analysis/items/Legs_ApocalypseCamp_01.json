@@ -1,0 +1,77 @@
+{
+  "item_id": "11020464",
+  "name": "Night Stalker Shorts",
+  "metadata": {
+    "item_id": "11020464",
+    "name": "Night Stalker Shorts",
+    "release_date": "2024-12-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2412 Skin Workshop",
+    "game_item_id": "Item_Legs_ApocalypseCamp_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_ApocalypseCamp_01"
+  },
+  "tags": {
+    "description": "The image showcases black leather shorts with a distinctive rope netting overlay, creating a unique, edgy appearance. The shorts have a standard button closure and the netting adds a textured and deconstructed element to the garment.",
+    "description_ko": "이미지는 독특하고 엣지있는 외관을 만들어내는 독특한 로프 네팅 오버레이가 있는 검은색 가죽 반바지를 보여줍니다. 반바지는 표준 단추 클로저가 있고 네팅은 의류에 질감 있고 해체된 요소를 추가합니다.",
+    "item_type": "shorts",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "unique"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "punk",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "unique",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:28:16.882Z"
+}

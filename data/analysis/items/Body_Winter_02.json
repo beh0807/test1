@@ -1,0 +1,71 @@
+{
+  "item_id": "11010645",
+  "name": "Leather Faced Bandit Suit Top",
+  "metadata": {
+    "item_id": "11010645",
+    "name": "Leather Faced Bandit Suit Top",
+    "release_date": "2025-04-09",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2504 SurvivorPass : Steampunk Revival",
+    "game_item_id": "Item_Body_Winter_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Winter_02"
+  },
+  "tags": {
+    "description": "This is a formal attire featuring a yellow vest with an intricate pattern, worn over a blue striped shirt with long sleeves. The ensemble includes a white collared shirt and a patterned tie with a bloodstain, enhancing its dramatic effect.",
+    "description_ko": "이것은 복잡한 패턴의 노란색 조끼와 긴 소매의 파란색 스트라이프 셔츠가 특징인 정장입니다. 앙상블에는 흰색 칼라 셔츠와 핏자국이 있는 패턴 넥타이가 포함되어 있어 극적인 효과를 더합니다.",
+    "item_type": "shirt",
+    "color": "yellow",
+    "secondary_colors": [
+      "black",
+      "blue",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "horror",
+    "era": "vintage",
+    "formality": "formal",
+    "condition": "bloody",
+    "feature": [
+      "button",
+      "pocket",
+      "rivet"
+    ],
+    "accessory": [
+      "chain",
+      "tie"
+    ],
+    "mood": [
+      "elegant",
+      "rugged",
+      "scary",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:59:41.772Z"
+}

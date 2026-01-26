@@ -1,0 +1,72 @@
+{
+  "item_id": "11020374",
+  "name": "Beach Babe Shorts",
+  "metadata": {
+    "item_id": "11020374",
+    "name": "Beach Babe Shorts",
+    "release_date": "2023-06-14",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Water Festival",
+    "game_item_id": "Item_Legs_Diva_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Diva_01"
+  },
+  "tags": {
+    "description": "These are heavily distressed denim shorts with frayed edges and a cut-off appearance. They have an open front with visible lining.",
+    "description_ko": "심하게 손상된 데님 반바지로, 가장자리가 해지고 잘린 듯한 외관을 가지고 있습니다. 앞면이 열려 있고 안감이 보입니다.",
+    "item_type": "shorts",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "material": [
+      "denim"
+    ],
+    "texture": "rough",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "torn",
+    "feature": [
+      "button",
+      "distressed",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "fit",
+      "reason": "not in fit.values (strict)"
+    },
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "neckline",
+      "reason": "not in neckline.values (strict)"
+    },
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "sleeve",
+      "reason": "not in sleeve.values (strict)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:23:14.543Z"
+}

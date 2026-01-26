@@ -1,0 +1,57 @@
+{
+  "item_id": "11020465",
+  "name": "Winged Wonderwear Shorts",
+  "metadata": {
+    "item_id": "11020465",
+    "name": "Winged Wonderwear Shorts",
+    "release_date": "2025-01-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2501 Spring Fest : Workshop",
+    "game_item_id": "Item_Legs_20PCS_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_20PCS_03"
+  },
+  "tags": {
+    "description": "These are blue cargo shorts adorned with a gold baroque pattern, featuring Greek key borders at the waist and hem, gold chain details, and side cargo pockets. The shorts have a vibrant and opulent design.",
+    "description_ko": "골드 바로크 패턴으로 장식된 파란색 카고 반바지로, 허리 및 밑단에 그리스 키 모티프 테두리가 있고, 금색 체인 디테일과 측면 카고 포켓이 있습니다. 반바지는 생생하고 호화로운 디자인입니다.",
+    "item_type": "shorts",
+    "color": "blue",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "pocket",
+      "print"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "active",
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:28:20.916Z"
+}

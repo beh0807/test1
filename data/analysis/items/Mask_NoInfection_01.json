@@ -1,0 +1,57 @@
+{
+  "item_id": "11070116",
+  "name": "Wasted Future Mask",
+  "metadata": {
+    "item_id": "11070116",
+    "name": "Wasted Future Mask",
+    "release_date": "2022-11-09",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2211 Skin Workshop",
+    "game_item_id": "Item_Mask_NoInfection_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_NoInfection_01"
+  },
+  "tags": {
+    "description": "A gray metal gas mask with glowing red eye pieces is attached to a straw-like head covering with dark, spiky hair protruding from the top. It appears worn and rugged.",
+    "description_ko": "빛나는 빨간색 눈 부분이 있는 회색 금속 방독면이 어두운 색의 뾰족한 머리카락이 위쪽으로 솟아 있는 밀짚 같은 머리 덮개에 부착되어 있습니다. 낡고 험악해 보입니다.",
+    "item_type": "gasmask",
+    "color": "gray",
+    "secondary_colors": [
+      "beige",
+      "black",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "horror",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:57:00.725Z"
+}

@@ -1,0 +1,55 @@
+{
+  "item_id": "31020014",
+  "name": "Green Pattern Pants",
+  "metadata": {
+    "item_id": "31020014",
+    "name": "Green Pattern Pants",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Legs_XB_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_XB_01"
+  },
+  "tags": {
+    "description": "These are military-style cargo pants in a muted beige color. They feature multiple panels and straps at the knee, giving them a rugged and utilitarian look.",
+    "description_ko": "톤 다운된 베이지색의 밀리터리 스타일 카고 바지입니다. 무릎에 여러 개의 패널과 스트랩이 있어 견고하고 실용적인 느낌을 줍니다.",
+    "item_type": "cargo-pants",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:50:51.966Z"
+}

@@ -1,0 +1,61 @@
+{
+  "item_id": "11010051",
+  "name": "Sleeveless Skull top",
+  "metadata": {
+    "item_id": "11010051",
+    "name": "Sleeveless Skull top",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Regular Supply System 1809",
+    "game_item_id": "Item_Body_SL_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_SL_02"
+  },
+  "tags": {
+    "description": "This is a gray sleeveless shirt with a V-neck. It features a large graphic of a skull with guns above it and a checkered pattern at the bottom. The shirt appears worn and has a distressed look.",
+    "description_ko": "회색 V넥 민소매 셔츠입니다. 해골과 그 위에 총이 그려진 큰 그래픽과 하단에 체크무늬 패턴이 특징입니다. 셔츠는 낡아 보이며 디스트레스드 스타일입니다.",
+    "item_type": "tanktop",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "v-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:32:11.630Z"
+}

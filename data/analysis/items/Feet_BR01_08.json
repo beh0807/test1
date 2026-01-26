@@ -1,0 +1,63 @@
+{
+  "item_id": "31030034",
+  "name": "Razer Shoes",
+  "metadata": {
+    "item_id": "31030034",
+    "name": "Razer Shoes",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Razer",
+    "game_item_id": "Item_Feet_BR01_08_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BR01_08"
+  },
+  "tags": {
+    "description": "The image shows a pair of low-cut sneakers with a gray body and bright green soles. They have black laces and a perforated design on the sides.",
+    "description_ko": "이미지에는 회색 몸체와 밝은 녹색 밑창을 가진 로우컷 스니커즈 한 켤레가 있습니다. 신발에는 검은색 끈이 있고 측면에 천공 디자인이 있습니다.",
+    "item_type": "sneakers",
+    "color": "gray",
+    "secondary_colors": [
+      "green"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:57:43.521Z"
+}

@@ -1,0 +1,54 @@
+{
+  "item_id": "31070023",
+  "name": "Foulmouthed Mask",
+  "metadata": {
+    "item_id": "31070023",
+    "name": "Foulmouthed Mask",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Gamer Community Global",
+    "game_item_id": "Item_Mask_RabbitA_03_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_RabbitA_03"
+  },
+  "tags": {
+    "description": "This is a black facemask with gray symbols and letters on the front. The mask has ear loops, giving it a sleek and modern appearance.",
+    "description_ko": "이것은 전면에 회색 기호와 글자가 있는 검은색 안면 마스크입니다. 마스크에는 귀걸이가 있어 세련되고 현대적인 외관을 제공합니다.",
+    "item_type": "mask",
+    "color": "black",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:14:19.592Z"
+}

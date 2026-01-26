@@ -1,0 +1,73 @@
+{
+  "item_id": "11080045",
+  "name": "Julie's Haven Glasses",
+  "metadata": {
+    "item_id": "11080045",
+    "name": "Julie's Haven Glasses",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass_console",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Eyes_Julie_B_02_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Julie_B_02"
+  },
+  "tags": {
+    "description": "A pair of sunglasses with a black frame and oval orange lenses. The glasses have a retro or vintage feel, with the dark frame contrasting against the brightly colored lenses.",
+    "description_ko": "검은색 프레임과 타원형 주황색 렌즈가 달린 선글라스입니다. 어두운 프레임과 밝은 색상의 렌즈가 대비를 이루어 복고풍 또는 빈티지한 느낌을 줍니다.",
+    "item_type": "sunglasses",
+    "color": "orange",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:02:34.390Z"
+}

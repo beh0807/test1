@@ -1,0 +1,57 @@
+{
+  "item_id": "32031011",
+  "name": "Highside Slick Backpack (Level 1)",
+  "metadata": {
+    "item_id": "32031011",
+    "name": "Highside Slick Backpack (Level 1)",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Pre-booking Quiz",
+    "game_item_id": "Item_Skin_BackLv1_C_04_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_C_04"
+  },
+  "tags": {
+    "description": "This is a black PUBG Battlegrounds backpack with a hexagonal pattern. The backpack features a yellow logo, bottom flame designs and black straps with white upper shoulder straps.",
+    "description_ko": "이것은 육각형 패턴이 있는 검은색 PUBG 배틀그라운드 백팩입니다. 이 백팩은 노란색 로고, 하단 불꽃 디자인, 흰색 어깨 스트랩이 있는 검은색 스트랩이 특징입니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "white",
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:16:47.649Z"
+}

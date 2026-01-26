@@ -1,0 +1,72 @@
+{
+  "item_id": "11020010",
+  "name": "Cargo Pants (Khaki)",
+  "metadata": {
+    "item_id": "11020010",
+    "name": "Cargo Pants (Khaki)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box1",
+    "game_item_id": "Item_Legs_K_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_K_01"
+  },
+  "tags": {
+    "description": "These are gray, long pants with a rugged, combat-ready look. They feature a buttoned cargo pocket design, reinforced knees, and a simple belt with a silver buckle, conveying a sense of practical durability.",
+    "description_ko": "이것은 회색의 긴 바지로, 튼튼하고 전투 준비가 된 듯한 외관을 가지고 있습니다. 버튼이 달린 카고 포켓 디자인, 강화된 무릎, 은색 버클이 달린 심플한 벨트가 특징이며, 실용적인 내구성을 느끼게 합니다.",
+    "item_type": "pants",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "button",
+      "padding",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:02:08.615Z"
+}

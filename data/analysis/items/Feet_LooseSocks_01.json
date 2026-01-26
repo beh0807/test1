@@ -1,0 +1,67 @@
+{
+  "item_id": "11030431",
+  "name": "Fuzzy Friends Leg Warmers (Blue)",
+  "metadata": {
+    "item_id": "11030431",
+    "name": "Fuzzy Friends Leg Warmers (Blue)",
+    "release_date": "2024-10-10",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2410 SurvivorPass : Bedtime Beasts",
+    "game_item_id": "Item_Feet_LooseSocks_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_LooseSocks_01"
+  },
+  "tags": {
+    "description": "These are a pair of fluffy, tall slipper boots. They feature a light blue base that transitions to white around the foot and up the shaft of the boot, giving them a soft, cozy appearance.",
+    "description_ko": "푹신하고 긴 슬리퍼 부츠 한 켤레입니다. 밝은 파란색 베이스가 특징이며 발 주위와 부츠 축 위쪽으로 흰색으로 바뀌어 부드럽고 아늑한 느낌을 줍니다.",
+    "item_type": "boots",
+    "color": "blue",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "fur",
+      "rubber"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "cozy"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "cozy",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:57:21.350Z"
+}

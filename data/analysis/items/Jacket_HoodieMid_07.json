@@ -1,0 +1,65 @@
+{
+  "item_id": "11050223",
+  "name": "PCS7 Hoodie",
+  "metadata": {
+    "item_id": "11050223",
+    "name": "PCS7 Hoodie",
+    "release_date": "2022-09-07",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PCS7",
+    "game_item_id": "Item_Jacket_HoodieMid_07_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_HoodieMid_07"
+  },
+  "tags": {
+    "description": "This is a gray and white hoodie with black detailing. The hoodie features an abstract wave pattern overlaid with the text \"PCST\" and \"ecs.\". It has a large white number \"7\" printed on the chest and includes a front pouch pocket.",
+    "description_ko": "이것은 검은색 디테일이 있는 회색 및 흰색 후드티입니다. 이 후드티는 \"PCST\" 및 \"ecs.\" 텍스트가 오버레이된 추상적인 물결 패턴이 특징입니다. 가슴에 큰 흰색 숫자 \"7\"이 인쇄되어 있으며 앞면 파우치 포켓이 포함되어 있습니다.",
+    "item_type": "windbreaker",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:27:39.046Z"
+}

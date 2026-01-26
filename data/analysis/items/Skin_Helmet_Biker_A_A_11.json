@@ -1,0 +1,71 @@
+{
+  "item_id": "12031043",
+  "name": "Spiker - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031043",
+    "name": "Spiker - Helmet (Level 1)",
+    "release_date": "2020-09-16",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2020",
+    "game_item_id": "Item_Skin_Helmet_Biker_A_A_11_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_A_A_11"
+  },
+  "tags": {
+    "description": "This is a worn-looking, off-white helmet with metal spikes attached all around. The helmet has a 'SAFETY FIRST' label, padding around the ears, and straps to secure it.",
+    "description_ko": "전체적으로 낡아 보이는 흰색 헬멧으로, 금속 스파이크가 헬멧 전체에 부착되어 있습니다. 헬멧에는 '안전 제일' 라벨이 붙어 있고, 귀 주변에는 패딩이 있으며, 헬멧을 고정하는 스트랩이 있습니다.",
+    "item_type": "helmet",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "brown",
+      "yellow"
+    ],
+    "palette": "muted",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding",
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "spikes"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "spikes",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:09:46.503Z"
+}

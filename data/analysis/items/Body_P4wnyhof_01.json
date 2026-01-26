@@ -1,0 +1,52 @@
+{
+  "item_id": "11010058",
+  "name": "P4wnyhof's Shirt",
+  "metadata": {
+    "item_id": "11010058",
+    "name": "P4wnyhof's Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_P4wnyhof_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_P4wnyhof_01"
+  },
+  "tags": {
+    "description": "A brown t-shirt with a graphic design on the front. The shirt has short sleeves and a round neckline and appears worn and slightly dirty.",
+    "description_ko": "앞면에 그래픽 디자인이 있는 갈색 티셔츠입니다. 이 셔츠는 반소매이고 둥근 네크라인을 가지고 있으며 낡고 약간 더러워 보입니다.",
+    "item_type": "tshirt",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:32:38.715Z"
+}

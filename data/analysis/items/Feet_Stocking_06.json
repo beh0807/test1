@@ -1,0 +1,62 @@
+{
+  "item_id": "11030272",
+  "name": "Sheer Punk Boots",
+  "metadata": {
+    "item_id": "11030272",
+    "name": "Sheer Punk Boots",
+    "release_date": "2022-03-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survival Pass Punk Wave",
+    "game_item_id": "Item_Feet_Stocking_06_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Stocking_06"
+  },
+  "tags": {
+    "description": "These are black, glossy boots with multiple straps and buckles, worn over legs clad in fishnet stockings. The boots appear rugged and well-worn, suggesting a punk or goth aesthetic.",
+    "description_ko": "블랙 색상의 광택이 나는 부츠로 여러 개의 스트랩과 버클이 달려 있으며, 망사 스타킹을 신은 다리 위에 착용합니다. 이 부츠는 튼튼하고 닳아 보이며, 펑크 또는 고스 스타일을 연상시킵니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:47:52.809Z"
+}

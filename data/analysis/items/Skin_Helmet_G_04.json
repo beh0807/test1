@@ -1,0 +1,72 @@
+{
+  "item_id": "12031016",
+  "name": "Heartless - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031016",
+    "name": "Heartless - Helmet (Level 3)",
+    "release_date": "2019-09-25",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2019",
+    "game_item_id": "Item_Skin_Helmet_G_04_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_04"
+  },
+  "tags": {
+    "description": "This is a vintage-style gray helmet with goggles. It has a metal construction with rivets, a slatted lower faceplate, and a strap for secure fitting.",
+    "description_ko": "빈티지 스타일의 회색 헬멧으로 고글이 달려 있습니다. 금속 구조에 리벳이 박혀 있고, 격자 모양의 하단 안면판과 안전한 착용을 위한 스트랩이 있습니다.",
+    "item_type": "helmet",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "goggles"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "proposed",
+      "value": "goggles",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:08:12.070Z"
+}

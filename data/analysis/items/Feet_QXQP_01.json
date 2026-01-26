@@ -1,0 +1,64 @@
+{
+  "item_id": "11030125",
+  "name": "Koi Print Stockings and Shoes",
+  "metadata": {
+    "item_id": "11030125",
+    "name": "Koi Print Stockings and Shoes",
+    "release_date": "2020-05-20",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "7/7 Event",
+    "game_item_id": "Item_Feet_QXQP_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_QXQP_01"
+  },
+  "tags": {
+    "description": "The image features a pair of legs wearing semi-sheer dark patterned tights and gray, low-heeled shoes. The tights have a repeating logo design.",
+    "description_ko": "이미지는 반투명한 어두운 무늬가 있는 타이츠와 회색의 낮은 굽의 신발을 신고 있는 다리 한 쌍을 보여줍니다. 타이츠에는 반복되는 로고 디자인이 있습니다.",
+    "item_type": "shoes",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:39:15.646Z"
+}

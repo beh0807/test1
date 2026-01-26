@@ -1,0 +1,77 @@
+{
+  "item_id": "12032203",
+  "name": "Sugar Rush Salli's Lucky Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032203",
+    "name": "Sugar Rush Salli's Lucky Backpack (Level 2)",
+    "release_date": "2024-03-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2403 MagicalGirls : STORE",
+    "game_item_id": "Item_Skin_BackLv2_Wing_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_Wing_01"
+  },
+  "tags": {
+    "description": "A round, pink and gold backpack with white feathered wings attached. The backpack features a gold shield-like design on the front with geometric patterns and a central emblem.",
+    "description_ko": "흰색 깃털 날개가 달린 둥근 핑크색과 금색 백팩입니다. 백팩 전면에는 기하학적 패턴과 중앙 엠블럼이 있는 금색 방패 모양 디자인이 특징입니다.",
+    "item_type": "backpack",
+    "color": "gold",
+    "secondary_colors": [
+      "pink",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal",
+      "special"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "wings"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "wings",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:36:03.538Z"
+}

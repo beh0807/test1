@@ -1,0 +1,62 @@
+{
+  "item_id": "11060042",
+  "name": "spajKK's Hat",
+  "metadata": {
+    "item_id": "11060042",
+    "name": "spajKK's Hat",
+    "release_date": "2019-08-21",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Head_Snapback_Spajkk_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Snapback_Spajkk_01"
+  },
+  "tags": {
+    "description": "This is a black snapback cap with a red brim and a red 'K' logo stitched on the front. The cap has a matte texture and a worn appearance, suggesting a street style.",
+    "description_ko": "빨간색 챙과 앞면에 빨간색 'K' 로고가 스티치된 검은색 스냅백 모자입니다. 모자는 매트한 질감과 낡은 외관을 가지고 있어 스트리트 스타일을 연상시킵니다.",
+    "item_type": "cap",
+    "color": "black",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:38:37.662Z"
+}

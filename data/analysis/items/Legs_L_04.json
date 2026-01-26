@@ -1,0 +1,63 @@
+{
+  "item_id": "11020511",
+  "name": "Lawless Lookout Pants",
+  "metadata": {
+    "item_id": "11020511",
+    "name": "Lawless Lookout Pants",
+    "release_date": "2025-11-05",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2511 Robber : Store",
+    "game_item_id": "Item_Legs_L_04_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_L_04"
+  },
+  "tags": {
+    "description": "These are blue denim jeans with several black straps with buckles around the waist. It also features a black knee pad with a green accent, and a small utility pocket on the lower right leg.",
+    "description_ko": "허리 주변에 버클이 달린 여러 개의 검은색 스트랩이 있는 파란색 데님 청바지입니다. 또한 녹색 액센트가 있는 검은색 무릎 패드와 오른쪽 다리 아래쪽에 작은 유틸리티 포켓이 있습니다.",
+    "item_type": "jeans",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "green"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "leather",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "belt",
+      "buckle",
+      "padding",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:31:01.505Z"
+}

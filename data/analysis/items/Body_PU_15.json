@@ -1,0 +1,70 @@
+{
+  "item_id": "31019986",
+  "name": "Baby Blossom Uniform Shirt",
+  "metadata": {
+    "item_id": "31019986",
+    "name": "Baby Blossom Uniform Shirt",
+    "release_date": "2026-01-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2601 CN",
+    "game_item_id": "Item_Body_PU_15_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_PU_15"
+  },
+  "tags": {
+    "description": "This is a pink, slim-fit shirt with a grey and white plaid tie. It features a small white pocket, a badge on the left chest, and dark grey buttons.",
+    "description_ko": "회색과 흰색 체크무늬 넥타이가 있는 슬림핏 핑크색 셔츠입니다. 작은 흰색 포켓, 왼쪽 가슴에 배지, 짙은 회색 단추가 있습니다.",
+    "item_type": "shirt",
+    "color": "pink",
+    "secondary_colors": [
+      "gray",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "check",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "badge"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "badge",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:50:34.471Z"
+}

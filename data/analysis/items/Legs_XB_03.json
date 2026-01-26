@@ -1,0 +1,80 @@
+{
+  "item_id": "31020037",
+  "name": "#1.0/99 Pants",
+  "metadata": {
+    "item_id": "31020037",
+    "name": "#1.0/99 Pants",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Legs_XB_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_XB_03"
+  },
+  "tags": {
+    "description": "These are blue denim cargo pants with a straight fit. They feature a green graphic print on the upper thigh, multiple pockets, distressed details, and a buckle belt.",
+    "description_ko": "이것은 스트레이트 핏의 파란색 데님 카고 바지입니다. 허벅지 위쪽에 녹색 그래픽 프린트가 있고, 여러 개의 주머니, 디스트레스 디테일 및 버클 벨트가 특징입니다.",
+    "item_type": "cargo-pants",
+    "color": "blue",
+    "secondary_colors": [
+      "green"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rough",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "button",
+      "distressed",
+      "pocket",
+      "print",
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:52:01.168Z"
+}

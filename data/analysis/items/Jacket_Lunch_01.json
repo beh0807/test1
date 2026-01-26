@@ -1,0 +1,56 @@
+{
+  "item_id": "11050124",
+  "name": "Lunchmeat's Hoodie",
+  "metadata": {
+    "item_id": "11050124",
+    "name": "Lunchmeat's Hoodie",
+    "release_date": "2020-07-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #8",
+    "game_item_id": "Item_Jacket_Lunch_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Lunch_01"
+  },
+  "tags": {
+    "description": "A gray marble-patterned hooded vest with black accents and orange drawstring details. It features a zipper closure, a logo on the chest, and the word 'Armor' printed on the lower front.",
+    "description_ko": "회색 대리석 패턴의 후드 조끼로 검은색 포인트와 주황색 드로스트링 디테일이 있습니다. 지퍼로 여닫고 가슴에 로고가 있으며 하단 전면에 'Armor'라는 단어가 인쇄되어 있습니다.",
+    "item_type": "vest",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "orange"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:22:26.875Z"
+}

@@ -1,0 +1,62 @@
+{
+  "item_id": "12031275",
+  "name": "Balenciaga Faux Fur - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031275",
+    "name": "Balenciaga Faux Fur - Helmet (Level 3)",
+    "release_date": "2025-12-03",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Balenciaga",
+    "game_item_id": "Item_Skin_Helmet_G_111_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_111"
+  },
+  "tags": {
+    "description": "A striking Balenciaga helmet is completely covered in blue fur, creating a unique and eye-catching design. The helmet features a rectangular opening for visibility and the brand name \"BALENCIAGA\" is printed at the bottom.",
+    "description_ko": "눈에 띄는 Balenciaga 헬멧은 파란색 털로 완전히 덮여 있어 독특하고 시선을 사로잡는 디자인을 연출합니다. 헬멧에는 시야 확보를 위한 직사각형 개구부가 있으며 하단에는 브랜드 이름인 \"BALENCIAGA\"가 인쇄되어 있습니다.",
+    "item_type": "helmet",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "unique"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "unique",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:23:24.751Z"
+}

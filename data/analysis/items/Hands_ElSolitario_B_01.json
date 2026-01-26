@@ -1,0 +1,53 @@
+{
+  "item_id": "11040057",
+  "name": "El Solitario Wolf Gloves",
+  "metadata": {
+    "item_id": "11040057",
+    "name": "El Solitario Wolf Gloves",
+    "release_date": "2021-06-02",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "ElSolitario",
+    "game_item_id": "Item_Hands_ElSolitario_B_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_ElSolitario_B_01"
+  },
+  "tags": {
+    "description": "A pair of black leather gloves with 'WOLF' printed vertically on the fingers and a stylized wolf graphic on the back of the hand. The gloves have a smooth texture and a sleek design.",
+    "description_ko": "손가락에 'WOLF'가 세로로 인쇄되어 있고 손등에 스타일리시한 늑대 그래픽이 있는 검은색 가죽 장갑 한 켤레입니다. 장갑은 부드러운 질감과 세련된 디자인을 가지고 있습니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:06:28.155Z"
+}

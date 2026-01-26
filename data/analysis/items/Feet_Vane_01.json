@@ -1,0 +1,61 @@
+{
+  "item_id": "11030063",
+  "name": "Leather Cavalier Boots",
+  "metadata": {
+    "item_id": "11030063",
+    "name": "Leather Cavalier Boots",
+    "release_date": "2019-07-24",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #4",
+    "game_item_id": "Item_Feet_Vane_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Vane_01"
+  },
+  "tags": {
+    "description": "These are a pair of dark, worn leather combat boots with laces. They have a rugged, military-style appearance, suggesting durability and a history of use.",
+    "description_ko": "레이스가 달린 어둡고 낡은 가죽 전투화 한 켤레입니다. 튼튼함과 사용 이력을 암시하는 견고한 군사 스타일 외관을 가지고 있습니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:35:50.946Z"
+}

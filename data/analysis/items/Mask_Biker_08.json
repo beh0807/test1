@@ -1,0 +1,54 @@
+{
+  "item_id": "11070087",
+  "name": "Caution Fresh Neck Sleeve",
+  "metadata": {
+    "item_id": "11070087",
+    "name": "Caution Fresh Neck Sleeve",
+    "release_date": "2021-10-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Freshhood",
+    "game_item_id": "Item_Mask_Biker_08_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Biker_08"
+  },
+  "tags": {
+    "description": "This is a black mask with a distinct yellow caution tape pattern. It features the word \"DANGER\" and \"SCENE DO NOT CROSS\" printed across it, along with a circular logo on the side. The mask appears wrinkled and textured, giving it a rugged look.",
+    "description_ko": "노란색 주의 테이프 패턴이 돋보이는 검은색 마스크입니다. 측면에는 원형 로고와 함께 \"DANGER\" 및 \"SCENE DO NOT CROSS\"라는 단어가 인쇄되어 있습니다. 마스크는 주름지고 질감이 있어 견고한 느낌을 줍니다.",
+    "item_type": "mask",
+    "color": "black",
+    "secondary_colors": [
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:55:00.098Z"
+}

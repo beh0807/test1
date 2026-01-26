@@ -1,0 +1,52 @@
+{
+  "item_id": "11020519",
+  "name": "Fool's Gold Pants",
+  "metadata": {
+    "item_id": "11020519",
+    "name": "Fool's Gold Pants",
+    "release_date": "2026-05-13",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2605 Payday Test",
+    "game_item_id": "Item_Legs_PDCoat_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_PDCoat_01"
+  },
+  "tags": {
+    "description": "These are a pair of brown slacks, featuring a green belt with a gold buckle. The pants have a semi-formal style with a visible seam down the front of each leg.",
+    "description_ko": "이것은 금색 버클이 달린 녹색 벨트가 특징인 갈색 슬랙스입니다. 이 바지는 각 다리 앞면에 눈에 띄는 솔기가 있는 세미 포멀 스타일입니다.",
+    "item_type": "slacks",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:31:27.750Z"
+}

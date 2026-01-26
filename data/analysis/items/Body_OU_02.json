@@ -1,0 +1,86 @@
+{
+  "item_id": "31010028",
+  "name": "Guard Jacket",
+  "metadata": {
+    "item_id": "31010028",
+    "name": "Guard Jacket",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Sanhok",
+    "game_item_id": "Item_Body_OU_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_OU_02"
+  },
+  "tags": {
+    "description": "This is a beige sheriff shirt with short sleeves and a black tie. It features a sheriff badge, a name tag, and a patch on the right sleeve, giving it an official look.",
+    "description_ko": "베이지색 보안관 셔츠로, 짧은 소매와 검은색 넥타이가 특징입니다. 보안관 배지, 이름표, 오른쪽 소매의 패치가 달려 있어 공식적인 느낌을 줍니다.",
+    "item_type": "shirt",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "patch",
+      "pocket"
+    ],
+    "accessory": [
+      "badge",
+      "tie"
+    ],
+    "mood": [
+      "plain",
+      "rugged"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "official",
+      "serious",
+      "duty"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "official",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "serious",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "duty",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:45:19.869Z"
+}

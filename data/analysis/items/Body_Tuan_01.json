@@ -1,0 +1,53 @@
+{
+  "item_id": "11010246",
+  "name": "TuanTuan's Tank Top",
+  "metadata": {
+    "item_id": "11010246",
+    "name": "TuanTuan's Tank Top",
+    "release_date": "2020-05-20",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "CNstreamer",
+    "game_item_id": "Item_Body_Tuan_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Tuan_01"
+  },
+  "tags": {
+    "description": "This is a pink cropped tank top featuring a cute pig design on the front. The top has a V-neck with pink trim and a cream-colored band at the bottom.",
+    "description_ko": "앞면에 귀여운 돼지 디자인이 있는 핑크색 크롭 탱크탑입니다. 상의는 핑크색 트림이 있는 브이넥과 하단에 크림색 밴드가 있습니다.",
+    "item_type": "tanktop",
+    "color": "pink",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": "cropped",
+    "neckline": "v-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:43:35.653Z"
+}

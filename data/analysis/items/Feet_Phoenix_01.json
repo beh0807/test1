@@ -1,0 +1,61 @@
+{
+  "item_id": "11030105",
+  "name": "Pearl Studded Stockings and Shoes",
+  "metadata": {
+    "item_id": "11030105",
+    "name": "Pearl Studded Stockings and Shoes",
+    "release_date": "2020-01-22",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "Chunjie",
+    "game_item_id": "Item_Feet_Phoenix_01_C",
+    "category": "Feet",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Phoenix_01"
+  },
+  "tags": {
+    "description": "These are brown leggings with small white star-like dots scattered across them. They are worn with black Mary Jane shoes that have a pearl embellishment.",
+    "description_ko": "이것은 작은 흰색 별 모양의 점들이 흩뿌려진 갈색 레깅스입니다. 진주 장식이 있는 검정 메리 제인 신발과 함께 착용합니다.",
+    "item_type": "leggings",
+    "color": "brown",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "dot",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "removed",
+      "value": "null",
+      "from": "feature",
+      "reason": "empty/none value"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:38:14.662Z"
+}

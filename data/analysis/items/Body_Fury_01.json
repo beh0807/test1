@@ -1,0 +1,61 @@
+{
+  "item_id": "11010192",
+  "name": "Hexadeathimal Top with Spiked Pauldron",
+  "metadata": {
+    "item_id": "11010192",
+    "name": "Hexadeathimal Top with Spiked Pauldron",
+    "release_date": "2019-10-23",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #5",
+    "game_item_id": "Item_Body_Fury_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Fury_01"
+  },
+  "tags": {
+    "description": "The image showcases a weathered and rugged torso armor. This item features a beige jacket overlaid with brown leather straps and spiked silver metal plating on the shoulders, indicating a worn and combat-ready appearance.",
+    "description_ko": "이미지는 낡고 험악한 몸통 갑옷을 보여줍니다. 이 아이템은 베이지색 재킷 위에 갈색 가죽 스트랩과 어깨에 스파이크가 달린 은색 금속판이 겹쳐져 있어 닳고 전투 준비가 된 모습을 나타냅니다.",
+    "item_type": "shirt",
+    "color": "beige",
+    "secondary_colors": [
+      "brown",
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "buckle",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:40:38.811Z"
+}

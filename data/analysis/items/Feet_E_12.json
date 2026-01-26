@@ -1,0 +1,65 @@
+{
+  "item_id": "11030396",
+  "name": "Tooniversity Sneakers",
+  "metadata": {
+    "item_id": "11030396",
+    "name": "Tooniversity Sneakers",
+    "release_date": "2024-04-09",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Comic Chaos",
+    "game_item_id": "Item_Feet_E_12_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_E_12"
+  },
+  "tags": {
+    "description": "The high-top sneakers are predominantly red and white, with black accents. They feature decorative charms on the laces, including a smiley face, star, and heart.",
+    "description_ko": "하이탑 스니커즈는 주로 빨간색과 흰색이며, 검은색 악센트가 있습니다. 신발 끈에는 웃는 얼굴, 별, 하트 등 장식용 장식이 달려 있습니다.",
+    "item_type": "sneakers",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:55:18.651Z"
+}

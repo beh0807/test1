@@ -1,0 +1,79 @@
+{
+  "item_id": "11020083",
+  "name": "Citrus Mosaic Shorts",
+  "metadata": {
+    "item_id": "11020083",
+    "name": "Citrus Mosaic Shorts",
+    "release_date": "2019-06-26",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "Seasonal Items 2019 Summer",
+    "game_item_id": "Item_Legs_P_09_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_P_09"
+  },
+  "tags": {
+    "description": "These are patterned shorts with a retro, geometric design in shades of blue, orange, beige, and white. They feature a drawstring waist and a worn texture, giving them a vintage feel.",
+    "description_ko": "파란색, 주황색, 베이지색, 흰색 음영으로 이루어진 복고풍 기하학적 디자인의 패턴 반바지입니다. 드로스트링 허리와 빈티지한 느낌을 주는 낡은 질감이 특징입니다.",
+    "item_type": "shorts",
+    "color": "blue",
+    "secondary_colors": [
+      "beige",
+      "orange",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "drawstring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "proposed",
+      "value": "drawstring",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:06:06.301Z"
+}

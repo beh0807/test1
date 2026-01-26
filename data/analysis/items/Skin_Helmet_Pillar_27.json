@@ -1,0 +1,65 @@
+{
+  "item_id": "12031223",
+  "name": "Horns from Hell - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031223",
+    "name": "Horns from Hell - Helmet (Level 2)",
+    "release_date": "2025-05-14",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2505 AsianDemon : SurvivorPass",
+    "game_item_id": "Item_Skin_Helmet_Pillar_27_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Pillar_27"
+  },
+  "tags": {
+    "description": "The gray helmet features red devil horns, yellow eye-shaped graphics with stars, and red and purple flame-like patterns on the side, creating a horror and fantasy-style aesthetic.",
+    "description_ko": "이 회색 헬멧은 빨간색 악마 뿔, 별이 있는 노란색 눈 모양 그래픽, 그리고 옆면에 빨간색과 보라색 불꽃 모양 패턴이 특징이며, 호러 및 판타지 스타일의 미학을 만들어냅니다.",
+    "item_type": "helmet",
+    "color": "gray",
+    "secondary_colors": [
+      "purple",
+      "red",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:20:19.147Z"
+}

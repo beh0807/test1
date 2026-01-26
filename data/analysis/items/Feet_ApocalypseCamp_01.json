@@ -1,0 +1,70 @@
+{
+  "item_id": "11030448",
+  "name": "Night Stalker Boots",
+  "metadata": {
+    "item_id": "11030448",
+    "name": "Night Stalker Boots",
+    "release_date": "2024-12-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2412 Skin Workshop",
+    "game_item_id": "Item_Feet_ApocalypseCamp_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_ApocalypseCamp_01"
+  },
+  "tags": {
+    "description": "These are dystopian-style brown and green boots with thick white soles, featuring a weathered look and prominent zippers. They appear rugged and ready for survival scenarios.",
+    "description_ko": "두꺼운 흰색 밑창이 있는 디스토피아 스타일의 갈색 및 녹색 부츠로, 낡은 느낌과 눈에 띄는 지퍼가 특징입니다. 험하고 생존 시나리오에 적합해 보입니다.",
+    "item_type": "boots",
+    "color": "brown",
+    "secondary_colors": [
+      "green",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "dirty"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "dirty",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:58:21.388Z"
+}

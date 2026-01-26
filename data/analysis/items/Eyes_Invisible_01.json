@@ -1,0 +1,58 @@
+{
+  "item_id": "31080015",
+  "name": "Balenciaga Invisible Rectangle Sunglasses",
+  "metadata": {
+    "item_id": "31080015",
+    "name": "Balenciaga Invisible Rectangle Sunglasses",
+    "release_date": "2025-12-03",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Balenciaga",
+    "game_item_id": "Item_Eyes_Invisible_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Invisible_01"
+  },
+  "tags": {
+    "description": "The image features a pair of silver-framed glasses with rectangular lenses. The design is simple and modern, lending a sophisticated and somewhat formal appearance.",
+    "description_ko": "이미지는 직사각형 렌즈가 있는 은색 프레임 안경 한 쌍을 특징으로 합니다. 디자인은 심플하고 모던하며 세련되고 다소 격식 있는 느낌을 줍니다.",
+    "item_type": "glasses",
+    "color": "silver",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:15:54.403Z"
+}

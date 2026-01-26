@@ -1,0 +1,56 @@
+{
+  "item_id": "12031277",
+  "name": "Dilly Dally - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031277",
+    "name": "Dilly Dally - Helmet (Level 2)",
+    "release_date": "2025-12-03",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2512 Winter Creature : Store",
+    "game_item_id": "Item_Skin_Helmet_F_65_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_65"
+  },
+  "tags": {
+    "description": "This is a black helmet resembling a penguin. The helmet has white and silver eyes, a yellow beak, and a strap.",
+    "description_ko": "펭귄을 닮은 검은색 헬멧입니다. 헬멧은 흰색과 은색 눈, 노란색 부리, 스트랩이 있습니다.",
+    "item_type": "helmet",
+    "color": "black",
+    "secondary_colors": [
+      "silver",
+      "white",
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:23:31.150Z"
+}

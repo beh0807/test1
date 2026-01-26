@@ -1,0 +1,55 @@
+{
+  "item_id": "11060004",
+  "name": "Vintage Baseball Cap (White)",
+  "metadata": {
+    "item_id": "11060004",
+    "name": "Vintage Baseball Cap (White)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box2",
+    "game_item_id": "Item_Head_C_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_C_02"
+  },
+  "tags": {
+    "description": "This is a beige baseball cap with a distressed look. It features a gray 'S' logo on the front and has visible wear and tear, including small tears and worn edges.",
+    "description_ko": "베이지색 야구 모자로 빈티지한 느낌을 줍니다. 전면에는 회색 'S' 로고가 있으며, 작은 찢김과 마모된 가장자리를 포함하여 눈에 띄는 마모 흔적이 있습니다.",
+    "item_type": "cap",
+    "color": "beige",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "muted",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "distressed",
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:36:39.940Z"
+}

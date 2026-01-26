@@ -1,0 +1,69 @@
+{
+  "item_id": "32031051",
+  "name": "Googly Goggles - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "32031051",
+    "name": "Googly Goggles - Helmet (Level 2)",
+    "release_date": "2025-10-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2510 CN",
+    "game_item_id": "Item_Skin_Helmet_F_63_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_63"
+  },
+  "tags": {
+    "description": "A brown, retro-style helmet with attached goggle-like eyes. The helmet features an orange stripe and a brown chin strap, giving it a playful yet vintage appearance.",
+    "description_ko": "눈알 모양의 고글이 달린 갈색 복고풍 헬멧입니다. 헬멧에는 주황색 줄무늬와 갈색 턱끈이 있어 장난스러우면서도 빈티지한 느낌을 줍니다.",
+    "item_type": "helmet",
+    "color": "brown",
+    "secondary_colors": [
+      "black",
+      "orange",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:19:09.356Z"
+}

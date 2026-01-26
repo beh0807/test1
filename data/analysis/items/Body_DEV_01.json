@@ -1,0 +1,56 @@
+{
+  "item_id": "31019901",
+  "name": "Developer's Shirt",
+  "metadata": {
+    "item_id": "31019901",
+    "name": "Developer's Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Developer's Shirt",
+    "game_item_id": "Item_Body_DEV_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_DEV_01"
+  },
+  "tags": {
+    "description": "This is a long-sleeved, button-down shirt, predominantly gray with a subtle texture. The shirt is notably bloodied, adding a horror or survival element to its appearance. It features two chest pockets and is designed in a casual style.",
+    "description_ko": "이것은 긴팔 버튼다운 셔츠로, 주로 회색이며 미묘한 질감이 있습니다. 셔츠는 눈에 띄게 피로 물들어 있어 공포나 생존 요소를 더합니다. 가슴 주머니가 두 개 있으며 캐주얼 스타일로 디자인되었습니다.",
+    "item_type": "shirt",
+    "color": "gray",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "bloody",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:46:59.686Z"
+}

@@ -1,0 +1,73 @@
+{
+  "item_id": "11040204",
+  "name": "Rodeo Rattler Nails",
+  "metadata": {
+    "item_id": "11040204",
+    "name": "Rodeo Rattler Nails",
+    "release_date": "2026-01-07",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2601 Off Range : SurvivorPass",
+    "game_item_id": "Item_Hands_Venus_04_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Venus_04"
+  },
+  "tags": {
+    "description": "A set of false nails with a gradient from beige at the base to a darker brown at the tips. They are decorated with various metallic accessories, including rings and geometric shapes.",
+    "description_ko": "베이스는 베이지색에서 팁 부분은 더 진한 갈색으로 그라데이션된 인조 손톱 세트입니다. 반지와 기하학적 모양을 포함한 다양한 금속 액세서리로 장식되어 있습니다.",
+    "item_type": "gloves",
+    "color": "beige",
+    "secondary_colors": [
+      "brown",
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "formal",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "ring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "ring",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:14:58.730Z"
+}

@@ -1,0 +1,58 @@
+{
+  "item_id": "11050138",
+  "name": "Cow Print Jacket (Brown)",
+  "metadata": {
+    "item_id": "11050138",
+    "name": "Cow Print Jacket (Brown)",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "NewYear",
+    "game_item_id": "Item_Jacket_Pilot_05_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Pilot_05"
+  },
+  "tags": {
+    "description": "This is a vintage-style bomber jacket in brown leather with a white cracked pattern. It features a light blue denim collar with silver rivets, a front zipper closure, two small flap pockets, and ribbed cuffs and hem. The jacket's worn appearance adds to its rugged appeal.",
+    "description_ko": "빈티지 스타일의 브라운 가죽 봄버 재킷으로 흰색 크랙 패턴이 특징입니다. 은색 리벳이 있는 밝은 파란색 데님 칼라, 앞면 지퍼 잠금, 작은 플랩 포켓 2개, 골지 커프스와 밑단이 있습니다. 재킷의 낡은 외관이 험한 매력을 더합니다.",
+    "item_type": "jacket",
+    "color": "brown",
+    "secondary_colors": [
+      "blue",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "denim",
+      "leather"
+    ],
+    "texture": "rigid",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "pocket",
+      "rivet",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:23:13.150Z"
+}

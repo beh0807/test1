@@ -1,0 +1,52 @@
+{
+  "item_id": "11020181",
+  "name": "Shiba Crew Pants (Golden)",
+  "metadata": {
+    "item_id": "11020181",
+    "name": "Shiba Crew Pants (Golden)",
+    "release_date": "2020-10-21",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Guanggun",
+    "game_item_id": "Item_Legs_Sinba_A_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Sinba_A_01"
+  },
+  "tags": {
+    "description": "Cream and beige slim-fit leggings with a stripe pattern on the sides. The leggings have a smooth texture and are designed in a modern style.",
+    "description_ko": "옆면에 줄무늬 패턴이 있는 크림색과 베이지색 슬림핏 레깅스입니다. 레깅스는 매끄러운 질감을 가지고 있으며 모던한 스타일로 디자인되었습니다.",
+    "item_type": "leggings",
+    "color": "beige",
+    "secondary_colors": [
+      "cream"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:12:00.427Z"
+}

@@ -1,0 +1,51 @@
+{
+  "item_id": "11010022",
+  "name": "Sleeveless Turtleneck (Black)",
+  "metadata": {
+    "item_id": "11010022",
+    "name": "Sleeveless Turtleneck (Black)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box4",
+    "game_item_id": "Item_Body_I_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_I_02"
+  },
+  "tags": {
+    "description": "A sleeveless black leather vest with a turtleneck collar. The vest appears to be made of textured leather, giving it a rugged and practical look.",
+    "description_ko": "터틀넥 칼라가 있는 검은색 민소매 가죽 조끼입니다. 조끼는 질감이 있는 가죽으로 만들어져 견고하고 실용적인 느낌을 줍니다.",
+    "item_type": "tanktop",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "turtleneck",
+    "sleeve": "sleeveless",
+    "material": [
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:30:32.971Z"
+}

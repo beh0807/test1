@@ -1,0 +1,61 @@
+{
+  "item_id": "11070058",
+  "name": "\"Dinoland \"\"Cammie\"\" Mask\"",
+  "metadata": {
+    "item_id": "11070058",
+    "name": "\"Dinoland \"\"Cammie\"\" Mask\"",
+    "release_date": "2020-04-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Mask_Dino_Cammie_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Dino_Cammie_01"
+  },
+  "tags": {
+    "description": "This is a pink hippo mask. The mask has a black band attached for wearing, black eyes and nostrils, a smile, and a red swirl on one cheek. It looks like a toy.",
+    "description_ko": "이것은 분홍색 하마 마스크입니다. 마스크에는 착용할 수 있도록 검은색 밴드가 부착되어 있고, 검은색 눈과 콧구멍, 미소, 그리고 한쪽 뺨에 빨간색 소용돌이가 있습니다. 장난감처럼 보입니다.",
+    "item_type": "mask",
+    "color": "pink",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "cute",
+      "scary"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:53:03.851Z"
+}

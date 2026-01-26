@@ -1,0 +1,53 @@
+{
+  "item_id": "11040202",
+  "name": "Polar Expedition Gloves",
+  "metadata": {
+    "item_id": "11040202",
+    "name": "Polar Expedition Gloves",
+    "release_date": "2025-12-03",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2512 Erangel Subzero : SurvivorPass",
+    "game_item_id": "Item_Hands_Ka_08_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Ka_08"
+  },
+  "tags": {
+    "description": "The image showcases a pair of gloves, primarily black with gray fingertips. They appear to be made of a textured fabric, suggesting a combination of durability and grip. The overall impression is practical and utilitarian, suitable for work or tactical applications.",
+    "description_ko": "이미지는 회색 손가락 끝으로 주로 검은색인 한 쌍의 장갑을 보여줍니다. 내구성과 그립력의 조합을 암시하는 질감 있는 천으로 만들어진 것으로 보입니다. 전체적인 인상은 실용적이고 실용적이며 작업 또는 전술적 응용 분야에 적합합니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:14:51.936Z"
+}

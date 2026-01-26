@@ -1,0 +1,79 @@
+{
+  "item_id": "11040060",
+  "name": "Venus Club Hands",
+  "metadata": {
+    "item_id": "11040060",
+    "name": "Venus Club Hands",
+    "release_date": "2021-09-08",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Club DJ",
+    "game_item_id": "Item_Hands_Venus_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Venus_01"
+  },
+  "tags": {
+    "description": "A stylized gray hand with striking red nails adorned with two gold rings; one is a simple band, and the other is a geometric 'X' shape. The overall appearance is elegant and somewhat artistic.",
+    "description_ko": "두 개의 금반지(하나는 심플한 밴드, 다른 하나는 기하학적인 'X' 모양)로 장식된 강렬한 빨간색 손톱을 가진 스타일리시한 회색 손입니다. 전체적인 외관은 우아하고 다소 예술적입니다.",
+    "item_type": "gloves",
+    "color": "gray",
+    "secondary_colors": [
+      "gold",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "ring"
+    ],
+    "accessory": [
+      "ring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "discarded",
+      "value": "stylish",
+      "from": "style",
+      "reason": "not in style.values (strict)"
+    },
+    {
+      "action": "proposed",
+      "value": "ring",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "ring",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:06:37.614Z"
+}

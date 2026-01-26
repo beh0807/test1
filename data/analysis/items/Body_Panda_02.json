@@ -1,0 +1,66 @@
+{
+  "item_id": "31010008",
+  "name": "Laogong T-Shirt",
+  "metadata": {
+    "item_id": "31010008",
+    "name": "Laogong T-Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Exclusive",
+    "game_item_id": "Item_Body_Panda_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Panda_02"
+  },
+  "tags": {
+    "description": "The image shows a teal t-shirt with a gradient effect, transitioning to darker tones near the bottom. It features white Chinese characters printed on the chest.",
+    "description_ko": "이미지는 하단으로 갈수록 어두워지는 그라데이션 효과가 있는 청록색 티셔츠를 보여줍니다. 가슴에는 흰색 한자가 인쇄되어 있습니다.",
+    "item_type": "tshirt",
+    "color": "teal",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:44:20.314Z"
+}

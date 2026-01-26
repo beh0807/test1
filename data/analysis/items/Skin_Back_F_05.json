@@ -1,0 +1,67 @@
+{
+  "item_id": "12032028",
+  "name": "Nowhere to Hide Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032028",
+    "name": "Nowhere to Hide Backpack (Level 2)",
+    "release_date": "2020-04-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Skin_Back_F_05_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Back_F_05"
+  },
+  "tags": {
+    "description": "The backpack features a brown leather base with a distinctive spotted fur flap and accents. It is detailed with stitching and metal hardware, giving it a rugged, worn appearance.",
+    "description_ko": "이 백팩은 갈색 가죽 베이스에 독특한 점박이 털 덮개와 액센트가 특징입니다. 스티칭과 금속 장식으로 디테일을 살려 험악하고 낡은 느낌을 줍니다.",
+    "item_type": "backpack",
+    "color": "brown",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur",
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "pocket",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:25:34.887Z"
+}

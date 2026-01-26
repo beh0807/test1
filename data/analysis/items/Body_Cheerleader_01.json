@@ -1,0 +1,60 @@
+{
+  "item_id": "11010275",
+  "name": "Cheerleader Top",
+  "metadata": {
+    "item_id": "11010275",
+    "name": "Cheerleader Top",
+    "release_date": "2020-10-21",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Baseball",
+    "game_item_id": "Item_Body_Cheerleader_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Cheerleader_01"
+  },
+  "tags": {
+    "description": "This is a grey and yellow tank top that says \"WINNERS\" across the chest. It also features pom-poms on each side.",
+    "description_ko": "가슴에 \"WINNERS\"라고 적힌 회색과 노란색 탱크 탑입니다. 양쪽에 폼폼도 있습니다.",
+    "item_type": "tanktop",
+    "color": "yellow",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": "v-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:44:56.202Z"
+}

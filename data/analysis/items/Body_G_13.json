@@ -1,0 +1,52 @@
+{
+  "item_id": "31019948",
+  "name": "Retro Rewind Shirt",
+  "metadata": {
+    "item_id": "31019948",
+    "name": "Retro Rewind Shirt",
+    "release_date": "2023-01-18",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2301 PHQ",
+    "game_item_id": "Item_Body_G_13_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_G_13"
+  },
+  "tags": {
+    "description": "This is a yellow long-sleeve T-shirt with a round neckline. It features two boxes printed with the word \"YOUTH\" on the chest.",
+    "description_ko": "라운드 네크라인의 노란색 긴팔 티셔츠입니다. 가슴에는 \"YOUTH\"라는 단어가 인쇄된 두 개의 상자가 있습니다.",
+    "item_type": "tshirt",
+    "color": "yellow",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:49:11.605Z"
+}

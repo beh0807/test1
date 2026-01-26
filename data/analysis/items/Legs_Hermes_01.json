@@ -1,0 +1,53 @@
+{
+  "item_id": "11020267",
+  "name": "Hermes Airfoil Pants",
+  "metadata": {
+    "item_id": "11020267",
+    "name": "Hermes Airfoil Pants",
+    "release_date": "2021-09-08",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Club DJ",
+    "game_item_id": "Item_Legs_Hermes_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Hermes_01"
+  },
+  "tags": {
+    "description": "The image features a pair of gray cargo pants with a relaxed fit. These pants have multiple pockets, an elastic waistband, and a tapered leg, giving them a utilitarian yet modern appearance.",
+    "description_ko": "이미지는 편안한 착용감의 회색 카고 바지를 특징으로 합니다. 이 바지는 여러 개의 포켓, 탄성 허리 밴드, 테이퍼드 레그가 있어 실용적이면서도 현대적인 외관을 제공합니다.",
+    "item_type": "cargo-pants",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:17:02.244Z"
+}

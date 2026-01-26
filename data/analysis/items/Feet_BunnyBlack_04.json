@@ -1,0 +1,60 @@
+{
+  "item_id": "11030526",
+  "name": "Rodeo Rattler Boots",
+  "metadata": {
+    "item_id": "11030526",
+    "name": "Rodeo Rattler Boots",
+    "release_date": "2026-01-07",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2601 Off Range : SurvivorPass",
+    "game_item_id": "Item_Feet_BunnyBlack_04_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BunnyBlack_04"
+  },
+  "tags": {
+    "description": "These thigh-high boots feature a striking snakeskin pattern in black and white, giving them an edgy and stylish look. The design is modern, with a stiletto heel on one boot and a pointed toe on both, enhancing their fashionable appeal.",
+    "description_ko": "이 허벅지까지 오는 부츠는 검은색과 흰색의 눈에 띄는 뱀피 무늬가 특징으로, 엣지있고 스타일리시한 느낌을 줍니다. 디자인은 현대적이며 한쪽 부츠에는 스틸레토 힐이 있고 양쪽 모두 뾰족한 토가 있어 패셔너블한 매력을 더합니다.",
+    "item_type": "boots",
+    "color": "white",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "modern",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:02:50.609Z"
+}

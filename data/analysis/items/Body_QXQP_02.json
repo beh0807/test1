@@ -1,0 +1,62 @@
+{
+  "item_id": "11010337",
+  "name": "MOZZ's Dress",
+  "metadata": {
+    "item_id": "11010337",
+    "name": "MOZZ's Dress",
+    "release_date": "2021-04-28",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "CN Streamer",
+    "game_item_id": "Item_Body_QXQP_02_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_QXQP_02"
+  },
+  "tags": {
+    "description": "This is a light blue cheongsam-style dress with brown trim. The dress has a geometric pattern at the bottom fading up the dress.",
+    "description_ko": "이것은 갈색 트림이 있는 밝은 파란색 치파오 스타일의 드레스입니다. 드레스 하단에는 기하학적 무늬가 있고 드레스 위로 흐릿하게 사라집니다.",
+    "item_type": "dress",
+    "color": "blue",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "satin"
+    ],
+    "texture": "glossy",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:46:51.911Z"
+}

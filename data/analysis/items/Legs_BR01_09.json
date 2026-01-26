@@ -1,0 +1,79 @@
+{
+  "item_id": "11020232",
+  "name": "Lazy Day Pants",
+  "metadata": {
+    "item_id": "11020232",
+    "name": "Lazy Day Pants",
+    "release_date": "2021-04-28",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pajama",
+    "game_item_id": "Item_Legs_BR01_09_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR01_09"
+  },
+  "tags": {
+    "description": "These are relaxed-fit pants with a red and gray plaid pattern. They feature a drawstring waist and a star logo near the hip, presenting a casual and comfortable style.",
+    "description_ko": "레드 및 회색 격자 무늬가 있는 릴렉스 핏 바지입니다. 드로스트링 허리와 엉덩이 근처의 별 로고가 특징이며 캐주얼하고 편안한 스타일을 연출합니다.",
+    "item_type": "pants",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "drawstring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "drawstring",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:15:00.265Z"
+}

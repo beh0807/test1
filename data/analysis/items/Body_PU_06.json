@@ -1,0 +1,71 @@
+{
+  "item_id": "11010031",
+  "name": "Floral Shirt (Black)",
+  "metadata": {
+    "item_id": "11010031",
+    "name": "Floral Shirt (Black)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box3",
+    "game_item_id": "Item_Body_PU_06_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_PU_06"
+  },
+  "tags": {
+    "description": "This is a black floral shirt with red roses and white floral accents. It features a button-down design and a collar.",
+    "description_ko": "빨간 장미와 흰색 꽃 장식이 있는 검은색 플로럴 셔츠입니다. 버튼다운 디자인과 칼라가 특징입니다.",
+    "item_type": "shirt",
+    "color": "black",
+    "secondary_colors": [
+      "green",
+      "red",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "floral",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:30:59.063Z"
+}

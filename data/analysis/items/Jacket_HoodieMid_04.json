@@ -1,0 +1,76 @@
+{
+  "item_id": "11050177",
+  "name": "Smokey Dreams Unisex Hoodie",
+  "metadata": {
+    "item_id": "11050177",
+    "name": "Smokey Dreams Unisex Hoodie",
+    "release_date": "2021-10-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Freshhood",
+    "game_item_id": "Item_Jacket_HoodieMid_04_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_HoodieMid_04"
+  },
+  "tags": {
+    "description": "This hoodie features a vibrant galaxy print on the upper portion that transitions into a white base. A silhouette of a seated figure wearing a top hat is printed on the front pocket, adding a unique and stylish touch.",
+    "description_ko": "이 후드티는 상단 부분에 생생한 은하 프린트가 특징이며 흰색 베이스로 전환됩니다. 중절모를 쓴 앉아있는 사람의 실루엣이 앞주머니에 프린트되어 독특하고 스타일리시한 느낌을 더합니다.",
+    "color": "blue",
+    "secondary_colors": [
+      "pink",
+      "purple",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "hoodie"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "hoodie",
+      "from": "item_type",
+      "reason": "not in item_type.Outer"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:25:21.990Z"
+}

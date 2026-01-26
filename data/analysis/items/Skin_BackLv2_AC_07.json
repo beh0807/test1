@@ -1,0 +1,77 @@
+{
+  "item_id": "12032277",
+  "name": "Chainbound Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032277",
+    "name": "Chainbound Backpack (Level 2)",
+    "release_date": "2025-10-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2510 Contender : Workshop",
+    "game_item_id": "Item_Skin_BackLv2_AC_07_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_AC_07"
+  },
+  "tags": {
+    "description": "This is a dark gothic style backpack with a roll-top closure, decorated with chains, silver studs, and a decorative cross accent. The backpack features a mix of leather and fur-like texture, giving it a rugged and edgy look.",
+    "description_ko": "롤탑 클로저가 있는 다크 고딕 스타일 백팩으로 체인, 은색 스터드 및 장식용 십자가 악센트로 장식되어 있습니다. 가죽과 모피 질감이 혼합되어 있어 견고하고 엣지있는 느낌을 줍니다.",
+    "item_type": "backpack",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur",
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "rivet",
+      "roll-up",
+      "strap"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "punk",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:40:32.665Z"
+}

@@ -1,0 +1,52 @@
+{
+  "item_id": "11060024",
+  "name": "Kubanka (Striped)",
+  "metadata": {
+    "item_id": "11060024",
+    "name": "Kubanka (Striped)",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Head_Fur_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Fur_01"
+  },
+  "tags": {
+    "description": "This is a brown fur hat with a rectangular shape and soft texture. Its design suggests it's for warmth and possibly a rugged style.",
+    "description_ko": "사각형 모양에 부드러운 질감을 가진 갈색 털모자입니다. 따뜻함과 투박한 스타일을 위해 디자인되었습니다.",
+    "item_type": "hat",
+    "color": "brown",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:37:39.767Z"
+}

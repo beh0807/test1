@@ -1,0 +1,58 @@
+{
+  "item_id": "11010587",
+  "name": "Pharaoh's Guardian Shirt",
+  "metadata": {
+    "item_id": "11010587",
+    "name": "Pharaoh's Guardian Shirt",
+    "release_date": "2024-05-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2405 Egypt : Store",
+    "game_item_id": "Item_Body_Horus_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Horus_01"
+  },
+  "tags": {
+    "description": "This is a gold and black torso armor with an Egyptian-inspired design. The armor features geometric patterns and turquoise-colored gems, adding a touch of ancient flair.",
+    "description_ko": "이것은 이집트 스타일 디자인의 금색과 검은색 몸통 갑옷입니다. 갑옷은 기하학적 패턴과 터키석 색상의 보석이 특징이며 고풍스러운 느낌을 더합니다.",
+    "item_type": "tanktop",
+    "color": "gold",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "sleeveless",
+    "material": [
+      "leather",
+      "metal",
+      "special"
+    ],
+    "texture": "rigid",
+    "style": "fantasy",
+    "era": "futuristic",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:57:29.066Z"
+}

@@ -1,0 +1,58 @@
+{
+  "item_id": "11010699",
+  "name": "Doctor Harbinger's Shirt",
+  "metadata": {
+    "item_id": "11010699",
+    "name": "Doctor Harbinger's Shirt",
+    "release_date": "2026-02-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2602 Spring Fest : Workshop",
+    "game_item_id": "Item_Body_MadDr_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_MadDr_02"
+  },
+  "tags": {
+    "description": "This is a beige long-sleeve jacket with a high collar, button closure, and a belt with a large buckle featuring an envelope design. The jacket appears to be a military or uniform-inspired garment.",
+    "description_ko": "베이지색 긴팔 재킷으로 하이 칼라, 버튼 클로저가 특징이며, 봉투 디자인이 있는 큰 버클 벨트가 있습니다. 군복 또는 유니폼에서 영감을 받은 의류로 보입니다.",
+    "item_type": "shirt",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle",
+      "built-in-belt",
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:01:31.878Z"
+}

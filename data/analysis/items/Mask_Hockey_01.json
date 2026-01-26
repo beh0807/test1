@@ -1,0 +1,55 @@
+{
+  "item_id": "11070065",
+  "name": "Grim Goalie Mask",
+  "metadata": {
+    "item_id": "11070065",
+    "name": "Grim Goalie Mask",
+    "release_date": "2020-09-16",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2020",
+    "game_item_id": "Item_Mask_Hockey_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Eyes",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Hockey_01"
+  },
+  "tags": {
+    "description": "A worn and dirty white hockey mask, with black eye holes, red triangular markings near the cheek area, and black straps on the side. The mask has an overall horror style with a worn condition.",
+    "description_ko": "낡고 더러워진 흰색 하키 마스크로, 검은색 눈구멍, 뺨 근처에 빨간색 삼각형 표시, 측면에 검은색 스트랩이 있습니다. 전체적으로 공포 스타일이며 마모된 상태입니다.",
+    "item_type": "mask",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "red"
+    ],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "rigid",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:53:26.705Z"
+}

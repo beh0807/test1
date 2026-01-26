@@ -1,0 +1,73 @@
+{
+  "item_id": "12032164",
+  "name": "Azure Dragon Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032164",
+    "name": "Azure Dragon Backpack (Level 3)",
+    "release_date": "2023-01-18",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "SPRING FEST 2023: Skin Workshop",
+    "game_item_id": "Item_Skin_BackLv3_BlueDragon_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_BlueDragon_01"
+  },
+  "tags": {
+    "description": "This black backpack features a holographic dragon design, giving it a unique and stylish look. It has a front pocket with zippers, a top flap with a buckle closure, and padded shoulder straps for comfort.",
+    "description_ko": "이 검은색 백팩은 홀로그램 드래곤 디자인이 특징으로 독특하고 세련된 외관을 제공합니다. 지퍼가 달린 전면 포켓, 버클 잠금 장치가 있는 상단 덮개 및 편안함을 위한 패딩 처리된 어깨끈이 있습니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "teal"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "nylon",
+      "special"
+    ],
+    "texture": "glossy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "padding",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "unique"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "unique",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:33:39.421Z"
+}

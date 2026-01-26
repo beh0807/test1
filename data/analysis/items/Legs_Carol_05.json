@@ -1,0 +1,61 @@
+{
+  "item_id": "11020317",
+  "name": "Deputy's Pants",
+  "metadata": {
+    "item_id": "11020317",
+    "name": "Deputy's Pants",
+    "release_date": "2022-06-08",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "High Noon",
+    "game_item_id": "Item_Legs_Carol_05_C",
+    "category": "Multislot",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "Feet",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Carol_05"
+  },
+  "tags": {
+    "description": "The image showcases a pair of slim-fit pants with an edgy, tactical aesthetic. These pants feature a combination of black leather and snakeskin-patterned fabric, adorned with straps, rivets, and knee pads, complemented by gray, knee-high boots.",
+    "description_ko": "이미지는 엣지 있고 전술적인 미학을 가진 슬림핏 바지를 보여줍니다. 이 바지는 검은색 가죽과 뱀피 무늬 원단이 결합되어 있으며 스트랩, 리벳, 무릎 패드로 장식되어 있고 회색의 무릎 높이 부츠로 보완되었습니다.",
+    "item_type": "pants",
+    "color": "black",
+    "secondary_colors": [
+      "beige",
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "buckle",
+      "button",
+      "padding",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:19:51.534Z"
+}

@@ -1,0 +1,62 @@
+{
+  "item_id": "11080047",
+  "name": "Julie's Haven Goggles",
+  "metadata": {
+    "item_id": "11080047",
+    "name": "Julie's Haven Goggles",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Eyes_Ditroit_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Ditroit_01"
+  },
+  "tags": {
+    "description": "These are black steampunk-style goggles with a black band and round lenses. They have a rugged, worn appearance, suggesting a survival or combat mood.",
+    "description_ko": "검은색 밴드와 둥근 렌즈가 있는 검은색 스팀펑크 스타일 고글입니다. 험준하고 닳은 외관은 생존 또는 전투 분위기를 암시합니다.",
+    "item_type": "goggles",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "horror",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:02:40.340Z"
+}

@@ -1,0 +1,64 @@
+{
+  "item_id": "11040178",
+  "name": "Mr. Fix It Gloves",
+  "metadata": {
+    "item_id": "11040178",
+    "name": "Mr. Fix It Gloves",
+    "release_date": "2025-06-11",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2506 Service : Store",
+    "game_item_id": "Item_Hands_Puppet_05_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Puppet_05"
+  },
+  "tags": {
+    "description": "The image displays a pair of Castello Autohaus gloves. The gloves are predominantly yellow with black fingers and cuffs and have adjustable leather straps with buckles around the wrists. They appear worn, suggesting a vintage or retro style.",
+    "description_ko": "이미지에는 한 쌍의 Castello Autohaus 장갑이 있습니다. 장갑은 주로 노란색이며 손가락과 커프는 검은색이고 손목 주위에 버클이 달린 조절 가능한 가죽 스트랩이 있습니다. 빈티지 또는 복고풍 스타일을 암시하는 닳은 모습입니다.",
+    "item_type": "gloves",
+    "color": "yellow",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:13:30.506Z"
+}

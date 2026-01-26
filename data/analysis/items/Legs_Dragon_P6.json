@@ -1,0 +1,65 @@
+{
+  "item_id": "11020126",
+  "name": "5 Alarm Pants",
+  "metadata": {
+    "item_id": "11020126",
+    "name": "5 Alarm Pants",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6",
+    "game_item_id": "Item_Legs_Dragon_P6_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Dragon_P6"
+  },
+  "tags": {
+    "description": "Red trackpants with tribal patterns on the sides and cuffs. The pants have an elastic waistband and a slightly tapered fit, giving off a sporty and casual vibe.",
+    "description_ko": "옆면과 커프에 부족 패턴이 있는 빨간색 트랙 팬츠입니다. 바지는 탄성 허리 밴드와 약간 좁아지는 핏을 가지고 있어 스포티하고 캐주얼한 분위기를 풍깁니다.",
+    "item_type": "trackpants",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:08:35.320Z"
+}

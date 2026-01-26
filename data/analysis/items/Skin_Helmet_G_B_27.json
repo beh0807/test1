@@ -1,0 +1,56 @@
+{
+  "item_id": "12031099",
+  "name": "Bunny Aeronautics - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031099",
+    "name": "Bunny Aeronautics - Helmet (Level 3)",
+    "release_date": "2021-09-08",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Thanksgiving Rabbit",
+    "game_item_id": "Item_Skin_Helmet_G_B_27_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_B_27"
+  },
+  "tags": {
+    "description": "A pink tactical helmet designed with rabbit ears and a visor, featuring metal accents and a chin strap. Its glossy finish and cute design create a unique blend of combat gear and playful aesthetics.",
+    "description_ko": "토끼 귀와 바이저가 달린 핑크색 전술 헬멧으로, 금속 액센트와 턱끈이 특징입니다. 광택 있는 마감과 귀여운 디자인이 전투 장비와 장난스러운 미학의 독특한 조화를 만들어냅니다.",
+    "item_type": "combat-helmet",
+    "color": "pink",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "cute",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:13:03.402Z"
+}

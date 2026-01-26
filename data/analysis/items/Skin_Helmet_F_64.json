@@ -1,0 +1,82 @@
+{
+  "item_id": "12031271",
+  "name": "PGC 2025 Veiled Guardian - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031271",
+    "name": "PGC 2025 Veiled Guardian - Helmet (Level 2)",
+    "release_date": "2025-11-05",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2511 PGC : Pick'em",
+    "game_item_id": "Item_Skin_Helmet_F_64_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_64"
+  },
+  "tags": {
+    "description": "This is a black tactical helmet with a carbon fiber pattern and gold accents. It features a visor with a triangular pattern, a gold mount with a screen, and a side-mounted scope.",
+    "description_ko": "카본 파이버 패턴과 금색 액센트가 있는 검은색 전술 헬멧입니다. 삼각형 패턴이 있는 바이저, 스크린이 있는 금색 마운트, 측면에 장착된 스코프가 특징입니다.",
+    "item_type": "tactical-helmet",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "scope",
+      "visor",
+      "mount"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "scope",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "visor",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "mount",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:23:11.300Z"
+}

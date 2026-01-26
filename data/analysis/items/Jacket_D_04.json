@@ -1,0 +1,59 @@
+{
+  "item_id": "11050010",
+  "name": "Coat (Red)",
+  "metadata": {
+    "item_id": "11050010",
+    "name": "Coat (Red)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box2",
+    "game_item_id": "Item_Jacket_D_04_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_D_04"
+  },
+  "tags": {
+    "description": "This is a long, dark purple leather coat with long sleeves and a studded front. It features armored padding on the shoulders and a slightly distressed texture, giving it a rugged, post-apocalyptic feel.",
+    "description_ko": "긴 소매와 스터드 장식이 있는 앞면이 특징인 짙은 보라색 가죽 코트입니다. 어깨에는 갑옷 패딩이 있고 약간 디스트레스 질감으로 거칠고 포스트 아포칼립스적인 느낌을 줍니다.",
+    "item_type": "coat",
+    "color": "purple",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "button",
+      "padding",
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:15:57.628Z"
+}

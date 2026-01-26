@@ -1,0 +1,65 @@
+{
+  "item_id": "11010226",
+  "name": "Hippogriff Scouts Uniform",
+  "metadata": {
+    "item_id": "11010226",
+    "name": "Hippogriff Scouts Uniform",
+    "release_date": "2020-03-18",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "FBR - Ranger",
+    "game_item_id": "Item_Body_FBRScout_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_FBRScout_01"
+  },
+  "tags": {
+    "description": "A tan scout-style shirt with short sleeves layered over a long-sleeve white shirt. The shirt features numerous merit badges, a brown braided belt with a pouch, and an orange neckerchief. The garment appears worn and dirty, lending it a rugged appearance.",
+    "description_ko": "긴팔 흰색 셔츠 위에 짧은 소매의 황갈색 스카우트 스타일 셔츠가 겹쳐 입혀진 모습입니다. 셔츠에는 수많은 공로 배지와 파우치가 달린 갈색 꼰 벨트, 주황색 넥커치프가 있습니다. 이 의류는 낡고 더러워 보이며, 튼튼한 느낌을 줍니다.",
+    "item_type": "shirt",
+    "color": "beige",
+    "secondary_colors": [
+      "brown",
+      "orange",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "button",
+      "patch",
+      "pocket"
+    ],
+    "accessory": [
+      "badge",
+      "scarf",
+      "tie"
+    ],
+    "mood": [
+      "active",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:42:31.753Z"
+}

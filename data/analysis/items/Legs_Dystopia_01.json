@@ -1,0 +1,58 @@
+{
+  "item_id": "11020380",
+  "name": "Wasteland Wanderer Pants",
+  "metadata": {
+    "item_id": "11020380",
+    "name": "Wasteland Wanderer Pants",
+    "release_date": "2023-07-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2307 Skin Workshop",
+    "game_item_id": "Item_Legs_Dystopia_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Dystopia_01"
+  },
+  "tags": {
+    "description": "These are dark, tactical cargo pants with a regular fit and knee pads. They feature multiple pockets, straps, buckles, and a built-in belt, suggesting a military or survival style.",
+    "description_ko": "무릎 패드가 있는 어두운 색상의 택티컬 카고 바지입니다. 레귤러 핏이며 여러 개의 포켓, 스트랩, 버클과 빌트인 벨트가 있어 밀리터리 또는 생존 스타일을 연상시킵니다.",
+    "item_type": "cargo-pants",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "built-in-belt",
+      "padding",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:23:34.380Z"
+}

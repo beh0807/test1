@@ -1,0 +1,60 @@
+{
+  "item_id": "11050258",
+  "name": "WackyJacky101's Wolf Hood",
+  "metadata": {
+    "item_id": "11050258",
+    "name": "WackyJacky101's Wolf Hood",
+    "release_date": "2023-05-17",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Collaboration Wackyjacky",
+    "game_item_id": "Item_Jacket_Wackyjacky_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Wackyjacky_01"
+  },
+  "tags": {
+    "description": "This is a black, fluffy hood with small bear ears. It appears to be made of fur and has gold ring accents at the end of the hanging flaps.",
+    "description_ko": "검은색의 푹신한 후드이며 작은 곰 귀가 달려 있습니다. 모피로 만들어진 것으로 보이며 늘어진 덮개의 끝 부분에 금색 링 장식이 있습니다.",
+    "item_type": "poncho",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": "hood",
+    "sleeve": "sleeveless",
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:29:20.062Z"
+}

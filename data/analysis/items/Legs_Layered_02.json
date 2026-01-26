@@ -1,0 +1,73 @@
+{
+  "item_id": "31020051",
+  "name": "Jijing's Shorts",
+  "metadata": {
+    "item_id": "31020051",
+    "name": "Jijing's Shorts",
+    "release_date": "2019-01-30",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Legs_Layered_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Layered_02"
+  },
+  "tags": {
+    "description": "These are teal shorts with an elastic waistband and a cartoon duck wearing a helmet printed on the right leg. The shorts have black leggings underneath.",
+    "description_ko": "탄성 있는 허리 밴드가 있는 청록색 반바지로 오른쪽 다리에 헬멧을 쓴 만화 오리가 프린트되어 있습니다. 반바지 아래에는 검은색 레깅스가 있습니다.",
+    "item_type": "shorts",
+    "color": "blue",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "elastic waistband"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "elastic waistband",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:52:43.093Z"
+}

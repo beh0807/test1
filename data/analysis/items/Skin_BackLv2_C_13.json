@@ -1,0 +1,68 @@
+{
+  "item_id": "12032173",
+  "name": "WackyJacky101's Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032173",
+    "name": "WackyJacky101's Backpack (Level 2)",
+    "release_date": "2023-05-17",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Collaboration Wackyjacky",
+    "game_item_id": "Item_Skin_BackLv2_C_13_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_C_13"
+  },
+  "tags": {
+    "description": "This is a blue backpack adorned with gold and silver accents, featuring a stylized 'W' logo in a circular patch on the upper front. The backpack incorporates geometric patterns and metallic trims, giving it a modern, slightly futuristic aesthetic.",
+    "description_ko": "이것은 금색과 은색 악센트로 장식된 파란색 백팩으로, 상단 전면에 원형 패치 안에 스타일화된 'W' 로고가 특징입니다. 백팩은 기하학적 패턴과 금속 트림을 통합하여 현대적이고 약간 미래적인 미학을 제공합니다.",
+    "item_type": "backpack",
+    "color": "blue",
+    "secondary_colors": [
+      "gold",
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "padding",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "modern",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:34:12.946Z"
+}

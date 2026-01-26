@@ -1,0 +1,59 @@
+{
+  "item_id": "12032171",
+  "name": "Pastel Goth Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032171",
+    "name": "Pastel Goth Backpack (Level 2)",
+    "release_date": "2023-05-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2305 PastelGoth",
+    "game_item_id": "Item_Skin_Backlv2_D_16_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Backlv2_D_16"
+  },
+  "tags": {
+    "description": "This is a pink and black backpack with a combination of cute and edgy designs. It features silver flame accents, pink straps with lace trim, and a front pocket adorned with bandage patches. The base is finished with a blue and purple plaid pattern.",
+    "description_ko": "귀여움과 엣지있는 디자인이 조합된 핑크색과 검은색 백팩입니다. 은색 불꽃 장식, 레이스 트림이 있는 핑크색 스트랩, 반창고 패치로 장식된 앞주머니가 특징입니다. 밑단은 파란색과 보라색 격자 무늬로 마감되었습니다.",
+    "item_type": "backpack",
+    "color": "pink",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "pastel",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace",
+      "patch",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:34:05.301Z"
+}

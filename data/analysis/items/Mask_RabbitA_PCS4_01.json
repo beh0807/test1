@@ -1,0 +1,60 @@
+{
+  "item_id": "11070080",
+  "name": "PCS4 Safety Mask",
+  "metadata": {
+    "item_id": "11070080",
+    "name": "PCS4 Safety Mask",
+    "release_date": "2021-06-02",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "PCS4",
+    "game_item_id": "Item_Mask_RabbitA_PCS4_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_RabbitA_PCS4_01"
+  },
+  "tags": {
+    "description": "This is a two-tone face mask with a unique design. The upper part is gold, while the lower part is silver, separated by a diagonal line. It appears to be a stylish and modern accessory.",
+    "description_ko": "독특한 디자인의 투톤 페이스 마스크입니다. 윗부분은 금색이고 아랫부분은 은색이며 대각선으로 분리되어 있습니다. 스타일리시하고 현대적인 액세서리로 보입니다.",
+    "item_type": "mask",
+    "color": "gold",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "modern",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:54:36.197Z"
+}

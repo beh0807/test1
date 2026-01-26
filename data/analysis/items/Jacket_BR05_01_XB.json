@@ -1,0 +1,54 @@
+{
+  "item_id": "31050013",
+  "name": "Golden Tracksuit Top",
+  "metadata": {
+    "item_id": "31050013",
+    "name": "Golden Tracksuit Top",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "GC",
+    "game_item_id": "Item_Jacket_BR05_01_XB_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_BR05_01_XB"
+  },
+  "tags": {
+    "description": "This is a worn, yellowish-beige jacket with a simple, open-front design. It features three-quarter sleeves and dark blue details along the collar and sleeve seams, with visible signs of wear and tear throughout the fabric.",
+    "description_ko": "심플한 오픈 프론트 디자인의 낡은 노란빛 베이지색 재킷입니다. 3/4 소매가 특징이며, 칼라와 소매 솔기를 따라 짙은 파란색 디테일이 있고, 전체적으로 마모 흔적이 보입니다.",
+    "item_type": "jacket",
+    "color": "beige",
+    "secondary_colors": [
+      "blue"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "three-quarter",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:01:33.358Z"
+}

@@ -1,0 +1,61 @@
+{
+  "item_id": "11030453",
+  "name": "Siren's Boots",
+  "metadata": {
+    "item_id": "11030453",
+    "name": "Siren's Boots",
+    "release_date": "2025-01-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2501 Spring Fest : Stepup",
+    "game_item_id": "Item_Feet_Siren_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Siren_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of white, open-toe boots with a sandal-like sole and a high, fabric upper. The boots feature straps around the ankle and a decorative emblem on the side.",
+    "description_ko": "이미지는 흰색 오픈 토 부츠 한 켤레를 보여줍니다. 샌들 같은 밑창과 높은 패브릭 갑피가 특징입니다. 부츠는 발목 주위에 스트랩이 있고 측면에 장식 엠블럼이 있습니다.",
+    "item_type": "boots",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:58:38.774Z"
+}

@@ -1,0 +1,58 @@
+{
+  "item_id": "11020064",
+  "name": "Festive Shorts (Green)",
+  "metadata": {
+    "item_id": "11020064",
+    "name": "Festive Shorts (Green)",
+    "release_date": "2018-12-05",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Christmas 2018",
+    "game_item_id": "Item_Legs_U_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_U_03"
+  },
+  "tags": {
+    "description": "This is a pair of green shorts with an attached belt and red and white striped leggings. The shorts are slightly distressed, and the leggings are stained and worn, suggesting a rugged style.",
+    "description_ko": "벨트가 달린 녹색 반바지와 빨간색과 흰색 줄무늬 레깅스입니다. 반바지는 약간 손상되었고 레깅스는 얼룩이 묻고 낡아 험악한 스타일을 연출합니다.",
+    "item_type": "shorts",
+    "color": "green",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "distressed"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:05:01.458Z"
+}

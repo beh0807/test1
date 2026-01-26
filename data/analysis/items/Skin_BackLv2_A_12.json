@@ -1,0 +1,60 @@
+{
+  "item_id": "12032066",
+  "name": "Chaotic Scrawl Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032066",
+    "name": "Chaotic Scrawl Backpack (Level 2)",
+    "release_date": "2021-01-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "graffiti",
+    "game_item_id": "Item_Skin_BackLv2_A_12_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_A_12"
+  },
+  "tags": {
+    "description": "This is a black backpack with white graffiti-style graphic patterns. It has a flap closure with buckle straps and two front pockets, giving it a rugged, street style.",
+    "description_ko": "검은색 백팩으로 흰색 그래피티 스타일의 그래픽 패턴이 있습니다. 버클 스트랩이 있는 플랩 클로저와 두 개의 앞주머니가 있어 견고하고 스트리트 스타일을 연출합니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "green",
+      "white",
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:27:48.806Z"
+}

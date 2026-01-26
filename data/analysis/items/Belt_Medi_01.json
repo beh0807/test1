@@ -1,0 +1,64 @@
+{
+  "item_id": "11090004",
+  "name": "Cowboy Holster",
+  "metadata": {
+    "item_id": "11090004",
+    "name": "Cowboy Holster",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "",
+    "game_item_id": "Item_Belt_Medi_01_C",
+    "category": "Belt",
+    "preview_category": "BELT",
+    "equipslot_id": "Belt",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Belt_Medi_01"
+  },
+  "tags": {
+    "description": "This is a dark brown leather gun belt with a floral pattern on the holster. The belt has decorative cutouts and a silver buckle.",
+    "description_ko": "홀스터에 꽃무늬가 있는 다크 브라운 가죽 권총 벨트입니다. 벨트는 장식적인 컷아웃과 은색 버클이 있습니다.",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "rigid",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "Belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "Belt",
+      "from": "item_type",
+      "reason": "not in item_type.Belt"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:07:06.114Z"
+}

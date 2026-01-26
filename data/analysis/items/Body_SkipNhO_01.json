@@ -1,0 +1,63 @@
+{
+  "item_id": "11010071",
+  "name": "SkipNhO's Shirt",
+  "metadata": {
+    "item_id": "11010071",
+    "name": "SkipNhO's Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_SkipNhO_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_SkipNhO_01"
+  },
+  "tags": {
+    "description": "The item is a navy blue t-shirt with a cartoonish frog graphic on the front. The frog has a green head and white cheeks with an angry expression.",
+    "description_ko": "이 아이템은 네이비 블루 티셔츠이며 앞면에 만화 스타일의 개구리 그래픽이 있습니다. 개구리는 초록색 머리와 흰색 볼을 가지고 있으며 화난 표정을 짓고 있습니다.",
+    "item_type": "tshirt",
+    "color": "blue",
+    "secondary_colors": [
+      "green",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:33:28.219Z"
+}

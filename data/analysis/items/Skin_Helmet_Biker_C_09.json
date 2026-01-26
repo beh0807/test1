@@ -1,0 +1,58 @@
+{
+  "item_id": "32031015",
+  "name": "\"Orbital Vanguard \"\"Cadet Yellow\"\" - Helmet (Level 1)\"",
+  "metadata": {
+    "item_id": "32031015",
+    "name": "\"Orbital Vanguard \"\"Cadet Yellow\"\" - Helmet (Level 1)\"",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Co-Makerting",
+    "game_item_id": "Item_Skin_Helmet_Biker_C_09_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_C_09"
+  },
+  "tags": {
+    "description": "The image shows a futuristic motorcycle helmet. It features a gray upper section, a yellow and black lower section, and a dark-tinted visor with unique wing-like details.",
+    "description_ko": "이미지는 미래적인 오토바이 헬멧을 보여줍니다. 회색 상단 부분, 노란색과 검은색 하단 부분, 독특한 날개 모양 디테일이 있는 어두운 색조의 바이저가 특징입니다.",
+    "item_type": "motorcycle-helmet",
+    "color": "yellow",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "silver"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:17:01.919Z"
+}

@@ -1,0 +1,61 @@
+{
+  "item_id": "12032255",
+  "name": "Horns from Hell Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032255",
+    "name": "Horns from Hell Backpack (Level 2)",
+    "release_date": "2025-05-14",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2505 AsianDemon : SurvivorPass",
+    "game_item_id": "Item_Skin_BackLv2_B_12_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_B_12"
+  },
+  "tags": {
+    "description": "This is a gray backpack with red and purple accents. It features graphic flame prints on the side and devil horn accents on the top. It has three stylized yellow eye patches in a vertical line.",
+    "description_ko": "빨간색과 보라색 포인트가 있는 회색 백팩입니다. 옆면에는 그래픽 불꽃 프린트가 있고 상단에는 악마 뿔 장식이 있습니다. 세 개의 양식화된 노란색 눈 패치가 세로로 나열되어 있습니다.",
+    "item_type": "backpack",
+    "color": "gray",
+    "secondary_colors": [
+      "purple",
+      "red",
+      "yellow"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "padding",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:39:12.617Z"
+}

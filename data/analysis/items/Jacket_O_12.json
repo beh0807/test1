@@ -1,0 +1,62 @@
+{
+  "item_id": "31050097",
+  "name": "Seafoam Sleeveless Hoodie",
+  "metadata": {
+    "item_id": "31050097",
+    "name": "Seafoam Sleeveless Hoodie",
+    "release_date": "2022-05-11",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "202205 OES",
+    "game_item_id": "Item_Jacket_O_12_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_O_12"
+  },
+  "tags": {
+    "description": "This is a green sleeveless hoodie. It features a pink logo on the chest and a horizontal zipper pocket. The hoodie has a black interior.",
+    "description_ko": "이것은 녹색 민소매 후드티입니다. 가슴에 핑크색 로고가 있고 가로 지퍼 포켓이 있습니다. 후드티 내부는 검은색입니다.",
+    "item_type": "vest",
+    "color": "green",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:06:41.499Z"
+}

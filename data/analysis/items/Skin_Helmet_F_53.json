@@ -1,0 +1,61 @@
+{
+  "item_id": "12031206",
+  "name": "VIP Killer - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031206",
+    "name": "VIP Killer - Helmet (Level 2)",
+    "release_date": "2024-12-04",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2412 TacticalMaid : Store",
+    "game_item_id": "Item_Skin_Helmet_F_53_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_53"
+  },
+  "tags": {
+    "description": "This is a level 2 helmet from PUBG, featuring a predominantly white color with light gray crisscross patterns. The helmet is adorned with a gold letter 'L' design on the front and has adjustable black straps with brass buckles. A small gold badge is affixed to the side.",
+    "description_ko": "PUBG의 레벨 2 헬멧으로, 주로 흰색이며 옅은 회색의 교차 패턴이 특징입니다. 헬멧 앞면에는 금색 'L'자 디자인이 장식되어 있으며, 조절 가능한 검은색 스트랩과 황동 버클이 있습니다. 작은 금색 배지가 옆면에 부착되어 있습니다.",
+    "item_type": "helmet",
+    "color": "white",
+    "secondary_colors": [
+      "gold",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "padding",
+      "strap"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:19:19.289Z"
+}

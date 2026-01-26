@@ -1,0 +1,75 @@
+{
+  "item_id": "12032295",
+  "name": "Everyday Elite Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032295",
+    "name": "Everyday Elite Backpack (Level 2)",
+    "release_date": "2026-01-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2601 Elegance : Store",
+    "game_item_id": "Item_Skin_BackLv2_C_24_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_C_24"
+  },
+  "tags": {
+    "description": "This is a vintage style backpack featuring a green and pink diamond pattern. It has brown leather accents, gold buckles, and adjustable shoulder straps, exuding a retro vibe.",
+    "description_ko": "빈티지 스타일의 백팩으로 녹색과 분홍색 다이아몬드 패턴이 특징입니다. 갈색 가죽 액센트, 금색 버클 및 조절 가능한 어깨 스트랩이 있으며 복고풍 분위기를 자아냅니다.",
+    "item_type": "backpack",
+    "color": "green",
+    "secondary_colors": [
+      "beige",
+      "brown",
+      "gold",
+      "pink"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:41:38.266Z"
+}

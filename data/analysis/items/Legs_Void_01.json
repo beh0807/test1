@@ -1,0 +1,69 @@
+{
+  "item_id": "11020534",
+  "name": "Void's Pants",
+  "metadata": {
+    "item_id": "11020534",
+    "name": "Void's Pants",
+    "release_date": "2026-02-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2602 Spring Fest : Stepup",
+    "game_item_id": "Item_Legs_Void_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Void_01"
+  },
+  "tags": {
+    "description": "These are a pair of dark gray, wide-legged pants featuring a unique overlapping design at the front, accentuated by visible buttons at the waist and a buckled strap detail on one leg. The pants have a glossy texture and a slightly sci-fi style.",
+    "description_ko": "이것은 독특한 앞면 겹침 디자인이 특징인 짙은 회색의 와이드 레그 바지로, 허리 부분에는 눈에 띄는 버튼이 있고 한쪽 다리에는 버클 스트랩 디테일이 강조되어 있습니다. 광택이 도는 질감과 약간의 SF 스타일이 특징입니다.",
+    "item_type": "pants",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "button",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "sci-fi",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:32:17.933Z"
+}

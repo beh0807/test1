@@ -1,0 +1,51 @@
+{
+  "item_id": "31010011",
+  "name": "kakao T-Shirt",
+  "metadata": {
+    "item_id": "31010011",
+    "name": "kakao T-Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Body_kakao_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_kakao_01"
+  },
+  "tags": {
+    "description": "A dark gray fitted T-shirt with short sleeves. It features a gold-colored logo on the chest and a simple, casual style suitable for everyday wear.",
+    "description_ko": "짧은 소매가 달린 짙은 회색의 핏되는 티셔츠입니다. 가슴 부분에 금색 로고가 있으며, 일상복으로 적합한 심플하고 캐주얼한 스타일입니다.",
+    "item_type": "tshirt",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:44:28.937Z"
+}

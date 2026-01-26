@@ -1,0 +1,64 @@
+{
+  "item_id": "31050067",
+  "name": "FaceIt Global Summit Hoodie",
+  "metadata": {
+    "item_id": "31050067",
+    "name": "FaceIt Global Summit Hoodie",
+    "release_date": "2019-03-27",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "",
+    "game_item_id": "Item_Jacket_O_07_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_O_07"
+  },
+  "tags": {
+    "description": "This is a gray camouflage zip-up hoodie with long sleeves and a \"SUMMIT\" patch on the chest. The hoodie has beige sleeves and a gray hood, completed with beige ribbing at the wrists and hem.",
+    "description_ko": "이것은 회색 카모플라쥬 집업 후드티로, 긴 소매와 가슴에 \"SUMMIT\" 패치가 있습니다. 후드티는 베이지색 소매와 회색 후드가 있으며, 손목과 밑단에 베이지색 리브가 있습니다.",
+    "item_type": "jacket",
+    "color": "gray",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "midtone",
+    "pattern": "camouflage",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "patch",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:04:46.059Z"
+}

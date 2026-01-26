@@ -1,0 +1,74 @@
+{
+  "item_id": "11060115",
+  "name": "Lobster Mask",
+  "metadata": {
+    "item_id": "11060115",
+    "name": "Lobster Mask",
+    "release_date": "2021-06-02",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "UnderTheSea",
+    "game_item_id": "Item_Head_Longxia_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Longxia_01"
+  },
+  "tags": {
+    "description": "A red, blob-like headgear with large, protruding white eyes and curved antennae. It has an open, cavernous mouth, giving it a startled or shocked appearance, styled in a cartoonish and surreal fashion.",
+    "description_ko": "빨간색의 얼룩과 같은 머리 장식은 크고 튀어나온 흰색 눈과 구부러진 더듬이를 가지고 있습니다. 벌어진 동굴 같은 입은 놀라거나 충격을 받은 듯한 인상을 주며, 만화풍의 초현실적인 스타일입니다.",
+    "item_type": "hood",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "scary"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "surreal",
+      "cartoonish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "surreal",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "cartoonish",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:42:34.177Z"
+}

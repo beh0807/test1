@@ -1,0 +1,59 @@
+{
+  "item_id": "12031048",
+  "name": "Shiba Crew - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031048",
+    "name": "Shiba Crew - Helmet (Level 2)",
+    "release_date": "2020-10-21",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Guanggun",
+    "game_item_id": "Item_Skin_Helmet_F_Sinba_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_Sinba"
+  },
+  "tags": {
+    "description": "This is a combat helmet, stylized to resemble a Shiba Inu dog. It features a tan exterior with a white muzzle and inner ear details, along with cartoonish facial features such as closed eyes, a black nose, and rosy cheeks. The helmet has a brown leather strap system and a padded interior.",
+    "description_ko": "시바견을 닮은 스타일의 전투 헬멧입니다. 흰색 총구와 귀 안쪽 디테일, 그리고 감은 눈, 검은 코, 장미색 뺨과 같은 만화 같은 얼굴 특징과 함께 황갈색 외관을 특징으로 합니다. 헬멧은 갈색 가죽 스트랩 시스템과 패딩 처리된 내부를 가지고 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "beige",
+    "secondary_colors": [
+      "brown",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:10:03.849Z"
+}

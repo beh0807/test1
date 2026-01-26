@@ -1,0 +1,79 @@
+{
+  "item_id": "31020097",
+  "name": "Stranded Pilot Pants",
+  "metadata": {
+    "item_id": "31020097",
+    "name": "Stranded Pilot Pants",
+    "release_date": "2024-05-14",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2405 OES",
+    "game_item_id": "Item_Legs_Polka_11_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Polka_11"
+  },
+  "tags": {
+    "description": "These are formal, brown slacks with a regular fit and a dark, patterned belt. The cuffs are rolled up, giving them a retro vibe.",
+    "description_ko": "정장 스타일의 갈색 슬랙스로, 레귤러 핏에 어두운 색상의 패턴 벨트가 있습니다. 밑단은 롤업되어 있어 복고풍의 느낌을 줍니다.",
+    "item_type": "slacks",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:55:23.722Z"
+}

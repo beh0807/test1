@@ -1,0 +1,53 @@
+{
+  "item_id": "11040010",
+  "name": "Ugly Holiday Gloves",
+  "metadata": {
+    "item_id": "11040010",
+    "name": "Ugly Holiday Gloves",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Hands_Xmas_02_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Xmas_02"
+  },
+  "tags": {
+    "description": "The image shows a pair of brown knitted gloves with a geometric pattern in white and light blue on the back of the hand and the cuff. The gloves appear worn and dirty.",
+    "description_ko": "이미지는 손등과 커프에 흰색과 하늘색 기하학적 패턴이 있는 한 벌의 갈색 니트 장갑을 보여줍니다. 장갑은 낡고 더러워 보입니다.",
+    "item_type": "gloves",
+    "color": "brown",
+    "secondary_colors": [
+      "blue",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:03:44.499Z"
+}

@@ -1,0 +1,68 @@
+{
+  "item_id": "12032216",
+  "name": "Ali the Fox Peach Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032216",
+    "name": "Ali the Fox Peach Backpack (Level 2)",
+    "release_date": "2024-08-07",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration AliTheFox",
+    "game_item_id": "Item_Skin_BackLv2_AliPeach_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_AliPeach_01"
+  },
+  "tags": {
+    "description": "A pink cartoon-style backpack featuring a mouse-like character with a red bow and a yellow dress. The backpack has a drawstring closure and a pocket on the side with the word 'Peace' printed on it.",
+    "description_ko": "빨간색 리본과 노란색 드레스를 입은 쥐와 같은 캐릭터가 특징인 핑크색 만화 스타일의 배낭입니다. 배낭에는 드로스트링 잠금 장치가 있고 측면에는 'Peace'라는 단어가 인쇄된 주머니가 있습니다.",
+    "item_type": "backpack",
+    "color": "pink",
+    "secondary_colors": [
+      "red",
+      "yellow"
+    ],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "bow"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "bow",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:36:50.134Z"
+}

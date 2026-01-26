@@ -1,0 +1,63 @@
+{
+  "item_id": "31050028",
+  "name": "\"PGI 2018 \"\"Gen.G Gold\"\" Hoodie\"",
+  "metadata": {
+    "item_id": "31050028",
+    "name": "\"PGI 2018 \"\"Gen.G Gold\"\" Hoodie\"",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "esports",
+    "comment1": "PGI team",
+    "game_item_id": "Item_Jacket_Hoodie_04_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Hoodie_04"
+  },
+  "tags": {
+    "description": "A gray hooded jacket features a full zipper down the front. The 'Gen.G Esports' logo is printed on the upper left chest. The jacket has a casual style.",
+    "description_ko": "회색 후드 재킷은 앞면에 전체 지퍼가 있습니다. 왼쪽 가슴 상단에는 'Gen.G Esports' 로고가 인쇄되어 있습니다. 캐주얼 스타일의 재킷입니다.",
+    "item_type": "jacket",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:02:25.004Z"
+}

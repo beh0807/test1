@@ -1,0 +1,52 @@
+{
+  "item_id": "11070141",
+  "name": "Sha Wujing's Mask",
+  "metadata": {
+    "item_id": "11070141",
+    "name": "Sha Wujing's Mask",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : WORKSHOP",
+    "game_item_id": "Item_Mask_Oni_02_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Oni_02"
+  },
+  "tags": {
+    "description": "This is a blue oni mask with red and blue details. The mask features sharp fangs, protruding sideburns, and a textured, cracked surface.",
+    "description_ko": "빨간색과 파란색 디테일이 있는 파란색 도깨비 마스크입니다. 마스크는 날카로운 송곳니, 튀어나온 구레나룻, 질감이 있고 갈라진 표면이 특징입니다.",
+    "item_type": "mask",
+    "color": "blue",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "special"
+    ],
+    "texture": "rigid",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:58:26.404Z"
+}

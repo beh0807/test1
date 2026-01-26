@@ -1,0 +1,70 @@
+{
+  "item_id": "11060102",
+  "name": "Lunar King's Headwear",
+  "metadata": {
+    "item_id": "11060102",
+    "name": "Lunar King's Headwear",
+    "release_date": "2021-01-13",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "King and Guard",
+    "game_item_id": "Item_Head_King_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_King_01"
+  },
+  "tags": {
+    "description": "This is a black wig with a purple headband and a golden decoration on top. The headband has a square golden plate attached, and the wig is styled into a neat bun.",
+    "description_ko": "보라색 머리띠와 금색 장식이 있는 검은색 가발입니다. 머리띠에는 사각형의 금색 플레이트가 부착되어 있으며 가발은 깔끔한 묶음 머리 스타일로 되어 있습니다.",
+    "item_type": "wig",
+    "color": "black",
+    "secondary_colors": [
+      "gold",
+      "purple"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "medieval",
+    "formality": "formal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:41:52.162Z"
+}

@@ -1,0 +1,56 @@
+{
+  "item_id": "12031246",
+  "name": "PNC 2025 019 - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031246",
+    "name": "PNC 2025 019 - Helmet (Level 3)",
+    "release_date": "2025-07-09",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2507 PNC : Pick'em",
+    "game_item_id": "Item_Skin_Helmet_G_99_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_99"
+  },
+  "tags": {
+    "description": "The helmet is predominantly white with a dark blue visor and base, featuring red and navy stripes on the sides. It has 'PNC 2025' printed in white on the front and is secured with a white strap.",
+    "description_ko": "헬멧은 주로 흰색이며, 측면에 빨간색과 남색 줄무늬가 있는 짙은 파란색 바이저와 받침대가 특징입니다. 앞면에는 흰색으로 'PNC 2025'가 인쇄되어 있으며 흰색 스트랩으로 고정되어 있습니다.",
+    "item_type": "helmet",
+    "color": "white",
+    "secondary_colors": [
+      "blue",
+      "red"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "rigid",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:21:41.413Z"
+}

@@ -1,0 +1,75 @@
+{
+  "item_id": "12031066",
+  "name": "Crazy Fun - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031066",
+    "name": "Crazy Fun - Helmet (Level 1)",
+    "release_date": "2021-01-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "graffiti",
+    "game_item_id": "Item_Skin_Helmet_Biker_A_A_14_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_A_A_14"
+  },
+  "tags": {
+    "description": "A pink motorcycle helmet with a glossy finish. It is adorned with red smiley face prints and blue lettering reading \"FUN\". The helmet has teal padding around the edges and ear protectors.",
+    "description_ko": "광택이 도는 마감의 분홍색 오토바이 헬멧입니다. 빨간색 웃는 얼굴 프린트와 \"FUN\"이라고 적힌 파란색 글자로 장식되어 있습니다. 헬멧 가장자리와 귀 보호대는 청록색 패딩이 있습니다.",
+    "item_type": "motorcycle-helmet",
+    "color": "pink",
+    "secondary_colors": [
+      "blue",
+      "red",
+      "teal"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:11:07.455Z"
+}

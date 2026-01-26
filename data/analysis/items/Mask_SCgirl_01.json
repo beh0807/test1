@@ -1,0 +1,85 @@
+{
+  "item_id": "11070129",
+  "name": "Wretched Rag Doll Mask",
+  "metadata": {
+    "item_id": "11070129",
+    "name": "Wretched Rag Doll Mask",
+    "release_date": "2023-06-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2306 Horror",
+    "game_item_id": "Item_Mask_SCgirl_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_SCgirl_01"
+  },
+  "tags": {
+    "description": "The image shows a burlap sack mask styled as a creepy doll. It features button eyes, stitched mouth, red crosses, straw hair, and pins with red ball heads sticking out.",
+    "description_ko": "이미지는 으스스한 인형 스타일의 황마 자루 마스크를 보여줍니다. 단추 눈, 꿰매진 입, 빨간색 십자가, 밀짚 머리카락, 빨간색 공 머리가 튀어나온 핀이 특징입니다.",
+    "item_type": "mask",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "red"
+    ],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "scary"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "creepy"
+    ],
+    "feature": [
+      "stitch"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "creepy",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "stitch",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:57:45.277Z"
+}

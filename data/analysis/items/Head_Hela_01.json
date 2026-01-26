@@ -1,0 +1,70 @@
+{
+  "item_id": "11060063",
+  "name": "Ice Princess Cap",
+  "metadata": {
+    "item_id": "11060063",
+    "name": "Ice Princess Cap",
+    "release_date": "2020-04-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Head_Hela_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Hela_01"
+  },
+  "tags": {
+    "description": "A gray knit hat with a pom-pom on top and ear flaps with smaller pom-poms, featuring a geometric cable knit pattern. It appears cozy and suitable for cold weather.",
+    "description_ko": "기하학적인 케이블 니트 패턴이 있는 회색 니트 모자로, 상단에 폼폼이 있고 작은 폼폼이 달린 귀덮개가 있습니다. 아늑하고 추운 날씨에 적합해 보입니다.",
+    "item_type": "hat",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "pom-pom",
+      "ear flaps"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "pom-pom",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "ear flaps",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:39:45.113Z"
+}

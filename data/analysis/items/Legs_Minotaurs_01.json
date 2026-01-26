@@ -1,0 +1,59 @@
+{
+  "item_id": "11020467",
+  "name": "Minotaur's Pants",
+  "metadata": {
+    "item_id": "11020467",
+    "name": "Minotaur's Pants",
+    "release_date": "2025-01-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2501 Spring Fest : Workshop",
+    "game_item_id": "Item_Legs_Minotaurs_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Minotaurs_01"
+  },
+  "tags": {
+    "description": "These red leather pants feature decorative lacing on the lower legs, a black belt, and a patterned scarf detail around the waist. The design incorporates gold accents and a slightly baggy fit with elastic cuffs.",
+    "description_ko": "이 붉은색 가죽 바지는 하단 다리에 장식적인 레이싱 디테일이 있으며, 검은색 벨트와 허리 주변에 패턴이 있는 스카프 디테일이 특징입니다. 디자인은 골드 악센트와 약간 헐렁한 핏에 탄성 커프스를 통합했습니다.",
+    "item_type": "pants",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "bright",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "buckle",
+      "lace"
+    ],
+    "accessory": [
+      "scarf"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:28:28.186Z"
+}

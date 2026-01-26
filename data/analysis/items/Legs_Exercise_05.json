@@ -1,0 +1,63 @@
+{
+  "item_id": "11020512",
+  "name": "Porsche Offtrack Sweatpants",
+  "metadata": {
+    "item_id": "11020512",
+    "name": "Porsche Offtrack Sweatpants",
+    "release_date": "2025-11-05",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "2508 Bugatti : Workshop",
+    "game_item_id": "Item_Legs_Exercise_05_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Exercise_05"
+  },
+  "tags": {
+    "description": "These are gray, wide-leg pants with a drawstring waist and subtle seam detailing. The pants have a glossy, smooth texture and an overall modern, streetwear-inspired style.",
+    "description_ko": "드로스트링 웨이스트와 은은한 솔기 디테일이 있는 회색 와이드 레그 팬츠입니다. 이 바지는 광택이 있고 부드러운 질감과 전체적으로 현대적인 스트리트웨어 스타일에서 영감을 받았습니다.",
+    "item_type": "pants",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "vinyl"
+    ],
+    "texture": "glossy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "drawstring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "drawstring",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:31:04.836Z"
+}

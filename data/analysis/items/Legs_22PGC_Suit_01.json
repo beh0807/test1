@@ -1,0 +1,57 @@
+{
+  "item_id": "11020342",
+  "name": "PGC 2022 Iridescent Danger Pants",
+  "metadata": {
+    "item_id": "11020342",
+    "name": "PGC 2022 Iridescent Danger Pants",
+    "release_date": "2022-10-12",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PGC 2022",
+    "game_item_id": "Item_Legs_22PGC_Suit_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_22PGC_Suit_01"
+  },
+  "tags": {
+    "description": "These are slim-fit black pants with armored knee pads featuring purple accents. The pants have multiple straps and a logo near the waist, giving off a futuristic and combat-ready appearance.",
+    "description_ko": "보라색 액센트가 있는 갑옷 무릎 패드가 특징인 슬림핏 검정색 바지입니다. 허리 근처에 여러 개의 스트랩과 로고가 있어 미래적이고 전투 준비가 된 느낌을 줍니다.",
+    "item_type": "pants",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "belt",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:21:20.298Z"
+}

@@ -1,0 +1,53 @@
+{
+  "item_id": "11010152",
+  "name": "Lost's Shirt",
+  "metadata": {
+    "item_id": "11010152",
+    "name": "Lost's Shirt",
+    "release_date": "2019-06-26",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR Batch 6",
+    "game_item_id": "Item_Body_Lost_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Lost_01"
+  },
+  "tags": {
+    "description": "This is a red short-sleeved t-shirt with a round neck. It features a print of a man with a red bandana on the chest. The t-shirt appears slightly worn with some discoloration.",
+    "description_ko": "라운드 넥의 빨간색 반팔 티셔츠입니다. 가슴 부분에 빨간색 반다나를 한 남자의 프린트가 있습니다. 티셔츠는 약간의 변색과 함께 약간 낡아 보입니다.",
+    "item_type": "tshirt",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:38:22.100Z"
+}

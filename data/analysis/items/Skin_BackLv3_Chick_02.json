@@ -1,0 +1,62 @@
+{
+  "item_id": "12032290",
+  "name": "Tiny Terror Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032290",
+    "name": "Tiny Terror Backpack (Level 3)",
+    "release_date": "2025-12-03",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2512 Winter Creature : Store",
+    "game_item_id": "Item_Skin_BackLv3_Chick_02_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_Chick_02"
+  },
+  "tags": {
+    "description": "Light blue shiny backpack featuring a fluffy penguin holding a gun attached to the front. The backpack has top handles and padded shoulder straps.",
+    "description_ko": "앞면에 총을 들고 있는 푹신한 펭귄이 부착된 밝은 파란색의 반짝이는 백팩입니다. 백팩에는 상단 손잡이와 패딩 처리된 어깨끈이 있습니다.",
+    "item_type": "backpack",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur",
+      "vinyl"
+    ],
+    "texture": "glossy",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:41:20.260Z"
+}

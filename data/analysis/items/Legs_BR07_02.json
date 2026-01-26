@@ -1,0 +1,66 @@
+{
+  "item_id": "11020417",
+  "name": "Pleated Mini-skirt (Black)",
+  "metadata": {
+    "item_id": "11020417",
+    "name": "Pleated Mini-skirt (Black)",
+    "release_date": "2024-05-14",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "2405 PHQ",
+    "game_item_id": "Item_Legs_BR07_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR07_02"
+  },
+  "tags": {
+    "description": "This is a short, black pleated skirt. It appears to be made of a matte fabric and shows signs of wear and some bloody stains, giving it a rugged and slightly distressed appearance.",
+    "description_ko": "짧은 검정색 플리츠 스커트입니다. 무광택 원단으로 보이며 마모 흔적과 약간의 핏자국이 있어 험하고 약간 낡은 느낌을 줍니다.",
+    "item_type": "skirt",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "bloody",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "pleated"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "pleated",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:25:35.849Z"
+}

@@ -1,0 +1,65 @@
+{
+  "item_id": "11010640",
+  "name": "Squad Captain Dress",
+  "metadata": {
+    "item_id": "11010640",
+    "name": "Squad Captain Dress",
+    "release_date": "2025-03-12",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2503 SurvivorPass : Spirit Squad",
+    "game_item_id": "Item_Body_BringItOn_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_BringItOn_01"
+  },
+  "tags": {
+    "description": "A white and blue cheerleader uniform dress featuring the text \"QESTON College League\" on the upper front. The dress has a v-neckline with black trim, a white top with a zigzag pattern accenting the waist, and a pleated blue skirt with black under layers and a patterned hem.",
+    "description_ko": "흰색과 파란색 치어리더 유니폼 드레스로 상단 앞면에 \"QESTON College League\"라는 텍스트가 있습니다. 블랙 트림이 있는 브이넥, 허리를 강조하는 지그재그 패턴이 있는 흰색 상의, 검정색 밑단과 패턴이 있는 헴이 있는 주름진 파란색 스커트가 있습니다.",
+    "item_type": "dress",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": "v-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "sporty"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "sporty",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:59:28.111Z"
+}

@@ -1,0 +1,66 @@
+{
+  "item_id": "12031040",
+  "name": "Corgi Crew - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031040",
+    "name": "Corgi Crew - Helmet (Level 3)",
+    "release_date": "2020-07-22",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Promotion",
+    "game_item_id": "Item_Skin_Helmet_G_Corgi_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_Corgi"
+  },
+  "tags": {
+    "description": "A level 3 military helmet in a light gray color with brown straps. The helmet shows signs of wear and tear, adding to its rugged appearance. The face shield has a golden hue, with visible wear marks.",
+    "description_ko": "밝은 회색의 레벨 3 군용 헬멧이며 갈색 끈이 있습니다. 헬멧은 마모 흔적이 있어 견고한 느낌을 더합니다. 얼굴 보호대는 금색을 띠고 있으며 눈에 띄는 마모 자국이 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "gray",
+    "secondary_colors": [
+      "brown",
+      "gold"
+    ],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:09:36.039Z"
+}

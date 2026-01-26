@@ -1,0 +1,62 @@
+{
+  "item_id": "11020138",
+  "name": "Schwizard's Shleepy Pants (Light Pink)",
+  "metadata": {
+    "item_id": "11020138",
+    "name": "Schwizard's Shleepy Pants (Light Pink)",
+    "release_date": "2020-03-18",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "FBR - Wizard",
+    "game_item_id": "Item_Legs_FBRSleep_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_FBRSleep_01"
+  },
+  "tags": {
+    "description": "These are pink pajama pants with a gold crescent moon, star, and 'MAGIC' print pattern. The pants have a regular fit and a soft texture, making them ideal for comfortable, casual wear.",
+    "description_ko": "핑크색 파자마 바지로, 금색 초승달, 별, 'MAGIC' 프린트 패턴이 있습니다. 레귤러 핏에 부드러운 질감으로 편안하고 캐주얼하게 입기 좋습니다.",
+    "item_type": "pants",
+    "color": "pink",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:09:31.232Z"
+}

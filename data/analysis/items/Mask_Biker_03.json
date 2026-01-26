@@ -1,0 +1,54 @@
+{
+  "item_id": "11070018",
+  "name": "Houndstooth Cloth Mask (Bone)",
+  "metadata": {
+    "item_id": "11070018",
+    "name": "Houndstooth Cloth Mask (Bone)",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Mask_Biker_03_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Biker_03"
+  },
+  "tags": {
+    "description": "A beige and black patterned mask, likely a keffiyeh or similar fabric face covering. It features a houndstooth-like pattern and is folded to cover the lower face.",
+    "description_ko": "베이지색과 검은색 패턴 마스크로, 케피예 또는 유사한 천 소재의 얼굴 가리개로 보입니다. Houndstooth와 유사한 패턴이 특징이며 얼굴 하부를 가리도록 접혀 있습니다.",
+    "item_type": "mask",
+    "color": "beige",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [
+      "scarf"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:50:54.044Z"
+}

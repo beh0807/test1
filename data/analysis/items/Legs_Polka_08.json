@@ -1,0 +1,69 @@
+{
+  "item_id": "11020359",
+  "name": "Mad Science Pants",
+  "metadata": {
+    "item_id": "11020359",
+    "name": "Mad Science Pants",
+    "release_date": "2023-03-15",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Mad Scientist",
+    "game_item_id": "Item_Legs_Polka_08_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Polka_08"
+  },
+  "tags": {
+    "description": "These are dusty pink wide-legged pants with a built-in black belt. The bottoms of the pant legs have a darker pink splatter design and there is a smaller spot on the upper left leg.",
+    "description_ko": "더스티 핑크 색상의 와이드 레그 팬츠로, 검정색 벨트가 내장되어 있습니다. 바지 밑단에는 더 진한 핑크색 얼룩 무늬가 있고, 왼쪽 다리 위쪽에도 작은 얼룩이 있습니다.",
+    "item_type": "pants",
+    "color": "pink",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "dirty",
+    "feature": [
+      "belt",
+      "built-in-belt"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:22:21.028Z"
+}

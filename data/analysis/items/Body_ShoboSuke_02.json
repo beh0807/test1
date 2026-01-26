@@ -1,0 +1,61 @@
+{
+  "item_id": "11010111",
+  "name": "ShoboSuke's Season 2 Shirt",
+  "metadata": {
+    "item_id": "11010111",
+    "name": "ShoboSuke's Season 2 Shirt",
+    "release_date": "2018-12-05",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_ShoboSuke_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_ShoboSuke_02"
+  },
+  "tags": {
+    "description": "This is a gray T-shirt with a large white graphic printed on the chest. The graphic features a stylized letter 'S' with cat ears and a leaf shape in the background, creating a playful and casual design.",
+    "description_ko": "가슴에 커다란 흰색 그래픽이 프린트된 회색 티셔츠입니다. 이 그래픽은 고양이 귀가 달린 스타일리시한 문자 'S'와 배경에 잎사귀 모양이 있어 장난기 넘치고 캐주얼한 디자인을 연출합니다.",
+    "item_type": "tshirt",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:35:53.997Z"
+}

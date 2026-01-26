@@ -1,0 +1,55 @@
+{
+  "item_id": "11010301",
+  "name": "Corral Shirt (Brown)",
+  "metadata": {
+    "item_id": "11010301",
+    "name": "Corral Shirt (Brown)",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "NewYear",
+    "game_item_id": "Item_Body_D_11_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_D_11"
+  },
+  "tags": {
+    "description": "A dark brown shirt features a button-down design, front pockets with flaps, and long sleeves with roll-up cuffs. The shirt has a weathered texture, giving it a rugged, worn appearance.",
+    "description_ko": "버튼다운 디자인, 플랩이 달린 앞면 포켓, 롤업 커프스가 있는 긴소매가 특징인 다크 브라운 셔츠입니다. 셔츠는 풍화된 질감을 가지고 있어 튼튼하고 닳은 느낌을 줍니다.",
+    "item_type": "shirt",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "pocket",
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:45:52.888Z"
+}

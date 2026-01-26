@@ -1,0 +1,63 @@
+{
+  "item_id": "11010004",
+  "name": "Bloody Shirt",
+  "metadata": {
+    "item_id": "11010004",
+    "name": "Bloody Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Used on Pioneer crate",
+    "game_item_id": "Item_Body_D_03_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_D_03"
+  },
+  "tags": {
+    "description": "This is a gray long-sleeved shirt with roll-up sleeves, featuring two chest pockets and a button-down front. The shirt has a slightly distressed look, giving it a rugged and casual feel.",
+    "description_ko": "회색 롤업 소매가 있는 긴팔 셔츠로, 가슴 포켓 2개와 단추로 잠그는 앞면이 특징입니다. 셔츠는 약간 낡은 듯한 느낌을 주어 튼튼하고 캐주얼한 느낌을 줍니다.",
+    "item_type": "shirt",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "pocket",
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:28:18.597Z"
+}

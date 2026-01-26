@@ -1,0 +1,57 @@
+{
+  "item_id": "11030391",
+  "name": "Velcro Trainers",
+  "metadata": {
+    "item_id": "11030391",
+    "name": "Velcro Trainers",
+    "release_date": "2024-05-14",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "2405 PHQ",
+    "game_item_id": "Item_Feet_BR07_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BR07_01"
+  },
+  "tags": {
+    "description": "A pair of worn and dirty blue sneakers with brown rubber soles. The shoes feature a simple design with strap closures and red accents, suggesting a functional and rugged style suitable for survival scenarios.",
+    "description_ko": "낡고 더러워진 파란색 스니커즈 한 켤레로, 갈색 고무 밑창이 특징입니다. 스트랩 여밈과 빨간색 악센트가 있는 심플한 디자인으로, 생존 시나리오에 적합한 기능적이고 견고한 스타일을 제안합니다.",
+    "item_type": "sneakers",
+    "color": "blue",
+    "secondary_colors": [
+      "brown",
+      "red"
+    ],
+    "palette": "muted",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:55:00.325Z"
+}

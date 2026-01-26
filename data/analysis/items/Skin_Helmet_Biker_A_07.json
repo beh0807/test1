@@ -1,0 +1,62 @@
+{
+  "item_id": "12031021",
+  "name": "Black Spider - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031021",
+    "name": "Black Spider - Helmet (Level 1)",
+    "release_date": "2019-10-23",
+    "event_name": "",
+    "collection_name": "ranked",
+    "comment1": "Season #5",
+    "game_item_id": "Item_Skin_Helmet_Biker_A_07_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_A_07"
+  },
+  "tags": {
+    "description": "This is a gray motorcycle helmet with a retro style, featuring spiderweb graphics and a spider logo. It has a glossy texture, padded ear covers, and a clear visor.",
+    "description_ko": "레트로 스타일의 회색 오토바이 헬멧으로, 거미줄 그래픽과 거미 로고가 특징입니다. 광택이 있는 질감에 패딩 처리된 귀덮개와 투명한 바이저가 있습니다.",
+    "item_type": "motorcycle-helmet",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "accessory",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:08:29.585Z"
+}

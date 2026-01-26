@@ -1,0 +1,70 @@
+{
+  "item_id": "32031014",
+  "name": "\"Orbital Vanguard \"\"Cadet Blue\"\" - Helmet (Level 1)\"",
+  "metadata": {
+    "item_id": "32031014",
+    "name": "\"Orbital Vanguard \"\"Cadet Blue\"\" - Helmet (Level 1)\"",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Co-Makerting",
+    "game_item_id": "Item_Skin_Helmet_Biker_C_08_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_C_08"
+  },
+  "tags": {
+    "description": "A futuristic motorcycle helmet featuring a gray top, black lower section, and vibrant blue accents on the visor, sides, and chin. The helmet has a dark visor and vents on the top for a sci-fi style.",
+    "description_ko": "미래적인 오토바이 헬멧으로, 회색 상단, 검정색 하단, 바이저, 측면, 턱 부분에 생생한 파란색 액센트가 특징입니다. 헬멧은 어두운 바이저와 통풍구가 있어 SF 스타일을 연출합니다.",
+    "item_type": "motorcycle-helmet",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "ventilation"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "ventilation",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:16:58.633Z"
+}

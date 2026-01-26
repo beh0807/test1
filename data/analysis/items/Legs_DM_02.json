@@ -1,0 +1,75 @@
+{
+  "item_id": "31020029",
+  "name": "Black Jean5",
+  "metadata": {
+    "item_id": "31020029",
+    "name": "Black Jean5",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Twitch Prime",
+    "game_item_id": "Item_Legs_DM_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_DM_02"
+  },
+  "tags": {
+    "description": "These black cargo pants feature a red mouse-like graphic on one leg. They are worn and distressed, with multiple pockets and a brown belt.",
+    "description_ko": "이 검은색 카고 바지는 한쪽 다리에 빨간색 쥐 모양의 그래픽이 특징입니다. 여러 개의 주머니와 갈색 벨트가 있으며, 낡고 헤진 느낌을 줍니다.",
+    "item_type": "cargo-pants",
+    "color": "black",
+    "secondary_colors": [
+      "brown",
+      "red",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rough",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "distressed",
+      "patch",
+      "pocket",
+      "print",
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:51:37.596Z"
+}

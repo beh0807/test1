@@ -1,0 +1,61 @@
+{
+  "item_id": "11010095",
+  "name": "Bloody Nurse Uniform",
+  "metadata": {
+    "item_id": "11010095",
+    "name": "Bloody Nurse Uniform",
+    "release_date": "2018-10-24",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2018",
+    "game_item_id": "Item_Body_NS_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_NS_01"
+  },
+  "tags": {
+    "description": "This is a dirty and bloodstained white nurse dress. It features a v-neck, short sleeves, and a tattered hem with bandage-like detailing.",
+    "description_ko": "더럽고 핏자국이 묻은 흰색 간호사 드레스입니다. V넥, 반소매, 붕대 디테일이 있는 닳아 해진 밑단이 특징입니다.",
+    "item_type": "dress",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "v-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "bloody",
+    "feature": [
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:34:56.538Z"
+}

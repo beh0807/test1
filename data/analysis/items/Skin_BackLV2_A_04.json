@@ -1,0 +1,66 @@
+{
+  "item_id": "12032010",
+  "name": "Miramar Atlas Rucksack (Level 2)",
+  "metadata": {
+    "item_id": "12032010",
+    "name": "Miramar Atlas Rucksack (Level 2)",
+    "release_date": "2019-07-24",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #4",
+    "game_item_id": "Item_Skin_BackLV2_A_04_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLV2_A_04"
+  },
+  "tags": {
+    "description": "The teal and beige backpack features a map print, front pocket with a flap, side pouch, and beige straps with buckles. It has a vintage feel with a worn condition.",
+    "description_ko": "틸 색상과 베이지색의 배낭은 지도 프린트가 특징이며, 덮개가 있는 앞주머니, 옆면 파우치, 버클이 달린 베이지색 스트랩이 있습니다. 빈티지한 느낌이 있으며 낡은 상태입니다.",
+    "item_type": "backpack",
+    "color": "blue",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "pocket",
+      "print",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:24:27.639Z"
+}

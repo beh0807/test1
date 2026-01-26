@@ -1,0 +1,62 @@
+{
+  "item_id": "11060174",
+  "name": "Fisherman's Cap",
+  "metadata": {
+    "item_id": "11060174",
+    "name": "Fisherman's Cap",
+    "release_date": "2023-07-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Marine Look",
+    "game_item_id": "Item_Head_Nurse_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Nurse_02"
+  },
+  "tags": {
+    "description": "This is a white headband with the word 'TUNA' printed on the front in navy blue. Two navy blue stripes run along the top and bottom edges of the headband.",
+    "description_ko": "이것은 앞면에 남색으로 'TUNA'라는 단어가 인쇄된 흰색 머리띠입니다. 남색 줄 두 개가 머리띠의 위쪽 및 아래쪽 가장자리를 따라 이어져 있습니다.",
+    "item_type": "headband",
+    "color": "white",
+    "secondary_colors": [
+      "navy"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:45:40.305Z"
+}

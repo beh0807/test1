@@ -1,0 +1,60 @@
+{
+  "item_id": "12031261",
+  "name": "Patched Up - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031261",
+    "name": "Patched Up - Helmet (Level 2)",
+    "release_date": "2025-09-10",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2509 Thanksgiving Bunny : Store",
+    "game_item_id": "Item_Skin_Helmet_Pillar_32_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Pillar_32"
+  },
+  "tags": {
+    "description": "This is a level 2 combat helmet with a black base, a pink plaid fabric covering the top, and a red patch on the side. On the side there is a graphic print of a disfigured rabbit head with bandages and stitches on it.",
+    "description_ko": "이것은 검정색 베이스에 핑크색 격자 무늬 원단으로 덮인 상단과 측면에 빨간색 패치가 있는 레벨 2 전투 헬멧입니다. 옆면에는 붕대와 바늘땀이 있는 일그러진 토끼 머리 그래픽 프린트가 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "black",
+    "secondary_colors": [
+      "beige",
+      "pink",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "patch",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:22:35.130Z"
+}

@@ -1,0 +1,82 @@
+{
+  "item_id": "12031153",
+  "name": "Stylin' Santa - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031153",
+    "name": "Stylin' Santa - Helmet (Level 3)",
+    "release_date": "2022-12-06",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survior Pass: Vikendi Reborn",
+    "game_item_id": "Item_Skin_Helmet_G_C_43_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_C_43"
+  },
+  "tags": {
+    "description": "This is a red, military-style helmet, likely from the game PUBG. It features a Santa hat, and a white handlebar mustache, giving it a festive, humorous appearance.",
+    "description_ko": "이것은 붉은색 밀리터리 스타일 헬멧으로, 아마도 PUBG 게임에 등장하는 것으로 보입니다. 산타 모자와 흰색 콧수염이 특징이며, 축제 분위기의 유머러스한 외관을 연출합니다.",
+    "item_type": "combat-helmet",
+    "color": "red",
+    "secondary_colors": [
+      "gold",
+      "white"
+    ],
+    "palette": "vivid",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "fur",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "humorous",
+      "festive"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "removed",
+      "value": "null",
+      "from": "accessory",
+      "reason": "empty/none value"
+    },
+    {
+      "action": "proposed",
+      "value": "humorous",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "festive",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:16:11.229Z"
+}

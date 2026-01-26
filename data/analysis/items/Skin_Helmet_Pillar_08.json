@@ -1,0 +1,58 @@
+{
+  "item_id": "12031124",
+  "name": "B.Duck - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031124",
+    "name": "B.Duck - Helmet (Level 2)",
+    "release_date": "2022-05-11",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Bduck",
+    "game_item_id": "Item_Skin_Helmet_Pillar_08_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Pillar_08"
+  },
+  "tags": {
+    "description": "A yellow PUBG helmet designed to resemble a duckling emerging from an egg. The helmet features large, cartoonish eyes, an orange beak, and a cracked white eggshell design on top, with adjustable straps.",
+    "description_ko": "계란 껍질에서 갓 나온 오리 새끼를 닮은 노란색 PUBG 헬멧입니다. 헬멧은 크고 만화 같은 눈, 주황색 부리, 그리고 조절 가능한 스트랩과 함께 상단에 깨진 흰색 달걀 껍질 디자인이 특징입니다.",
+    "item_type": "helmet",
+    "color": "yellow",
+    "secondary_colors": [
+      "orange",
+      "red",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "cute",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:14:26.102Z"
+}

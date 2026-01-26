@@ -1,0 +1,67 @@
+{
+  "item_id": "11020487",
+  "name": "Splash of Sunlight Jungle Shorts",
+  "metadata": {
+    "item_id": "11020487",
+    "name": "Splash of Sunlight Jungle Shorts",
+    "release_date": "2025-07-09",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2507 Kiss the Sun : SurvivorPass",
+    "game_item_id": "Item_Legs_Diva_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Diva_03"
+  },
+  "tags": {
+    "description": "The image showcases a pair of torn, olive-green shorts with a rough texture and distressed detailing, suggesting a worn or combat-ready look. The shorts feature a visible zipper and pockets, giving them a utilitarian aesthetic.",
+    "description_ko": "이미지는 찢어지고 거친 질감의 올리브 그린 색상 반바지를 보여주며, 낡거나 전투 준비가 된 듯한 느낌을 줍니다. 반바지는 눈에 띄는 지퍼와 주머니가 있어 실용적인 미학을 제공합니다.",
+    "item_type": "shorts",
+    "color": "green",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "torn",
+    "feature": [
+      "distressed",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "worn"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "worn",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:29:37.012Z"
+}

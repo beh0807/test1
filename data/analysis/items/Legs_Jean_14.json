@@ -1,0 +1,55 @@
+{
+  "item_id": "11020268",
+  "name": "Colorful Club Leggings",
+  "metadata": {
+    "item_id": "11020268",
+    "name": "Colorful Club Leggings",
+    "release_date": "2021-09-08",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Club DJ",
+    "game_item_id": "Item_Legs_Jean_14_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Jean_14"
+  },
+  "tags": {
+    "description": "These leggings feature a colorful, patchwork-style design with floral and geometric patterns in pink, teal, yellow, and purple. Black panels run down the sides, and a black faux-leather waistband completes the look.",
+    "description_ko": "이 레깅스는 핑크, 청록색, 노란색, 보라색의 꽃무늬 및 기하학적 패턴이 있는 다채로운 패치워크 스타일 디자인이 특징입니다. 검은색 패널이 측면을 따라 이어지고 검은색 인조 가죽 허리 밴드가 룩을 완성합니다.",
+    "item_type": "leggings",
+    "color": "pink",
+    "secondary_colors": [
+      "black",
+      "purple",
+      "teal",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "floral",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:17:05.671Z"
+}

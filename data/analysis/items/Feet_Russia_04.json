@@ -1,0 +1,64 @@
+{
+  "item_id": "11030376",
+  "name": "Baby It's Cold Outside Boots",
+  "metadata": {
+    "item_id": "11030376",
+    "name": "Baby It's Cold Outside Boots",
+    "release_date": "2023-12-06",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2312 Christmas",
+    "game_item_id": "Item_Feet_Russia_04_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Russia_04"
+  },
+  "tags": {
+    "description": "A pair of light blue boots with purple toe caps and white soles. They feature a fluffy white lining at the top and a small gold tag near the top of the boot.",
+    "description_ko": "보라색 토 캡과 흰색 밑창이 있는 밝은 파란색 부츠 한 켤레입니다. 상단에는 솜털 같은 흰색 안감이 있고 부츠 상단 근처에는 작은 금색 태그가 있습니다.",
+    "item_type": "boots",
+    "color": "blue",
+    "secondary_colors": [
+      "purple",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "fur",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:54:08.428Z"
+}

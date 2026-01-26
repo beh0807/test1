@@ -1,0 +1,61 @@
+{
+  "item_id": "12032073",
+  "name": "Bigtop Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032073",
+    "name": "Bigtop Backpack (Level 2)",
+    "release_date": "2021-04-28",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Circus",
+    "game_item_id": "Item_Skin_BackLv2_C_03_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_C_03"
+  },
+  "tags": {
+    "description": "This is a vintage-style backpack featuring a diamond pattern with teal and black diamonds outlined in gold. It has brown leather accents and straps, with a decorative emblem on the front.",
+    "description_ko": "빈티지 스타일의 백팩으로, 금색 테두리로 장식된 청록색과 검은색 다이아몬드 패턴이 특징입니다. 브라운 가죽 액센트와 스트랩이 있으며, 앞면에는 장식 엠블럼이 있습니다.",
+    "item_type": "backpack",
+    "color": "brown",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "teal"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:28:13.817Z"
+}

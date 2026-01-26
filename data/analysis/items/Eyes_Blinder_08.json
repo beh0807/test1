@@ -1,0 +1,76 @@
+{
+  "item_id": "31080017",
+  "name": "Resting Rooster Sleep Mask",
+  "metadata": {
+    "item_id": "31080017",
+    "name": "Resting Rooster Sleep Mask",
+    "release_date": "2026-02-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2602 OES",
+    "game_item_id": "Item_Eyes_Blinder_08_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Blinder_08"
+  },
+  "tags": {
+    "description": "The image shows a cartoonish chicken-themed eye mask. It features a white padded front with a yellow beak, red wattles, and googly eyes, attached to a white elastic band.",
+    "description_ko": "이미지는 만화 스타일의 닭 테마 눈 마스크를 보여줍니다. 흰색 패딩 처리된 앞면에 노란색 부리, 빨간색 수염, 툭 튀어나온 눈이 특징이며, 흰색 탄성 밴드가 부착되어 있습니다.",
+    "item_type": "goggles",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "red",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "comfortable",
+      "cute"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:16:01.288Z"
+}

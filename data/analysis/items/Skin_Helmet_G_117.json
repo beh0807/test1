@@ -1,0 +1,69 @@
+{
+  "item_id": "12031279",
+  "name": "Erangel Subzero - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031279",
+    "name": "Erangel Subzero - Helmet (Level 3)",
+    "release_date": "2025-12-03",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2512 Erangel Subzero : SurvivorPass",
+    "game_item_id": "Item_Skin_Helmet_G_117_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_117"
+  },
+  "tags": {
+    "description": "This is a level 3 military helmet, primarily white with black visors and gray accents. The helmet is a tactical style, featuring a dark visor and solid construction, suggesting it's sturdy and reliable.",
+    "description_ko": "이것은 레벨 3 군용 헬멧으로, 주로 흰색이며 검은색 바이저와 회색 액센트가 있습니다. 헬멧은 전술 스타일이며 어두운 바이저와 견고한 구조가 특징이며 튼튼하고 신뢰할 수 있음을 시사합니다.",
+    "item_type": "helmet",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "tactical"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "tactical",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:23:38.283Z"
+}

@@ -1,0 +1,50 @@
+{
+  "item_id": "11010132",
+  "name": "Sweater (Tan)",
+  "metadata": {
+    "item_id": "11010132",
+    "name": "Sweater (Tan)",
+    "release_date": "2019-03-27",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS WILD CARD",
+    "game_item_id": "Item_Body_Xmas_04_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Xmas_04"
+  },
+  "tags": {
+    "description": "A beige knit sweater with a rough texture and long sleeves. It has a round neck and a casual style, appearing worn.",
+    "description_ko": "베이지색 니트 스웨터로 거친 질감과 긴 소매가 특징입니다. 라운드넥과 캐주얼 스타일이며, 낡은 느낌을 줍니다.",
+    "item_type": "sweatshirt",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "knit"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:37:09.181Z"
+}

@@ -1,0 +1,77 @@
+{
+  "item_id": "11060070",
+  "name": "Naval Officer Peaked Cap",
+  "metadata": {
+    "item_id": "11060070",
+    "name": "Naval Officer Peaked Cap",
+    "release_date": "2020-05-20",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "NAVAL OFFICER ATTIRE SET",
+    "game_item_id": "Item_Head_Marine_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Marine_01"
+  },
+  "tags": {
+    "description": "This is a white peaked cap with a black band and a gold rope accessory around the base. The hat appears worn and dirty.",
+    "description_ko": "흰색 챙 모자로, 검은색 띠와 금색 로프 장식이 밑 부분에 있습니다. 모자는 닳고 더러워 보입니다.",
+    "item_type": "cap",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "rope"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "rope",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:40:08.910Z"
+}

@@ -1,0 +1,57 @@
+{
+  "item_id": "32031027",
+  "name": "Vikendi Snow Sports - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "32031027",
+    "name": "Vikendi Snow Sports - Helmet (Level 1)",
+    "release_date": "2022-12-06",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "PC Cafe Event",
+    "game_item_id": "Item_Skin_Helmet_Biker_B_06_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_B_06"
+  },
+  "tags": {
+    "description": "This is a helmet, primarily gray, with a brown interior, and a bright orange visor. The face guard is dark green/blue and transparent.",
+    "description_ko": "주로 회색인 헬멧으로 내부는 갈색이며 밝은 오렌지색 바이저가 있습니다. 안면 보호대는 짙은 녹색/파란색이며 투명합니다.",
+    "item_type": "motorcycle-helmet",
+    "color": "gray",
+    "secondary_colors": [
+      "brown",
+      "orange"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:17:43.514Z"
+}

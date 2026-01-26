@@ -1,0 +1,70 @@
+{
+  "item_id": "11010541",
+  "name": "Techno Rave Bunny Leggings",
+  "metadata": {
+    "item_id": "11010541",
+    "name": "Techno Rave Bunny Leggings",
+    "release_date": "2023-09-06",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "23 Thanksgiving Day",
+    "game_item_id": "Item_Body_BunnyOpe_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_BunnyOpe_01"
+  },
+  "tags": {
+    "description": "A black, glossy bodysuit with a center zipper and decorative 'SPEED' branding. It features an attached belt with small pink pouches and a leg holster, suggesting a sci-fi or active style.",
+    "description_ko": "중앙 지퍼와 장식적인 'SPEED' 브랜딩이 있는 검은색 광택 바디수트입니다. 작은 분홍색 파우치와 다리 홀스터가 부착된 벨트가 특징이며, SF 또는 활동적인 스타일을 암시합니다.",
+    "item_type": "bodysuit",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "pink"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "slim",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric",
+      "leather",
+      "metal",
+      "nylon"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "buckle",
+      "padding",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "neckline",
+      "reason": "not in neckline.values (strict)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:54:21.003Z"
+}

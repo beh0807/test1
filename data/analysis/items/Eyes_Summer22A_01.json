@@ -1,0 +1,57 @@
+{
+  "item_id": "11080076",
+  "name": "Elegant Summer Glasses",
+  "metadata": {
+    "item_id": "11080076",
+    "name": "Elegant Summer Glasses",
+    "release_date": "2022-07-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "22 Summer",
+    "game_item_id": "Item_Eyes_Summer22A_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Summer22A_01"
+  },
+  "tags": {
+    "description": "These are a pair of gold-rimmed glasses with an octagonal shape. The glasses have clear lenses and thin temples, giving them a retro and stylish appearance.",
+    "description_ko": "이것은 팔각형 모양의 금테 안경입니다. 안경은 투명한 렌즈와 얇은 다리를 가지고 있어 복고풍의 세련된 외관을 제공합니다.",
+    "item_type": "glasses",
+    "color": "gold",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:04:10.877Z"
+}

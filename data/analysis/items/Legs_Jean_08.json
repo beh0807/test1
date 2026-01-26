@@ -1,0 +1,54 @@
+{
+  "item_id": "11020184",
+  "name": "Tourist Trap Pants",
+  "metadata": {
+    "item_id": "11020184",
+    "name": "Tourist Trap Pants",
+    "release_date": "2020-10-21",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "SurvivorPass #9",
+    "game_item_id": "Item_Legs_Jean_08_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Jean_08"
+  },
+  "tags": {
+    "description": "These are slim-fit, brown leather pants. They feature decorative gold rivets around the pockets, giving them a punk-inspired edge.",
+    "description_ko": "슬림핏의 갈색 가죽 바지입니다. 포켓 주위에 장식적인 금색 리벳이 있어 펑크 스타일의 엣지를 더합니다.",
+    "item_type": "pants",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "pocket",
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:12:10.536Z"
+}

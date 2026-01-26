@@ -1,0 +1,59 @@
+{
+  "item_id": "12032157",
+  "name": "LINE FRIENDS SALLY Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032157",
+    "name": "LINE FRIENDS SALLY Backpack (Level 3)",
+    "release_date": "2022-12-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Line Friends",
+    "game_item_id": "Item_Skin_BackLv3_Chick_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_Chick_01"
+  },
+  "tags": {
+    "description": "An orange backpack features a prominent 'SALLY' logo patch and a yellow cartoon duck character attached to the front with straps. The backpack appears to be made of a smooth material with visible stitching and adjustable straps.",
+    "description_ko": "주황색 백팩은 눈에 띄는 'SALLY' 로고 패치와 스트랩으로 전면에 부착된 노란색 만화 오리 캐릭터가 특징입니다. 백팩은 눈에 보이는 스티칭과 조절 가능한 스트랩이 있는 매끄러운 소재로 만들어진 것으로 보입니다.",
+    "item_type": "backpack",
+    "color": "orange",
+    "secondary_colors": [
+      "green",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "patch",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:33:15.198Z"
+}

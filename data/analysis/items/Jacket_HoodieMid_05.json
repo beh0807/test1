@@ -1,0 +1,68 @@
+{
+  "item_id": "11050187",
+  "name": "NEO's Hoodie",
+  "metadata": {
+    "item_id": "11050187",
+    "name": "NEO's Hoodie",
+    "release_date": "2021-12-01",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "KAKAO FRIENDS",
+    "game_item_id": "Item_Jacket_HoodieMid_05_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_HoodieMid_05"
+  },
+  "tags": {
+    "description": "The light blue hoodie features a pink panel on the lower half, decorated with a cartoon cat design peeking out of the large front pocket. It has a hood with black cat ears and drawstrings.",
+    "description_ko": "하늘색 후드티는 하단에 분홍색 패널이 있으며, 큰 앞주머니에서 만화 고양이 디자인이 돋보입니다. 검은색 고양이 귀와 드로스트링이 달린 후드가 있습니다.",
+    "item_type": "jacket",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "pink"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "drawstring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "drawstring",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:25:50.724Z"
+}

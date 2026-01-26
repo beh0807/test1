@@ -1,0 +1,76 @@
+{
+  "item_id": "11030521",
+  "name": "Wicked Waddle Boots",
+  "metadata": {
+    "item_id": "11030521",
+    "name": "Wicked Waddle Boots",
+    "release_date": "2025-12-03",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2512 Winter Creature : Store",
+    "game_item_id": "Item_Feet_Julie_A_10_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Julie_A_10"
+  },
+  "tags": {
+    "description": "These are a pair of glossy black ankle boots featuring unique, visible stitching details along the toe and side seams. They have a block heel and a sleek, slightly rounded toe shape.",
+    "description_ko": "발가락과 옆 솔기를 따라 독특하고 눈에 띄는 스티칭 디테일이 특징인 광택 있는 검은색 앵클 부츠 한 켤레입니다. 블록 힐과 매끄럽고 약간 둥근 발가락 모양을 가지고 있습니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "goth",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "stitching"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "modern",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "proposed",
+      "value": "stitching",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:02:34.005Z"
+}

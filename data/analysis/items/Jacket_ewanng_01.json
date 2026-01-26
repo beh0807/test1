@@ -1,0 +1,70 @@
+{
+  "item_id": "11050039",
+  "name": "ewaang's Tracksuit Jacket",
+  "metadata": {
+    "item_id": "11050039",
+    "name": "ewaang's Tracksuit Jacket",
+    "release_date": "2018-11-21",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Jacket_ewanng_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_ewanng_01"
+  },
+  "tags": {
+    "description": "This is an olive green jacket with black accents and a zipper closure. It features a logo on the chest and has a striped pattern. The jacket appears to be in a normal condition, suitable for casual wear.",
+    "description_ko": "지퍼로 잠그는 올리브 그린 재킷으로, 검은색 액센트와 가슴에 로고가 있습니다. 스트라이프 패턴이 특징이며, 캐주얼하게 입기 좋은 일반적인 상태입니다.",
+    "item_type": "jacket",
+    "color": "green",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "muted",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:17:25.322Z"
+}

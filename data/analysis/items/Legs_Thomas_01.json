@@ -1,0 +1,63 @@
+{
+  "item_id": "11020185",
+  "name": "Thomas' Pants",
+  "metadata": {
+    "item_id": "11020185",
+    "name": "Thomas' Pants",
+    "release_date": "2020-10-21",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "CN Streamer",
+    "game_item_id": "Item_Legs_Thomas_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Thomas_01"
+  },
+  "tags": {
+    "description": "These are grey and white slim fit jeans with a cartoon-like design on the upper legs, resembling stylized animal features. The lower legs are a solid grey color.",
+    "description_ko": "이것은 회색과 흰색의 슬림핏 청바지로, 윗부분 다리에 만화 같은 디자인이 있어 스타일화된 동물 특징을 연상시킵니다. 하단 다리 부분은 단색 회색입니다.",
+    "item_type": "jeans",
+    "color": "gray",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:12:13.641Z"
+}

@@ -1,0 +1,55 @@
+{
+  "item_id": "12032136",
+  "name": "Assassin's Creed Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032136",
+    "name": "Assassin's Creed Backpack (Level 2)",
+    "release_date": "2022-08-10",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Assassin's Creed",
+    "game_item_id": "Item_Skin_BackLv2_AC_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_AC_01"
+  },
+  "tags": {
+    "description": "A black Assassin's Creed backpack with a roll-top closure. The bag features a diamond pattern with the Assassin's Creed logo embossed throughout, and the brand name printed at the bottom.",
+    "description_ko": "Assassin's Creed 로고가 새겨진 다이아몬드 패턴이 특징이며, 하단에는 브랜드 이름이 인쇄되어 있는 블랙 Assassin's Creed 롤탑 백팩입니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "roll-up",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:31:57.790Z"
+}

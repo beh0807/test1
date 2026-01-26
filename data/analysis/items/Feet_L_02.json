@@ -1,0 +1,59 @@
+{
+  "item_id": "11030011",
+  "name": "Leather Boots (Black)",
+  "metadata": {
+    "item_id": "11030011",
+    "name": "Leather Boots (Black)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box4",
+    "game_item_id": "Item_Feet_L_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_L_02"
+  },
+  "tags": {
+    "description": "The image shows a pair of black leather combat boots with metal buckles, lace-up closure, and a small heel. The boots are in worn condition, giving them a rugged and stylish look.",
+    "description_ko": "이미지는 금속 버클, 레이스업 클로저 및 작은 굽이 있는 한 쌍의 검정색 가죽 전투화입니다. 부츠는 낡은 상태로, 견고하고 스타일리시한 느낌을 줍니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:32:51.326Z"
+}

@@ -1,0 +1,75 @@
+{
+  "item_id": "12033016",
+  "name": "The Expendables PGC 2024 Champion Vest (Level 2)",
+  "metadata": {
+    "item_id": "12033016",
+    "name": "The Expendables PGC 2024 Champion Vest (Level 2)",
+    "release_date": "2025-07-09",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2507 PGC Champion",
+    "game_item_id": "Item_Skin_Armor_D_Skin_08_C",
+    "category": "EquipSkin",
+    "preview_category": "VEST",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Armor_D_Skin_08"
+  },
+  "tags": {
+    "description": "This is a brown vest with a red dragon and white cloud pattern. It has pouches, straps, and a red zipper, creating a rugged, combat-ready aesthetic.",
+    "description_ko": "빨간 용과 흰 구름 패턴이 있는 갈색 조끼입니다. 파우치, 스트랩, 빨간색 지퍼가 있어 튼튼하고 전투에 대비한 미학을 연출합니다.",
+    "color": "brown",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "red"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "padding",
+      "pocket",
+      "print",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "Vest"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "Vest",
+      "from": "item_type",
+      "reason": "not in item_type.Vest"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:42:56.505Z"
+}

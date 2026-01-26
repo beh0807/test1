@@ -1,0 +1,61 @@
+{
+  "item_id": "11020427",
+  "name": "Clockwork Carnage Tactical Pants",
+  "metadata": {
+    "item_id": "11020427",
+    "name": "Clockwork Carnage Tactical Pants",
+    "release_date": "2024-04-09",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2404 Workshop",
+    "game_item_id": "Item_Legs_Redtracker_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Redtracker_01"
+  },
+  "tags": {
+    "description": "These are tactical pants featuring a camouflage pattern with dark green, beige, and black tones. They have black straps with brass buckles around the thighs and ribbed knee padding, giving them a rugged and utilitarian appearance.",
+    "description_ko": "이것은 어두운 녹색, 베이지색, 검은색 톤의 위장 패턴이 특징인 전술 바지입니다. 허벅지 주위에 황동 버클이 달린 검은색 스트랩과 주름진 무릎 패드가 있어 튼튼하고 실용적인 느낌을 줍니다.",
+    "item_type": "pants",
+    "color": "green",
+    "secondary_colors": [
+      "beige",
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "camouflage",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "built-in-belt",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:26:07.415Z"
+}

@@ -1,0 +1,75 @@
+{
+  "item_id": "11060224",
+  "name": "Snow Angel Crown",
+  "metadata": {
+    "item_id": "11060224",
+    "name": "Snow Angel Crown",
+    "release_date": "2024-12-04",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2412 SurvivorPass : Let It Snow",
+    "game_item_id": "Item_Head_XmasIcePrincess_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_XmasIcePrincess_01"
+  },
+  "tags": {
+    "description": "This is a silver crown with a band around the head and a series of diamond-shaped spikes pointing upward. The crown is topped with a stylized snowflake design at the center.",
+    "description_ko": "머리띠가 있는 은색 왕관으로 머리 주위에 밴드가 있고 위쪽으로 다이아몬드 모양의 스파이크가 있습니다. 왕관은 중앙에 양식화된 눈송이 디자인으로 장식되어 있습니다.",
+    "item_type": "headband",
+    "color": "silver",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "medieval",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "royal"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "royal",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:47:48.101Z"
+}

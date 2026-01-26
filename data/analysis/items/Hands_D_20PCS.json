@@ -1,0 +1,55 @@
+{
+  "item_id": "11040041",
+  "name": "PCS3 Suntouched Gloves",
+  "metadata": {
+    "item_id": "11040041",
+    "name": "PCS3 Suntouched Gloves",
+    "release_date": "2020-10-21",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PCS 3",
+    "game_item_id": "Item_Hands_D_20PCS_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_D_20PCS"
+  },
+  "tags": {
+    "description": "These are fingerless gloves, primarily yellow with black accents. The gloves feature black padding on the knuckles and back of the hand, with black trim around the openings.",
+    "description_ko": "검은색 악센트가 있는 주로 노란색의 핑거리스 장갑입니다. 너클과 손등에 검은색 패딩이 있고 개구리 주변에 검은색 트림이 있습니다.",
+    "item_type": "gloves",
+    "color": "yellow",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:05:34.224Z"
+}

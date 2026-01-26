@@ -1,0 +1,52 @@
+{
+  "item_id": "11010101",
+  "name": "Dahmien7's Champion T-Shirt",
+  "metadata": {
+    "item_id": "11010101",
+    "name": "Dahmien7's Champion T-Shirt",
+    "release_date": "2018-11-07",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_D_Dahmien7_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_D_Dahmien7_01"
+  },
+  "tags": {
+    "description": "A navy blue fitted t-shirt featuring a graphic print of a cat wearing pixelated sunglasses on the front. The shirt has short sleeves and a round neckline.",
+    "description_ko": "네이비 블루 색상의 슬림핏 티셔츠로, 앞면에 픽셀 선글라스를 쓴 고양이 그래픽 프린트가 있습니다. 반소매에 라운드넥 디자인입니다.",
+    "item_type": "tshirt",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:35:18.680Z"
+}

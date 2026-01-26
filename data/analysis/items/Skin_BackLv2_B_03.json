@@ -1,0 +1,73 @@
+{
+  "item_id": "12032099",
+  "name": "Bunny Aeronautics Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032099",
+    "name": "Bunny Aeronautics Backpack (Level 2)",
+    "release_date": "2021-09-08",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Thanksgiving Rabbit",
+    "game_item_id": "Item_Skin_BackLv2_B_03_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_B_03"
+  },
+  "tags": {
+    "description": "This is a pink backpack with light blue panels and bunny ears at the top. It features a \"BASA\" logo (likely parodying NASA) on the front and has a buckle closure.",
+    "description_ko": "이것은 분홍색 배낭으로, 상단에 하늘색 패널과 토끼 귀가 있습니다. 전면에는 \"BASA\" 로고(아마도 NASA 패러디)가 있으며 버클 잠금 장치가 있습니다.",
+    "item_type": "backpack",
+    "color": "pink",
+    "secondary_colors": [
+      "beige",
+      "blue",
+      "brown"
+    ],
+    "palette": "pastel",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "bunny ears"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "bunny ears",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:29:47.691Z"
+}

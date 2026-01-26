@@ -1,0 +1,67 @@
+{
+  "item_id": "11020315",
+  "name": "Desperado Pants",
+  "metadata": {
+    "item_id": "11020315",
+    "name": "Desperado Pants",
+    "release_date": "2022-06-08",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "High Noon",
+    "game_item_id": "Item_Legs_Xmas_15_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Xmas_15"
+  },
+  "tags": {
+    "description": "Dark gray slim-fit slacks feature a brown stripe down the side and a phoenix logo on the upper thigh. The pants have a subtle woven texture and a modern, semi-formal style.",
+    "description_ko": "진회색 슬림핏 슬랙스는 측면에 갈색 줄무늬가 있고 허벅지 위쪽에 불사조 로고가 있습니다. 바지는 은은한 직물 질감과 현대적인 세미 포멀 스타일을 가지고 있습니다.",
+    "item_type": "slacks",
+    "color": "gray",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:19:44.178Z"
+}

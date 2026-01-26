@@ -1,0 +1,53 @@
+{
+  "item_id": "11030400",
+  "name": "Malware Detected Shoes",
+  "metadata": {
+    "item_id": "11030400",
+    "name": "Malware Detected Shoes",
+    "release_date": "2024-05-14",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Off the Grid",
+    "game_item_id": "Item_Feet_Xrider_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Xrider_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of futuristic-looking sneakers. They are primarily black with red accents on the sole and a few small details, and have a glossy texture.",
+    "description_ko": "이미지는 미래적인 스타일의 스니커즈 한 켤레를 보여줍니다. 신발은 주로 검은색이며 밑창과 몇몇 작은 디테일에 빨간색 액센트가 있고, 광택이 나는 질감을 가지고 있습니다.",
+    "item_type": "sneakers",
+    "color": "black",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:55:32.677Z"
+}

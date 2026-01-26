@@ -1,0 +1,59 @@
+{
+  "item_id": "11020135",
+  "name": "Knee Guard Utility Pants",
+  "metadata": {
+    "item_id": "11020135",
+    "name": "Knee Guard Utility Pants",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6",
+    "game_item_id": "Item_Legs_Talut_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Talut_01"
+  },
+  "tags": {
+    "description": "Gray cropped cargo pants feature a beige web belt and a tan knee pad on the left leg, creating a rugged and functional look. The pants have visible pockets and a relaxed fit, suitable for combat.",
+    "description_ko": "회색 크롭 카고 바지는 베이지색 웨빙 벨트와 왼쪽 다리에 황갈색 무릎 패드가 있어 튼튼하고 기능적인 룩을 연출합니다. 바지는 눈에 띄는 포켓이 있고 편안한 핏으로 전투에 적합합니다.",
+    "item_type": "cargo-pants",
+    "color": "gray",
+    "secondary_colors": [
+      "beige",
+      "tan"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "fabric"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "built-in-belt",
+      "padding",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:09:20.334Z"
+}

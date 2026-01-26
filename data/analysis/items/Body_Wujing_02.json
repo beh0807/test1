@@ -1,0 +1,55 @@
+{
+  "item_id": "11010669",
+  "name": "The Bad Hare Shirt",
+  "metadata": {
+    "item_id": "11010669",
+    "name": "The Bad Hare Shirt",
+    "release_date": "2025-09-10",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2509 Thanksgiving Bunny : Store",
+    "game_item_id": "Item_Body_Wujing_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Wujing_02"
+  },
+  "tags": {
+    "description": "This black and pink long-sleeve shirt has a graphic pattern on the front with the word \"REALITY\" repeated multiple times. The bottom of the shirt is torn and distressed, and the sleeves fade from black to pink with a dot pattern.",
+    "description_ko": "이 검은색과 분홍색 긴팔 셔츠는 앞면에 \"REALITY\"라는 단어가 여러 번 반복되는 그래픽 패턴이 있습니다. 셔츠 밑단은 찢어지고 디스트레스드 처리되었으며, 소매는 검은색에서 분홍색으로 점 패턴으로 페이드됩니다.",
+    "item_type": "shirt",
+    "color": "black",
+    "secondary_colors": [
+      "pink"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "oversized",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "torn",
+    "feature": [
+      "distressed",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:00:27.020Z"
+}

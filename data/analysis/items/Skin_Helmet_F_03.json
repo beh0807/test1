@@ -1,0 +1,63 @@
+{
+  "item_id": "12031006",
+  "name": "Leather Military - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031006",
+    "name": "Leather Military - Helmet (Level 2)",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Skin_Helmet_F_03_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_03"
+  },
+  "tags": {
+    "description": "A brown leather helmet featuring riveted trim along the edges and adjustable chin straps. It has a vintage, rugged appearance and appears to offer basic head protection.",
+    "description_ko": "갈색 가죽 헬멧으로, 가장자리를 따라 리벳으로 장식되어 있고 턱끈은 조절이 가능합니다. 빈티지하고 튼튼한 외관을 가지고 있으며 기본적인 머리 보호 기능을 제공하는 것으로 보입니다.",
+    "item_type": "helmet",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:07:36.177Z"
+}

@@ -1,0 +1,63 @@
+{
+  "item_id": "11020040",
+  "name": "JennaJulien's Pleated Skirt",
+  "metadata": {
+    "item_id": "11020040",
+    "name": "JennaJulien's Pleated Skirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Legs_BR06_02_JennaJulien_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR06_02_JennaJulien_01"
+  },
+  "tags": {
+    "description": "This is a short pleated skirt in vertical stripes of teal and purple. It has a solid white waistband with two buttons, giving it a casual yet stylish look.",
+    "description_ko": "세로 스트라이프의 짧은 주름 스커트로 청록색과 보라색이 교차합니다. 솔리드 화이트 허리 밴드와 두 개의 버튼이 있어 캐주얼하면서도 스타일리시한 느낌을 줍니다.",
+    "item_type": "skirt",
+    "color": "purple",
+    "secondary_colors": [
+      "teal",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:03:40.679Z"
+}

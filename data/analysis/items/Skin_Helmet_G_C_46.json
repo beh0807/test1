@@ -1,0 +1,52 @@
+{
+  "item_id": "12031152",
+  "name": "LINE FRIENDS CONY - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031152",
+    "name": "LINE FRIENDS CONY - Helmet (Level 3)",
+    "release_date": "2022-12-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Line Friends",
+    "game_item_id": "Item_Skin_Helmet_G_C_46_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_C_46"
+  },
+  "tags": {
+    "description": "This is a pink PUBG combat helmet decorated with cartoon ice cream, clouds and bunny. It has a visor with a dotted pattern and a small Cony bunny figure on top.",
+    "description_ko": "이 헬멧은 만화 아이스크림, 구름, 토끼로 장식된 핑크색 PUBG 전투 헬멧입니다. 도트 무늬가 있는 바이저와 그 위에 작은 코니 토끼 피겨가 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "pink",
+    "secondary_colors": [],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:16:07.664Z"
+}

@@ -1,0 +1,55 @@
+{
+  "item_id": "31010032",
+  "name": "StreamerOne",
+  "metadata": {
+    "item_id": "31010032",
+    "name": "StreamerOne",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Exclusive",
+    "game_item_id": "Item_Body_CN_08_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_CN_08"
+  },
+  "tags": {
+    "description": "A black t-shirt with a round neck and short sleeves. It features a yellow graphic print with Chinese characters and the number '#1/99' in the upper right. The shirt appears worn and dirty, adding to its rugged look.",
+    "description_ko": "라운드넥과 반팔 소매가 있는 검은색 티셔츠입니다. 오른쪽 상단에 '#1/99'라는 숫자와 함께 중국어 문자가 있는 노란색 그래픽 프린트가 특징입니다. 셔츠는 낡고 더러워 보이며, 험악한 느낌을 더합니다.",
+    "item_type": "tshirt",
+    "color": "black",
+    "secondary_colors": [
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:45:32.496Z"
+}

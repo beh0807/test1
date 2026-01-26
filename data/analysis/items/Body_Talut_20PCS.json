@@ -1,0 +1,60 @@
+{
+  "item_id": "11010287",
+  "name": "PCS3 Tagged Out Sweater",
+  "metadata": {
+    "item_id": "11010287",
+    "name": "PCS3 Tagged Out Sweater",
+    "release_date": "2020-10-21",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PCS 3",
+    "game_item_id": "Item_Body_Talut_20PCS_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Talut_20PCS"
+  },
+  "tags": {
+    "description": "This is a black long-sleeved sweatshirt from PUBG with white graphic prints and yellow trim at the neck and cuffs. It has silver straps with gold buckles attached at the shoulders and sides.",
+    "description_ko": "검은색 긴소매 PUBG 스웨트셔츠이며, 흰색 그래픽 프린트와 목과 커프에 노란색 트리밍이 있습니다. 어깨와 측면에 금색 버클이 달린 은색 스트랩이 부착되어 있습니다.",
+    "item_type": "sweatshirt",
+    "color": "black",
+    "secondary_colors": [
+      "gold",
+      "silver",
+      "white",
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "print",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:45:25.014Z"
+}

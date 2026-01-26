@@ -1,0 +1,65 @@
+{
+  "item_id": "11050229",
+  "name": "Burning Chicken Festival Jacket",
+  "metadata": {
+    "item_id": "11050229",
+    "name": "Burning Chicken Festival Jacket",
+    "release_date": "2022-09-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Desert Festival",
+    "game_item_id": "Item_Jacket_BR06_03_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_BR06_03"
+  },
+  "tags": {
+    "description": "This is a black leather jacket with a military-style design. It features gold embellishments, patches, and decorative buttons, conveying a punk and edgy aesthetic.",
+    "description_ko": "이것은 밀리터리 스타일 디자인의 검은색 가죽 재킷입니다. 금색 장식, 패치, 장식 단추가 특징이며 펑크하고 엣지있는 미학을 전달합니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:27:49.438Z"
+}

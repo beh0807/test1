@@ -1,0 +1,61 @@
+{
+  "item_id": "11050016",
+  "name": "Sleeveless Biker Jacket (Brown)",
+  "metadata": {
+    "item_id": "11050016",
+    "name": "Sleeveless Biker Jacket (Brown)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box3",
+    "game_item_id": "Item_Jacket_H_02_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_H_02"
+  },
+  "tags": {
+    "description": "This is a brown leather vest with a cream-colored fur collar and lining. It features a front zipper closure, multiple pockets, and two medals pinned to the chest.",
+    "description_ko": "크림색 털 칼라와 안감이 있는 갈색 가죽 조끼입니다. 앞면 지퍼 잠금, 여러 개의 주머니, 가슴에 핀으로 고정된 두 개의 메달이 특징입니다.",
+    "item_type": "vest",
+    "color": "brown",
+    "secondary_colors": [
+      "beige",
+      "cream"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "sleeveless",
+    "material": [
+      "fur",
+      "leather",
+      "metal"
+    ],
+    "texture": "soft",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "combat",
+      "comfortable",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:16:12.866Z"
+}

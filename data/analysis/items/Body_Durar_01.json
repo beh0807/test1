@@ -1,0 +1,58 @@
+{
+  "item_id": "11010218",
+  "name": "Hold Out Top",
+  "metadata": {
+    "item_id": "11010218",
+    "name": "Hold Out Top",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6",
+    "game_item_id": "Item_Body_Durar_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Durar_01"
+  },
+  "tags": {
+    "description": "This is a gray tank top with red vertical stripes and a green harness with attached pouches. The tank top features a V-neck and the green harness includes shoulder straps and a waist belt with pouches.",
+    "description_ko": "이것은 붉은색 세로 줄무늬가 있는 회색 탱크 탑에 녹색 하네스와 부착된 파우치가 있는 의상입니다. 탱크 탑은 V넥을 특징으로 하며 녹색 하네스에는 숄더 스트랩과 파우치가 있는 허리 벨트가 있습니다.",
+    "item_type": "tanktop",
+    "color": "gray",
+    "secondary_colors": [
+      "green",
+      "red"
+    ],
+    "palette": "muted",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": "v-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:42:06.993Z"
+}

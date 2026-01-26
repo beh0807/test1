@@ -1,0 +1,50 @@
+{
+  "item_id": "11050369",
+  "name": "Rebel at Heart Fur Jacket",
+  "metadata": {
+    "item_id": "11050369",
+    "name": "Rebel at Heart Fur Jacket",
+    "release_date": "2025-09-10",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2509 Thanksgiving Bunny : Store",
+    "game_item_id": "Item_Jacket_Faux_02_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Faux_02"
+  },
+  "tags": {
+    "description": "A fluffy black jacket with long sleeves and an open front design. The texture appears soft and voluminous, suggesting it is made from fur.",
+    "description_ko": "긴 소매와 오픈 프론트 디자인의 푹신한 검은색 재킷입니다. 부드럽고 볼륨감이 느껴지는 텍스처로 보아 퍼로 만들어진 것으로 보입니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": "long-sleeve",
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:35:11.737Z"
+}

@@ -1,0 +1,56 @@
+{
+  "item_id": "31040013",
+  "name": "Kingmaker Gloves",
+  "metadata": {
+    "item_id": "31040013",
+    "name": "Kingmaker Gloves",
+    "release_date": "2022-12-06",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2212 Prime Gaming Drops",
+    "game_item_id": "Item_Hands_E_Primegaming_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_E_Primegaming"
+  },
+  "tags": {
+    "description": "The image features a pair of gloves in black and gray with purple accents. The gloves have reinforced palms and finger sections and a logo on the back.",
+    "description_ko": "이미지는 보라색 액센트가 있는 검은색과 회색 장갑 한 켤레를 특징으로 합니다. 장갑에는 강화된 손바닥과 손가락 부분이 있으며 뒷면에 로고가 있습니다.",
+    "item_type": "gloves",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "purple"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:59:44.261Z"
+}

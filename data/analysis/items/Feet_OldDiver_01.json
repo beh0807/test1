@@ -1,0 +1,55 @@
+{
+  "item_id": "11030205",
+  "name": "Divemaster Boots",
+  "metadata": {
+    "item_id": "11030205",
+    "name": "Divemaster Boots",
+    "release_date": "2021-06-02",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "UnderTheSea",
+    "game_item_id": "Item_Feet_OldDiver_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_OldDiver_01"
+  },
+  "tags": {
+    "description": "The image features a pair of military-style boots in a muted beige color. These boots have a thick, rounded toe and a high shaft with multiple straps and buckles for a secure fit. They appear worn and dirty, adding to their rugged and survival-oriented appearance.",
+    "description_ko": "이미지에는 차분한 베이지색의 밀리터리 스타일 부츠 한 켤레가 있습니다. 이 부츠는 두껍고 둥근 앞코와 안정적인 착용감을 위한 여러 개의 스트랩과 버클이 있는 높은 샤프트를 가지고 있습니다. 낡고 더러워 보이며 견고하고 생존 지향적인 외관을 더합니다.",
+    "item_type": "boots",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:43:58.988Z"
+}

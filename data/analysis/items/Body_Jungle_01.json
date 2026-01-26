@@ -1,0 +1,72 @@
+{
+  "item_id": "31010042",
+  "name": "Leopard Print Vest",
+  "metadata": {
+    "item_id": "31010042",
+    "name": "Leopard Print Vest",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Twitch Prime",
+    "game_item_id": "Item_Body_Jungle_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Jungle_01"
+  },
+  "tags": {
+    "description": "This is a purple long-sleeve shirt with a beige vest with a leopard print pattern over it. A purple tie is loosely hanging, adding to the casual yet stylish look.",
+    "description_ko": "보라색 긴소매 셔츠에 표범 무늬 패턴이 있는 베이지색 조끼가 덧입혀져 있습니다. 보라색 넥타이가 느슨하게 걸려 있어 캐주얼하면서도 스타일리시한 느낌을 더합니다.",
+    "item_type": "shirt",
+    "color": "purple",
+    "secondary_colors": [
+      "beige",
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:46:03.443Z"
+}

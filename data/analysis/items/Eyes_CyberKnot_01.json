@@ -1,0 +1,70 @@
+{
+  "item_id": "11080127",
+  "name": "Time Keeper's Glasses",
+  "metadata": {
+    "item_id": "11080127",
+    "name": "Time Keeper's Glasses",
+    "release_date": "2026-02-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2602 Spring Fest : Workshop",
+    "game_item_id": "Item_Eyes_CyberKnot_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_CyberKnot_01"
+  },
+  "tags": {
+    "description": "The image showcases a pair of futuristic goggles with a digital display showing \"16:05.\" Two lantern-shaped earrings hang from the frame, emitting a blue glow, giving off a stylish and sci-fi aesthetic.",
+    "description_ko": "이미지는 \"16:05\"를 표시하는 디지털 디스플레이가 있는 미래형 고글을 보여줍니다. 두 개의 랜턴 모양 귀걸이가 프레임에서 매달려 파란색 빛을 내며 세련되고 공상 과학적인 미학을 제공합니다.",
+    "item_type": "goggles",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "special"
+    ],
+    "texture": "rigid",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "display"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "display",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:06:50.845Z"
+}

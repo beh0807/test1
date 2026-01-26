@@ -1,0 +1,51 @@
+{
+  "item_id": "31060028",
+  "name": "PUBG 5th Anniversary Headband",
+  "metadata": {
+    "item_id": "31060028",
+    "name": "PUBG 5th Anniversary Headband",
+    "release_date": "2022-03-16",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "5th OES",
+    "game_item_id": "Item_Head_Neko_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Neko_01"
+  },
+  "tags": {
+    "description": "A yellow headband featuring cat ears with pink interiors and a large '5' symbol at the top. The headband has a smooth, matte finish.",
+    "description_ko": "분홍색 내부가 있는 고양이 귀가 특징인 노란색 머리띠이며 상단에는 큰 '5' 기호가 있습니다. 머리띠는 매끄럽고 무광택 마감 처리되어 있습니다.",
+    "item_type": "headband",
+    "color": "yellow",
+    "secondary_colors": [
+      "pink"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:11:28.383Z"
+}

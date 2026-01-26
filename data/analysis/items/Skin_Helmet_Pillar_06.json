@@ -1,0 +1,57 @@
+{
+  "item_id": "12031109",
+  "name": "Gummy Heart - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031109",
+    "name": "Gummy Heart - Helmet (Level 2)",
+    "release_date": "2022-02-16",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2022 White Day",
+    "game_item_id": "Item_Skin_Helmet_Pillar_06_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Pillar_06"
+  },
+  "tags": {
+    "description": "This is a red combat helmet with an array of colorful cereal ring graphics, each featuring a small heart in the center. The helmet also has a butterfly sticker and the classic adjustable red chin strap.",
+    "description_ko": "이것은 다채로운 시리얼 링 그래픽이 배열된 빨간색 전투 헬멧이며, 각 그래픽의 중심에는 작은 하트가 있습니다. 헬멧에는 나비 스티커와 클래식한 조절 가능한 빨간색 턱끈도 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "red",
+    "secondary_colors": [
+      "green",
+      "orange",
+      "pink",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:13:38.484Z"
+}

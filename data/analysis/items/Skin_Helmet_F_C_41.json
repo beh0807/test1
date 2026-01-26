@@ -1,0 +1,64 @@
+{
+  "item_id": "32031032",
+  "name": "Lemon Drops - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "32031032",
+    "name": "Lemon Drops - Helmet (Level 2)",
+    "release_date": "2023-07-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Boosting",
+    "game_item_id": "Item_Skin_Helmet_F_C_41_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_C_41"
+  },
+  "tags": {
+    "description": "This is a yellow combat helmet adorned with a pattern of lemons, mint leaves, ice cubes, and white dots. The helmet has brown straps with green accents.",
+    "description_ko": "레몬, 민트 잎, 각얼음, 흰색 점 패턴으로 장식된 노란색 전투 헬멧입니다. 헬멧에는 녹색 액센트가 있는 갈색 스트랩이 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "yellow",
+    "secondary_colors": [
+      "brown",
+      "green",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:18:01.984Z"
+}

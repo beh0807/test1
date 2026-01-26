@@ -1,0 +1,93 @@
+{
+  "item_id": "11060096",
+  "name": "Festive Elf Hat",
+  "metadata": {
+    "item_id": "11060096",
+    "name": "Festive Elf Hat",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Christmas",
+    "game_item_id": "Item_Head_Elf_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Elf_01"
+  },
+  "tags": {
+    "description": "A red Santa hat with a white pom-pom on top and a white fur trim, suggesting a festive and playful appearance.",
+    "description_ko": "빨간색 산타 모자로, 상단에 흰색 폼폼이 달려 있고 흰색 털 장식이 있어 축제적이고 장난스러운 느낌을 줍니다.",
+    "item_type": "hat",
+    "color": "red",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "fur"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "cute"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "festive",
+      "playful",
+      "cheerful"
+    ],
+    "feature": [
+      "pom-pom",
+      "fur trim"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "festive",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "cheerful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "pom-pom",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "fur trim",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:41:31.796Z"
+}

@@ -1,0 +1,52 @@
+{
+  "item_id": "11030402",
+  "name": "Pharaoh's Guardian Boots",
+  "metadata": {
+    "item_id": "11030402",
+    "name": "Pharaoh's Guardian Boots",
+    "release_date": "2024-05-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2405 Egypt : Store",
+    "game_item_id": "Item_Feet_Horus_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Horus_01"
+  },
+  "tags": {
+    "description": "These are a pair of black leather boots with Egyptian-style gold trim. The boots have a mid-calf height and feature decorative bands at the top and toe, adorned with details like the Eye of Horus.",
+    "description_ko": "이것은 이집트 스타일의 금색 장식이 있는 검은색 가죽 부츠 한 켤레입니다. 부츠는 종아리 중간 높이이며 상단과 발가락에 장식 밴드가 있으며, 호루스의 눈과 같은 디테일로 장식되어 있습니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "fantasy",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "elegant",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:55:40.160Z"
+}

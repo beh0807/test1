@@ -1,0 +1,65 @@
+{
+  "item_id": "12031098",
+  "name": "Bunny Aeronautics - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031098",
+    "name": "Bunny Aeronautics - Helmet (Level 2)",
+    "release_date": "2021-09-08",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Thanksgiving Rabbit",
+    "game_item_id": "Item_Skin_Helmet_F_B_28_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_B_28"
+  },
+  "tags": {
+    "description": "The helmet features a combination of beige and silver hues with a distinct red logo on top, and the acronym 'BASA'. It is designed in a retro-sci-fi style, appearing slightly worn, with straps for securing it.",
+    "description_ko": "이 헬멧은 베이지색과 은색의 조화를 이루며, 상단에는 뚜렷한 빨간색 로고와 'BASA'라는 약어가 있습니다. 복고풍 SF 스타일로 디자인되었으며, 약간 마모된 듯한 외관을 가지고 있으며, 고정 스트랩이 있습니다.",
+    "item_type": "helmet",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "red",
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "retro",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:12:59.659Z"
+}

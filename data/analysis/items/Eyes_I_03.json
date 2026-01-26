@@ -1,0 +1,51 @@
+{
+  "item_id": "11080039",
+  "name": "Aviator Sunglasses (Amber)",
+  "metadata": {
+    "item_id": "11080039",
+    "name": "Aviator Sunglasses (Amber)",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "NewYear",
+    "game_item_id": "Item_Eyes_I_03_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_I_03"
+  },
+  "tags": {
+    "description": "These are aviator style sunglasses with brown lenses and a silver metal frame. They appear to be in normal condition and have a retro style.",
+    "description_ko": "갈색 렌즈와 은색 금속 프레임이 있는 파일럿 스타일 선글라스입니다. 상태는 보통이며 복고풍 스타일입니다.",
+    "item_type": "sunglasses",
+    "color": "brown",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": null,
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:02:16.745Z"
+}

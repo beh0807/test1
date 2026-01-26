@@ -1,0 +1,55 @@
+{
+  "item_id": "31020024",
+  "name": "Paradise Bottom",
+  "metadata": {
+    "item_id": "31020024",
+    "name": "Paradise Bottom",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Sanhok",
+    "game_item_id": "Item_Legs_VK_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_VK_01"
+  },
+  "tags": {
+    "description": "These are a pair of tight-fitting shorts with a vibrant pattern of blue, yellow, and pink floral designs. The shorts feature lace-up detailing on the sides, adding a decorative touch to their snug silhouette.",
+    "description_ko": "이것은 파란색, 노란색, 분홍색 꽃무늬의 생생한 패턴이 있는 타이트한 핏의 반바지입니다. 반바지 옆면에는 레이스업 디테일이 있어 꼭 맞는 실루엣에 장식적인 느낌을 더합니다.",
+    "item_type": "shorts",
+    "color": "blue",
+    "secondary_colors": [
+      "pink",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "floral",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": null,
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:51:22.359Z"
+}

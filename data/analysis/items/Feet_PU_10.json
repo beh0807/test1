@@ -1,0 +1,67 @@
+{
+  "item_id": "11030268",
+  "name": "Wild Cat Shoes",
+  "metadata": {
+    "item_id": "11030268",
+    "name": "Wild Cat Shoes",
+    "release_date": "2022-01-12",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "New Tiger",
+    "game_item_id": "Item_Feet_PU_10_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_PU_10"
+  },
+  "tags": {
+    "description": "A pair of high-top sneakers feature a black and white color scheme with blue accents on the tongue and forefoot. The shoes have a worn and distressed look, with dark smudges and marks across the upper, suggesting a rugged, street-style aesthetic.",
+    "description_ko": "블루 액센트가 텅과 앞발에 있는 블랙 앤 화이트 색상의 하이탑 스니커즈입니다. 이 신발은 낡고 닳은 모습이 특징이며, 갑피에 어두운 얼룩과 자국이 있어 견고하고 스트리트 스타일의 미학을 보여줍니다.",
+    "item_type": "sneakers",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "blue",
+      "gray"
+    ],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "distressed",
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:47:38.655Z"
+}

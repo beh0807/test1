@@ -1,0 +1,63 @@
+{
+  "item_id": "11020493",
+  "name": "Miss Bugatti Pants",
+  "metadata": {
+    "item_id": "11020493",
+    "name": "Miss Bugatti Pants",
+    "release_date": "2025-08-13",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Bugatti",
+    "game_item_id": "Item_Legs_Jean_22_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Jean_22"
+  },
+  "tags": {
+    "description": "The image features a pair of slim-fit jeans with a gray and beige striped pattern. These modern era jeans have a button closure and pockets, giving off a casual and stylish mood.",
+    "description_ko": "이 이미지는 회색과 베이지색 줄무늬 패턴이 있는 슬림핏 청바지를 특징으로 합니다. 이 현대 시대의 청바지는 버튼 클로저와 주머니가 있어 캐주얼하고 스타일리시한 분위기를 연출합니다.",
+    "item_type": "jeans",
+    "color": "gray",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "muted",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": null,
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:29:57.491Z"
+}

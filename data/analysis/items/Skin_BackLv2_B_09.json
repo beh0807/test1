@@ -1,0 +1,68 @@
+{
+  "item_id": "32031042",
+  "name": "LFLong's Backpack (Level 2)",
+  "metadata": {
+    "item_id": "32031042",
+    "name": "LFLong's Backpack (Level 2)",
+    "release_date": "2024-09-04",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Collaboration StreamerLFLong",
+    "game_item_id": "Item_Skin_BackLv2_B_09_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_B_09"
+  },
+  "tags": {
+    "description": "This is a reddish-brown backpack with a cute monster graphic on the front, featuring round eyes with a gold four-pointed star design. It has small gold horns on top, white decorative patterns around the top and sides, a front buckle, and side zipper pockets.",
+    "description_ko": "귀여운 몬스터 그래픽이 특징인 붉은 갈색 배낭으로, 앞면에는 금색의 네 갈래 별 디자인이 있는 둥근 눈이 있습니다. 상단에는 작은 금색 뿔이 있고, 상단과 측면 주변에는 흰색 장식 패턴이 있으며, 앞면 버클과 측면 지퍼 포켓이 있습니다.",
+    "item_type": "backpack",
+    "color": "brown",
+    "secondary_colors": [
+      "gold",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:18:36.683Z"
+}

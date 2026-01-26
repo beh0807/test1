@@ -1,0 +1,59 @@
+{
+  "item_id": "12032235",
+  "name": "PGC 2024 Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032235",
+    "name": "PGC 2024 Backpack (Level 3)",
+    "release_date": "2024-11-06",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "2411 Esports : Store",
+    "game_item_id": "Item_Skin_BackLv3_D_09_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_D_09"
+  },
+  "tags": {
+    "description": "This is a military-style backpack with a dark green and black color scheme. It features diagonal stripes and criss-cross lacing, along with bright orange accents. It has buckle straps with \"PGC\" text.",
+    "description_ko": "어두운 녹색과 검은색 색상의 밀리터리 스타일 백팩입니다. 대각선 줄무늬와 교차 끈 장식이 특징이며 밝은 주황색 액센트가 있습니다. \"PGC\" 텍스트가 있는 버클 스트랩이 있습니다.",
+    "item_type": "backpack",
+    "color": "green",
+    "secondary_colors": [
+      "black",
+      "orange"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:37:58.813Z"
+}

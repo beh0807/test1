@@ -1,0 +1,60 @@
+{
+  "item_id": "12031208",
+  "name": "Golden Glory - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031208",
+    "name": "Golden Glory - Helmet (Level 2)",
+    "release_date": "2025-01-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2501 Spring Fest : Workshop",
+    "game_item_id": "Item_Skin_Helmet_Pillar_25_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Pillar_25"
+  },
+  "tags": {
+    "description": "A gold-colored ancient Greek helmet with a prominent crest. The helmet has a rigid, glossy texture and an iconic T-shaped face opening.",
+    "description_ko": "눈에 띄는 볏이 있는 금색 고대 그리스 투구. 헬멧은 단단하고 윤기있는 질감과 상징적인 T자 모양의 얼굴 개방형입니다.",
+    "item_type": "helmet",
+    "color": "gold",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "fantasy",
+    "era": "retro",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [
+      "armored"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:19:25.977Z"
+}

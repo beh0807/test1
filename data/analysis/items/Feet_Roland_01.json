@@ -1,0 +1,55 @@
+{
+  "item_id": "11030072",
+  "name": "Operator Boots",
+  "metadata": {
+    "item_id": "11030072",
+    "name": "Operator Boots",
+    "release_date": "2019-07-24",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #4",
+    "game_item_id": "Item_Feet_Roland_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Roland_01"
+  },
+  "tags": {
+    "description": "A pair of black, weathered military-style boots with orange accents on the soles. The boots have a lace-up closure with metal eyelets and are labeled with \"EX400\" on the side.",
+    "description_ko": "밑창에 주황색 액센트가 있는 검은색, 풍화된 밀리터리 스타일의 부츠 한 켤레입니다. 부츠는 금속 아일렛이 있는 레이스업 클로저로 되어 있으며 측면에 \"EX400\"이라고 표시되어 있습니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "orange"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:36:22.379Z"
+}

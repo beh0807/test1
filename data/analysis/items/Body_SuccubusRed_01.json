@@ -1,0 +1,85 @@
+{
+  "item_id": "11010620",
+  "name": "Heart Huntress Top",
+  "metadata": {
+    "item_id": "11010620",
+    "name": "Heart Huntress Top",
+    "release_date": "2024-10-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2410 Succubus : Store",
+    "game_item_id": "Item_Body_SuccubusRed_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_SuccubusRed_01"
+  },
+  "tags": {
+    "description": "This is a gothic-style cropped top with long, mesh sleeves. It features a bat-wing design at the bust, leather straps, and a red spiked collar with a bat pendant.",
+    "description_ko": "메쉬 롱 슬리브가 있는 고딕 스타일의 크롭 탑입니다. 가슴 부분에 박쥐 날개 디자인, 가죽 스트랩, 박쥐 펜던트가 달린 빨간색 스파이크 칼라가 특징입니다.",
+    "item_type": "blouse",
+    "color": "black",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "cropped",
+    "neckline": "turtleneck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [
+      "chain",
+      "necklace"
+    ],
+    "mood": [
+      "edgy",
+      "scary",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "collar"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "collar",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:58:39.637Z"
+}

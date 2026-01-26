@@ -1,0 +1,56 @@
+{
+  "item_id": "12031238",
+  "name": "PNC 2025 011 - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031238",
+    "name": "PNC 2025 011 - Helmet (Level 3)",
+    "release_date": "2025-07-09",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2507 PNC : Pick'em",
+    "game_item_id": "Item_Skin_Helmet_G_91_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_91"
+  },
+  "tags": {
+    "description": "This is a red level 3 helmet with black visor and white stripe. The helmet has \"PNC 2025\" in white text on the lower front, along with a small white logo on the right side.",
+    "description_ko": "검은색 바이저와 흰색 줄무늬가 있는 빨간색 레벨 3 헬멧입니다. 헬멧 하단 전면에는 흰색 글자로 \"PNC 2025\"가 있고 오른쪽에는 작은 흰색 로고가 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:21:12.147Z"
+}

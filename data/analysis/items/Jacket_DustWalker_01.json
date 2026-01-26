@@ -1,0 +1,63 @@
+{
+  "item_id": "11050345",
+  "name": "End of Days Combat Suit Top",
+  "metadata": {
+    "item_id": "11050345",
+    "name": "End of Days Combat Suit Top",
+    "release_date": "2024-12-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2412 Skin Workshop",
+    "game_item_id": "Item_Jacket_DustWalker_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_DustWalker_01"
+  },
+  "tags": {
+    "description": "The image features a military-style hooded jacket in muted beige and gray tones, designed with heavy padding on the shoulders and forearms. It incorporates white chest plates and a zipper closure, creating a rugged and armored appearance.",
+    "description_ko": "이미지에는 차분한 베이지색과 회색 톤의 밀리터리 스타일 후드 재킷이 있으며, 어깨와 팔뚝에 무거운 패딩으로 디자인되었습니다. 흰색 가슴 플레이트와 지퍼 잠금 장치가 통합되어 튼튼하고 갑옷 같은 외관을 연출합니다.",
+    "item_type": "jacket",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "buckle",
+      "hood",
+      "padding",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:33:48.225Z"
+}

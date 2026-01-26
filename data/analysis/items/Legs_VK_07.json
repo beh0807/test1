@@ -1,0 +1,60 @@
+{
+  "item_id": "11020250",
+  "name": "Gulfwatch Lifeguard Swim Shorts",
+  "metadata": {
+    "item_id": "11020250",
+    "name": "Gulfwatch Lifeguard Swim Shorts",
+    "release_date": "2021-07-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer",
+    "game_item_id": "Item_Legs_VK_07_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_VK_07"
+  },
+  "tags": {
+    "description": "A pair of red shorts with black trim and a white 'H' logo on the side. The shorts have a glossy texture and a sporty style.",
+    "description_ko": "옆면에 흰색 'H' 로고가 있고 검은색 트림이 있는 빨간색 반바지입니다. 광택이 있는 질감과 스포티한 스타일을 가지고 있습니다.",
+    "item_type": "shorts",
+    "color": "red",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "glossy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:16:02.212Z"
+}

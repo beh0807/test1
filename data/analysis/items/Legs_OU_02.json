@@ -1,0 +1,74 @@
+{
+  "item_id": "11020025",
+  "name": "Military Trousers (White)",
+  "metadata": {
+    "item_id": "11020025",
+    "name": "Military Trousers (White)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "new0208",
+    "game_item_id": "Item_Legs_OU_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_OU_02"
+  },
+  "tags": {
+    "description": "The image showcases gray slacks with a black belt and a thin red stripe down the side of each leg. The slacks appear to be made of a slightly textured fabric, giving them a casual yet stylish appearance.",
+    "description_ko": "이미지는 검은색 벨트와 각 다리 측면에 얇은 빨간색 줄무늬가 있는 회색 슬랙스를 보여줍니다. 슬랙스는 약간 질감이 있는 원단으로 만들어져 캐주얼하면서도 스타일리시한 느낌을 줍니다.",
+    "item_type": "slacks",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "belt"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:02:53.236Z"
+}

@@ -1,0 +1,59 @@
+{
+  "item_id": "11020295",
+  "name": "Rebel Mind Jeans",
+  "metadata": {
+    "item_id": "11020295",
+    "name": "Rebel Mind Jeans",
+    "release_date": "2022-03-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survival Pass Punk Wave",
+    "game_item_id": "Item_Legs_C_11_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_C_11"
+  },
+  "tags": {
+    "description": "The image showcases a pair of slim-fit, black denim jeans with a punk style. The jeans feature distressed details, rips, a patch with a graphic, and the word \"ROCK\" printed on the lower leg, conveying a worn and edgy aesthetic.",
+    "description_ko": "이미지는 펑크 스타일의 슬림핏 블랙 데님 청바지를 보여줍니다. 이 청바지는 디스트레스 디테일, 찢김, 그래픽 패치, 다리 하단에 \"ROCK\"이라는 단어가 인쇄되어 있으며, 낡고 엣지있는 미학을 전달합니다.",
+    "item_type": "jeans",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "distressed",
+      "patch",
+      "rivet"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:18:35.159Z"
+}

@@ -1,0 +1,74 @@
+{
+  "item_id": "11020212",
+  "name": "Colorful Chaos Pants",
+  "metadata": {
+    "item_id": "11020212",
+    "name": "Colorful Chaos Pants",
+    "release_date": "2021-01-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "graffiti",
+    "game_item_id": "Item_Legs_Roland_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Roland_03"
+  },
+  "tags": {
+    "description": "These are worn black cargo pants with beige straps and silver accents. The pants feature patches of blue and yellow discoloration, adding to their rugged and worn appearance.",
+    "description_ko": "베이지색 스트랩과 은색 장식이 있는 낡은 검은색 카고 바지입니다. 바지에는 파란색과 노란색 변색 패치가 있어 튼튼하고 낡은 느낌을 더합니다.",
+    "item_type": "cargo-pants",
+    "color": "black",
+    "secondary_colors": [
+      "beige",
+      "blue",
+      "silver",
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "button",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "worn"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "worn",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:13:48.386Z"
+}

@@ -1,0 +1,61 @@
+{
+  "item_id": "11040043",
+  "name": "Enduro Stunt Gloves",
+  "metadata": {
+    "item_id": "11040043",
+    "name": "Enduro Stunt Gloves",
+    "release_date": "2020-11-18",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Dirt Bike",
+    "game_item_id": "Item_Hands_Stunt_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Stunt_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of gloves with a black and white color scheme. The back of the gloves feature a geometric triangular pattern and black paneling, while the palm and fingers are primarily white with black detailing.",
+    "description_ko": "이미지에는 흑백 색상 구성표의 장갑 한 켤레가 나와 있습니다. 장갑 뒷면에는 기하학적 삼각형 패턴과 검은색 패널이 있고, 손바닥과 손가락은 주로 흰색이며 검은색 디테일이 있습니다.",
+    "item_type": "gloves",
+    "color": "white",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:05:41.068Z"
+}

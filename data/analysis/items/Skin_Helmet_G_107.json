@@ -1,0 +1,52 @@
+{
+  "item_id": "12031254",
+  "name": "aespa - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031254",
+    "name": "aespa - Helmet (Level 3)",
+    "release_date": "2025-07-09",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Aespa",
+    "game_item_id": "Item_Skin_Helmet_G_107_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_107"
+  },
+  "tags": {
+    "description": "This is a futuristic silver helmet, possibly a combat helmet, with angular, lightning bolt-shaped adornments around the sides and top. It features a dark visor and a textured, reflective surface, giving it a sci-fi and edgy appearance.",
+    "description_ko": "미래적인 은색 헬멧으로, 전투 헬멧으로 보이며, 측면과 상단에 각진 번개 모양의 장식이 있습니다. 어두운 바이저와 질감이 있는 반사 표면이 특징이며, SF적이고 엣지있는 외관을 제공합니다.",
+    "item_type": "combat-helmet",
+    "color": "silver",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:22:10.669Z"
+}

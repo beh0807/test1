@@ -1,0 +1,66 @@
+{
+  "item_id": "12032129",
+  "name": "Wanted Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032129",
+    "name": "Wanted Backpack (Level 2)",
+    "release_date": "2022-06-08",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "High Noon",
+    "game_item_id": "Item_Skin_BackLv2_C_08_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_C_08"
+  },
+  "tags": {
+    "description": "The brown backpack features a \"Wanted\" poster design with a cowboy and the text \"Dead or Alive, Reward $100,000.\" It has a vintage and worn appearance, suggesting a Wild West theme.",
+    "description_ko": "갈색 백팩은 카우보이와 \"Dead or Alive, Reward $100,000\"이라는 텍스트가 있는 \"Wanted\" 포스터 디자인이 특징입니다. 빈티지하고 낡은 외관은 서부 시대를 연상시킵니다.",
+    "item_type": "backpack",
+    "color": "brown",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "vintage",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "fantasy",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:31:33.483Z"
+}

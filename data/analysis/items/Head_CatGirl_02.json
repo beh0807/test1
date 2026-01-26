@@ -1,0 +1,52 @@
+{
+  "item_id": "11060228",
+  "name": "Minx Mandy's Headband",
+  "metadata": {
+    "item_id": "11060228",
+    "name": "Minx Mandy's Headband",
+    "release_date": "2025-03-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2503 Magical : Store",
+    "game_item_id": "Item_Head_CatGirl_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_CatGirl_02"
+  },
+  "tags": {
+    "description": "A pair of fluffy, dark gray cat ears with white inner detailing. They are attached as if to be worn as a headband.",
+    "description_ko": "복슬복슬하고 짙은 회색의 고양이 귀 한 쌍으로, 흰색 안쪽 디테일이 있습니다. 머리띠처럼 착용할 수 있도록 부착되어 있습니다.",
+    "item_type": "headband",
+    "color": "gray",
+    "secondary_colors": [
+      "blue",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:48:00.910Z"
+}
