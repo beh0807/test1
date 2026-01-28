@@ -1,0 +1,53 @@
+{
+  "item_id": "31040002",
+  "name": "PGI Title Wraps",
+  "metadata": {
+    "item_id": "31040002",
+    "name": "PGI Title Wraps",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "esports",
+    "comment1": "PGI",
+    "game_item_id": "Item_Hands_F_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_F_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of gray wristbands, made from fabric and wrapped around the hand and wrist, covering the hand from the wrist up to the knuckles, leaving the fingers exposed. They appear worn and practical.",
+    "description_ko": "이미지는 손과 손목에 감싸진 회색 손목 밴드 한 쌍을 보여줍니다. 손목에서 손가락 관절까지 손을 덮고 손가락은 노출된 상태로 직물로 만들어졌습니다. 낡고 실용적으로 보입니다.",
+    "item_type": "wristband",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:59:08.178Z"
+}

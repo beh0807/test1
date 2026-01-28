@@ -1,0 +1,57 @@
+{
+  "item_id": "11050305",
+  "name": "Tracksuit Top",
+  "metadata": {
+    "item_id": "11050305",
+    "name": "Tracksuit Top",
+    "release_date": "2024-05-14",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "2405 PHQ",
+    "game_item_id": "Item_Jacket_BR01_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_BR01_01"
+  },
+  "tags": {
+    "description": "This is a black and gray track jacket with red blood splatters. It has a zip-up front and a stripe across the chest and upper back.",
+    "description_ko": "검정색과 회색의 트랙 재킷이며 빨간색 핏자국이 흩뿌려져 있습니다. 앞면은 지퍼로 잠그는 스타일이며 가슴과 등 위쪽에 줄무늬가 있습니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "bloody",
+    "feature": [
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:31:35.577Z"
+}

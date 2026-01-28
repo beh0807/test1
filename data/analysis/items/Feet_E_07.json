@@ -1,0 +1,55 @@
+{
+  "item_id": "11030058",
+  "name": "Madsy BG1 Trekkers",
+  "metadata": {
+    "item_id": "11030058",
+    "name": "Madsy BG1 Trekkers",
+    "release_date": "2019-06-26",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Oliver Jones Edition",
+    "game_item_id": "Item_Feet_E_07_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_E_07"
+  },
+  "tags": {
+    "description": "The image shows a pair of high-top sneakers in beige and black with a camouflage pattern. These modern military-style shoes have laces and a glossy texture.",
+    "description_ko": "이미지는 카모플라주 패턴의 베이지색과 검은색 하이탑 스니커즈 한 켤레를 보여줍니다. 이 현대적인 밀리터리 스타일의 신발은 끈이 있고 광택이 있습니다.",
+    "item_type": "sneakers",
+    "color": "beige",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "camouflage",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:35:33.900Z"
+}

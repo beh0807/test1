@@ -1,0 +1,57 @@
+{
+  "item_id": "31050125",
+  "name": "Niu Mowang's Jacket",
+  "metadata": {
+    "item_id": "31050125",
+    "name": "Niu Mowang's Jacket",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : OES",
+    "game_item_id": "Item_Jacket_Lin_02_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Lin_02"
+  },
+  "tags": {
+    "description": "This is a long, hooded parka in a black and white tie-dye pattern. It features a fur-trimmed hood and a metal emblem on the upper chest, suggesting a street or edgy style.",
+    "description_ko": "블랙과 화이트 색상의 타이-다이 패턴이 돋보이는 후드 롱 파카입니다. 퍼 트리밍 후드와 가슴 상단의 금속 엠블럼이 특징이며, 스트릿 또는 엣지있는 스타일을 연출합니다.",
+    "item_type": "parka",
+    "color": "black",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "long",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "fur"
+    ],
+    "texture": "soft",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "padding",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:08:04.207Z"
+}

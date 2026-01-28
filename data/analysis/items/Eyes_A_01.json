@@ -1,0 +1,72 @@
+{
+  "item_id": "11080001",
+  "name": "Punk Glasses",
+  "metadata": {
+    "item_id": "11080001",
+    "name": "Punk Glasses",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box1",
+    "game_item_id": "Item_Eyes_A_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_A_01"
+  },
+  "tags": {
+    "description": "Retro-style goggles with brown leather frames, black lenses, and a gray adjustable strap, exhibiting a worn, vintage look.",
+    "description_ko": "갈색 가죽 프레임, 검은색 렌즈 및 회색 조절식 스트랩이 있는 복고풍 스타일의 고글로, 낡고 빈티지한 느낌을 줍니다.",
+    "item_type": "goggles",
+    "color": "brown",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:00:23.898Z"
+}

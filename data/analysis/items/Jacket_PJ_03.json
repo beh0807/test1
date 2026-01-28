@@ -1,0 +1,59 @@
+{
+  "item_id": "31050048",
+  "name": "China SuperStar Jacket (Red)",
+  "metadata": {
+    "item_id": "31050048",
+    "name": "China SuperStar Jacket (Red)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Exclusive",
+    "game_item_id": "Item_Jacket_PJ_03_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_PJ_03"
+  },
+  "tags": {
+    "description": "This is a red jacket with a black hood and long sleeves. It features a geometric pattern on the chest, a gold zipper, and an eagle patch on the upper arm, giving it a sci-fi and stylish appearance.",
+    "description_ko": "검은색 후드와 긴소매가 달린 빨간색 재킷입니다. 가슴 부분의 기하학적 패턴, 금색 지퍼, 팔 윗부분의 독수리 패치가 특징이며, SF적이고 스타일리시한 외관을 제공합니다.",
+    "item_type": "jacket",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "patch",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:03:42.693Z"
+}

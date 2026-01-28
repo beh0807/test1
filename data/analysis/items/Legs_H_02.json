@@ -1,0 +1,55 @@
+{
+  "item_id": "11020015",
+  "name": "Biker Pants (Gray)",
+  "metadata": {
+    "item_id": "11020015",
+    "name": "Biker Pants (Gray)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box3",
+    "game_item_id": "Item_Legs_H_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_H_02"
+  },
+  "tags": {
+    "description": "The image shows a pair of worn-looking brown cargo pants. The pants have a straight leg, several pockets, and a belt at the waist. They appear to be made of a durable material, suitable for rugged wear.",
+    "description_ko": "이미지에는 낡아 보이는 갈색 카고 바지가 있습니다. 바지는 스트레이트 레그 스타일이며 여러 개의 주머니와 허리 부분에 벨트가 있습니다. 튼튼한 소재로 만들어져 험한 환경에서 입기에 적합해 보입니다.",
+    "item_type": "cargo-pants",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:02:22.977Z"
+}

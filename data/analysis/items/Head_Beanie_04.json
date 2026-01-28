@@ -1,0 +1,51 @@
+{
+  "item_id": "11060141",
+  "name": "Cotton Candy Cap",
+  "metadata": {
+    "item_id": "11060141",
+    "name": "Cotton Candy Cap",
+    "release_date": "2022-02-16",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2022 White Day",
+    "game_item_id": "Item_Head_Beanie_04_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Beanie_04"
+  },
+  "tags": {
+    "description": "This is a magenta knit beanie with a \"Cotton Candy\" logo patch on the front. The beanie has a ribbed texture and a snug fit, suitable for cold weather.",
+    "description_ko": "앞면에 \"Cotton Candy\" 로고 패치가 있는 마젠타색 니트 비니입니다. 비니는 골지 텍스처와 꼭 맞는 핏을 가지고 있어 추운 날씨에 적합합니다.",
+    "item_type": "hat",
+    "color": "purple",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:43:53.851Z"
+}

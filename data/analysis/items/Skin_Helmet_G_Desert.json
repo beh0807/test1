@@ -1,0 +1,69 @@
+{
+  "item_id": "12031140",
+  "name": "Burning Chicken Festival - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031140",
+    "name": "Burning Chicken Festival - Helmet (Level 3)",
+    "release_date": "2022-09-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Desert Festival",
+    "game_item_id": "Item_Skin_Helmet_G_Desert_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_Desert"
+  },
+  "tags": {
+    "description": "This is a black helmet with green spikes on top. The helmet also features a gold visor with a green wavy pattern.",
+    "description_ko": "이것은 상단에 녹색 스파이크가 있는 검은색 헬멧입니다. 헬멧에는 녹색 물결 무늬가 있는 금색 바이저도 있습니다.",
+    "item_type": "helmet",
+    "color": "black",
+    "secondary_colors": [
+      "gold",
+      "green"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "special"
+    ],
+    "texture": "rigid",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "spikes"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "spikes",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:15:25.184Z"
+}

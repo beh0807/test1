@@ -1,0 +1,63 @@
+{
+  "item_id": "11030326",
+  "name": "Ailee's Leggings",
+  "metadata": {
+    "item_id": "11030326",
+    "name": "Ailee's Leggings",
+    "release_date": "2023-02-15",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Ailee",
+    "game_item_id": "Item_Feet_Butterfly_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Butterfly_01"
+  },
+  "tags": {
+    "description": "These white over-the-knee boots feature a cowboy-inspired design with decorative stitching and a subtle heel. The boots have a slouchy, wrinkled texture and a lilac accent at the top.",
+    "description_ko": "이 흰색 오버 니 부츠는 장식 스티칭과 미묘한 힐이 있는 카우보이에서 영감을 받은 디자인이 특징입니다. 부츠는 헐렁하고 주름진 질감과 상단에 라일락색 액센트가 있습니다.",
+    "item_type": "boots",
+    "color": "white",
+    "secondary_colors": [
+      "purple"
+    ],
+    "palette": "pastel",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "embroidery"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:51:04.156Z"
+}

@@ -1,0 +1,70 @@
+{
+  "item_id": "11010385",
+  "name": "PCS5 Squad Wipe Tee",
+  "metadata": {
+    "item_id": "11010385",
+    "name": "PCS5 Squad Wipe Tee",
+    "release_date": "2021-09-08",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PCS5",
+    "game_item_id": "Item_Body_G_09_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_G_09"
+  },
+  "tags": {
+    "description": "This is a slim-fit, gray long-sleeve t-shirt with \"Continental Series\" printed vertically down the front. The sleeves have black stripes and white cuffs, creating a distinctive look.",
+    "description_ko": "타이트한 핏의 회색 긴팔 티셔츠로, 앞면에 \"Continental Series\"가 세로로 프린트되어 있습니다. 소매에는 검은색 줄무늬와 흰색 커프스가 있어 독특한 느낌을 줍니다.",
+    "item_type": "tshirt",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:48:31.932Z"
+}

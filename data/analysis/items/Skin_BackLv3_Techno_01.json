@@ -1,0 +1,59 @@
+{
+  "item_id": "12032181",
+  "name": "Wasteland Wanderer Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032181",
+    "name": "Wasteland Wanderer Backpack (Level 3)",
+    "release_date": "2023-07-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2307 Skin Workshop",
+    "game_item_id": "Item_Skin_BackLv3_Techno_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_Techno_01"
+  },
+  "tags": {
+    "description": "This is a green military backpack with black accents, a carbon fiber top, and a unique module at the bottom holding a plant, labeled 'Plant 95,' indicating a possible futuristic or experimental design.",
+    "description_ko": "검은색 액센트와 카본 파이버 상단이 있는 녹색 군용 백팩으로, 하단에 'Plant 95'라고 표시된 식물을 담고 있는 독특한 모듈이 있어 미래적이거나 실험적인 디자인임을 나타냅니다.",
+    "item_type": "backpack",
+    "color": "green",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal",
+      "special"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:34:41.795Z"
+}

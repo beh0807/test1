@@ -1,0 +1,70 @@
+{
+  "item_id": "11050249",
+  "name": "Demon Thrall Jacket",
+  "metadata": {
+    "item_id": "11050249",
+    "name": "Demon Thrall Jacket",
+    "release_date": "2023-03-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2303 Skin Workshop",
+    "game_item_id": "Item_Jacket_Alligator_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Alligator_01"
+  },
+  "tags": {
+    "description": "This is a dark brown, knee-length leather coat with a fluffy gray fur collar. The coat has long sleeves with a quilted or embossed pattern on the upper arm. It features a belt detail and several metal spike embellishments.",
+    "description_ko": "회색 털 칼라가 있는 짙은 갈색 무릎 길이 가죽 코트입니다. 코트는 긴소매이며 윗부분에 퀼트 또는 엠보싱 패턴이 있습니다. 벨트 디테일과 여러 개의 금속 스파이크 장식이 특징입니다.",
+    "item_type": "coat",
+    "color": "brown",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "long",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fur",
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "spike"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "spike",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:28:46.268Z"
+}

@@ -1,0 +1,58 @@
+{
+  "item_id": "11030421",
+  "name": "Cosmo Fox Shoes",
+  "metadata": {
+    "item_id": "11030421",
+    "name": "Cosmo Fox Shoes",
+    "release_date": "2024-09-04",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2409 Thanksgiving Day : Store",
+    "game_item_id": "Item_Feet_SpaceFox_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_SpaceFox_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of high-top sneakers in shades of gray and black. They feature thick soles, lace-up closures, and wide straps across the instep, giving them a chunky, utilitarian appearance.",
+    "description_ko": "이미지에는 회색과 검은색 음영의 하이탑 스니커즈 한 켤레가 보입니다. 두꺼운 밑창, 끈으로 묶는 스타일, 발등을 가로지르는 넓은 스트랩이 특징이며, 청키하고 실용적인 외관을 제공합니다.",
+    "item_type": "sneakers",
+    "color": "gray",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:56:46.004Z"
+}

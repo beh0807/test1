@@ -1,0 +1,72 @@
+{
+  "item_id": "11060246",
+  "name": "Midnight Ritual Hat",
+  "metadata": {
+    "item_id": "11060246",
+    "name": "Midnight Ritual Hat",
+    "release_date": "2025-10-15",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2510 Día de los Muertos : SurvivorPass",
+    "game_item_id": "Item_Head_Cow_10_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Cow_10"
+  },
+  "tags": {
+    "description": "This is a white hat, possibly a fedora or similar style, featuring a brown rose as an accessory on one side. The brim has a black and white decorative trim. The overall appearance suggests a vintage or retro style.",
+    "description_ko": "흰색 모자입니다. 페도라와 비슷한 스타일로 보이며 한쪽에는 갈색 장미 장식이 달려 있습니다. 챙에는 검은색과 흰색 장식 트림이 있습니다. 전체적인 외관은 빈티지 또는 복고풍 스타일을 연상시킵니다.",
+    "item_type": "hat",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "rose"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "proposed",
+      "value": "rose",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:49:02.299Z"
+}

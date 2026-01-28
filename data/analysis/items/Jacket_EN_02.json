@@ -1,0 +1,74 @@
+{
+  "item_id": "11050350",
+  "name": "Brass Beaked Scavenger Jacket",
+  "metadata": {
+    "item_id": "11050350",
+    "name": "Brass Beaked Scavenger Jacket",
+    "release_date": "2025-04-09",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2504 SurvivorPass : Steampunk Revival",
+    "game_item_id": "Item_Jacket_EN_02_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_EN_02"
+  },
+  "tags": {
+    "description": "This is a red and black formal jacket with gold floral embroidery on the front and sleeves, complemented by a large ruffled black ascot. The jacket has a fitted silhouette and decorative gold buttons.",
+    "description_ko": "앞면과 소매에 금색 꽃무늬 자수가 있는 빨간색과 검은색의 포멀한 재킷으로, 큰 러플이 있는 검은색 아스코트가 돋보입니다. 재킷은 몸에 꼭 맞는 실루엣과 장식적인 금색 단추가 특징입니다.",
+    "item_type": "blazer",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "floral",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "fantasy",
+    "era": "vintage",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "embroidery",
+      "frill"
+    ],
+    "accessory": [
+      "scarf"
+    ],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:34:07.620Z"
+}

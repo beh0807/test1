@@ -1,0 +1,58 @@
+{
+  "item_id": "11070027",
+  "name": "\"\"\"The Colonel\"\" Mustache\"",
+  "metadata": {
+    "item_id": "11070027",
+    "name": "\"\"\"The Colonel\"\" Mustache\"",
+    "release_date": "2020-12-16",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "EAST ERANGEL POLICE CRATE",
+    "game_item_id": "Item_Mask_Bobby_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Bobby_01"
+  },
+  "tags": {
+    "description": "Brown handlebar mustache mask. The mask is designed to resemble a thick, well-groomed mustache with a dark outline, creating a comical and vintage appearance.",
+    "description_ko": "갈색 핸들바 콧수염 마스크. 이 마스크는 짙은 윤곽선이 있는 두껍고 잘 다듬어진 콧수염을 닮아 코믹하고 빈티지한 외관을 연출합니다.",
+    "item_type": "mask",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:51:21.262Z"
+}

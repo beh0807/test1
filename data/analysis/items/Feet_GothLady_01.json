@@ -1,0 +1,67 @@
+{
+  "item_id": "11030343",
+  "name": "Pastel Goth Boots",
+  "metadata": {
+    "item_id": "11030343",
+    "name": "Pastel Goth Boots",
+    "release_date": "2023-05-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2305 PastelGoth",
+    "game_item_id": "Item_Feet_GothLady_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_GothLady_01"
+  },
+  "tags": {
+    "description": "The image features a pair of black, high-cut boots with multiple horizontal straps and buckles. The boots have a glossy finish and a square-toe design, worn on legs adorned with various black tattoos.",
+    "description_ko": "이미지는 여러 개의 수평 스트랩과 버클이 달린 검정색 하이컷 부츠 한 켤레를 특징으로 합니다. 이 부츠는 광택이 나는 마감과 사각형 발가락 디자인을 가지고 있으며, 다양한 검은색 문신으로 장식된 다리에 착용되어 있습니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "punk",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:52:04.502Z"
+}

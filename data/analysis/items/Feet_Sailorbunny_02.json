@@ -1,0 +1,79 @@
+{
+  "item_id": "31030045",
+  "name": "6th Anniversary Boots",
+  "metadata": {
+    "item_id": "31030045",
+    "name": "6th Anniversary Boots",
+    "release_date": "2023-03-15",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "PHQ 6st Event",
+    "game_item_id": "Item_Feet_Sailorbunny_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Sailorbunny_02"
+  },
+  "tags": {
+    "description": "These are a pair of rugged boots paired with high socks. The boots are a tan-yellow color with a thick, black and white platform sole, while the grey socks are ribbed and feature a distinctive yellow geometric pattern at the top.",
+    "description_ko": "견고한 부츠와 높은 양말이 한 쌍입니다. 부츠는 두꺼운 검은색과 흰색 플랫폼 밑창이 있는 황갈색-노란색이며, 회색 양말은 골지이며 상단에 독특한 노란색 기하학적 패턴이 있습니다.",
+    "item_type": "boots",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "white",
+      "yellow"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "rubber"
+    ],
+    "texture": "rigid",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "platform"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "platform",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:58:17.228Z"
+}

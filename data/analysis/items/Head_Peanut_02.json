@@ -1,0 +1,60 @@
+{
+  "item_id": "11060251",
+  "name": "Lawless Lookout Beanie",
+  "metadata": {
+    "item_id": "11060251",
+    "name": "Lawless Lookout Beanie",
+    "release_date": "2025-11-05",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2511 Robber : Store",
+    "game_item_id": "Item_Head_Peanut_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Peanut_02"
+  },
+  "tags": {
+    "description": "This is a gray knitted beanie hat. It has a simple, casual style with a folded brim and a textured knit pattern.",
+    "description_ko": "회색 니트 비니 모자입니다. 접힌 챙과 질감이 있는 니트 패턴이 있는 심플하고 캐주얼한 스타일입니다.",
+    "item_type": "hat",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:49:29.170Z"
+}

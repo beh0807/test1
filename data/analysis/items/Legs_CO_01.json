@@ -1,0 +1,53 @@
+{
+  "item_id": "31020040",
+  "name": "Tang Suit Pants",
+  "metadata": {
+    "item_id": "31020040",
+    "name": "Tang Suit Pants",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Legs_CO_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_CO_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of grey pants with an elastic waistband and tied ankles. They have a textured, worn appearance, suggesting a casual and rugged style.",
+    "description_ko": "이미지는 회색 바지로, 신축성 있는 허리 밴드와 묶인 발목이 특징입니다. 질감이 있고 낡은 듯한 외관은 캐주얼하고 튼튼한 스타일을 보여줍니다.",
+    "item_type": "pants",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:52:09.540Z"
+}

@@ -1,0 +1,79 @@
+{
+  "item_id": "11020270",
+  "name": "Stealth Sweatpants",
+  "metadata": {
+    "item_id": "11020270",
+    "name": "Stealth Sweatpants",
+    "release_date": "2021-10-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Freshhood",
+    "game_item_id": "Item_Legs_Training_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Training_02"
+  },
+  "tags": {
+    "description": "These are a pair of black trackpants with a diagonal stripe pattern down the sides and a \"Fresh Hoops\" logo near the waist. They appear to be in normal condition and have a comfortable, sporty style.",
+    "description_ko": "옆면에 대각선 줄무늬 패턴이 있고 허리 근처에 \"Fresh Hoops\" 로고가 있는 검은색 트랙 팬츠입니다. 상태는 양호해 보이며 편안하고 스포티한 스타일입니다.",
+    "item_type": "trackpants",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "sporty"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "sporty",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:17:12.623Z"
+}

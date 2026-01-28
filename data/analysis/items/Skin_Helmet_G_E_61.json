@@ -1,0 +1,71 @@
+{
+  "item_id": "12031177",
+  "name": "Sun Wukong's Crown - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031177",
+    "name": "Sun Wukong's Crown - Helmet (Level 3)",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : WORKSHOP",
+    "game_item_id": "Item_Skin_Helmet_G_E_61_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_E_61"
+  },
+  "tags": {
+    "description": "This is a tactical helmet with a beige and green camouflage pattern, adorned with a golden Greek key design and red visor and lower face guard. The helmet also has a red chin strap.",
+    "description_ko": "베이지색과 녹색 카모플라주 패턴이 있는 전술 헬멧이며, 금색 그리스 키 디자인과 빨간색 바이저 및 하단 얼굴 가드가 장식되어 있습니다. 헬멧에는 빨간색 턱 끈도 있습니다.",
+    "item_type": "helmet",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "green",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "camouflage",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "visor"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "visor",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:17:37.344Z"
+}

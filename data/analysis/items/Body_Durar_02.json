@@ -1,0 +1,53 @@
+{
+  "item_id": "11010222",
+  "name": "Jamila Diamondback Top",
+  "metadata": {
+    "item_id": "11010222",
+    "name": "Jamila Diamondback Top",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass_console",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6",
+    "game_item_id": "Item_Body_Durar_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Durar_02"
+  },
+  "tags": {
+    "description": "This is a beige tank top with a V-neck and brown patterned accents. The top has a striped trim at the neckline and hem.",
+    "description_ko": "베이지색 민소매 상의로 브이넥과 갈색 패턴 장식이 있습니다. 상의는 목선과 밑단에 줄무늬 트림이 있습니다.",
+    "item_type": "tanktop",
+    "color": "beige",
+    "secondary_colors": [
+      "brown",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": "v-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:42:20.545Z"
+}

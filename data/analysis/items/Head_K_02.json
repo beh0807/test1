@@ -1,0 +1,60 @@
+{
+  "item_id": "11060015",
+  "name": "Suede Aviator Cap",
+  "metadata": {
+    "item_id": "11060015",
+    "name": "Suede Aviator Cap",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "AVIATOR CRATE",
+    "game_item_id": "Item_Head_K_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_K_02"
+  },
+  "tags": {
+    "description": "A vintage-style brown aviator cap with ear flaps. The cap features a small logo detail and circular accents on the ear flaps, suggesting a retro or military aesthetic.",
+    "description_ko": "귀덮개가 있는 빈티지 스타일의 갈색 비행모자입니다. 모자는 작은 로고 디테일과 귀덮개에 원형 악센트가 특징이며 복고풍 또는 밀리터리 스타일을 연상시킵니다.",
+    "item_type": "hat",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:37:12.299Z"
+}

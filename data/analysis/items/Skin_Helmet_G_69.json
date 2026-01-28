@@ -1,0 +1,76 @@
+{
+  "item_id": "12031196",
+  "name": "Ali the Fox - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031196",
+    "name": "Ali the Fox - Helmet (Level 3)",
+    "release_date": "2024-08-07",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration AliTheFox",
+    "game_item_id": "Item_Skin_Helmet_G_69_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_69"
+  },
+  "tags": {
+    "description": "A red and white PUBG combat helmet is designed with cat ears on top and a visor covering the eyes. The helmet has a face graphic and an adjustable chin strap.",
+    "description_ko": "빨간색과 흰색의 PUBG 전투 헬멧은 상단에 고양이 귀가 디자인되어 있고 눈을 가리는 바이저가 있습니다. 헬멧에는 얼굴 그래픽과 조절 가능한 턱끈이 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "red",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "cute",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "visor",
+      "cat ears"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "visor",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "cat ears",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:18:43.758Z"
+}

@@ -1,0 +1,67 @@
+{
+  "item_id": "11020288",
+  "name": "Spring Chick Shorts",
+  "metadata": {
+    "item_id": "11020288",
+    "name": "Spring Chick Shorts",
+    "release_date": "2022-01-12",
+    "event_name": "store_starterpack",
+    "collection_name": "",
+    "comment1": "Starter Pack",
+    "game_item_id": "Item_Legs_RabbitE_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_RabbitE_02"
+  },
+  "tags": {
+    "description": "These are light blue denim shorts with a high waist and brown leather straps. The straps wrap around the waist and thighs, adding a punk or edgy element to the casual denim design.",
+    "description_ko": "밝은 파란색 데님 반바지로, 하이 웨이스트와 갈색 가죽 스트랩이 있습니다. 스트랩은 허리와 허벅지를 감싸 캐주얼한 데님 디자인에 펑크 또는 엣지있는 요소를 더합니다.",
+    "item_type": "shorts",
+    "color": "blue",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "buckle",
+      "built-in-belt",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:18:11.395Z"
+}

@@ -1,0 +1,61 @@
+{
+  "item_id": "31020032",
+  "name": "Survivalist Slacks",
+  "metadata": {
+    "item_id": "31020032",
+    "name": "Survivalist Slacks",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "esports",
+    "comment1": "PGI 2018",
+    "game_item_id": "Item_Legs_Berlin_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Berlin_01"
+  },
+  "tags": {
+    "description": "The image shows black cargo pants with suspenders. The suspenders are gray with red stitching and gold rivets. The pants have multiple pockets and are cinched at the ankles.",
+    "description_ko": "이미지에는 검은색 멜빵 바지가 보입니다. 멜빵은 회색이며 빨간색 스티칭과 금색 리벳으로 장식되어 있습니다. 바지에는 여러 개의 주머니가 있고 발목에서 조여집니다.",
+    "item_type": "cargo-pants",
+    "color": "black",
+    "secondary_colors": [
+      "gold",
+      "gray",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "pocket",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:51:46.296Z"
+}

@@ -1,0 +1,56 @@
+{
+  "item_id": "12032135",
+  "name": "Assassin's Creed Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032135",
+    "name": "Assassin's Creed Backpack (Level 1)",
+    "release_date": "2022-08-10",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Assassin's Creed",
+    "game_item_id": "Item_Skin_BackLv1_C_08_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_C_08"
+  },
+  "tags": {
+    "description": "This is a gray backpack with a rigid, geometric front panel. The front features a large graphic of an angel-like figure with wings, surrounded by a circle and the \"Assassin's Creed\" logo at the bottom.",
+    "description_ko": "이것은 딱딱한 기하학적 앞면 패널이 있는 회색 배낭입니다. 앞면에는 날개가 달린 천사 같은 형상의 큰 그래픽이 있고, 하단에는 원과 \"어쌔신 크리드\" 로고가 있습니다.",
+    "item_type": "backpack",
+    "color": "gray",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rigid",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:31:54.339Z"
+}

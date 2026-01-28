@@ -1,0 +1,68 @@
+{
+  "item_id": "11010511",
+  "name": "Lucky Bandit Outfit",
+  "metadata": {
+    "item_id": "11010511",
+    "name": "Lucky Bandit Outfit",
+    "release_date": "2023-04-12",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass: Bank Robber",
+    "game_item_id": "Item_Body_RobMan_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_RobMan_01"
+  },
+  "tags": {
+    "description": "The white shirt with a black tie and suspender-like straps features long sleeves and a button-up design. Paired with black pants that have silver accent lines down the sides and a matching belt.",
+    "description_ko": "검은색 넥타이와 멜빵 스타일의 스트랩이 있는 흰색 셔츠는 긴 소매와 버튼업 디자인이 특징입니다. 옆면에 은색 액센트 라인이 있는 검은색 바지와 어울리는 벨트와 함께 매치했습니다.",
+    "item_type": "shirt",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "button",
+      "strap"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "edgy",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:53:04.907Z"
+}

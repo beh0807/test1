@@ -1,0 +1,85 @@
+{
+  "item_id": "31020098",
+  "name": "Beach Bum Cargo Shorts",
+  "metadata": {
+    "item_id": "31020098",
+    "name": "Beach Bum Cargo Shorts",
+    "release_date": "2024-07-10",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2407 OES",
+    "game_item_id": "Item_Legs_FBRBarba_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_FBRBarba_03"
+  },
+  "tags": {
+    "description": "These are patterned cargo shorts with a white belt. The shorts feature a vibrant mix of pink, purple, orange, and blue tropical leaf patterns set against a geometric diamond print.",
+    "description_ko": "흰색 벨트가 있는 패턴 카고 반바지입니다. 반바지는 기하학적 다이아몬드 프린트 배경에 핑크색, 보라색, 주황색, 파란색의 생동감 넘치는 열대 잎사귀 패턴이 혼합되어 있습니다.",
+    "item_type": "shorts",
+    "color": "blue",
+    "secondary_colors": [
+      "orange",
+      "pink",
+      "purple",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "floral",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "buckle",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:55:27.290Z"
+}

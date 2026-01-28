@@ -1,0 +1,60 @@
+{
+  "item_id": "11010141",
+  "name": "Esports Driver Shirt",
+  "metadata": {
+    "item_id": "11010141",
+    "name": "Esports Driver Shirt",
+    "release_date": "2019-04-24",
+    "event_name": "",
+    "collection_name": "esports",
+    "comment1": "E-Sports Giveaway",
+    "game_item_id": "Item_Body_TShirt_05_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_TShirt_05"
+  },
+  "tags": {
+    "description": "This is a gray t-shirt with the words 'BEST DRIVER' printed on the upper left chest area. The shirt has a classic fit and short sleeves.",
+    "description_ko": "회색 티셔츠로, 왼쪽 가슴 윗부분에 'BEST DRIVER'라는 글자가 인쇄되어 있습니다. 클래식한 핏과 짧은 소매가 특징입니다.",
+    "item_type": "tshirt",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:37:42.263Z"
+}

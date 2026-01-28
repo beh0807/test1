@@ -1,0 +1,60 @@
+{
+  "item_id": "11020140",
+  "name": "Gold Trim Explorer Shorts",
+  "metadata": {
+    "item_id": "11020140",
+    "name": "Gold Trim Explorer Shorts",
+    "release_date": "2020-03-18",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "FBR - Warrior",
+    "game_item_id": "Item_Legs_FBRBarba_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_FBRBarba_02"
+  },
+  "tags": {
+    "description": "These are a pair of brown cargo shorts. They feature a built-in belt with metal buckle and eyelets, side cargo pockets, and gold geometric patterns at the bottom hems.",
+    "description_ko": "갈색 카고 반바지입니다. 금속 버클과 아일렛이 있는 내장 벨트, 옆면 카고 포켓, 밑단에 금색 기하학적 패턴이 특징입니다.",
+    "item_type": "shorts",
+    "color": "brown",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle",
+      "built-in-belt",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:09:38.191Z"
+}

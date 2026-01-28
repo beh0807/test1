@@ -1,0 +1,63 @@
+{
+  "item_id": "11050302",
+  "name": "Sha Wujing's Jacket",
+  "metadata": {
+    "item_id": "11050302",
+    "name": "Sha Wujing's Jacket",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : WORKSHOP",
+    "game_item_id": "Item_Jacket_Wujing_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Wujing_01"
+  },
+  "tags": {
+    "description": "This is a blue denim jacket with a distressed and punk aesthetic, featuring rips, red stitching, and graphic prints. The jacket has a cropped fit with a black ribbed collar and inner layer, complemented by silver hardware.",
+    "description_ko": "찢어진 디테일, 빨간색 스티칭, 그래픽 프린트가 돋보이는 디스트레스드 펑크 스타일의 파란색 데님 재킷입니다. 크롭 핏의 재킷은 검은색 리브 칼라와 이너 레이어가 있으며, 은색 하드웨어가 돋보입니다.",
+    "item_type": "jacket",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "red",
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "cropped",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "denim",
+      "knit",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "torn",
+    "feature": [
+      "button",
+      "distressed",
+      "pocket",
+      "print",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:31:29.341Z"
+}

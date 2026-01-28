@@ -1,0 +1,57 @@
+{
+  "item_id": "11040197",
+  "name": "PGC 2025 Night Vanguard Gloves",
+  "metadata": {
+    "item_id": "11040197",
+    "name": "PGC 2025 Night Vanguard Gloves",
+    "release_date": "2025-11-05",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2511 PGC : Pick'em",
+    "game_item_id": "Item_Hands_25PGCM_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_25PGCM_01"
+  },
+  "tags": {
+    "description": "A pair of black leather gloves with gold accents, featuring a gold plate on the back of the hand with a logo and individual gold plates on the fingers. These fingerless gloves evoke a rugged, combat-ready aesthetic.",
+    "description_ko": "금색 악센트가 있는 검은색 가죽 장갑으로, 손등에는 로고가 있는 금색 판이 있고 손가락에는 개별 금색 판이 있습니다. 이 핑거리스 장갑은 튼튼하고 전투 준비가 된 미학을 불러일으킵니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:14:34.576Z"
+}

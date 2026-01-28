@@ -1,0 +1,63 @@
+{
+  "item_id": "31020047",
+  "name": "PKL Shorts",
+  "metadata": {
+    "item_id": "31020047",
+    "name": "PKL Shorts",
+    "release_date": "2018-11-21",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Legs_U_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_U_02"
+  },
+  "tags": {
+    "description": "These are gray shorts with black camo-patterned leggings underneath. The shorts have the text \"PUBG KOREA LEAGUE 2018\" printed on the side.",
+    "description_ko": "회색 반바지 안에 검은색 카모 패턴 레깅스가 있습니다. 반바지 옆면에는 \"PUBG KOREA LEAGUE 2018\"이라는 텍스트가 인쇄되어 있습니다.",
+    "item_type": "leggings",
+    "color": "gray",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "camouflage",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:52:30.132Z"
+}

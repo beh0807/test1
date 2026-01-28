@@ -1,0 +1,63 @@
+{
+  "item_id": "11020227",
+  "name": "Pretty Pajama Pants",
+  "metadata": {
+    "item_id": "11020227",
+    "name": "Pretty Pajama Pants",
+    "release_date": "2021-04-28",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pajama",
+    "game_item_id": "Item_Legs_Pajama_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Pajama_01"
+  },
+  "tags": {
+    "description": "These are pink bloomers with a soft texture. They feature gathered cuffs with ribbon details at the ankles, giving them a vintage and comfortable appearance.",
+    "description_ko": "부드러운 질감의 핑크색 블루머입니다. 발목 부분에 리본 디테일이 있는 개더 커프가 특징이며 빈티지하면서도 편안한 느낌을 줍니다.",
+    "item_type": "pants",
+    "color": "pink",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "frill",
+      "lace"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:14:42.735Z"
+}

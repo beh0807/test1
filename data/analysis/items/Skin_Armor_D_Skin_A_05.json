@@ -1,0 +1,75 @@
+{
+  "item_id": "12033013",
+  "name": "NAVI PGC 2022 Champion Edition Vest (Level 2)",
+  "metadata": {
+    "item_id": "12033013",
+    "name": "NAVI PGC 2022 Champion Edition Vest (Level 2)",
+    "release_date": "2023-09-06",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PGC Champion",
+    "game_item_id": "Item_Skin_Armor_D_Skin_A_05_C",
+    "category": "EquipSkin",
+    "preview_category": "VEST",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Armor_D_Skin_A_05"
+  },
+  "tags": {
+    "description": "The PUBG body armor is a vibrant and eye-catching vest with various colors and graphics, including purple, green, yellow, blue, and black. It is adorned with patches, logos, and drawings and appears to be designed for combat.",
+    "description_ko": "PUBG 바디 아머는 보라색, 녹색, 노란색, 파란색, 검은색 등 다양한 색상과 그래픽으로 눈길을 사로잡는 조끼입니다. 패치, 로고, 그림으로 장식되어 있으며 전투용으로 디자인된 것으로 보입니다.",
+    "color": "purple",
+    "secondary_colors": [
+      "black",
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "palette": "neon",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "padding",
+      "patch",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "Vest"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "Vest",
+      "from": "item_type",
+      "reason": "not in item_type.Vest"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:42:45.053Z"
+}

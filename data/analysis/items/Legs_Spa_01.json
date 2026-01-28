@@ -1,0 +1,69 @@
+{
+  "item_id": "31020031",
+  "name": "Spa Towel",
+  "metadata": {
+    "item_id": "31020031",
+    "name": "Spa Towel",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Twitch Prime",
+    "game_item_id": "Item_Legs_Spa_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Spa_01"
+  },
+  "tags": {
+    "description": "This is a gray towel skirt with a wrapped design. It appears to be made of a soft fabric and features a subtle logo or graphic print near the bottom.",
+    "description_ko": "랩 디자인의 회색 수건 치마입니다. 부드러운 천으로 만들어졌으며 하단 근처에 미묘한 로고 또는 그래픽 프린트가 있습니다.",
+    "item_type": "skirt",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "wrap"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "wrap",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:51:43.216Z"
+}

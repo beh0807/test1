@@ -1,0 +1,82 @@
+{
+  "item_id": "12033010",
+  "name": "High Pressure Vest (Level 2)",
+  "metadata": {
+    "item_id": "12033010",
+    "name": "High Pressure Vest (Level 2)",
+    "release_date": "2023-04-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2304 SteamPunk",
+    "game_item_id": "Item_Skin_Armor_D_Skin_A_03_C",
+    "category": "EquipSkin",
+    "preview_category": "VEST",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Armor_D_Skin_A_03"
+  },
+  "tags": {
+    "description": "This is a brown leather vest with beige and cream striped pattern on the upper part. It has pouches and straps around the waist, and a zipper closure. The vest appears to be a steampunk or retro-futuristic design.",
+    "description_ko": "이것은 갈색 가죽 조끼로 상단에 베이지색과 크림색 줄무늬 패턴이 있습니다. 허리 주위에 파우치와 스트랩이 있으며 지퍼로 여닫습니다. 이 조끼는 스팀펑크 또는 복고풍 미래지향적인 디자인으로 보입니다.",
+    "color": "brown",
+    "secondary_colors": [
+      "beige",
+      "cream"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "padding",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "Vest"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "Vest",
+      "from": "item_type",
+      "reason": "not in item_type.Vest"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:42:33.958Z"
+}

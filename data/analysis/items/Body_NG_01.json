@@ -1,0 +1,66 @@
+{
+  "item_id": "11010667",
+  "name": "Moonlight Nomad Top",
+  "metadata": {
+    "item_id": "11010667",
+    "name": "Moonlight Nomad Top",
+    "release_date": "2025-08-13",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2508 minority : Survivorpass",
+    "game_item_id": "Item_Body_NG_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_NG_01"
+  },
+  "tags": {
+    "description": "The image features a ruched beige mini skirt with adjustable drawstrings on the sides and a silver necklace with colorful beads and teardrop pendants. The outfit has a modern style and rugged mood.",
+    "description_ko": "이미지는 옆면에 조절 가능한 드로스트링이 있는 주름 장식의 베이지색 미니 스커트와 다채로운 구슬과 눈물방울 펜던트가 달린 은색 목걸이가 특징입니다. 이 옷은 현대적인 스타일과 견고한 분위기를 가지고 있습니다.",
+    "item_type": "dress",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [
+      "necklace"
+    ],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "drawstring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "drawstring",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:00:20.210Z"
+}

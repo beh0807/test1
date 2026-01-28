@@ -1,0 +1,51 @@
+{
+  "item_id": "11010118",
+  "name": "\"\"\"Baby Bear\"\" Face Shirt\"",
+  "metadata": {
+    "item_id": "11010118",
+    "name": "\"\"\"Baby Bear\"\" Face Shirt\"",
+    "release_date": "2019-01-30",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "EAST ERANGEL POLICE CRATE",
+    "game_item_id": "Item_Body_F_09_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_F_09"
+  },
+  "tags": {
+    "description": "This is a short-sleeved beige t-shirt featuring a cartoon dog face print on the front. The cartoon has big blue eyes looking upwards and a tongue sticking out.",
+    "description_ko": "전면에 만화 강아지 얼굴 프린트가 있는 반팔 베이지색 티셔츠입니다. 만화는 위를 올려다보는 큰 파란 눈과 혀를 내밀고 있습니다.",
+    "item_type": "tshirt",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "v-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:36:19.214Z"
+}

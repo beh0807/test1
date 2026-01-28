@@ -1,0 +1,64 @@
+{
+  "item_id": "12031262",
+  "name": "Jelly Filled Donut - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031262",
+    "name": "Jelly Filled Donut - Helmet (Level 3)",
+    "release_date": "2025-09-10",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2509 Donut Debacle : SurvivorPass",
+    "game_item_id": "Item_Skin_Helmet_G_109_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_109"
+  },
+  "tags": {
+    "description": "This is a cartoonish level 3 helmet designed in the style of an ice cream sundae. The helmet is mostly pink with blue drips and colorful sprinkles, resembling the ice cream part of the sundae. A brown waffle cone forms the lower part of the helmet, held together with a black strap and a blue padding for comfort.",
+    "description_ko": "이것은 아이스크림 선데이 스타일로 디자인된 만화 같은 레벨 3 헬멧입니다. 헬멧은 주로 핑크색이며 파란색 물방울과 다채로운 스프링클이 있어 선데이 아이스크림 부분을 연상시킵니다. 갈색 와플콘이 헬멧의 아랫부분을 형성하며, 검은색 스트랩과 편안함을 위한 파란색 패딩으로 고정되어 있습니다.",
+    "item_type": "helmet",
+    "color": "pink",
+    "secondary_colors": [
+      "blue",
+      "brown"
+    ],
+    "palette": "pastel",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:22:39.211Z"
+}

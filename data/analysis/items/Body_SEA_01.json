@@ -1,0 +1,65 @@
+{
+  "item_id": "31010051",
+  "name": "SEA Champ Training T-shirt",
+  "metadata": {
+    "item_id": "31010051",
+    "name": "SEA Champ Training T-shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Body_SEA_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_SEA_01"
+  },
+  "tags": {
+    "description": "This is a dark gray T-shirt with a round neck and short sleeves. It features a camouflage PUBG SEA Championship logo printed on the chest.",
+    "description_ko": "라운드넥과 반소매가 있는 짙은 회색 티셔츠입니다. 가슴에는 위장 무늬의 PUBG SEA 챔피언십 로고가 프린트되어 있습니다.",
+    "item_type": "tshirt",
+    "color": "gray",
+    "secondary_colors": [
+      "brown",
+      "green",
+      "yellow"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:46:32.304Z"
+}

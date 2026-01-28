@@ -1,0 +1,64 @@
+{
+  "item_id": "11080003",
+  "name": "Aviator Goggles",
+  "metadata": {
+    "item_id": "11080003",
+    "name": "Aviator Goggles",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box3",
+    "game_item_id": "Item_Eyes_H_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_H_01"
+  },
+  "tags": {
+    "description": "These are pilot-style goggles featuring a silver-colored frame and a black strap. The lenses are dark, and the overall design evokes a retro or vintage feel, possibly worn or used.",
+    "description_ko": "은색 프레임과 검은색 스트랩이 특징인 파일럿 스타일 고글입니다. 렌즈는 어둡고 전체적인 디자인은 레트로 또는 빈티지한 느낌을 주며, 낡거나 사용감이 있을 수 있습니다.",
+    "item_type": "goggles",
+    "color": "silver",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:00:29.707Z"
+}

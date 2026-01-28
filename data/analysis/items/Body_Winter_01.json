@@ -1,0 +1,73 @@
+{
+  "item_id": "11010491",
+  "name": "Snow Slick Vest",
+  "metadata": {
+    "item_id": "11010491",
+    "name": "Snow Slick Vest",
+    "release_date": "2022-12-06",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survior Pass: Vikendi Reborn",
+    "game_item_id": "Item_Body_Winter_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Winter_01"
+  },
+  "tags": {
+    "description": "This is a formal looking outfit that includes a white long-sleeve shirt with a checkered dark purple vest. The vest has a pocket watch hanging from the side with a chain. The outfit has a vintage look.",
+    "description_ko": "이 옷은 체크무늬 다크 퍼플 조끼가 달린 흰색 긴팔 셔츠를 포함한 격식 있는 스타일입니다. 조끼 옆에는 체인이 달린 회중시계가 걸려 있습니다. 빈티지한 느낌의 의상입니다.",
+    "item_type": "shirt",
+    "color": "purple",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "check",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "formal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [
+      "chain",
+      "tie"
+    ],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:52:29.229Z"
+}

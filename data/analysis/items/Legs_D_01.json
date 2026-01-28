@@ -1,0 +1,59 @@
+{
+  "item_id": "11020004",
+  "name": "Combat Pants (Black)",
+  "metadata": {
+    "item_id": "11020004",
+    "name": "Combat Pants (Black)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box2",
+    "game_item_id": "Item_Legs_D_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_D_01"
+  },
+  "tags": {
+    "description": "Black cargo pants with a brown leather belt. The pants have a regular fit, with cargo pockets on the thighs and knee pads.",
+    "description_ko": "갈색 가죽 벨트가 있는 검정색 카고 바지입니다. 바지는 레귤러 핏이며, 허벅지에 카고 포켓이 있고 무릎 패드가 있습니다.",
+    "item_type": "cargo-pants",
+    "color": "black",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle",
+      "padding",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:01:51.113Z"
+}

@@ -1,0 +1,59 @@
+{
+  "item_id": "11080108",
+  "name": "Briggs the Butler Glasses",
+  "metadata": {
+    "item_id": "11080108",
+    "name": "Briggs the Butler Glasses",
+    "release_date": "2024-12-04",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2412 TacticalMaid : Store",
+    "game_item_id": "Item_Eyes_TacticalButler_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_TacticalButler_01"
+  },
+  "tags": {
+    "description": "A pair of gold-colored monocle glasses with a vintage aesthetic. The design features a single round lens with attached chains.",
+    "description_ko": "빈티지한 미학을 가진 금색 외알 안경입니다. 디자인은 둥근 렌즈 하나와 연결된 체인이 특징입니다.",
+    "item_type": "monocle",
+    "color": "gold",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": null,
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:05:51.095Z"
+}

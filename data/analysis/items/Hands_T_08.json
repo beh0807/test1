@@ -1,0 +1,56 @@
+{
+  "item_id": "11040109",
+  "name": "Natus Vincere Gloves",
+  "metadata": {
+    "item_id": "11040109",
+    "name": "Natus Vincere Gloves",
+    "release_date": "2023-04-12",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2304 PGS",
+    "game_item_id": "Item_Hands_T_08_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_T_08"
+  },
+  "tags": {
+    "description": "The image shows a pair of yellow gloves with black accents and graphics. They feature a 'Born to Win' print with flame designs, several cross-shaped marks, and a black wrist cuff. The gloves appear to be designed for sports or tactical use.",
+    "description_ko": "이미지는 검은색 액센트와 그래픽이 있는 노란색 장갑 한 켤레를 보여줍니다. 'Born to Win' 프린트와 불꽃 디자인, 여러 개의 십자 모양 표시와 검은색 손목 커프스가 특징입니다. 장갑은 스포츠 또는 전술 용도로 설계된 것으로 보입니다.",
+    "item_type": "gloves",
+    "color": "yellow",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:09:29.164Z"
+}

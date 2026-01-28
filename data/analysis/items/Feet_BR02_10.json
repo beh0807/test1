@@ -1,0 +1,57 @@
+{
+  "item_id": "11030191",
+  "name": "One Love Shoes",
+  "metadata": {
+    "item_id": "11030191",
+    "name": "One Love Shoes",
+    "release_date": "2021-03-31",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "hippie",
+    "game_item_id": "Item_Feet_BR02_10_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BR02_10"
+  },
+  "tags": {
+    "description": "A pair of brown leather sneakers with red laces and thick red knit socks. The shoes have a rugged, worn look, suggesting durability and a sense of adventure.",
+    "description_ko": "빨간색 끈과 두꺼운 빨간색 니트 양말이 달린 한 쌍의 갈색 가죽 운동화입니다. 신발은 튼튼하고 낡은 느낌을 주어 내구성과 모험심을 느끼게 합니다.",
+    "item_type": "sneakers",
+    "color": "brown",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit",
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:43:08.196Z"
+}

@@ -1,0 +1,77 @@
+{
+  "item_id": "31020041",
+  "name": "Modern Hanbok Pants",
+  "metadata": {
+    "item_id": "31020041",
+    "name": "Modern Hanbok Pants",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Legs_TG_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_TG_01"
+  },
+  "tags": {
+    "description": "Beige-colored pants with gold wave embroidery on the lower legs and a black belt. The pants appear slightly worn.",
+    "description_ko": "베이지색 바지이며, 하단 다리 부분에 금색 물결 자수가 있고 검은색 벨트가 있습니다. 바지는 약간 낡아 보입니다.",
+    "item_type": "pants",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "embroidery",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:52:12.261Z"
+}

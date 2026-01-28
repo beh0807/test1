@@ -1,0 +1,67 @@
+{
+  "item_id": "12032134",
+  "name": "Summer Hike Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032134",
+    "name": "Summer Hike Backpack (Level 3)",
+    "release_date": "2022-07-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "22 Summer",
+    "game_item_id": "Item_Skin_BackLv3_D_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_D_01"
+  },
+  "tags": {
+    "description": "This is an orange backpack with a black bottom compartment. The word \"SURFING\" is displayed on the front of the bag, and there are multiple straps and buckles present.",
+    "description_ko": "검은색 하단 칸이 있는 오렌지색 백팩입니다. 가방 전면에 \"SURFING\"이라는 단어가 표시되어 있고 여러 개의 스트랩과 버클이 있습니다.",
+    "item_type": "backpack",
+    "color": "orange",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "nylon",
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:31:50.760Z"
+}

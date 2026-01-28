@@ -1,0 +1,66 @@
+{
+  "item_id": "31019906",
+  "name": "Taego Survivor Tee",
+  "metadata": {
+    "item_id": "31019906",
+    "name": "Taego Survivor Tee",
+    "release_date": "2021-07-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Global Event",
+    "game_item_id": "Item_Body_Vneck_04_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Vneck_04"
+  },
+  "tags": {
+    "description": "This is a black v-neck t-shirt with a graphic print on the front. The print features a watchtower, the word \"TAEGO\" in red, and other graphic elements in white and light blue.",
+    "description_ko": "전면에 그래픽 프린트가 있는 검은색 V넥 티셔츠입니다. 프린트에는 망루, 빨간색 \"TAEGO\"라는 단어, 흰색과 하늘색의 기타 그래픽 요소가 있습니다.",
+    "item_type": "tshirt",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "v-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:47:18.032Z"
+}

@@ -1,0 +1,63 @@
+{
+  "item_id": "11030460",
+  "name": "Guardian of the Groove Shoes",
+  "metadata": {
+    "item_id": "11030460",
+    "name": "Guardian of the Groove Shoes",
+    "release_date": "2025-03-12",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2503 SurvivorPass : Spirit Squad",
+    "game_item_id": "Item_Feet_Anubis_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Anubis_02"
+  },
+  "tags": {
+    "description": "The image showcases a pair of brown leather dress shoes. They feature a classic design with lace-up closures and decorative perforations along the edges, complemented by black soles.",
+    "description_ko": "이미지는 갈색 가죽 드레스 슈즈 한 켤레를 보여줍니다. 레이스업 클로저와 가장자리를 따라 장식적인 구멍이 뚫린 클래식한 디자인이 특징이며, 검은색 밑창으로 보완되었습니다.",
+    "item_type": "shoes",
+    "color": "brown",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:59:02.177Z"
+}

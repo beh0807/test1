@@ -1,0 +1,65 @@
+{
+  "item_id": "32031018",
+  "name": "PUBG Creed Backpack (Level 2)",
+  "metadata": {
+    "item_id": "32031018",
+    "name": "PUBG Creed Backpack (Level 2)",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Local Business",
+    "game_item_id": "Item_Skin_BackLv2_D_09_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_D_09"
+  },
+  "tags": {
+    "description": "This is a camouflage patterned backpack, featuring a color scheme of yellow, gray, and black, accented with yellow zippers. The backpack also features the PUBG Battlegrounds logo.",
+    "description_ko": "노란색, 회색, 검은색 위장 무늬가 있는 배낭으로 노란색 지퍼로 포인트를 주었습니다. 배낭에는 PUBG Battlegrounds 로고도 있습니다.",
+    "item_type": "backpack",
+    "color": "yellow",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "camouflage",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "texture",
+      "reason": "not in texture.values (strict)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:17:12.230Z"
+}

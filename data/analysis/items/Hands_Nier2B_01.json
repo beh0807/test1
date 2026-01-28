@@ -1,0 +1,76 @@
+{
+  "item_id": "11040078",
+  "name": "NieR:Automata - 2B's Gloves",
+  "metadata": {
+    "item_id": "11040078",
+    "name": "NieR:Automata - 2B's Gloves",
+    "release_date": "2022-03-16",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "NieR:Automata",
+    "game_item_id": "Item_Hands_Nier2B_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Nier2B_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of long, elegant gloves. The gloves are two-toned, with white sleeves and black gloves, featuring decorative black detailing at the top of the hand.",
+    "description_ko": "이미지는 길고 우아한 한 쌍의 장갑을 보여줍니다. 이 장갑은 흰색 소매와 검은색 장갑으로 투톤이며, 손 윗부분에 장식적인 검은색 디테일이 특징입니다.",
+    "item_type": "gloves",
+    "color": "white",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "refined"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "removed",
+      "value": "null",
+      "from": "feature",
+      "reason": "empty/none value"
+    },
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "refined",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:07:41.733Z"
+}

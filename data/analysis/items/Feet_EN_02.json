@@ -1,0 +1,70 @@
+{
+  "item_id": "31030025",
+  "name": "Sunpetal Boots",
+  "metadata": {
+    "item_id": "31030025",
+    "name": "Sunpetal Boots",
+    "release_date": "2021-09-08",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Viewership",
+    "game_item_id": "Item_Feet_EN_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_EN_02"
+  },
+  "tags": {
+    "description": "These are a pair of brown leather knee-high boots with floral embroidery and silver stud detailing at the top. They have a low heel and a worn texture, giving them a vintage vibe.",
+    "description_ko": "무릎까지 오는 갈색 가죽 부츠 한 켤레로, 플로럴 자수와 상단에 은색 스터드 디테일이 있습니다. 낮은 굽과 낡은 질감으로 빈티지한 느낌을 줍니다.",
+    "item_type": "boots",
+    "color": "brown",
+    "secondary_colors": [
+      "blue",
+      "green",
+      "pink",
+      "red",
+      "silver",
+      "yellow"
+    ],
+    "palette": "midtone",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "embroidery",
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:57:15.291Z"
+}

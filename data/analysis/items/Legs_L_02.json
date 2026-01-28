@@ -1,0 +1,61 @@
+{
+  "item_id": "11020018",
+  "name": "Baggy Pants (Black)",
+  "metadata": {
+    "item_id": "11020018",
+    "name": "Baggy Pants (Black)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box4",
+    "game_item_id": "Item_Legs_L_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_L_02"
+  },
+  "tags": {
+    "description": "These black cargo pants feature a wide fit, multiple straps and buckles on the waistband and sides, and reinforced padding on the knees and lower legs. They have a rugged, survivalist style.",
+    "description_ko": "이 검은색 카고 바지는 넉넉한 핏에 허리 밴드와 옆면에 여러 개의 스트랩과 버클이 있고 무릎과 하단 다리 부분에 강화 패딩이 특징입니다. 험악한 서바이벌 스타일을 가지고 있습니다.",
+    "item_type": "cargo-pants",
+    "color": "black",
+    "secondary_colors": [
+      "beige",
+      "brown"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "built-in-belt",
+      "padding",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:02:32.060Z"
+}

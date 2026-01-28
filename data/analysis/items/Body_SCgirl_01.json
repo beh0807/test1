@@ -1,0 +1,57 @@
+{
+  "item_id": "11010525",
+  "name": "Wretched Rag Doll Vest",
+  "metadata": {
+    "item_id": "11010525",
+    "name": "Wretched Rag Doll Vest",
+    "release_date": "2023-06-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2306 Horror",
+    "game_item_id": "Item_Body_SCgirl_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_SCgirl_01"
+  },
+  "tags": {
+    "description": "This is a short-sleeved blouse with a patchwork vest. It features a beige blouse tied at the waist and a vest with beige, brown, and blue patches, decorated with a stitched red heart on the chest. The arms are covered with fishnet-like sleeves, and silver cuffs complete the edgy look.",
+    "description_ko": "이것은 패치워크 조끼가 달린 반소매 블라우스입니다. 허리에 묶인 베이지색 블라우스와 가슴에 꿰매어진 빨간색 하트 장식이 있는 베이지색, 갈색, 파란색 패치가 특징입니다. 팔은 망사 같은 소매로 덮여 있고 은색 커프가 엣지있는 룩을 완성합니다.",
+    "item_type": "blouse",
+    "color": "beige",
+    "secondary_colors": [
+      "blue",
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": "cropped",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:53:40.541Z"
+}

@@ -1,0 +1,56 @@
+{
+  "item_id": "11060017",
+  "name": "Woven Sun Hat",
+  "metadata": {
+    "item_id": "11060017",
+    "name": "Woven Sun Hat",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "FALL 2018 CRATE",
+    "game_item_id": "Item_Head_M_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_M_01"
+  },
+  "tags": {
+    "description": "This is a beige sun hat with a teal band. The hat has a wide brim and a rounded crown, providing ample sun protection.",
+    "description_ko": "이것은 청록색 띠가 있는 베이지색 햇빛 가리개 모자입니다. 이 모자는 넓은 챙과 둥근 크라운이 있어 충분한 햇빛을 막아줍니다.",
+    "item_type": "hat",
+    "color": "beige",
+    "secondary_colors": [
+      "teal"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "built-in-belt"
+    ],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:37:17.964Z"
+}

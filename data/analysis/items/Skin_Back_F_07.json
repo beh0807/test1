@@ -1,0 +1,75 @@
+{
+  "item_id": "12032053",
+  "name": "Ugly Holiday Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032053",
+    "name": "Ugly Holiday Backpack (Level 2)",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Christmas",
+    "game_item_id": "Item_Skin_Back_F_07_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Back_F_07"
+  },
+  "tags": {
+    "description": "This is a red and white backpack with a unique knit pattern featuring reindeer and Christmas trees. It has green accents and leather straps with brass buckles, giving it a festive and vintage feel.",
+    "description_ko": "독특한 순록과 크리스마스 트리 니트 패턴이 있는 빨간색과 흰색 백팩입니다. 녹색 액센트와 황동 버클이 달린 가죽 스트랩이 있어 축제적이고 빈티지한 느낌을 줍니다.",
+    "item_type": "backpack",
+    "color": "red",
+    "secondary_colors": [
+      "brown",
+      "green",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:27:01.263Z"
+}

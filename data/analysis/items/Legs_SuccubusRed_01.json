@@ -1,0 +1,80 @@
+{
+  "item_id": "11020456",
+  "name": "Heart Huntress Skirt",
+  "metadata": {
+    "item_id": "11020456",
+    "name": "Heart Huntress Skirt",
+    "release_date": "2024-10-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2410 Succubus : Store",
+    "game_item_id": "Item_Legs_SuccubusRed_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_SuccubusRed_01"
+  },
+  "tags": {
+    "description": "This is a short, gothic-style skirt with a black, possibly leather, upper layer and a red underlayer peeking out. It features bat-wing shaped accents on the sides, creating a dark and edgy aesthetic.",
+    "description_ko": "검은색 가죽으로 보이는 윗부분과 붉은색 아랫부분이 살짝 보이는 짧은 고딕 스타일의 스커트입니다. 옆면에는 박쥐 날개 모양의 액센트가 있어 어둡고 엣지있는 미학을 연출합니다.",
+    "item_type": "skirt",
+    "color": "black",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "scary",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "dark"
+    ],
+    "feature": [
+      "bat-wing"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "dark",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "bat-wing",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:27:47.497Z"
+}

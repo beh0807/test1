@@ -1,0 +1,72 @@
+{
+  "item_id": "31050111",
+  "name": "Miss Marine Jacket",
+  "metadata": {
+    "item_id": "31050111",
+    "name": "Miss Marine Jacket",
+    "release_date": "2023-07-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Boosting",
+    "game_item_id": "Item_Jacket_Tweed_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Tweed_01"
+  },
+  "tags": {
+    "description": "This is a blue plaid blazer with a gray collar and gold buttons. The blazer has two front pockets and a badge on the left side of the chest.",
+    "description_ko": "회색 칼라와 금색 버튼이 있는 파란색 격자 무늬 블레이저입니다. 블레이저에는 앞면에 두 개의 주머니가 있고 가슴 왼쪽에는 배지가 있습니다.",
+    "item_type": "blazer",
+    "color": "blue",
+    "secondary_colors": [
+      "gold",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:07:29.535Z"
+}

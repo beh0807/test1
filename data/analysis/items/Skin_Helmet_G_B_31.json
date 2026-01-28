@@ -1,0 +1,55 @@
+{
+  "item_id": "12031110",
+  "name": "Taffy Time - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031110",
+    "name": "Taffy Time - Helmet (Level 3)",
+    "release_date": "2022-02-16",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2022 White Day",
+    "game_item_id": "Item_Skin_Helmet_G_B_31_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_B_31"
+  },
+  "tags": {
+    "description": "A green tactical helmet with a yellow visor frame and pink visor. It has a candy logo and star graphics, exuding a playful, military style.",
+    "description_ko": "노란색 바이저 프레임과 분홍색 바이저가 있는 녹색 전술 헬멧입니다. 사탕 로고와 별 그래픽이 있어 장난기 넘치는 밀리터리 스타일을 풍깁니다.",
+    "item_type": "tactical-helmet",
+    "color": "green",
+    "secondary_colors": [
+      "pink",
+      "yellow"
+    ],
+    "palette": "neon",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:13:41.941Z"
+}

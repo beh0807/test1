@@ -1,0 +1,62 @@
+{
+  "item_id": "31019985",
+  "name": "PUBG Punk Sweater",
+  "metadata": {
+    "item_id": "31019985",
+    "name": "PUBG Punk Sweater",
+    "release_date": "2026-01-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2601 CN",
+    "game_item_id": "Item_Body_Hela_06_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Hela_06"
+  },
+  "tags": {
+    "description": "This is a white cropped sweatshirt from PUBG with red-brown sleeves and a 'PUBG' logo printed on the front. The sweatshirt features a v-neck with black and white stripes, along with small star and diamond-shaped accents.",
+    "description_ko": "이것은 PUBG의 흰색 크롭 스웨트셔츠로, 앞면에 적갈색 소매와 'PUBG' 로고가 프린트되어 있습니다. 스웨트셔츠는 검은색과 흰색 줄무늬가 있는 브이넥과 작은 별과 다이아몬드 모양의 악센트가 특징입니다.",
+    "item_type": "sweatshirt",
+    "color": "white",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "cropped",
+    "neckline": "v-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:50:31.361Z"
+}

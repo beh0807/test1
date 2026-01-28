@@ -1,0 +1,56 @@
+{
+  "item_id": "11010425",
+  "name": "Battle-hardened Legacy Corset",
+  "metadata": {
+    "item_id": "11010425",
+    "name": "Battle-hardened Legacy Corset",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Legacy Reward",
+    "game_item_id": "Item_Body_Legacy_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Legacy_01"
+  },
+  "tags": {
+    "description": "The image showcases a dark brown leather torso piece with a plunging sweetheart neckline featuring a buckle detail. The design includes multiple zippers, buttons, and a pointed hem for a distinctive rugged look.",
+    "description_ko": "이미지는 버클 디테일이 있는 깊은 스위트하트 네크라인이 특징인 다크 브라운 가죽 토르소 조각을 보여줍니다. 디자인에는 독특하고 견고한 외관을 위해 여러 지퍼, 버튼 및 뾰족한 밑단이 포함되어 있습니다.",
+    "item_type": "blouse",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "v-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "button",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:49:40.627Z"
+}

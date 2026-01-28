@@ -1,0 +1,60 @@
+{
+  "item_id": "11010057",
+  "name": "ceh9's Shirt",
+  "metadata": {
+    "item_id": "11010057",
+    "name": "ceh9's Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_ceh9_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_ceh9_01"
+  },
+  "tags": {
+    "description": "This is a dark gray T-shirt with a graphic print of a man wearing a headset on the front. The shirt has a round neckline and short sleeves, suggesting a casual style.",
+    "description_ko": "전면에 헤드셋을 착용한 남성의 그래픽 프린트가 있는 다크 그레이 티셔츠입니다. 셔츠는 라운드 네크라인과 반소매로 캐주얼한 스타일을 연출합니다.",
+    "item_type": "tshirt",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:32:35.142Z"
+}

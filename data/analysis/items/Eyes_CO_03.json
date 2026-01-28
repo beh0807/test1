@@ -1,0 +1,67 @@
+{
+  "item_id": "11080052",
+  "name": "Groovy Glasses",
+  "metadata": {
+    "item_id": "11080052",
+    "name": "Groovy Glasses",
+    "release_date": "2021-03-31",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "hippie",
+    "game_item_id": "Item_Eyes_CO_03_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_CO_03"
+  },
+  "tags": {
+    "description": "Round glasses with light pink lenses and thin, dark brown frames. The style gives off a retro and vintage feel.",
+    "description_ko": "밝은 분홍색 렌즈와 얇고 짙은 갈색 프레임이 있는 둥근 안경입니다. 스타일은 복고풍 및 빈티지한 느낌을 줍니다.",
+    "item_type": "glasses",
+    "color": "pink",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": null,
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:02:56.689Z"
+}

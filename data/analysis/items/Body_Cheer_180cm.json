@@ -1,0 +1,73 @@
+{
+  "item_id": "11010471",
+  "name": "180cm's Sweatshirt",
+  "metadata": {
+    "item_id": "11010471",
+    "name": "180cm's Sweatshirt",
+    "release_date": "2022-08-10",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "CN Streamer",
+    "game_item_id": "Item_Body_Cheer_180cm_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Cheer_180cm"
+  },
+  "tags": {
+    "description": "This is a long-sleeved sweatshirt with a cartoon graphic on the front. It features a light blue base color with a white splash design on the left side and a cute character print holding a star, giving off a cheerful and playful vibe.",
+    "description_ko": "전면에 만화 그래픽이 있는 긴팔 스웨트셔츠입니다. 밝은 파란색 바탕에 왼쪽에 흰색 스플래시 디자인이 있고 별을 들고 있는 귀여운 캐릭터 프린트가 있어 쾌활하고 장난기 넘치는 분위기를 연출합니다.",
+    "item_type": "sweatshirt",
+    "color": "blue",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "cheerful",
+      "playful"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "cheerful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:51:28.913Z"
+}

@@ -1,0 +1,54 @@
+{
+  "item_id": "31050037",
+  "name": "\"PGI 2018 \"\"Oyun Hizmetleri\"\" Hoodie\"",
+  "metadata": {
+    "item_id": "31050037",
+    "name": "\"PGI 2018 \"\"Oyun Hizmetleri\"\" Hoodie\"",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "esports",
+    "comment1": "PGI team",
+    "game_item_id": "Item_Jacket_Hoodie_13_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Hoodie_13"
+  },
+  "tags": {
+    "description": "This is a gray hoodie jacket with a zipper closure. It features a blue and yellow logo on the chest and has a casual style.",
+    "description_ko": "이것은 지퍼 클로저가 있는 회색 후드 재킷입니다. 가슴에 파란색과 노란색 로고가 있고 캐주얼한 스타일이 특징입니다.",
+    "item_type": "jacket",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:02:58.445Z"
+}

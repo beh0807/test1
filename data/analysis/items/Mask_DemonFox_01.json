@@ -1,0 +1,67 @@
+{
+  "item_id": "11070161",
+  "name": "Fox Demon Mask",
+  "metadata": {
+    "item_id": "11070161",
+    "name": "Fox Demon Mask",
+    "release_date": "2025-05-14",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2505 AsianDemon : SurvivorPass",
+    "game_item_id": "Item_Mask_DemonFox_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_DemonFox_01"
+  },
+  "tags": {
+    "description": "This is a white fox mask with purple accents and ribbons. The mask features pointed ears, geometric markings, and a heart-shaped nose.",
+    "description_ko": "보라색 리본과 장식이 있는 흰색 여우 마스크입니다. 뾰족한 귀, 기하학적 무늬, 하트 모양 코가 특징입니다.",
+    "item_type": "mask",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "purple"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "ribbon"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "ribbon",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:59:33.885Z"
+}

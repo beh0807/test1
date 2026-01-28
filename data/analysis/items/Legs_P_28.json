@@ -1,0 +1,61 @@
+{
+  "item_id": "11020484",
+  "name": "Summer Silk Shorts (Olive)",
+  "metadata": {
+    "item_id": "11020484",
+    "name": "Summer Silk Shorts (Olive)",
+    "release_date": "2025-07-09",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2507 Kiss the Sun : SurvivorPass",
+    "game_item_id": "Item_Legs_P_28_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_P_28"
+  },
+  "tags": {
+    "description": "These are a pair of floral print shorts, featuring a pattern of dark purple and white flowers on a faded green background. The shorts have a ribbed waistband and a relaxed fit, giving them a casual look.",
+    "description_ko": "어두운 보라색과 흰색 꽃 패턴이 퇴색된 녹색 배경에 있는 플로럴 프린트 반바지입니다. 늑골이 있는 허리 밴드와 편안한 착용감으로 캐주얼한 느낌을 줍니다.",
+    "item_type": "shorts",
+    "color": "green",
+    "secondary_colors": [
+      "purple",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "floral",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:29:26.423Z"
+}

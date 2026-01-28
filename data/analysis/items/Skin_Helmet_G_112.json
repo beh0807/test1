@@ -1,0 +1,71 @@
+{
+  "item_id": "12031266",
+  "name": "Death to Metal - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031266",
+    "name": "Death to Metal - Helmet (Level 3)",
+    "release_date": "2025-10-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2510 Contender : Workshop",
+    "game_item_id": "Item_Skin_Helmet_G_112_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_112"
+  },
+  "tags": {
+    "description": "This is a silver helmet with a skull mask that covers the lower face and integrated goggles. It has spikes on top and a breathing apparatus made of ribbed tubing attached to the skull mask.",
+    "description_ko": "얼굴 하단을 가리는 해골 마스크와 통합 고글이 있는 은색 헬멧입니다. 상단에 스파이크가 있으며 해골 마스크에 주름진 튜브로 만들어진 호흡 장치가 부착되어 있습니다.",
+    "item_type": "helmet",
+    "color": "silver",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "spikes",
+      "goggles"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "spikes",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "goggles",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:22:53.733Z"
+}

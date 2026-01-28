@@ -1,0 +1,54 @@
+{
+  "item_id": "11020082",
+  "name": "Biker Pants (Blue)",
+  "metadata": {
+    "item_id": "11020082",
+    "name": "Biker Pants (Blue)",
+    "release_date": "2019-03-27",
+    "event_name": "",
+    "collection_name": "ranked",
+    "comment1": "Season 3 Reward",
+    "game_item_id": "Item_Legs_K_04_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_K_04"
+  },
+  "tags": {
+    "description": "These are light blue denim cargo pants with a black belt. They feature multiple cargo pockets and a rugged, worn appearance.",
+    "description_ko": "검은색 벨트가 달린 밝은 파란색 데님 카고 바지입니다. 여러 개의 카고 포켓과 튼튼하고 닳은 듯한 외관이 특징입니다.",
+    "item_type": "cargo-pants",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:06:02.732Z"
+}

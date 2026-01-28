@@ -1,0 +1,74 @@
+{
+  "item_id": "31020050",
+  "name": "NVIDIA Pants",
+  "metadata": {
+    "item_id": "31020050",
+    "name": "NVIDIA Pants",
+    "release_date": "2019-01-30",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Legs_BR01_04_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR01_04"
+  },
+  "tags": {
+    "description": "These are neon green track pants featuring a white stripe down the side. The pants have an elastic waistband and a relaxed fit, suitable for casual wear or athletic activities.",
+    "description_ko": "옆면에 흰색 줄무늬가 있는 네온 그린 트랙 팬츠입니다. 이 바지는 허리 밴드가 고무줄로 되어 있고 편안한 핏을 가지고 있어 캐주얼 복장이나 운동 활동에 적합합니다.",
+    "item_type": "trackpants",
+    "color": "green",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "neon",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:52:39.295Z"
+}

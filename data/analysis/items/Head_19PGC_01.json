@@ -1,0 +1,66 @@
+{
+  "item_id": "11060048",
+  "name": "PGC 2019 Headgear",
+  "metadata": {
+    "item_id": "11060048",
+    "name": "PGC 2019 Headgear",
+    "release_date": "2019-10-23",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PGC 2019",
+    "game_item_id": "Item_Head_19PGC_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_19PGC_01"
+  },
+  "tags": {
+    "description": "The image shows a black baseball cap with an indiscernible red logo, paired with matching black headphones featuring red accents. Underneath the cap and headphones, long, brown dreadlocks are visible, giving the item a distinctive and somewhat unconventional appearance.",
+    "description_ko": "이미지는 알아볼 수 없는 빨간색 로고가 있는 검은색 야구 모자와 빨간색 액센트가 있는 검은색 헤드폰이 짝을 이루고 있습니다. 모자와 헤드폰 아래로 긴 갈색 드레드락이 보여 독특하고 다소 파격적인 외관을 보여줍니다.",
+    "item_type": "cap",
+    "color": "black",
+    "secondary_colors": [
+      "brown",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "headphone"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "headphone",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:38:56.122Z"
+}

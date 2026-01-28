@@ -1,0 +1,68 @@
+{
+  "item_id": "11020242",
+  "name": "CNH's Shorts",
+  "metadata": {
+    "item_id": "11020242",
+    "name": "CNH's Shorts",
+    "release_date": "2021-06-02",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "CNH",
+    "game_item_id": "Item_Legs_CNH_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_CNH_01"
+  },
+  "tags": {
+    "description": "These colorblock shorts feature vertical panels in white, pink, and black. A shield-shaped logo with a wolf's head is displayed on the upper left leg.",
+    "description_ko": "이 컬러블록 반바지는 흰색, 분홍색, 검은색 세로 패널이 특징입니다. 방패 모양의 늑대 머리 로고가 왼쪽 다리 상단에 표시되어 있습니다.",
+    "item_type": "shorts",
+    "color": "pink",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:15:33.490Z"
+}

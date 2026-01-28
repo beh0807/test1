@@ -1,0 +1,56 @@
+{
+  "item_id": "31070026",
+  "name": "Cyber Rabbit Mask",
+  "metadata": {
+    "item_id": "31070026",
+    "name": "Cyber Rabbit Mask",
+    "release_date": "2023-03-15",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "China 6st Event",
+    "game_item_id": "Item_Mask_F_14_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_F_14"
+  },
+  "tags": {
+    "description": "A white PUBG facemask with a black arrow-like symbol on the left side and circuit-like graphic elements near the lower right. It appears to have a sci-fi or tech-inspired design.",
+    "description_ko": "왼쪽에는 검은색 화살표 모양의 기호가 있고 오른쪽 하단에는 회로와 같은 그래픽 요소가 있는 흰색 PUBG 안면 마스크입니다. SF 또는 기술에서 영감을 받은 디자인으로 보입니다.",
+    "item_type": "facemask",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "green"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:14:26.723Z"
+}

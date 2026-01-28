@@ -1,0 +1,58 @@
+{
+  "item_id": "11020345",
+  "name": "Wasted Future Pants",
+  "metadata": {
+    "item_id": "11020345",
+    "name": "Wasted Future Pants",
+    "release_date": "2022-11-09",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2211 Skin Workshop",
+    "game_item_id": "Item_Legs_NoInfection_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_NoInfection_01"
+  },
+  "tags": {
+    "description": "These are a pair of dark gray pants featuring red accents and zipper details around the knees. They include a woven green belt with a buckle.",
+    "description_ko": "무릎 주변에 빨간색 액센트와 지퍼 디테일이 특징인 짙은 회색 바지입니다. 버클이 달린 꼬임 녹색 벨트가 포함되어 있습니다.",
+    "item_type": "pants",
+    "color": "gray",
+    "secondary_colors": [
+      "green",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:21:30.388Z"
+}

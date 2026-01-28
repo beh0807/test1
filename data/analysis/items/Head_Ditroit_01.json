@@ -1,0 +1,50 @@
+{
+  "item_id": "11060093",
+  "name": "Haven Cap (Gray)",
+  "metadata": {
+    "item_id": "11060093",
+    "name": "Haven Cap (Gray)",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Head_Ditroit_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Ditroit_01"
+  },
+  "tags": {
+    "description": "This is a gray cap with a classic design. It appears worn and dirty, giving it a rugged and survivalist look, suitable for a PUBG game.",
+    "description_ko": "클래식한 디자인의 회색 캡입니다. 낡고 더러워진 모습으로 거친 생존주의적인 느낌을 주며, PUBG 게임에 적합합니다.",
+    "item_type": "cap",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:41:21.668Z"
+}

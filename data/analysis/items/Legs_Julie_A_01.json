@@ -1,0 +1,70 @@
+{
+  "item_id": "11020170",
+  "name": "Julie's Pants",
+  "metadata": {
+    "item_id": "11020170",
+    "name": "Julie's Pants",
+    "release_date": "2020-07-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #8",
+    "game_item_id": "Item_Legs_Julie_A_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Julie_A_01"
+  },
+  "tags": {
+    "description": "These are gray cargo pants with a rugged, tactical appearance, featuring multiple straps, pouches, and holsters attached to the thighs and waist. The pants are cropped at the ankles and have a worn or dirty texture, suggesting a combat or survival style.",
+    "description_ko": "이것은 거친 전술적 외관을 가진 회색 카고 바지로, 허벅지와 허리에 여러 개의 스트랩, 파우치 및 홀스터가 부착되어 있습니다. 바지는 발목에서 잘리고 전투 또는 생존 스타일을 암시하는 닳거나 더러워진 질감을 가지고 있습니다.",
+    "item_type": "cargo-pants",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "built-in-belt",
+      "pocket",
+      "roll-up",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:11:24.070Z"
+}

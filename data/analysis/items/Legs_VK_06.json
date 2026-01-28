@@ -1,0 +1,64 @@
+{
+  "item_id": "11020239",
+  "name": "Sheepover Pajama Shorts",
+  "metadata": {
+    "item_id": "11020239",
+    "name": "Sheepover Pajama Shorts",
+    "release_date": "2021-04-28",
+    "event_name": "store_valuepack",
+    "collection_name": "",
+    "comment1": "Pajama",
+    "game_item_id": "Item_Legs_VK_06_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_VK_06"
+  },
+  "tags": {
+    "description": "The image showcases a pair of pink and white striped shorts. A gray plush bear with a red bow is sewn into the front, adding a playful touch to the design.",
+    "description_ko": "이미지는 분홍색과 흰색 줄무늬 반바지를 보여줍니다. 빨간색 리본이 달린 회색 봉제 곰이 앞면에 바느질되어 디자인에 장난스러운 느낌을 더합니다.",
+    "item_type": "shorts",
+    "color": "pink",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "bow"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "bow",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:15:23.199Z"
+}

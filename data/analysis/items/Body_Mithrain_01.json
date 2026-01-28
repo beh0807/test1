@@ -1,0 +1,55 @@
+{
+  "item_id": "11010176",
+  "name": "Mithrain's Shirt",
+  "metadata": {
+    "item_id": "11010176",
+    "name": "Mithrain's Shirt",
+    "release_date": "2019-09-25",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_Mithrain_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Mithrain_01"
+  },
+  "tags": {
+    "description": "This is a black short-sleeved t-shirt with red accents on the sleeves and hem. It features a stylized, dripping red logo on the chest resembling a bat-like symbol. The shirt appears worn with a bloody effect, giving it a horror or edgy style.",
+    "description_ko": "이것은 소매와 밑단에 빨간색 액센트가 있는 검은색 반소매 티셔츠입니다. 가슴에는 박쥐 모양을 연상시키는 스타일화된 붉은색 로고가 특징입니다. 셔츠는 낡고 피투성이 효과가 있어 공포나 엣지있는 스타일을 연출합니다.",
+    "item_type": "tshirt",
+    "color": "black",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "bloody",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:39:53.406Z"
+}

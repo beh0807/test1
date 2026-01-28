@@ -1,0 +1,56 @@
+{
+  "item_id": "31020096",
+  "name": "Happy 7th Anniversary Skirt",
+  "metadata": {
+    "item_id": "31020096",
+    "name": "Happy 7th Anniversary Skirt",
+    "release_date": "2024-03-13",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "2403 7th Anniversary : OES",
+    "game_item_id": "Item_Legs_7th_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_7th_01"
+  },
+  "tags": {
+    "description": "This is a mini skirt with a pleated design, primarily white with black and yellow accents near the waistband. It has a leather-like appearance and features prominent zippers running down the front.",
+    "description_ko": "주름 디자인의 미니 스커트로, 주로 흰색이며 허리 밴드 근처에 검은색과 노란색 악센트가 있습니다. 가죽과 같은 외관을 가지고 있으며 앞면에 지퍼가 달려 있습니다.",
+    "item_type": "skirt",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:55:20.433Z"
+}

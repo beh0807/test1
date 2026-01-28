@@ -1,0 +1,62 @@
+{
+  "item_id": "31060027",
+  "name": "PUBG 5th Anniversary Hat",
+  "metadata": {
+    "item_id": "31060027",
+    "name": "PUBG 5th Anniversary Hat",
+    "release_date": "2022-03-16",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "5th OES",
+    "game_item_id": "Item_Head_Maya_03_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Maya_03"
+  },
+  "tags": {
+    "description": "This is a black bucket hat featuring a repeated pattern and a golden \"5th Anniversary\" emblem on the front. It has a casual and stylish appearance.",
+    "description_ko": "이것은 반복적인 패턴과 앞면에 금색 \"5주년\" 엠블럼이 특징인 검은색 버킷 햇입니다. 캐주얼하고 스타일리시한 외관을 가지고 있습니다.",
+    "item_type": "hat",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:11:25.295Z"
+}

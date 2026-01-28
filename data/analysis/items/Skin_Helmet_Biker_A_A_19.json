@@ -1,0 +1,67 @@
+{
+  "item_id": "12031078",
+  "name": "Blood Hound - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031078",
+    "name": "Blood Hound - Helmet (Level 1)",
+    "release_date": "2021-06-02",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Vigilantes",
+    "game_item_id": "Item_Skin_Helmet_Biker_A_A_19_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_A_A_19"
+  },
+  "tags": {
+    "description": "This is a vintage-style motorcycle helmet, primarily black with checkered and other graphic elements. It features brown leather padding and straps for a retro aesthetic, appearing worn.",
+    "description_ko": "빈티지 스타일의 오토바이 헬멧으로, 주로 검은색이며 체크 무늬와 다른 그래픽 요소가 있습니다. 갈색 가죽 패딩과 스트랩이 특징이며 복고풍의 미학을 가지고 있고, 마모된 듯한 모습입니다.",
+    "item_type": "motorcycle-helmet",
+    "color": "black",
+    "secondary_colors": [
+      "brown",
+      "red",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:11:50.537Z"
+}

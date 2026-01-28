@@ -1,0 +1,61 @@
+{
+  "item_id": "11020196",
+  "name": "Duncan's Infiltrator Pants",
+  "metadata": {
+    "item_id": "11020196",
+    "name": "Duncan's Infiltrator Pants",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Legs_DuncanM_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_DuncanM_02"
+  },
+  "tags": {
+    "description": "These are black tactical cargo pants with multiple pockets, straps, and knee pads. They have a rugged and military-inspired style, appearing worn and suitable for combat.",
+    "description_ko": "여러 개의 포켓, 스트랩, 무릎 패드가 있는 검은색 전술 카고 바지입니다. 험준하고 군사적인 스타일이며 닳아 보이고 전투에 적합합니다.",
+    "item_type": "cargo-pants",
+    "color": "black",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "belt",
+      "buckle",
+      "built-in-belt",
+      "padding",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:12:51.365Z"
+}

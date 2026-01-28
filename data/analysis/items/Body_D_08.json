@@ -1,0 +1,74 @@
+{
+  "item_id": "11010130",
+  "name": "Floral Print Shirt",
+  "metadata": {
+    "item_id": "11010130",
+    "name": "Floral Print Shirt",
+    "release_date": "2019-03-27",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS WILD CARD",
+    "game_item_id": "Item_Body_D_08_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_D_08"
+  },
+  "tags": {
+    "description": "This is a long-sleeved shirt featuring a white base with a floral pattern of red roses and green leaves. The shirt has a collar, button-down closure, and roll-up sleeves with a brown belt-like strap, giving it a casual and retro appearance.",
+    "description_ko": "흰색 바탕에 붉은 장미와 녹색 잎사귀가 있는 플로럴 패턴이 특징인 긴팔 셔츠입니다. 셔츠는 칼라, 버튼다운 클로저, 갈색 벨트 모양 스트랩이 있는 롤업 슬리브가 있어 캐주얼하고 복고풍의 느낌을 줍니다.",
+    "item_type": "shirt",
+    "color": "white",
+    "secondary_colors": [
+      "beige",
+      "green",
+      "red"
+    ],
+    "palette": "muted",
+    "pattern": "floral",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "button",
+      "pocket",
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:37:01.941Z"
+}

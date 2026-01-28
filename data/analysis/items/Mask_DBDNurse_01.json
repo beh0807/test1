@@ -1,0 +1,51 @@
+{
+  "item_id": "11070112",
+  "name": "\"Dead by Daylight \"\"The Nurse\"\" Mask\"",
+  "metadata": {
+    "item_id": "11070112",
+    "name": "\"Dead by Daylight \"\"The Nurse\"\" Mask\"",
+    "release_date": "2022-10-12",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration DEAD BY DAYLIGHT",
+    "game_item_id": "Item_Mask_DBDNurse_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_DBDNurse_01"
+  },
+  "tags": {
+    "description": "This is a coarse burlap mask, completely covering the head and neck with folds and frills, giving off a rustic horror vibe. Its dark, muted tones suggest a worn and weathered look.",
+    "description_ko": "머리 전체와 목을 주름과 장식으로 완전히 가린 거친 삼베 마스크로, 투박한 공포 분위기를 자아냅니다. 어둡고 차분한 색조는 낡고 풍화된 모습을 보여줍니다.",
+    "item_type": "mask",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "medieval",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "frill"
+    ],
+    "accessory": [],
+    "mood": [
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:56:46.591Z"
+}

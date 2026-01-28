@@ -1,0 +1,58 @@
+{
+  "item_id": "11030153",
+  "name": "PCS3 Suntouched Boots",
+  "metadata": {
+    "item_id": "11030153",
+    "name": "PCS3 Suntouched Boots",
+    "release_date": "2020-10-21",
+    "event_name": "store",
+    "collection_name": "esports",
+    "comment1": "PCS 3",
+    "game_item_id": "Item_Feet_FBRScout_20PCS_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_FBRScout_20PCS"
+  },
+  "tags": {
+    "description": "A pair of tall, combat-style boots colored in black and orange. They have a black sole, a gray sock-like insert, and bright orange laces, giving them a rugged and utilitarian appearance.",
+    "description_ko": "검은색과 주황색의 키가 큰 전투 스타일 부츠 한 켤레입니다. 검은색 밑창, 회색 양말 같은 삽입물, 밝은 주황색 끈이 있어 튼튼하고 실용적인 외관을 제공합니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "orange"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:40:52.318Z"
+}

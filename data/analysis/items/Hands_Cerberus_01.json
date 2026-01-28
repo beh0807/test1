@@ -1,0 +1,56 @@
+{
+  "item_id": "11040167",
+  "name": "Cerberus' Gloves",
+  "metadata": {
+    "item_id": "11040167",
+    "name": "Cerberus' Gloves",
+    "release_date": "2025-01-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2501 Spring Fest : Workshop",
+    "game_item_id": "Item_Hands_Cerberus_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Cerberus_01"
+  },
+  "tags": {
+    "description": "These are a pair of brown leather fingerless gloves with a punk style. One glove has horizontal bands around the wrist area, while the other features buckles, studs, and a small chain detail.",
+    "description_ko": "펑크 스타일의 갈색 가죽 핑거리스 장갑 한 쌍입니다. 한쪽 장갑은 손목 부분에 가로 밴드가 있고, 다른 쪽 장갑은 버클, 스터드, 작은 체인 디테일이 특징입니다.",
+    "item_type": "gloves",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "rivet"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:12:52.284Z"
+}

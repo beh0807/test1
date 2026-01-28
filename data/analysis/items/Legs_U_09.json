@@ -1,0 +1,55 @@
+{
+  "item_id": "11020238",
+  "name": "Silky Smooth Pajama Pants (Blue)",
+  "metadata": {
+    "item_id": "11020238",
+    "name": "Silky Smooth Pajama Pants (Blue)",
+    "release_date": "2021-04-28",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pajama",
+    "game_item_id": "Item_Legs_U_09_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_U_09"
+  },
+  "tags": {
+    "description": "Teal-colored satin shorts with a scalloped black lace trim along the hem. The shorts appear to be new and are styled in a retro fashion.",
+    "description_ko": "헴라인을 따라 물결 모양의 검은색 레이스 트림이 있는 청록색 새틴 반바지입니다. 이 반바지는 새것처럼 보이며 복고풍으로 스타일링되어 있습니다.",
+    "item_type": "shorts",
+    "color": "teal",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "satin"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:15:19.798Z"
+}

@@ -1,0 +1,60 @@
+{
+  "item_id": "11010585",
+  "name": "Malware Detected Jacket",
+  "metadata": {
+    "item_id": "11010585",
+    "name": "Malware Detected Jacket",
+    "release_date": "2024-05-14",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Off the Grid",
+    "game_item_id": "Item_Body_Xrider_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Xrider_01"
+  },
+  "tags": {
+    "description": "This is a gray short-sleeve jacket with a red inner lining, featuring a sci-fi style armor-like chest piece. The jacket has button details and a unique layered design.",
+    "description_ko": "빨간색 안감이 있는 회색 반소매 재킷으로, 공상 과학 스타일의 갑옷 같은 가슴 부분이 특징입니다. 이 재킷은 단추 디테일과 독특한 레이어드 디자인이 특징입니다.",
+    "item_type": "shirt",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "button",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:57:22.212Z"
+}

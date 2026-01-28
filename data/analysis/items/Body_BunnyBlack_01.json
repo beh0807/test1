@@ -1,0 +1,70 @@
+{
+  "item_id": "11010542",
+  "name": "Bunny Bandit Top",
+  "metadata": {
+    "item_id": "11010542",
+    "name": "Bunny Bandit Top",
+    "release_date": "2023-09-06",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "23 Thanksgiving Day",
+    "game_item_id": "Item_Body_BunnyBlack_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_BunnyBlack_01"
+  },
+  "tags": {
+    "description": "This is a black cropped top with a white collar and black tie, giving the impression of a formal shirt. The bottom part of the top is brown.",
+    "description_ko": "검은색 크롭 탑으로 흰색 칼라와 검은색 타이가 있어 포멀한 셔츠의 인상을 줍니다. 상의의 하단 부분은 갈색입니다.",
+    "item_type": "blouse",
+    "color": "black",
+    "secondary_colors": [
+      "brown",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "sleeveless",
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "goth",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:54:24.282Z"
+}

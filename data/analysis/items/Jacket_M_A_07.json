@@ -1,0 +1,71 @@
+{
+  "item_id": "31050102",
+  "name": "Serpent's Garden Jacket",
+  "metadata": {
+    "item_id": "31050102",
+    "name": "Serpent's Garden Jacket",
+    "release_date": "2022-09-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2209 OES",
+    "game_item_id": "Item_Jacket_M_A_07_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_M_A_07"
+  },
+  "tags": {
+    "description": "This is a green varsity jacket with white sleeves. It features a red rose and snake embroidery on the chest, white striped trim on the collar, cuffs, and hem, and a snap-button front closure.",
+    "description_ko": "흰색 소매가 있는 녹색 야구 점퍼입니다. 가슴에 붉은 장미와 뱀 자수, 칼라, 커프스, 밑단에 흰색 줄무늬 트림, 스냅 버튼 앞면 여밈이 특징입니다.",
+    "item_type": "jacket",
+    "color": "green",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "embroidery",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:07:00.349Z"
+}

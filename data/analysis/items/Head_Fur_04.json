@@ -1,0 +1,51 @@
+{
+  "item_id": "11060089",
+  "name": "Moobanka (Black)",
+  "metadata": {
+    "item_id": "11060089",
+    "name": "Moobanka (Black)",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "NewYear",
+    "game_item_id": "Item_Head_Fur_04_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Fur_04"
+  },
+  "tags": {
+    "description": "A fluffy beret with a black and white cow print pattern, giving it a soft and plush appearance.",
+    "description_ko": "검정색과 흰색 소 무늬 패턴이 있는 푹신한 베레모로 부드럽고 봉제 인형 같은 느낌을 줍니다.",
+    "item_type": "beret",
+    "color": "white",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:41:08.674Z"
+}

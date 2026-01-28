@@ -1,0 +1,85 @@
+{
+  "item_id": "11030319",
+  "name": "Toymaker Clogs",
+  "metadata": {
+    "item_id": "11030319",
+    "name": "Toymaker Clogs",
+    "release_date": "2022-12-06",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survior Pass: Vikendi Reborn",
+    "game_item_id": "Item_Feet_Puppet_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Puppet_02"
+  },
+  "tags": {
+    "description": "The image showcases a pair of beige clogs paired with gray ribbed socks. The clogs feature a thick wooden sole accented with nail-head trim, a rounded upper, and a wide strap with a buckle closure. The socks are pulled up to mid-calf, creating a comfortable and casual footwear ensemble.",
+    "description_ko": "이미지는 회색 골지 양말과 함께 짝을 이루는 베이지색 클로그 한 켤레를 보여줍니다. 클로그는 네일 헤드 트림으로 강조된 두꺼운 나무 밑창, 둥근 갑피, 버클 잠금 장치가 있는 넓은 스트랩이 특징입니다. 양말은 종아리 중간까지 올려 편안하고 캐주얼한 신발 앙상블을 연출합니다.",
+    "item_type": "shoes",
+    "color": "beige",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "fit",
+      "reason": "not in fit.values (strict)"
+    },
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "neckline",
+      "reason": "not in neckline.values (strict)"
+    },
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "sleeve",
+      "reason": "not in sleeve.values (strict)"
+    },
+    {
+      "action": "discarded",
+      "value": "wood",
+      "from": "material",
+      "reason": "not in material.values (strict)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:50:38.702Z"
+}

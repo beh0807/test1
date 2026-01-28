@@ -1,0 +1,52 @@
+{
+  "item_id": "11010157",
+  "name": "Born to be Wild T-shirt",
+  "metadata": {
+    "item_id": "11010157",
+    "name": "Born to be Wild T-shirt",
+    "release_date": "2019-07-24",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #4",
+    "game_item_id": "Item_Body_Half_12_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Half_12"
+  },
+  "tags": {
+    "description": "This is a gray t-shirt with 'Born To Be Wild' graphic text on the chest and tiger stripe patterns on the bottom half. It has short sleeves and a round neck, designed in a casual style.",
+    "description_ko": "가슴에 'Born To Be Wild' 그래픽 텍스트와 하단부에 호랑이 줄무늬 패턴이 있는 회색 티셔츠입니다. 반소매와 라운드넥을 가지고 있으며 캐주얼한 스타일로 디자인되었습니다.",
+    "item_type": "tshirt",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:38:40.069Z"
+}

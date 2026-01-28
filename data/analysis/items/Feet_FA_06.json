@@ -1,0 +1,69 @@
+{
+  "item_id": "11030258",
+  "name": "Pom Pom Slips",
+  "metadata": {
+    "item_id": "11030258",
+    "name": "Pom Pom Slips",
+    "release_date": "2021-12-01",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Christmas 2021",
+    "game_item_id": "Item_Feet_FA_06_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_FA_06"
+  },
+  "tags": {
+    "description": "A pair of gray flat shoes with a fluffy pom-pom on the front. The shoes have a low heel and appear to be made of suede or a similar textured material.",
+    "description_ko": "앞면에 푹신한 폼폼이 달린 회색 플랫 슈즈 한 켤레입니다. 신발은 굽이 낮고 스웨이드 또는 이와 유사한 질감의 소재로 만들어진 것으로 보입니다.",
+    "item_type": "shoes",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "suede"
+    ],
+    "texture": "fluffy",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "pom-pom"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "proposed",
+      "value": "pom-pom",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:47:03.660Z"
+}

@@ -1,0 +1,57 @@
+{
+  "item_id": "11010193",
+  "name": "Quick & Angry Top",
+  "metadata": {
+    "item_id": "11010193",
+    "name": "Quick & Angry Top",
+    "release_date": "2019-10-23",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #5",
+    "game_item_id": "Item_Body_Devon_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Devon_01"
+  },
+  "tags": {
+    "description": "This is a pink crop top with white splotches, a thin gray lining at the top, and a blue denim-like frilly bottom layer. The straps are gray and criss-cross in the back.",
+    "description_ko": "흰색 반점이 있는 핑크색 크롭탑으로, 상단에 얇은 회색 안감이 있고, 파란색 데님 스타일의 프릴 밑단 레이어가 있습니다. 스트랩은 회색이며 뒤에서 엇갈립니다.",
+    "item_type": "tanktop",
+    "color": "pink",
+    "secondary_colors": [
+      "blue",
+      "gray",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "cropped",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "denim",
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:40:42.385Z"
+}

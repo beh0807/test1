@@ -1,0 +1,51 @@
+{
+  "item_id": "11060209",
+  "name": "Lamborghini Legends Cap",
+  "metadata": {
+    "item_id": "11060209",
+    "name": "Lamborghini Legends Cap",
+    "release_date": "2024-07-10",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "2407 Lamborghini : Workshop",
+    "game_item_id": "Item_Head_C_29_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_C_29"
+  },
+  "tags": {
+    "description": "This is a black cap with a Lamborghini logo patch on the front. The cap has a curved brim and a slightly distressed look, giving it a worn appearance.",
+    "description_ko": "전면에 람보르기니 로고 패치가 있는 검은색 모자입니다. 모자는 챙이 굽어 있고 약간 디스트레스드한 느낌이 있어 낡은 느낌을 줍니다.",
+    "item_type": "cap",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:47:06.805Z"
+}

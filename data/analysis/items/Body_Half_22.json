@@ -1,0 +1,61 @@
+{
+  "item_id": "31019904",
+  "name": "Black Cat Club Shirt",
+  "metadata": {
+    "item_id": "31019904",
+    "name": "Black Cat Club Shirt",
+    "release_date": "2020-08-19",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Black Cat Club",
+    "game_item_id": "Item_Body_Half_22_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Half_22"
+  },
+  "tags": {
+    "description": "A gray fitted t-shirt with a graphic print on the front featuring the words \"Ashley's BLACK CAT CLUB\" above a black cat with menacing red eyes and an open mouth, creating an edgy and slightly spooky vibe.",
+    "description_ko": "회색 슬림핏 티셔츠로, 앞면에는 \"Ashley's BLACK CAT CLUB\"이라는 문구와 붉은 눈과 벌린 입을 가진 검은 고양이 그래픽 프린트가 있어 엣지있고 약간 으스스한 분위기를 연출합니다.",
+    "item_type": "tshirt",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "scary",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:47:11.107Z"
+}

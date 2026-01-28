@@ -1,0 +1,52 @@
+{
+  "item_id": "11080068",
+  "name": "NEO's Eye Mask",
+  "metadata": {
+    "item_id": "11080068",
+    "name": "NEO's Eye Mask",
+    "release_date": "2021-12-01",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "KAKAO FRIENDS",
+    "game_item_id": "Item_Eyes_Blinder_06_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Blinder_06"
+  },
+  "tags": {
+    "description": "Blue sleep mask with a cartoon cat face design, featuring expressive eyes, a white nose, and pink cheek accents. The mask has a textured fabric and an elastic strap for a comfortable fit.",
+    "description_ko": "만화 고양이 얼굴 디자인이 돋보이는 파란색 수면 마스크로, 표정이 풍부한 눈, 흰색 코, 분홍색 뺨 악센트가 특징입니다. 마스크는 질감이 있는 원단과 편안한 착용감을 위한 탄성 스트랩이 있습니다.",
+    "item_type": "goggles",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:03:45.202Z"
+}

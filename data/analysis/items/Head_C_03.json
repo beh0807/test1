@@ -1,0 +1,71 @@
+{
+  "item_id": "11060005",
+  "name": "Vintage Baseball Cap (Red/Black)",
+  "metadata": {
+    "item_id": "11060005",
+    "name": "Vintage Baseball Cap (Red/Black)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box2",
+    "game_item_id": "Item_Head_C_03_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_C_03"
+  },
+  "tags": {
+    "description": "This is a worn, two-toned baseball cap with a black crown and a red brim. It features a stylized white 'S' logo on the front, and the brim appears distressed with fraying and wear.",
+    "description_ko": "낡은 느낌의 투톤 야구 모자로 검은색 크라운과 빨간색 챙이 있습니다. 앞면에는 스타일리시한 흰색 'S' 로고가 있으며, 챙은 가장자리가 해어지고 마모된 듯한 디스트레스드 스타일입니다.",
+    "item_type": "cap",
+    "color": "black",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "distressed"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:36:43.186Z"
+}

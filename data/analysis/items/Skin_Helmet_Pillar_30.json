@@ -1,0 +1,55 @@
+{
+  "item_id": "12031224",
+  "name": "Mr. Fix It Hard Hat - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031224",
+    "name": "Mr. Fix It Hard Hat - Helmet (Level 2)",
+    "release_date": "2025-06-11",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2506 Service : Store",
+    "game_item_id": "Item_Skin_Helmet_Pillar_30_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Pillar_30"
+  },
+  "tags": {
+    "description": "The helmet is a half-covered type, featuring a bold colorblock design with orange on the front and black on the back. It has graphic letter details and is in worn condition.",
+    "description_ko": "헬멧은 절반 덮개형으로, 앞면은 주황색, 뒷면은 검은색으로 대담한 컬러블록 디자인이 특징입니다. 그래픽 레터 디테일이 있으며 마모된 상태입니다.",
+    "item_type": "helmet",
+    "color": "orange",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:20:22.580Z"
+}

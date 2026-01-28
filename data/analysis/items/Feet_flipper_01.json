@@ -1,0 +1,52 @@
+{
+  "item_id": "11030126",
+  "name": "Retro Fern Flippers",
+  "metadata": {
+    "item_id": "11030126",
+    "name": "Retro Fern Flippers",
+    "release_date": "2020-06-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer Set",
+    "game_item_id": "Item_Feet_flipper_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_flipper_01"
+  },
+  "tags": {
+    "description": "This is a pair of full foot red-bladed dive fins with black rubber foot pockets. These fins appear durable and functional, suitable for underwater movement.",
+    "description_ko": "검정색 고무 발 주머니가 달린 풀풋 레드 블레이드 다이브 핀 한 쌍입니다. 이 핀은 내구성이 뛰어나고 기능적으로 보이며 수중 이동에 적합합니다.",
+    "item_type": "shoes",
+    "color": "red",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:39:18.820Z"
+}

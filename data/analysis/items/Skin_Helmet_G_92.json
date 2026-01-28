@@ -1,0 +1,65 @@
+{
+  "item_id": "12031239",
+  "name": "PNC 2025 012 - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031239",
+    "name": "PNC 2025 012 - Helmet (Level 3)",
+    "release_date": "2025-07-09",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2507 PNC : Pick'em",
+    "game_item_id": "Item_Skin_Helmet_G_92_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_92"
+  },
+  "tags": {
+    "description": "This is a white combat helmet with red stripes on top and a dark visor. It has \"PNC 2025\" printed on the front and a logo on the side, conveying a sense of protection and competition.",
+    "description_ko": "이것은 상단에 빨간색 줄무늬가 있고 어두운 바이저가 달린 흰색 전투 헬멧입니다. 전면에 \"PNC 2025\"가 인쇄되어 있고 측면에 로고가 있어 보호 및 경쟁 의식을 전달합니다.",
+    "item_type": "combat-helmet",
+    "color": "white",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:21:15.286Z"
+}

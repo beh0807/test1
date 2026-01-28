@@ -1,0 +1,58 @@
+{
+  "item_id": "12031220",
+  "name": "Painless and Stainless - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031220",
+    "name": "Painless and Stainless - Helmet (Level 3)",
+    "release_date": "2025-04-09",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2504 Contender : Workshop",
+    "game_item_id": "Item_Skin_Helmet_G_78_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_78"
+  },
+  "tags": {
+    "description": "The image showcases a black level 3 PUBG helmet with red devil horns and a matching red faceguard. A silver visor and a red \"J\" logo accent the helmet's edgy design.",
+    "description_ko": "이미지는 빨간색 악마 뿔과 빨간색 안면 보호대가 있는 검은색 레벨 3 PUBG 헬멧을 보여줍니다. 은색 바이저와 빨간색 \"J\" 로고가 헬멧의 엣지있는 디자인을 강조합니다.",
+    "item_type": "combat-helmet",
+    "color": "black",
+    "secondary_colors": [
+      "red",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:20:08.866Z"
+}

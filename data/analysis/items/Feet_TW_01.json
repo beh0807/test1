@@ -1,0 +1,58 @@
+{
+  "item_id": "31030006",
+  "name": "Twitch Prime Boots",
+  "metadata": {
+    "item_id": "31030006",
+    "name": "Twitch Prime Boots",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Feet_TW_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_TW_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of black, leather boots with a matte texture. They feature a side zipper and a buckle strap. The heel of the boot is branded with the word 'Twitch', and the Twitch logo is visible on the side of the boot.",
+    "description_ko": "이미지는 무광택 질감의 검은색 가죽 부츠 한 켤레를 보여줍니다. 옆면에 지퍼와 버클 스트랩이 특징입니다. 부츠의 뒤꿈치에는 'Twitch'라는 단어가 표시되어 있고, 부츠 측면에는 Twitch 로고가 보입니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:56:21.842Z"
+}

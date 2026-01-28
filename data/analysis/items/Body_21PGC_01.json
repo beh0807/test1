@@ -1,0 +1,72 @@
+{
+  "item_id": "11010410",
+  "name": "PGC 2021 Giltslate Contagion Shirt",
+  "metadata": {
+    "item_id": "11010410",
+    "name": "PGC 2021 Giltslate Contagion Shirt",
+    "release_date": "2021-11-03",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PGC 2021",
+    "game_item_id": "Item_Body_21PGC_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_21PGC_01"
+  },
+  "tags": {
+    "description": "This is a long-sleeved, black shirt with a gold patterned tie. It features decorative silver designs on the sleeves, adding a touch of flair to the formal attire.",
+    "description_ko": "황금색 패턴 넥타이가 달린 긴팔 검정 셔츠입니다. 소매에 장식적인 은색 디자인이 특징이며, 격식있는 복장에 세련미를 더합니다.",
+    "item_type": "shirt",
+    "color": "black",
+    "secondary_colors": [
+      "gold",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "modern",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:49:12.391Z"
+}

@@ -1,0 +1,63 @@
+{
+  "item_id": "11050071",
+  "name": "Sacriel's Hoodie",
+  "metadata": {
+    "item_id": "11050071",
+    "name": "Sacriel's Hoodie",
+    "release_date": "2019-05-22",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Jacket_Sacriel_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Sacriel_01"
+  },
+  "tags": {
+    "description": "A gray short-sleeve hooded jacket with a zipper and a unique dark gray graphic on the front. The jacket has dark gray accents along the shoulders and sleeves.",
+    "description_ko": "지퍼가 달린 회색 반팔 후드 재킷으로, 앞면에 독특한 진한 회색 그래픽이 있습니다. 재킷에는 어깨와 소매를 따라 진한 회색 액센트가 있습니다.",
+    "item_type": "jacket",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:19:14.366Z"
+}

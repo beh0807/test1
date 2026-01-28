@@ -1,0 +1,79 @@
+{
+  "item_id": "11060124",
+  "name": "Blinged-out Hat with Headphones (Gold)",
+  "metadata": {
+    "item_id": "11060124",
+    "name": "Blinged-out Hat with Headphones (Gold)",
+    "release_date": "2021-09-08",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Club DJ",
+    "game_item_id": "Item_Head_C_17_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_C_17"
+  },
+  "tags": {
+    "description": "This is a stylish cap with a flat brim, featuring a gold sequin-covered front and black sides. A pair of black and gold headphones are attached to the cap, adding to its unique look.",
+    "description_ko": "평평한 챙이 있는 스타일리시한 모자로, 금색 스팽글로 덮인 앞면과 검은색 옆면이 특징입니다. 독특한 외관을 더하는 검은색과 금색 헤드폰 한 쌍이 모자에 부착되어 있습니다.",
+    "item_type": "cap",
+    "color": "gold",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "glossy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "unique"
+    ],
+    "accessory": [
+      "headphones"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "modern",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "proposed",
+      "value": "unique",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "headphones",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:43:04.072Z"
+}

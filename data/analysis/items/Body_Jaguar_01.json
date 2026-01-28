@@ -1,0 +1,61 @@
+{
+  "item_id": "11010466",
+  "name": "Desert Grifter Top",
+  "metadata": {
+    "item_id": "11010466",
+    "name": "Desert Grifter Top",
+    "release_date": "2022-07-13",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Deston Pass",
+    "game_item_id": "Item_Body_Jaguar_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Jaguar_01"
+  },
+  "tags": {
+    "description": "A brown and black sports bra with a giraffe print, adorned with a layered silver necklace featuring a blue gemstone. The bra has a black band at the bottom with white lettering and star details.",
+    "description_ko": "기린 프린트가 있는 갈색과 검은색 스포츠 브라로, 파란색 보석이 박힌 레이어드 실버 목걸이로 장식되어 있습니다. 브라 하단에는 흰색 글자와 별 모양이 있는 검은색 밴드가 있습니다.",
+    "item_type": "tanktop",
+    "color": "brown",
+    "secondary_colors": [
+      "black",
+      "blue",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [
+      "band",
+      "necklace"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:51:18.558Z"
+}

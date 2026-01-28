@@ -1,0 +1,72 @@
+{
+  "item_id": "11050060",
+  "name": "Floral Print Bomber Jacket",
+  "metadata": {
+    "item_id": "11050060",
+    "name": "Floral Print Bomber Jacket",
+    "release_date": "2019-03-27",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS WILD CARD",
+    "game_item_id": "Item_Jacket_Bomber_06_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Bomber_06"
+  },
+  "tags": {
+    "description": "This is a vintage-style jacket featuring a light blue denim body with floral patterned panels on the chest and sleeves. The jacket has a bomber-style silhouette with a ribbed collar, cuffs, and hem.",
+    "description_ko": "빈티지 스타일의 재킷으로, 옅은 파란색 데님 몸체에 가슴과 소매에 꽃무늬 패널이 있습니다. 재킷은 립 칼라, 커프스, 밑단이 있는 폭격기 스타일 실루엣입니다.",
+    "item_type": "jacket",
+    "color": "blue",
+    "secondary_colors": [
+      "beige",
+      "pink",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "floral",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "denim",
+      "fabric"
+    ],
+    "texture": "rigid",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:18:32.987Z"
+}

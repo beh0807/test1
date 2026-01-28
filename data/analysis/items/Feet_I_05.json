@@ -1,0 +1,62 @@
+{
+  "item_id": "11030062",
+  "name": "String Tie Loafers (Blue)",
+  "metadata": {
+    "item_id": "11030062",
+    "name": "String Tie Loafers (Blue)",
+    "release_date": "2019-07-24",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #4",
+    "game_item_id": "Item_Feet_I_05_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_I_05"
+  },
+  "tags": {
+    "description": "These are a pair of blue moccasin shoes with brown soles and laces. They have a classic design and appear to be made of a textured material, giving them a casual yet stylish look.",
+    "description_ko": "갈색 밑창과 끈이 있는 파란색 모카신 신발 한 켤레입니다. 클래식한 디자인으로 캐주얼하면서도 스타일리시한 느낌을 주는 질감 있는 소재로 만들어진 것 같습니다.",
+    "item_type": "shoes",
+    "color": "blue",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:35:47.307Z"
+}

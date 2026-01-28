@@ -1,0 +1,88 @@
+{
+  "item_id": "11030435",
+  "name": "Lonesome Lover Boots",
+  "metadata": {
+    "item_id": "11030435",
+    "name": "Lonesome Lover Boots",
+    "release_date": "2024-10-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2410 Succubus : Store",
+    "game_item_id": "Item_Feet_Goat_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Goat_02"
+  },
+  "tags": {
+    "description": "A pair of pink punk-style boots featuring black soles and spiked toe caps, accented with multiple buckled straps and chain detailing. These boots convey an edgy and bold fashion statement.",
+    "description_ko": "블랙 밑창과 스파이크 토 캡이 특징인 핑크색 펑크 스타일 부츠로, 여러 개의 버클 스트랩과 체인 디테일로 강조되었습니다. 이 부츠는 엣지있고 대담한 패션 감각을 전달합니다.",
+    "item_type": "boots",
+    "color": "pink",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "bold"
+    ],
+    "feature": [
+      "spiked toe cap"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "punk",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "bold",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "spiked toe cap",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:57:35.356Z"
+}

@@ -1,0 +1,67 @@
+{
+  "item_id": "11050340",
+  "name": "PGC 2024 Combo Vest",
+  "metadata": {
+    "item_id": "11050340",
+    "name": "PGC 2024 Combo Vest",
+    "release_date": "2024-11-06",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "2411 Esports : Store",
+    "game_item_id": "Item_Jacket_24PGCM_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_24PGCM_01"
+  },
+  "tags": {
+    "description": "This is a military-style vest with a camouflage pattern and padded armor plates. It features orange accents around the short sleeves, adjustable straps, and tactical canisters attached to the arms, giving it a rugged and combat-ready appearance.",
+    "description_ko": "카모플라주 패턴과 패딩 처리된 갑옷판이 있는 밀리터리 스타일의 조끼입니다. 짧은 소매 주변의 주황색 액센트, 조절 가능한 스트랩, 팔에 부착된 전술 캐니스터가 특징이며, 견고하고 전투 준비가 된 외관을 제공합니다.",
+    "item_type": "vest",
+    "color": "beige",
+    "secondary_colors": [
+      "gray",
+      "green"
+    ],
+    "palette": "muted",
+    "pattern": "camouflage",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sci-fi",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:33:33.540Z"
+}

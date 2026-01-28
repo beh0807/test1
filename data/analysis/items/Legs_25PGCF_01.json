@@ -1,0 +1,55 @@
+{
+  "item_id": "11020514",
+  "name": "PGC 2025 Veiled Guardian Pants",
+  "metadata": {
+    "item_id": "11020514",
+    "name": "PGC 2025 Veiled Guardian Pants",
+    "release_date": "2025-11-05",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2511 PGC : Pick'em",
+    "game_item_id": "Item_Legs_25PGCF_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_25PGCF_01"
+  },
+  "tags": {
+    "description": "These are black leggings with a gold pattern that wraps around the sides and extends to the knees. They have a slim fit and a sci-fi style.",
+    "description_ko": "옆면을 감싸고 무릎까지 이어지는 금색 패턴이 있는 검은색 레깅스입니다. 슬림핏에 SF 스타일입니다.",
+    "item_type": "leggings",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:31:11.219Z"
+}

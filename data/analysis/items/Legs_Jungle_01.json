@@ -1,0 +1,71 @@
+{
+  "item_id": "31020036",
+  "name": "Explorer Knickers",
+  "metadata": {
+    "item_id": "31020036",
+    "name": "Explorer Knickers",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Twitch Prime",
+    "game_item_id": "Item_Legs_Jungle_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Jungle_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of beige cargo pants with a brown belt. The pants feature multiple pockets and a slightly baggy fit, and the cuffs are rolled up at the bottom.",
+    "description_ko": "이미지는 갈색 벨트가 있는 베이지색 카고 바지를 보여줍니다. 바지는 여러 개의 주머니와 약간 헐렁한 핏을 특징으로 하며, 밑단은 말려 있습니다.",
+    "item_type": "cargo-pants",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle",
+      "built-in-belt",
+      "button",
+      "pocket",
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:51:58.267Z"
+}

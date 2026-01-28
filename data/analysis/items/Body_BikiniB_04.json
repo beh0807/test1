@@ -1,0 +1,71 @@
+{
+  "item_id": "11010386",
+  "name": "Sequin Swiftcolor Top",
+  "metadata": {
+    "item_id": "11010386",
+    "name": "Sequin Swiftcolor Top",
+    "release_date": "2021-09-08",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Club DJ",
+    "game_item_id": "Item_Body_BikiniB_04_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_BikiniB_04"
+  },
+  "tags": {
+    "description": "A shimmering blue and pink sequined crop top with black straps. The top features a criss-cross design at the front and wrap-around straps at the waist.",
+    "description_ko": "검은색 스트랩이 있는 반짝이는 파란색과 분홍색 스팽글 크롭 탑입니다. 앞면에는 엇갈린 디자인이 있고 허리에는 랩어라운드 스트랩이 있습니다.",
+    "item_type": "blouse",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "pink",
+      "silver"
+    ],
+    "palette": "bright",
+    "pattern": "other",
+    "fit": "cropped",
+    "neckline": "v-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric",
+      "special"
+    ],
+    "texture": "glossy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "cute",
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "wrap"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "wrap",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:48:35.251Z"
+}

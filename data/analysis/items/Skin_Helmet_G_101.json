@@ -1,0 +1,66 @@
+{
+  "item_id": "12031248",
+  "name": "PNC 2025 021 - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031248",
+    "name": "PNC 2025 021 - Helmet (Level 3)",
+    "release_date": "2025-07-09",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2507 PNC : Pick'em",
+    "game_item_id": "Item_Skin_Helmet_G_101_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_101"
+  },
+  "tags": {
+    "description": "This is a PUBG combat helmet, predominantly yellow with a blue accent stripe across the top. It features a black visor and the text 'PNC 2025' printed on the front. The helmet has a military style and a worn condition, suggesting it has seen use in combat.",
+    "description_ko": "이것은 PUBG 컴뱃 헬멧으로, 주로 노란색이며 상단에 파란색 악센트 스트라이프가 있습니다. 검은색 바이저와 전면에 'PNC 2025' 텍스트가 특징입니다. 헬멧은 밀리터리 스타일과 전투에서 사용된 듯한 닳은 상태를 보여줍니다.",
+    "item_type": "combat-helmet",
+    "color": "yellow",
+    "secondary_colors": [
+      "black",
+      "blue"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:21:49.311Z"
+}

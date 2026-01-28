@@ -1,0 +1,53 @@
+{
+  "item_id": "32031036",
+  "name": "Niu Mowang's Horns - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "32031036",
+    "name": "Niu Mowang's Horns - Helmet (Level 2)",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : OES",
+    "game_item_id": "Item_Skin_Helmet_F_46_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_46"
+  },
+  "tags": {
+    "description": "This is a metal Viking helmet with attached goggles and a chinstrap. The helmet has prominent curved horns on each side and a retro-futuristic style.",
+    "description_ko": "고글과 턱끈이 부착된 금속 바이킹 헬멧입니다. 헬멧의 양쪽에는 눈에 띄는 곡선형 뿔이 있으며 복고풍 스타일입니다.",
+    "item_type": "helmet",
+    "color": "silver",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:18:15.888Z"
+}

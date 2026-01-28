@@ -1,0 +1,68 @@
+{
+  "item_id": "11020356",
+  "name": "Phoenix Shorts",
+  "metadata": {
+    "item_id": "11020356",
+    "name": "Phoenix Shorts",
+    "release_date": "2023-01-18",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "SPRING FEST 2023: Skin Workshop",
+    "game_item_id": "Item_Legs_Jujak_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Jujak_01"
+  },
+  "tags": {
+    "description": "These are black shorts with a glossy, leather-like appearance, featuring gold trim details along the edges and decorative patterns. They include a studded belt and a chain accessory, adding a punk-inspired edge.",
+    "description_ko": "이것은 광택이 나는 가죽 같은 외관을 가진 검정색 반바지로, 가장자리를 따라 금색 트림 디테일과 장식적인 패턴이 특징입니다. 스터드 벨트와 체인 액세서리가 포함되어 펑크 스타일의 엣지를 더합니다.",
+    "item_type": "shorts",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "buckle",
+      "rivet"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:22:09.958Z"
+}

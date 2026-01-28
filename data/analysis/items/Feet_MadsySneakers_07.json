@@ -1,0 +1,64 @@
+{
+  "item_id": "11030433",
+  "name": "Lonesome Lover Sneakers",
+  "metadata": {
+    "item_id": "11030433",
+    "name": "Lonesome Lover Sneakers",
+    "release_date": "2024-10-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2410 Succubus : Store",
+    "game_item_id": "Item_Feet_MadsySneakers_07_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_MadsySneakers_07"
+  },
+  "tags": {
+    "description": "Red low-top sneakers with black flame graphics on the sides, featuring a black rubber sole with a red triangle pattern around the edge. The laces are red, and the overall look is casual and edgy.",
+    "description_ko": "옆면에 검은색 불꽃 그래픽이 있는 빨간색 로우탑 스니커즈로, 가장자리에 빨간색 삼각형 패턴이 있는 검은색 고무 밑창이 특징입니다. 끈은 빨간색이며 전체적인 모습은 캐주얼하고 엣지있습니다.",
+    "item_type": "sneakers",
+    "color": "red",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:57:28.056Z"
+}

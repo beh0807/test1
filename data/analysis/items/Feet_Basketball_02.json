@@ -1,0 +1,74 @@
+{
+  "item_id": "11030188",
+  "name": "Spurdogs Basketball Shoes",
+  "metadata": {
+    "item_id": "11030188",
+    "name": "Spurdogs Basketball Shoes",
+    "release_date": "2021-02-09",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Basketball",
+    "game_item_id": "Item_Feet_Basketball_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Basketball_02"
+  },
+  "tags": {
+    "description": "The image shows a pair of high-top sneakers with socks. The shoes are predominantly dark green with three black stripes and gold accents, while the socks are gray with green details. They have a sporty and street style look, appearing modern and worn.",
+    "description_ko": "이미지는 양말과 함께 하이탑 스니커즈 한 켤레를 보여줍니다. 신발은 주로 검은색 줄무늬 세 개와 금색 악센트가 있는 짙은 녹색이며, 양말은 녹색 디테일이 있는 회색입니다. 스포티하고 스트릿 스타일의 외관을 가지며, 현대적이고 낡아 보입니다.",
+    "item_type": "sneakers",
+    "color": "green",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "gray",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "rugged"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:42:57.687Z"
+}

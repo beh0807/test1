@@ -1,0 +1,63 @@
+{
+  "item_id": "11010198",
+  "name": "Hindsight Shirt",
+  "metadata": {
+    "item_id": "11010198",
+    "name": "Hindsight Shirt",
+    "release_date": "2019-10-23",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #5",
+    "game_item_id": "Item_Body_PU_11_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_PU_11"
+  },
+  "tags": {
+    "description": "This is a short-sleeved shirt with a collared neckline, featuring a unique purple and white abstract pattern with blue accents. The shirt has a regular fit and gives off a stylish vibe.",
+    "description_ko": "칼라 네크라인이 있는 반팔 셔츠로, 파란색 액센트가 있는 독특한 보라색과 흰색 추상 패턴이 특징입니다. 레귤러 핏의 셔츠로 스타일리시한 분위기를 연출합니다.",
+    "item_type": "shirt",
+    "color": "purple",
+    "secondary_colors": [
+      "blue",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:41:00.975Z"
+}

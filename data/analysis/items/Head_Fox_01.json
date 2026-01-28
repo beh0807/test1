@@ -1,0 +1,53 @@
+{
+  "item_id": "11060107",
+  "name": "Marquis De Fox Mask",
+  "metadata": {
+    "item_id": "11060107",
+    "name": "Marquis De Fox Mask",
+    "release_date": "2021-02-09",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Pinocchio",
+    "game_item_id": "Item_Head_Fox_01_C",
+    "category": "Multislot",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "Mask",
+    "constraint_slotnames_hide": "Eyes",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Fox_01"
+  },
+  "tags": {
+    "description": "A soft, fluffy fox head mask in orange with beige inner ears. It has closed eyes and a subtle smiling mouth, giving it a cute and serene appearance.",
+    "description_ko": "부드럽고 푹신한 여우 머리 마스크는 주황색이며 베이지색 안쪽 귀가 있습니다. 감은 눈과 미묘한 미소를 짓는 입이 있어 귀엽고 차분한 느낌을 줍니다.",
+    "item_type": "wig",
+    "color": "orange",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:42:10.269Z"
+}

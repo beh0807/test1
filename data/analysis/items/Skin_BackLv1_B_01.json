@@ -1,0 +1,56 @@
+{
+  "item_id": "12032007",
+  "name": "Gunmetal Marksman Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032007",
+    "name": "Gunmetal Marksman Backpack (Level 1)",
+    "release_date": "2019-07-24",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #4",
+    "game_item_id": "Item_Skin_BackLv1_B_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_B_01"
+  },
+  "tags": {
+    "description": "This is a gray military-style backpack, possibly made of nylon, featuring multiple straps and two distinct round buttons on the front. It has a patch on top and a practical design suitable for combat or outdoor activities.",
+    "description_ko": "회색 군용 스타일의 배낭으로, 나일론으로 만들어졌을 가능성이 있으며, 여러 개의 스트랩과 전면에 뚜렷한 두 개의 둥근 버튼이 특징입니다. 상단에 패치가 있으며 전투 또는 야외 활동에 적합한 실용적인 디자인입니다.",
+    "item_type": "backpack",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "patch",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:24:17.287Z"
+}

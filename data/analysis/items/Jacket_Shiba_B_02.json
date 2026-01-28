@@ -1,0 +1,52 @@
+{
+  "item_id": "11050358",
+  "name": "Cozy Cub Hoodie",
+  "metadata": {
+    "item_id": "11050358",
+    "name": "Cozy Cub Hoodie",
+    "release_date": "2025-08-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2508 AnimalCos : Store",
+    "game_item_id": "Item_Jacket_Shiba_B_02_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Shiba_B_02"
+  },
+  "tags": {
+    "description": "This is a beige teddy bear hooded sweatshirt. The hoodie features a bear face on the hood with ears, pompom drawstrings, a small teddy bear attached to the shoulder, and a \"B\" logo on the chest.",
+    "description_ko": "베이지색 곰돌이 후드 스웨트셔츠입니다. 후드에는 귀가 달린 곰돌이 얼굴이 있고, 퐁퐁 드로스트링, 어깨에 작은 곰돌이가 부착되어 있으며, 가슴에는 \"B\" 로고가 있습니다.",
+    "item_type": "jacket",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "cropped",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:34:32.616Z"
+}

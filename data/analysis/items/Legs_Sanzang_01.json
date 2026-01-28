@@ -1,0 +1,58 @@
+{
+  "item_id": "11020409",
+  "name": "Tang Sanzang's Pants",
+  "metadata": {
+    "item_id": "11020409",
+    "name": "Tang Sanzang's Pants",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : STEPUP",
+    "game_item_id": "Item_Legs_Sanzang_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Sanzang_01"
+  },
+  "tags": {
+    "description": "These stylish pants feature a high-waisted design with a black, structured waistband and buckle. The pants themselves are a light purple color with gold and darker purple accents, complete with a decorative gold sash.",
+    "description_ko": "세련된 이 바지는 블랙 구조형 허리 밴드와 버클이 있는 하이웨이스트 디자인이 특징입니다. 바지 자체는 밝은 보라색이며 금색과 더 진한 보라색 액센트가 있고 장식용 금색 띠가 있습니다.",
+    "item_type": "pants",
+    "color": "purple",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "pastel",
+    "pattern": "colorblock",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "buckle"
+    ],
+    "accessory": [
+      "scarf"
+    ],
+    "mood": [
+      "active",
+      "comfortable",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:25:10.762Z"
+}

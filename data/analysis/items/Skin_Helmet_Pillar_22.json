@@ -1,0 +1,68 @@
+{
+  "item_id": "12031195",
+  "name": "Ali the Fox Peach - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031195",
+    "name": "Ali the Fox Peach - Helmet (Level 2)",
+    "release_date": "2024-08-07",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration AliTheFox",
+    "game_item_id": "Item_Skin_Helmet_Pillar_22_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Pillar_22"
+  },
+  "tags": {
+    "description": "This is a light pink cat-eared helmet with a darker pink bow on top and white accents. It features an attached hanger and a chin strap for secure wear.",
+    "description_ko": "이것은 옅은 분홍색 고양이 귀 헬멧으로, 상단에는 더 진한 분홍색 리본과 흰색 액센트가 있습니다. 부착된 옷걸이와 안전한 착용을 위한 턱끈이 특징입니다.",
+    "item_type": "helmet",
+    "color": "pink",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "bow"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "bow",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:18:40.486Z"
+}

@@ -1,0 +1,60 @@
+{
+  "item_id": "11070128",
+  "name": "WackyJacky101's Wolf Mask",
+  "metadata": {
+    "item_id": "11070128",
+    "name": "WackyJacky101's Wolf Mask",
+    "release_date": "2023-05-17",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Collaboration Wackyjacky",
+    "game_item_id": "Item_Mask_Wackyjacky_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Wackyjacky_01"
+  },
+  "tags": {
+    "description": "This is a mask shaped like a wolf's head, featuring a black base color with gold detailing on the ears, around the eyes, and along the snout and fangs. It has a rigid texture and appears to be made of metal or a similar material.",
+    "description_ko": "늑대의 머리 모양을 한 마스크로, 검은색 바탕에 귀, 눈 주위, 주둥이와 송곳니를 따라 금색 디테일이 돋보입니다. 단단한 질감이며 금속 또는 유사한 재료로 만들어진 것으로 보입니다.",
+    "item_type": "mask",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "scary"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:57:41.654Z"
+}

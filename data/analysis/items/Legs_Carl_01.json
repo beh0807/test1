@@ -1,0 +1,61 @@
+{
+  "item_id": "11020391",
+  "name": "PNC 2023 Striker Pants",
+  "metadata": {
+    "item_id": "11020391",
+    "name": "PNC 2023 Striker Pants",
+    "release_date": "2023-08-09",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "2308 PNC",
+    "game_item_id": "Item_Legs_Carl_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Carl_01"
+  },
+  "tags": {
+    "description": "Olive green shorts with a pink waistband and stripes, featuring various patches and a 'Winner Winner Chicken Dinner 2023' graphic. The shorts are paired with purple armored pads at the bottom.",
+    "description_ko": "올리브 그린 색상의 반바지로 핑크색 허리 밴드와 스트라이프가 있으며, 다양한 패치와 'Winner Winner Chicken Dinner 2023' 그래픽이 특징입니다. 하단에는 보라색 갑옷 패드가 부착되어 있습니다.",
+    "item_type": "shorts",
+    "color": "green",
+    "secondary_colors": [
+      "black",
+      "pink",
+      "purple"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "padding",
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:24:12.304Z"
+}

@@ -1,0 +1,75 @@
+{
+  "item_id": "11060206",
+  "name": "HANNI's PUBG x NewJeans Beanie",
+  "metadata": {
+    "item_id": "11060206",
+    "name": "HANNI's PUBG x NewJeans Beanie",
+    "release_date": "2024-06-12",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration NewJeans",
+    "game_item_id": "Item_Head_NJHN_01_C",
+    "category": "Multislot",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "Mask",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_NJHN_01"
+  },
+  "tags": {
+    "description": "This is a pink bunny hat with a fluffy texture, adorned with metal piercings on its ears. The hat features stitched details and is accessorized with a chain and a safety pin, adding a punk-inspired edge.",
+    "description_ko": "귀에 금속 피어싱으로 장식된 푹신한 질감의 핑크색 토끼 모자입니다. 모자에는 스티치 디테일이 있으며 체인과 안전핀으로 장식되어 펑크 스타일의 엣지를 더했습니다.",
+    "item_type": "hood",
+    "color": "pink",
+    "secondary_colors": [],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": "hood",
+    "sleeve": null,
+    "material": [
+      "fur",
+      "metal"
+    ],
+    "texture": "fluffy",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "piercings"
+    ],
+    "accessory": [
+      "safety pin"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "piercings",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "safety pin",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:46:57.076Z"
+}

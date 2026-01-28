@@ -1,0 +1,68 @@
+{
+  "item_id": "31020108",
+  "name": "Beach Basketball Shorts",
+  "metadata": {
+    "item_id": "31020108",
+    "name": "Beach Basketball Shorts",
+    "release_date": "2025-06-11",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2506 OES",
+    "game_item_id": "Item_Legs_SHM_05_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_SHM_05"
+  },
+  "tags": {
+    "description": "These are light blue sports shorts with an orange stripe down the side. There's a white '01' on the front left and they have a drawstring waistband.",
+    "description_ko": "밝은 파란색의 스포츠 반바지로 옆면에 주황색 줄무늬가 있습니다. 앞면 왼쪽에는 흰색 '01'이 있고 드로스트링 허리 밴드가 있습니다.",
+    "item_type": "shorts",
+    "color": "blue",
+    "secondary_colors": [
+      "orange"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:56:00.638Z"
+}

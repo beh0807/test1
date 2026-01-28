@@ -1,0 +1,63 @@
+{
+  "item_id": "11030333",
+  "name": "Demon Thrall Boots",
+  "metadata": {
+    "item_id": "11030333",
+    "name": "Demon Thrall Boots",
+    "release_date": "2023-03-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2303 Skin Workshop",
+    "game_item_id": "Item_Feet_Alligator_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Alligator_01"
+  },
+  "tags": {
+    "description": "A pair of black ankle boots with a chunky, ridged platform sole in gray. They feature a chain detail around the ankle.",
+    "description_ko": "회색의 두툼하고 능선이 있는 플랫폼 밑창이 있는 검은색 앵클 부츠 한 켤레입니다. 발목에 체인 디테일이 있습니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:51:28.996Z"
+}

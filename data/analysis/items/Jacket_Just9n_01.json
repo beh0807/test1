@@ -1,0 +1,72 @@
+{
+  "item_id": "11050063",
+  "name": "Just9n's Jacket",
+  "metadata": {
+    "item_id": "11050063",
+    "name": "Just9n's Jacket",
+    "release_date": "2019-04-24",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR Batch 4",
+    "game_item_id": "Item_Jacket_Just9n_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Just9n_01"
+  },
+  "tags": {
+    "description": "This is a casual zip-up jacket featuring a color block design in white and gray, with orange striped accents on the cuffs, hem, and sleeves. It has a logo on the left breast and appears slightly worn.",
+    "description_ko": "이 캐주얼한 집업 재킷은 흰색과 회색의 컬러 블록 디자인이 특징이며, 커프스, 밑단, 소매에 주황색 스트라이프 액센트가 있습니다. 왼쪽 가슴에 로고가 있으며 약간 마모된 것처럼 보입니다.",
+    "item_type": "jacket",
+    "color": "white",
+    "secondary_colors": [
+      "gray",
+      "orange"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:18:44.371Z"
+}

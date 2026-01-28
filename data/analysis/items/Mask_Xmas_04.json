@@ -1,0 +1,55 @@
+{
+  "item_id": "11070137",
+  "name": "Merry Muffler",
+  "metadata": {
+    "item_id": "11070137",
+    "name": "Merry Muffler",
+    "release_date": "2023-12-06",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2312 Christmas",
+    "game_item_id": "Item_Mask_Xmas_04_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Xmas_04"
+  },
+  "tags": {
+    "description": "This is a red knitted scarf with white snowflake patterns. It features a fringed end, suggesting a warm and festive accessory for winter.",
+    "description_ko": "흰색 눈송이 패턴이 있는 빨간색 니트 스카프입니다. 프린지 장식이 있어 겨울에 따뜻하고 축제 분위기를 연출할 수 있는 액세서리입니다.",
+    "item_type": "mask",
+    "color": "red",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "floral",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "frill"
+    ],
+    "accessory": [
+      "scarf"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:58:13.022Z"
+}

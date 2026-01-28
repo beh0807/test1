@@ -1,0 +1,57 @@
+{
+  "item_id": "12032109",
+  "name": "RYAN's Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032109",
+    "name": "RYAN's Backpack (Level 2)",
+    "release_date": "2021-12-01",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "KAKAO FRIENDS",
+    "game_item_id": "Item_Skin_BackLv2_Ryan_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_Ryan_01"
+  },
+  "tags": {
+    "description": "This is a light blue backpack with a Ryan Kakao Friends plush toy peeking out of the front pocket. The backpack has a white bottom, navy blue accents, and 'KAKAO FRIENDS' printed on the pocket.",
+    "description_ko": "라이언 카카오프렌즈 봉제인형이 앞주머니에서 살짝 보이는 밝은 파란색 백팩입니다. 백팩은 흰색 하단, 남색 악센트가 있고 주머니에 'KAKAO FRIENDS'가 인쇄되어 있습니다.",
+    "item_type": "backpack",
+    "color": "blue",
+    "secondary_colors": [
+      "navy",
+      "white",
+      "yellow"
+    ],
+    "palette": "pastel",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:30:22.596Z"
+}

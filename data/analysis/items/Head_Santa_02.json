@@ -1,0 +1,62 @@
+{
+  "item_id": "11060023",
+  "name": "Ugly Holiday Hat",
+  "metadata": {
+    "item_id": "11060023",
+    "name": "Ugly Holiday Hat",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Head_Santa_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Santa_02"
+  },
+  "tags": {
+    "description": "This is a beige knit beanie with a blue geometric snowflake pattern and a blue pom-pom on top. It has a blue and orange striped band at the base.",
+    "description_ko": "이것은 베이지색 니트 비니로, 파란색 기하학적 눈꽃 패턴과 상단에 파란색 폼폼이 달려 있습니다. 밑단에는 파란색과 주황색 줄무늬 밴드가 있습니다.",
+    "item_type": "hat",
+    "color": "beige",
+    "secondary_colors": [
+      "blue",
+      "orange"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:37:36.995Z"
+}

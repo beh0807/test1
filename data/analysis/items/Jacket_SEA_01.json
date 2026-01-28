@@ -1,0 +1,72 @@
+{
+  "item_id": "31050058",
+  "name": "SEA Champ Training Jacket",
+  "metadata": {
+    "item_id": "31050058",
+    "name": "SEA Champ Training Jacket",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Jacket_SEA_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_SEA_01"
+  },
+  "tags": {
+    "description": "This is a black track jacket with three-quarter sleeves and a regular fit. It features a PUBG logo patch on the chest and yellow stripes on the sleeves, exuding a casual and sporty style.",
+    "description_ko": "검정색 트랙 재킷으로, 3/4 소매와 레귤러 핏을 가지고 있습니다. 가슴에는 PUBG 로고 패치가 있고 소매에는 노란색 스트라이프가 있어 캐주얼하고 스포티한 스타일을 연출합니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "three-quarter",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "patch",
+      "zipper"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:04:14.613Z"
+}

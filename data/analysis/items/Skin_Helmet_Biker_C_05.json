@@ -1,0 +1,58 @@
+{
+  "item_id": "32031010",
+  "name": "Highside Slick - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "32031010",
+    "name": "Highside Slick - Helmet (Level 1)",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Pre-booking Quiz",
+    "game_item_id": "Item_Skin_Helmet_Biker_C_05_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_C_05"
+  },
+  "tags": {
+    "description": "This is a white motorcycle helmet with red and blue stripes and the number \"99\" on the side. The helmet also has the PUBG Battlegrounds logo and a gray visor.",
+    "description_ko": "빨간색과 파란색 줄무늬가 있고 옆면에 \"99\"라는 숫자가 있는 흰색 오토바이 헬멧입니다. 헬멧에는 PUBG 배틀그라운드 로고와 회색 바이저도 있습니다.",
+    "item_type": "motorcycle-helmet",
+    "color": "white",
+    "secondary_colors": [
+      "blue",
+      "gray",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:16:43.966Z"
+}

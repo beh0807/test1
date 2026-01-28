@@ -1,0 +1,55 @@
+{
+  "item_id": "31050103",
+  "name": "Red Devil Jacket",
+  "metadata": {
+    "item_id": "31050103",
+    "name": "Red Devil Jacket",
+    "release_date": "2022-10-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2210 OES",
+    "game_item_id": "Item_Jacket_Julie_A_05_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Julie_A_05"
+  },
+  "tags": {
+    "description": "This is an orange jacket with a hood and devil horns. The jacket has silver lining along the hood and front opening, along with a small pocket on the bottom right.",
+    "description_ko": "후드와 악마 뿔이 달린 주황색 재킷입니다. 재킷은 후드와 앞면 개방을 따라 은색 안감이 있으며 오른쪽 하단에 작은 주머니가 있습니다.",
+    "item_type": "jacket",
+    "color": "orange",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "scary",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:07:03.628Z"
+}

@@ -1,0 +1,59 @@
+{
+  "item_id": "12032104",
+  "name": "Ohm's Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032104",
+    "name": "Ohm's Backpack (Level 3)",
+    "release_date": "2021-11-03",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Black Friday",
+    "game_item_id": "Item_Skin_BackLv3_B_12_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_B_12"
+  },
+  "tags": {
+    "description": "This is a blue and black backpack with a yellow lightning bolt graphic on the front. It has multiple pockets and adjustable straps, giving off a sporty and adventurous vibe.",
+    "description_ko": "전면에 노란색 번개 그래픽이 있는 파란색과 검은색 배낭입니다. 여러 개의 주머니와 조절 가능한 스트랩이 있어 스포티하고 모험적인 분위기를 풍깁니다.",
+    "item_type": "backpack",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "nylon"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:30:04.733Z"
+}

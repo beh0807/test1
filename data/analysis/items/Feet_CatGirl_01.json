@@ -1,0 +1,58 @@
+{
+  "item_id": "11030463",
+  "name": "Minx Mindy's Boots",
+  "metadata": {
+    "item_id": "11030463",
+    "name": "Minx Mindy's Boots",
+    "release_date": "2025-03-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2503 Magical : Store",
+    "game_item_id": "Item_Feet_CatGirl_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_CatGirl_01"
+  },
+  "tags": {
+    "description": "A pair of pink combat boots with black soles is paired with light gray leg warmers featuring pink criss-cross straps. The boots have white laces and a zipper detail on one side, exuding a punk-inspired aesthetic.",
+    "description_ko": "검은색 밑창이 있는 분홍색 전투화 한 켤레와 핑크색 교차 스트랩이 있는 밝은 회색 레그 워머가 짝을 이루고 있습니다. 이 부츠는 흰색 끈과 한쪽 옆면에 지퍼 디테일이 있어 펑크 스타일의 미학을 풍깁니다.",
+    "item_type": "boots",
+    "color": "pink",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:59:12.781Z"
+}

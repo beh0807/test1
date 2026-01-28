@@ -1,0 +1,76 @@
+{
+  "item_id": "11040119",
+  "name": "Candlelit Sinner Gloves",
+  "metadata": {
+    "item_id": "11040119",
+    "name": "Candlelit Sinner Gloves",
+    "release_date": "2023-06-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2306 Horror",
+    "game_item_id": "Item_Hands_CandleMan_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_CandleMan_01"
+  },
+  "tags": {
+    "description": "These are a pair of beige mummy hand wraps. They are made of fabric and have a bandage-like pattern with some dark stripes wrapped around the hands and forearms. They appear worn and slightly dirty.",
+    "description_ko": "베이지색 미라 손 붕대 한 쌍입니다. 천으로 만들어졌으며 손과 팔뚝에 감긴 어두운 줄무늬가 있는 붕대와 같은 패턴이 있습니다. 낡고 약간 더러워 보입니다.",
+    "item_type": "gloves",
+    "color": "beige",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "muted",
+    "pattern": "stripe",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "plain",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "fit",
+      "reason": "not in fit.values (strict)"
+    },
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "neckline",
+      "reason": "not in neckline.values (strict)"
+    },
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "sleeve",
+      "reason": "not in sleeve.values (strict)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:10:05.191Z"
+}

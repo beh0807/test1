@@ -1,0 +1,56 @@
+{
+  "item_id": "31020092",
+  "name": "My Time To Shine Skirt",
+  "metadata": {
+    "item_id": "31020092",
+    "name": "My Time To Shine Skirt",
+    "release_date": "2023-12-06",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2312 OES",
+    "game_item_id": "Item_Legs_Sailor_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Sailor_02"
+  },
+  "tags": {
+    "description": "This is a cute, pleated mini skirt that is half pink and half white. The pink side has small heart graphics, while the white side features striped details and decorative buckle straps.",
+    "description_ko": "이것은 분홍색과 흰색이 반반인 귀여운 플리츠 미니스커트입니다. 분홍색 면에는 작은 하트 그래픽이 있고, 흰색 면에는 스트라이프 디테일과 장식 버클 스트랩이 있습니다.",
+    "item_type": "skirt",
+    "color": "pink",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "colorblock",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "print",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:55:06.731Z"
+}

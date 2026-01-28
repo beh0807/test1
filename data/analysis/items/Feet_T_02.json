@@ -1,0 +1,60 @@
+{
+  "item_id": "11030113",
+  "name": "Crimson Fade Boots",
+  "metadata": {
+    "item_id": "11030113",
+    "name": "Crimson Fade Boots",
+    "release_date": "2020-04-22",
+    "event_name": "survivorpass_console",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Feet_T_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_T_02"
+  },
+  "tags": {
+    "description": "A pair of worn-looking combat boots with a purple lower section and a dark blue upper section. The boots have black and red speckled laces and a thick, dirty white sole, suggesting use in rugged conditions.",
+    "description_ko": "보라색 하단과 어두운 파란색 상단이 있는 낡아 보이는 전투화 한 켤레입니다. 이 부츠는 검은색과 빨간색이 섞인 끈과 두껍고 더러운 흰색 밑창이 있어 험한 환경에서 사용되었음을 알 수 있습니다.",
+    "item_type": "boots",
+    "color": "purple",
+    "secondary_colors": [
+      "black",
+      "blue",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:38:35.430Z"
+}

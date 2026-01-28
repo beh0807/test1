@@ -1,0 +1,64 @@
+{
+  "item_id": "31030026",
+  "name": "Street Kicks (Red)",
+  "metadata": {
+    "item_id": "31030026",
+    "name": "Street Kicks (Red)",
+    "release_date": "2021-09-08",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Viewership",
+    "game_item_id": "Item_Feet_MMoon_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_MMoon_03"
+  },
+  "tags": {
+    "description": "A pair of red high-top sneakers with gray laces and a white rubber sole. The sneakers have a worn and dirty appearance, suggesting frequent use or exposure to harsh conditions.",
+    "description_ko": "회색 끈과 흰색 고무 밑창이 달린 빨간색 하이탑 스니커즈 한 켤레입니다. 스니커즈는 낡고 더러워진 모습으로 자주 사용하거나 열악한 환경에 노출되었음을 시사합니다.",
+    "item_type": "sneakers",
+    "color": "red",
+    "secondary_colors": [
+      "gray",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:57:18.383Z"
+}

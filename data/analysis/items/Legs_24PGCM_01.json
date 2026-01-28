@@ -1,0 +1,64 @@
+{
+  "item_id": "11020459",
+  "name": "PGC 2024 Heavy Duty Pants",
+  "metadata": {
+    "item_id": "11020459",
+    "name": "PGC 2024 Heavy Duty Pants",
+    "release_date": "2024-11-06",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "2411 Esports : Store",
+    "game_item_id": "Item_Legs_24PGCM_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_24PGCM_01"
+  },
+  "tags": {
+    "description": "These are camouflage cargo pants with gray accents, featuring black knee pads with orange lettering and gray pouches on the thighs. The pants have a belt and a tactical, military-inspired style.",
+    "description_ko": "회색 액센트가 있는 위장 카고 바지로, 주황색 글자가 있는 검은색 무릎 패드와 허벅지에 회색 파우치가 특징입니다. 벨트가 있으며 전술적인 밀리터리 스타일입니다.",
+    "item_type": "cargo-pants",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "orange"
+    ],
+    "palette": "dark",
+    "pattern": "camouflage",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "buckle",
+      "built-in-belt",
+      "padding",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:27:58.304Z"
+}

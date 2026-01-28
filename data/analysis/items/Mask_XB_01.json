@@ -1,0 +1,50 @@
+{
+  "item_id": "31070003",
+  "name": "Green Pattern Balaclava",
+  "metadata": {
+    "item_id": "31070003",
+    "name": "Green Pattern Balaclava",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Mask_XB_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_XB_01"
+  },
+  "tags": {
+    "description": "This is a black balaclava with openings for the eyes and mouth. It appears to be made of a knit material and covers the entire head and neck.",
+    "description_ko": "눈과 입이 보이도록 구멍이 뚫린 검은색 바라클라바입니다. 니트 소재로 만들어졌으며 머리와 목 전체를 덮는 형태입니다.",
+    "item_type": "balaclava",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:13:16.532Z"
+}

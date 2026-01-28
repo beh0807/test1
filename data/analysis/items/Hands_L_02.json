@@ -1,0 +1,67 @@
+{
+  "item_id": "11040005",
+  "name": "Punk Knuckle Gloves (Black)",
+  "metadata": {
+    "item_id": "11040005",
+    "name": "Punk Knuckle Gloves (Black)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box4",
+    "game_item_id": "Item_Hands_L_02_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_L_02"
+  },
+  "tags": {
+    "description": "These are fingerless black leather gloves with spikes on the knuckles and studded detailing. They appear to be a rough, combat-ready design.",
+    "description_ko": "손가락이 없는 검은색 가죽 장갑으로, 손가락 마디에 스파이크가 있고 스터드 디테일이 있습니다. 거칠고 전투에 대비한 디자인으로 보입니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "spikes"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "spikes",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:03:28.818Z"
+}

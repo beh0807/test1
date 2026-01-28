@@ -1,0 +1,55 @@
+{
+  "item_id": "12031180",
+  "name": "Sugar Rush Salli's Magic - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031180",
+    "name": "Sugar Rush Salli's Magic - Helmet (Level 3)",
+    "release_date": "2024-03-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2403 MagicalGirls : STORE",
+    "game_item_id": "Item_Skin_Helmet_G_Hermes_02_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_Hermes_02"
+  },
+  "tags": {
+    "description": "The image showcases a gold-colored helmet with winged accents on the sides and a visor, appearing worn and distressed. It has a retro sci-fi style with a chain strap detail.",
+    "description_ko": "이미지는 측면에 날개 장식이 있고 바이저가 있는 금색 헬멧을 보여주며, 낡고 손상된 모습입니다. 체인 스트랩 디테일이 있는 복고풍 공상 과학 스타일입니다.",
+    "item_type": "helmet",
+    "color": "gold",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "sci-fi",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:17:48.322Z"
+}

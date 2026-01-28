@@ -1,0 +1,57 @@
+{
+  "item_id": "32031045",
+  "name": "LFLong's Backpack (Level 1)",
+  "metadata": {
+    "item_id": "32031045",
+    "name": "LFLong's Backpack (Level 1)",
+    "release_date": "2024-09-04",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Collaboration StreamerLFLong",
+    "game_item_id": "Item_Skin_BackLv1_Lafeng_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_Lafeng_01"
+  },
+  "tags": {
+    "description": "This is an egg-shaped backpack with a white base and gold accents, featuring an illustration of a cracked egg and a cartoon cloud with a cute expression on its front. The backpack has golden horns, zipper detailing, and white straps with gold trim.",
+    "description_ko": "흰색 바탕에 금색 장식이 있는 계란 모양의 백팩으로, 앞면에는 깨진 계란과 귀여운 표정을 짓고 있는 만화 구름 그림이 있습니다. 이 백팩은 금색 뿔, 지퍼 디테일, 금색 테두리가 있는 흰색 스트랩이 특징입니다.",
+    "item_type": "backpack",
+    "color": "white",
+    "secondary_colors": [
+      "blue",
+      "gold"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:18:47.800Z"
+}

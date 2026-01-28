@@ -1,0 +1,72 @@
+{
+  "item_id": "11070114",
+  "name": "\"Dead by Daylight \"\"The Legion\"\" Mask\"",
+  "metadata": {
+    "item_id": "11070114",
+    "name": "\"Dead by Daylight \"\"The Legion\"\" Mask\"",
+    "release_date": "2022-10-12",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration DEAD BY DAYLIGHT",
+    "game_item_id": "Item_Mask_Legion_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Legion_01"
+  },
+  "tags": {
+    "description": "This is a creepy mask with a white base and blood stains. It has crudely drawn eyes with drips, and a wide, unsettling smile with jagged teeth. It has a rope attachment on the side.",
+    "description_ko": "하얀색 바탕에 핏자국이 있는 으스스한 마스크입니다. 눈은 서툴게 그려져 있고 눈물 자국이 있으며, 삐뚤빼뚤한 이빨이 있는 넓고 불안한 미소를 짓고 있습니다. 측면에는 밧줄 부착물이 있습니다.",
+    "item_type": "mask",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "bloody",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "creepy"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "creepy",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:56:54.435Z"
+}

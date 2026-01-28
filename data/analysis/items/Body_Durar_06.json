@@ -1,0 +1,55 @@
+{
+  "item_id": "31019944",
+  "name": "XINYI's Tank Top",
+  "metadata": {
+    "item_id": "31019944",
+    "name": "XINYI's Tank Top",
+    "release_date": "2022-11-09",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2211 CN Streaming Platform",
+    "game_item_id": "Item_Body_Durar_06_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Durar_06"
+  },
+  "tags": {
+    "description": "This is a pink crop top with a black hem. The top has black straps, white and pink dripping patterns on the front, and text that says \"CUBKCUM!\" in a cartoonish font.",
+    "description_ko": "블랙 밑단이 있는 핑크색 크롭 탑입니다. 상의는 검은색 스트랩이 있으며, 앞면에 흰색과 핑크색으로 뚝뚝 떨어지는 패턴이 있고, 만화 글꼴로 \"CUBKCUM!\"이라고 적혀 있습니다.",
+    "item_type": "tanktop",
+    "color": "pink",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": "cropped",
+    "neckline": "v-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:49:01.123Z"
+}

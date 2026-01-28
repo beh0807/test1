@@ -1,0 +1,72 @@
+{
+  "item_id": "31050020",
+  "name": "PUBG I Jacket",
+  "metadata": {
+    "item_id": "31050020",
+    "name": "PUBG I Jacket",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Intel Promotion",
+    "game_item_id": "Item_Jacket_Intel_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Intel_01"
+  },
+  "tags": {
+    "description": "This is a blue varsity jacket with gray sleeves and an \"I\" patch on the chest. It has a button-up closure and striped cuffs and hem, offering a classic sporty look.",
+    "description_ko": "이것은 파란색 바시티 재킷으로, 회색 소매와 가슴에 \"I\" 패치가 있습니다. 버튼업 여밈과 줄무늬 커프스 및 밑단이 있어 클래식한 스포티한 느낌을 줍니다.",
+    "item_type": "jacket",
+    "color": "blue",
+    "secondary_colors": [
+      "beige",
+      "gray"
+    ],
+    "palette": "muted",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "patch",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:01:56.753Z"
+}

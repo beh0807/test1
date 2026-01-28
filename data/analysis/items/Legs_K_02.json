@@ -1,0 +1,64 @@
+{
+  "item_id": "11020012",
+  "name": "Cargo Pants (Beige)",
+  "metadata": {
+    "item_id": "11020012",
+    "name": "Cargo Pants (Beige)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box1",
+    "game_item_id": "Item_Legs_K_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_K_02"
+  },
+  "tags": {
+    "description": "The image shows a pair of beige cargo pants with a brown belt. The pants feature multiple pockets with button closures and are designed with a rugged, worn appearance.",
+    "description_ko": "이미지에는 갈색 벨트가 달린 베이지색 카고 바지가 있습니다. 바지에는 단추로 잠그는 여러 개의 주머니가 있으며 튼튼하고 닳은 듯한 외관으로 디자인되었습니다.",
+    "item_type": "cargo-pants",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "built-in-belt",
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:02:15.004Z"
+}

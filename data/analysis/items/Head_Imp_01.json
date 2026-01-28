@@ -1,0 +1,79 @@
+{
+  "item_id": "11060219",
+  "name": "Lonesome Lover Skull Mask (Black)",
+  "metadata": {
+    "item_id": "11060219",
+    "name": "Lonesome Lover Skull Mask (Black)",
+    "release_date": "2024-10-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2410 Succubus : Store",
+    "game_item_id": "Item_Head_Imp_01_C",
+    "category": "Multislot",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "Mask",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Imp_01"
+  },
+  "tags": {
+    "description": "The image depicts a dark gray, spherical headwear resembling a demon skull mask. The mask features two small horns at the top and a white, stylized skull design on the front with orange eyes.",
+    "description_ko": "이미지는 악마 해골 마스크와 유사한 어두운 회색의 구형 머리 장식을 묘사합니다. 이 마스크는 상단에 두 개의 작은 뿔이 있고 정면에는 주황색 눈을 가진 흰색의 스타일리시한 해골 디자인이 특징입니다.",
+    "item_type": "hood",
+    "color": "gray",
+    "secondary_colors": [
+      "orange",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "edgy",
+      "scary"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "horns"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "horns",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:47:30.892Z"
+}

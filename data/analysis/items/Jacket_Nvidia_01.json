@@ -1,0 +1,64 @@
+{
+  "item_id": "31050065",
+  "name": "NVIDIA Varsity Jacket",
+  "metadata": {
+    "item_id": "31050065",
+    "name": "NVIDIA Varsity Jacket",
+    "release_date": "2019-01-30",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Jacket_Nvidia_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Nvidia_01"
+  },
+  "tags": {
+    "description": "This is a bright green varsity jacket with white sleeves and a large 'N' patch on the chest. It features ribbed cuffs and hem with white stripes and has silver snap buttons down the front.",
+    "description_ko": "밝은 녹색의 바시티 재킷으로, 흰색 소매와 가슴에 큰 'N' 패치가 있습니다. 흰색 줄무늬가 있는 골지 커프스와 밑단이 특징이며 앞면에 은색 스냅 버튼이 있습니다.",
+    "item_type": "jacket",
+    "color": "green",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "patch",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:04:38.448Z"
+}

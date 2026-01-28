@@ -1,0 +1,52 @@
+{
+  "item_id": "11010321",
+  "name": "Plain White Tee",
+  "metadata": {
+    "item_id": "11010321",
+    "name": "Plain White Tee",
+    "release_date": "2021-02-09",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "WhiteDay",
+    "game_item_id": "Item_Body_Half_23_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Half_23"
+  },
+  "tags": {
+    "description": "This is a worn-looking white t-shirt. It has a round neck and short sleeves and appears to be made of a soft-looking fabric. The shirt is slightly dirty and has a few small tears, giving it a rugged appearance.",
+    "description_ko": "낡아 보이는 흰색 티셔츠입니다. 라운드넥에 반소매이며 부드러운 느낌의 원단으로 만들어진 것 같습니다. 셔츠는 약간 더럽고 작은 찢어진 부분이 있어 험악한 느낌을 줍니다.",
+    "item_type": "tshirt",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "distressed"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:46:30.626Z"
+}

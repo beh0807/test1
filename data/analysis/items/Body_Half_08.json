@@ -1,0 +1,56 @@
+{
+  "item_id": "31010049",
+  "name": "Soccer Stars Jersey (Yellow)",
+  "metadata": {
+    "item_id": "31010049",
+    "name": "Soccer Stars Jersey (Yellow)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Body_Half_08_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Half_08"
+  },
+  "tags": {
+    "description": "This is a short-sleeved yellow t-shirt with green accents on the collar and cuffs. It features a PUBG logo patch on the chest, and appears to be worn or dirty.",
+    "description_ko": "목과 소매 커프스에 녹색 악센트가 있는 반소매 노란색 티셔츠입니다. 가슴에 PUBG 로고 패치가 있으며 낡거나 더러워 보입니다.",
+    "item_type": "tshirt",
+    "color": "yellow",
+    "secondary_colors": [
+      "blue",
+      "green"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:46:25.871Z"
+}

@@ -1,0 +1,57 @@
+{
+  "item_id": "31020062",
+  "name": "\"Orbital Vanguard \"\"Cadet Red\"\" Pants\"",
+  "metadata": {
+    "item_id": "31020062",
+    "name": "\"Orbital Vanguard \"\"Cadet Red\"\" Pants\"",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Co-Makerting",
+    "game_item_id": "Item_Legs_Leggings_16_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Leggings_16"
+  },
+  "tags": {
+    "description": "These are red leather pants with black accents. They feature a slim fit, metallic detailing at the waist and ankles, and ribbed panels on the thighs, presenting a sporty, modern aesthetic.",
+    "description_ko": "검은색 액센트가 있는 빨간색 가죽 바지입니다. 슬림핏, 허리 및 발목 부분의 금속 장식, 허벅지의 골지 패널이 특징이며 스포티하고 현대적인 미학을 보여줍니다.",
+    "item_type": "pants",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "silver"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:53:22.207Z"
+}

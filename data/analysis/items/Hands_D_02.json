@@ -1,0 +1,56 @@
+{
+  "item_id": "11040002",
+  "name": "Fingerless Gloves (Tan)",
+  "metadata": {
+    "item_id": "11040002",
+    "name": "Fingerless Gloves (Tan)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box2",
+    "game_item_id": "Item_Hands_D_02_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_D_02"
+  },
+  "tags": {
+    "description": "These are fingerless gloves primarily in a beige color. They feature black padding on the palm and appear to be worn, suggesting a rugged and functional design.",
+    "description_ko": "이것은 주로 베이지색인 손가락이 없는 장갑입니다. 손바닥에 검은색 패딩이 있고 닳은 듯한 모습으로 견고하고 기능적인 디자인을 암시합니다.",
+    "item_type": "gloves",
+    "color": "beige",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:03:19.870Z"
+}

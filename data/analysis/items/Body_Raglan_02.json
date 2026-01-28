@@ -1,0 +1,61 @@
+{
+  "item_id": "11010044",
+  "name": "Raglan T-shirt (White/Black)",
+  "metadata": {
+    "item_id": "11010044",
+    "name": "Raglan T-shirt (White/Black)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Not used yet.",
+    "game_item_id": "Item_Body_Raglan_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Raglan_02"
+  },
+  "tags": {
+    "description": "This is a two-tone raglan T-shirt, featuring a gray body and beige sleeves. It has a worn and faded appearance, giving it a casual and comfortable look.",
+    "description_ko": "회색 몸통과 베이지색 소매가 특징인 투톤 래글런 티셔츠입니다. 낡고 바랜 듯한 외관으로 캐주얼하고 편안한 느낌을 줍니다.",
+    "item_type": "tshirt",
+    "color": "gray",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "muted",
+    "pattern": "colorblock",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:31:39.866Z"
+}

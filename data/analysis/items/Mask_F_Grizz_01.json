@@ -1,0 +1,56 @@
+{
+  "item_id": "11070036",
+  "name": "Grizz's Mask",
+  "metadata": {
+    "item_id": "11070036",
+    "name": "Grizz's Mask",
+    "release_date": "2019-09-25",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Mask_F_Grizz_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_F_Grizz_01"
+  },
+  "tags": {
+    "description": "This is a black fabric mask featuring a vivid red tiger design with yellow accents on the fangs and nose. The mask has a close fit and covers the nose and mouth area.",
+    "description_ko": "이것은 선명한 빨간색 호랑이 디자인과 송곳니와 코에 노란색 악센트가 있는 검은색 천 마스크입니다. 마스크는 밀착되고 코와 입 부분을 덮습니다.",
+    "item_type": "mask",
+    "color": "black",
+    "secondary_colors": [
+      "red",
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:51:52.641Z"
+}

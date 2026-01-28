@@ -1,0 +1,59 @@
+{
+  "item_id": "11050219",
+  "name": "Bunny Academy Hazard Jacket",
+  "metadata": {
+    "item_id": "11050219",
+    "name": "Bunny Academy Hazard Jacket",
+    "release_date": "2022-08-10",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "22 Thanksgiving Day",
+    "game_item_id": "Item_Jacket_Puppet_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Puppet_01"
+  },
+  "tags": {
+    "description": "This is a white long-sleeve shirt with a gray tactical vest decorated with plush toys. The vest features multiple pockets and buckle closures, lending it a military style, while the playful accessories add a contrasting cute mood.",
+    "description_ko": "귀여운 플러시 장난감으로 장식된 회색 전술 조끼가 있는 흰색 긴팔 셔츠입니다. 조끼는 여러 개의 주머니와 버클 잠금 장치가 특징이며 밀리터리 스타일을 보여주며, 장난기 넘치는 액세서리가 대조적으로 귀여운 분위기를 더합니다.",
+    "item_type": "vest",
+    "color": "gray",
+    "secondary_colors": [
+      "brown",
+      "green",
+      "pink",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "cute",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:27:35.176Z"
+}

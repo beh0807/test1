@@ -1,0 +1,72 @@
+{
+  "item_id": "11030016",
+  "name": "Countryside Sneakers",
+  "metadata": {
+    "item_id": "11030016",
+    "name": "Countryside Sneakers",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "AVIATOR CRATE",
+    "game_item_id": "Item_Feet_BR02_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BR02_03"
+  },
+  "tags": {
+    "description": "The image shows a pair of green high-top sneakers with brown stripes on the sides. The sneakers have black laces and off-white soles, giving them a worn and casual look.",
+    "description_ko": "이미지에는 측면에 갈색 줄무늬가 있는 녹색 하이탑 스니커즈 한 켤레가 있습니다. 스니커즈는 검은색 끈과 회백색 밑창이 있어 낡고 캐주얼한 느낌을 줍니다.",
+    "item_type": "sneakers",
+    "color": "green",
+    "secondary_colors": [
+      "beige",
+      "black",
+      "brown"
+    ],
+    "palette": "muted",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:33:07.259Z"
+}

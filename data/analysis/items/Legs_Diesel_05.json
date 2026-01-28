@@ -1,0 +1,62 @@
+{
+  "item_id": "31020054",
+  "name": "Street Jeans",
+  "metadata": {
+    "item_id": "31020054",
+    "name": "Street Jeans",
+    "release_date": "2021-09-08",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Viewership",
+    "game_item_id": "Item_Legs_Diesel_05_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Diesel_05"
+  },
+  "tags": {
+    "description": "These are light blue denim jeans with a 'High On 2020' elastic waistband peeking out from the top. They have visible seam details and a worn, dirty texture, suggesting a rugged, casual style.",
+    "description_ko": "이것은 밝은 파란색 데님 청바지로, 상단에서 'High On 2020' 탄성 허리 밴드가 살짝 보입니다. 눈에 띄는 솔기 디테일과 닳고 더러워진 질감이 있어 튼튼하고 캐주얼한 스타일을 보여줍니다.",
+    "item_type": "jeans",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:52:53.939Z"
+}

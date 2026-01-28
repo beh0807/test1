@@ -1,0 +1,54 @@
+{
+  "item_id": "11020192",
+  "name": "Fancy Holiday Pants",
+  "metadata": {
+    "item_id": "11020192",
+    "name": "Fancy Holiday Pants",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Christmas",
+    "game_item_id": "Item_Legs_BR02_06_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR02_06"
+  },
+  "tags": {
+    "description": "These are a pair of gray slacks with a regular fit. They feature a black belt, visible wear and tear including tears, and are suitable for a casual style.",
+    "description_ko": "이것은 레귤러 핏의 회색 슬랙스입니다. 검은색 벨트가 있으며 찢김을 포함한 눈에 띄는 마모 흔적이 있고 캐주얼 스타일에 적합합니다.",
+    "item_type": "slacks",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rigid",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "button",
+      "distressed"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:12:36.997Z"
+}

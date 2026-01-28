@@ -1,0 +1,67 @@
+{
+  "item_id": "11060100",
+  "name": "PGI.S Tactical Beret",
+  "metadata": {
+    "item_id": "11060100",
+    "name": "PGI.S Tactical Beret",
+    "release_date": "2021-01-13",
+    "event_name": "store_exclusive",
+    "collection_name": "esports",
+    "comment1": "PGI",
+    "game_item_id": "Item_Head_21PGI_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_21PGI_01"
+  },
+  "tags": {
+    "description": "This is a gray beret with the logo 'PGIS' on it. It features goggles attached around the brim, adding a unique, tactical aesthetic to the headwear.",
+    "description_ko": "회색 베레모이며 'PGIS' 로고가 새겨져 있습니다. 챙 주위에 고글이 부착되어 있어 독특하고 전술적인 미학을 더합니다.",
+    "item_type": "beret",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "goggles"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "goggles",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:41:44.997Z"
+}

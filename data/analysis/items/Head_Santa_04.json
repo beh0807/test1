@@ -1,0 +1,88 @@
+{
+  "item_id": "11060062",
+  "name": "Precious Snowflake Toboggan",
+  "metadata": {
+    "item_id": "11060062",
+    "name": "Precious Snowflake Toboggan",
+    "release_date": "2020-04-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Head_Santa_04_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Santa_04"
+  },
+  "tags": {
+    "description": "This is a knitted hat with a light beige and brown color scheme. It features a folded brim, a geometric pattern, and a fluffy pom-pom on top, giving it a cozy and casual look.",
+    "description_ko": "이것은 베이지색과 갈색 색상으로 짜여진 니트 모자입니다. 접힌 챙, 기하학적 무늬, 푹신한 폼폼이 달려 있어 포근하고 캐주얼한 느낌을 줍니다.",
+    "item_type": "hat",
+    "color": "beige",
+    "secondary_colors": [
+      "brown",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "cozy"
+    ],
+    "feature": [
+      "pom-pom",
+      "folded brim"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "cozy",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "pom-pom",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "folded brim",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:39:41.535Z"
+}

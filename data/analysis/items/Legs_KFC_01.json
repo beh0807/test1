@@ -1,0 +1,61 @@
+{
+  "item_id": "31020090",
+  "name": "The Colonel's Shorts",
+  "metadata": {
+    "item_id": "31020090",
+    "name": "The Colonel's Shorts",
+    "release_date": "2023-09-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "2309 KFC Collaboration Event",
+    "game_item_id": "Item_Legs_KFC_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_KFC_01"
+  },
+  "tags": {
+    "description": "These are a pair of black shorts with an elastic waistband and the 'KFC' logo printed on the lower right side. They appear to be made of a smooth fabric and have a casual, sporty style.",
+    "description_ko": "이것은 신축성 있는 허리 밴드와 오른쪽 하단에 'KFC' 로고가 인쇄된 검은색 반바지입니다. 부드러운 천으로 만들어진 것으로 보이며 캐주얼하고 스포티한 스타일입니다.",
+    "item_type": "shorts",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:54:59.662Z"
+}

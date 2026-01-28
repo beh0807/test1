@@ -1,0 +1,75 @@
+{
+  "item_id": "11030075",
+  "name": "Madsy Flight Check Sneakers",
+  "metadata": {
+    "item_id": "11030075",
+    "name": "Madsy Flight Check Sneakers",
+    "release_date": "2019-08-21",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Oliver Jones Edition",
+    "game_item_id": "Item_Feet_Madsy_01_C",
+    "category": "Feet",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Madsy_01"
+  },
+  "tags": {
+    "description": "The image displays a pair of high-top athletic shoes. The shoes feature a sock-like upper made of a dark gray mesh fabric with colored accents, a white midsole, and a brown rubber outsole.",
+    "description_ko": "이미지는 하이탑 운동화 한 켤레를 보여줍니다. 이 신발은 어두운 회색 메쉬 원단으로 만들어진 양말 같은 갑피와 컬러 액센트, 흰색 중창, 갈색 고무 밑창이 특징입니다.",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "brown",
+      "green",
+      "orange",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "null"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "null",
+      "from": "item_type",
+      "reason": "not in item_type.Legs"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:36:32.185Z"
+}

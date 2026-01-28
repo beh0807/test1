@@ -1,0 +1,60 @@
+{
+  "item_id": "11020190",
+  "name": "Mooni Skirt (Black)",
+  "metadata": {
+    "item_id": "11020190",
+    "name": "Mooni Skirt (Black)",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "NewYear",
+    "game_item_id": "Item_Legs_OUskirt_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_OUskirt_03"
+  },
+  "tags": {
+    "description": "This is a short, A-line skirt featuring a black and white cow print pattern. The skirt appears to be made of denim or a similar fabric and has a slightly distressed look.",
+    "description_ko": "흑백 얼룩 무늬가 특징인 짧은 A라인 스커트입니다. 데님 또는 유사한 원단으로 제작되었으며 약간 빈티지한 느낌이 있습니다.",
+    "item_type": "skirt",
+    "color": "white",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:12:30.336Z"
+}

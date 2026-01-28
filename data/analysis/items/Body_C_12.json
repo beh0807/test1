@@ -1,0 +1,60 @@
+{
+  "item_id": "11010306",
+  "name": "Fractured Spade Tank Top",
+  "metadata": {
+    "item_id": "11010306",
+    "name": "Fractured Spade Tank Top",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass_console",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Body_C_12_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_C_12"
+  },
+  "tags": {
+    "description": "A black tank top features a white, stylized spade graphic on the front, with the word \"ALCHEMIST\" printed below the spade. The tank top has a round neckline and sleeveless design.",
+    "description_ko": "검정색 탱크탑 앞면에 흰색의 스타일리시한 스페이드 그래픽이 있고, 스페이드 아래에는 \"ALCHEMIST\"라는 단어가 인쇄되어 있습니다. 둥근 네크라인과 민소매 디자인이 특징입니다.",
+    "item_type": "tanktop",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:46:00.143Z"
+}

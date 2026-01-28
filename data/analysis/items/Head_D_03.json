@@ -1,0 +1,58 @@
+{
+  "item_id": "11060007",
+  "name": "Beanie (Gray)",
+  "metadata": {
+    "item_id": "11060007",
+    "name": "Beanie (Gray)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box3",
+    "game_item_id": "Item_Head_D_03_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_D_03"
+  },
+  "tags": {
+    "description": "This is a gray knitted beanie. The beanie has a slightly wrinkled texture and a simple, casual design.",
+    "description_ko": "이것은 회색 니트 비니입니다. 비니는 약간 주름진 질감과 단순하고 캐주얼한 디자인을 가지고 있습니다.",
+    "item_type": "beret",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:36:48.387Z"
+}

@@ -1,0 +1,57 @@
+{
+  "item_id": "11050365",
+  "name": "GPT 2025 Twisted Minds Jacket",
+  "metadata": {
+    "item_id": "11050365",
+    "name": "GPT 2025 Twisted Minds Jacket",
+    "release_date": "2025-08-13",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2508 GPT1 : Store",
+    "game_item_id": "Item_Jacket_O_15_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_O_15"
+  },
+  "tags": {
+    "description": "This is a black hooded jacket with a unique pattern of cartoonish faces. It features bright teal and pink accents on the shoulders, sleeves, and hem. The jacket has a zipper closure and a pink brain logo on the chest.",
+    "description_ko": "이것은 만화 같은 얼굴들의 독특한 패턴이 있는 검은색 후드 재킷입니다. 어깨, 소매, 밑단에 밝은 청록색과 분홍색 액센트가 있습니다. 재킷은 지퍼 여밈이 있고 가슴에 분홍색 뇌 로고가 있습니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [
+      "pink",
+      "teal"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "hood",
+    "sleeve": "three-quarter",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "print",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:34:57.836Z"
+}

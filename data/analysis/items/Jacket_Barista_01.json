@@ -1,0 +1,73 @@
+{
+  "item_id": "11050156",
+  "name": "Coffee King Apron",
+  "metadata": {
+    "item_id": "11050156",
+    "name": "Coffee King Apron",
+    "release_date": "2021-04-28",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Coffee",
+    "game_item_id": "Item_Jacket_Barista_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Barista_01"
+  },
+  "tags": {
+    "description": "This is a Coffee King uniform that includes a red and white striped short-sleeve shirt with plaid rolled cuffs and a dark gray apron with the 'Coffee King' logo. It has a brown strap over the shirt and around the waist.",
+    "description_ko": "이것은 체크 무늬 롤업 커프스가 있는 빨간색과 흰색 줄무늬 반팔 셔츠와 '커피킹' 로고가 있는 짙은 회색 앞치마를 포함하는 커피킹 유니폼입니다. 셔츠 위와 허리 주위에 갈색 끈이 있습니다.",
+    "item_type": "vest",
+    "color": "red",
+    "secondary_colors": [
+      "beige",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "roll-up",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:24:11.627Z"
+}

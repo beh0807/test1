@@ -1,0 +1,68 @@
+{
+  "item_id": "12032269",
+  "name": "Bunny Core Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032269",
+    "name": "Bunny Core Backpack (Level 3)",
+    "release_date": "2025-09-10",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2509 Thanksgiving Bunny : Store",
+    "game_item_id": "Item_Skin_BackLv3_B_24_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_B_24"
+  },
+  "tags": {
+    "description": "This is a purple backpack with black accents and a plaid pattern on the straps. It features metal studs, a broken heart patch, and a bunny logo, creating a punk and edgy look.",
+    "description_ko": "보라색 백팩으로, 검은색 포인트와 스트랩에 격자 무늬가 있습니다. 금속 스터드, 깨진 하트 패치, 토끼 로고가 특징으로, 펑크하고 엣지있는 룩을 연출합니다.",
+    "item_type": "backpack",
+    "color": "purple",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "torn",
+    "feature": [
+      "buckle",
+      "patch",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:40:03.873Z"
+}

@@ -1,0 +1,49 @@
+{
+  "item_id": "11070044",
+  "name": "Horseshoe Mustache",
+  "metadata": {
+    "item_id": "11070044",
+    "name": "Horseshoe Mustache",
+    "release_date": "2019-10-23",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #5",
+    "game_item_id": "Item_Mask_Horseshoe_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Horseshoe_01"
+  },
+  "tags": {
+    "description": "A man's head with a robust brown mustache extending from the upper lip and curling around the mouth, adding a distinctive, old-fashioned touch to the head.",
+    "description_ko": "윗입술에서 뻗어 나와 입 주위를 감싸는 튼튼한 갈색 콧수염이 있는 남성의 머리로, 머리에 독특하고 구식적인 느낌을 더합니다.",
+    "item_type": "mask",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur"
+    ],
+    "texture": "rough",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:52:17.121Z"
+}

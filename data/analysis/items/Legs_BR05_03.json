@@ -1,0 +1,52 @@
+{
+  "item_id": "31020021",
+  "name": "Jailbird Joggers",
+  "metadata": {
+    "item_id": "31020021",
+    "name": "Jailbird Joggers",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Sanhok",
+    "game_item_id": "Item_Legs_BR05_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR05_03"
+  },
+  "tags": {
+    "description": "These are gray and white striped pants with a regular fit. They appear to be made of fabric and have a worn, casual style.",
+    "description_ko": "회색과 흰색 줄무늬가 있는 레귤러 핏 바지입니다. 천으로 만들어진 듯하며, 캐주얼한 스타일로 착용감이 있습니다.",
+    "item_type": "pants",
+    "color": "gray",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:51:12.910Z"
+}

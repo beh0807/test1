@@ -1,0 +1,61 @@
+{
+  "item_id": "11050321",
+  "name": "Edge Runner Jacket",
+  "metadata": {
+    "item_id": "11050321",
+    "name": "Edge Runner Jacket",
+    "release_date": "2024-05-14",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Off the Grid",
+    "game_item_id": "Item_Jacket_Hacker_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Hacker_01"
+  },
+  "tags": {
+    "description": "This is a futuristic sci-fi jacket in iridescent blue, purple, and gold hues. It features black accents, white stripes, and a gray tactical chest harness labeled 'NO SIGNAL,' creating a cyberpunk vibe.",
+    "description_ko": "미래적인 느낌의 사이파이 재킷으로, 무지개빛의 파란색, 보라색, 금색 색조를 띠고 있습니다. 검은색 액센트, 흰색 줄무늬, 'NO SIGNAL'이라고 쓰여진 회색의 전술 조끼가 특징이며 사이버펑크 분위기를 연출합니다.",
+    "item_type": "jacket",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "gray",
+      "purple"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "nylon",
+      "special"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:32:30.652Z"
+}

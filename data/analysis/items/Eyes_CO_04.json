@@ -1,0 +1,52 @@
+{
+  "item_id": "11080053",
+  "name": "Far Out Sunglasses",
+  "metadata": {
+    "item_id": "11080053",
+    "name": "Far Out Sunglasses",
+    "release_date": "2021-03-31",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "hippie",
+    "game_item_id": "Item_Eyes_CO_04_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_CO_04"
+  },
+  "tags": {
+    "description": "These are vintage sunglasses with round, brown lenses and a gold metal frame, accented with black details on the sides. The lenses show some wear and tear, giving them a worn appearance.",
+    "description_ko": "둥근 갈색 렌즈와 금색 금속 프레임이 특징인 빈티지 선글라스로, 측면에 검은색 디테일이 강조되어 있습니다. 렌즈는 약간의 마모 흔적을 보여주어 낡은 느낌을 줍니다.",
+    "item_type": "sunglasses",
+    "color": "brown",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:02:59.748Z"
+}

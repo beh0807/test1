@@ -1,0 +1,61 @@
+{
+  "item_id": "31019964",
+  "name": "Gilded Guardian Top",
+  "metadata": {
+    "item_id": "31019964",
+    "name": "Gilded Guardian Top",
+    "release_date": "2024-06-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2406 PHQ",
+    "game_item_id": "Item_Body_RabbitA_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_RabbitA_02"
+  },
+  "tags": {
+    "description": "This is a white and black armored tank top with gold trim. It has black pouches attached to a belt around the bottom.",
+    "description_ko": "흰색과 검은색 갑옷 탱크 탑에 금색 트림이 있습니다. 하단에는 벨트에 검은색 파우치가 부착되어 있습니다.",
+    "item_type": "tanktop",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "v-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "belt",
+      "padding",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:49:38.048Z"
+}

@@ -1,0 +1,57 @@
+{
+  "item_id": "11040123",
+  "name": "Cammy's Gloves",
+  "metadata": {
+    "item_id": "11040123",
+    "name": "Cammy's Gloves",
+    "release_date": "2023-07-12",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Street Fighter Collaboration",
+    "game_item_id": "Item_Hands_MartialCam_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_MartialCam_01"
+  },
+  "tags": {
+    "description": "These are a pair of worn, red, gauntlet-style gloves. They feature metal armored plating on the wrists and back of the hands, giving them a rugged, combat-ready appearance.",
+    "description_ko": "이것은 닳은 빨간색 건틀릿 스타일의 장갑 한 켤레입니다. 손목과 손등에 금속 갑옷 판이 있어 튼튼하고 전투 준비가 된 외관을 제공합니다.",
+    "item_type": "gauntlet",
+    "color": "red",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:10:18.661Z"
+}

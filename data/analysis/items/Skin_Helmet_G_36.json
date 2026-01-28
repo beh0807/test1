@@ -1,0 +1,66 @@
+{
+  "item_id": "12031127",
+  "name": "Wanted - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031127",
+    "name": "Wanted - Helmet (Level 3)",
+    "release_date": "2022-06-08",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "High Noon",
+    "game_item_id": "Item_Skin_Helmet_G_36_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_36"
+  },
+  "tags": {
+    "description": "This is a Level 3 combat helmet from PUBG, featuring a beige color with a black \"WANTED\" print on top. It has a full face shield, heavy padding, and shows signs of wear and tear with visible dirt and weathering.",
+    "description_ko": "이것은 PUBG의 3레벨 전투 헬멧으로, 상단에 검은색 \"WANTED\" 프린트가 있는 베이지색이 특징입니다. 풀 페이스 쉴드, 두꺼운 패딩이 있으며 눈에 띄는 먼지와 풍화로 마모 흔적이 보입니다.",
+    "item_type": "combat-helmet",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "brown"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:14:36.846Z"
+}

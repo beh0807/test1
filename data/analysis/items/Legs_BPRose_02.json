@@ -1,0 +1,62 @@
+{
+  "item_id": "31020095",
+  "name": "Niu Mowang's Shorts",
+  "metadata": {
+    "item_id": "31020095",
+    "name": "Niu Mowang's Shorts",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : OES",
+    "game_item_id": "Item_Legs_BPRose_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BPRose_02"
+  },
+  "tags": {
+    "description": "These are white denim shorts with a gray marble pattern throughout. The shorts have a button closure and two small back pockets, giving them a stylish and casual look.",
+    "description_ko": "회색 마블 패턴이 전체적으로 들어간 흰색 데님 반바지입니다. 단추 여밈과 작은 뒷주머니 두 개가 있어 스타일리시하고 캐주얼한 느낌을 줍니다.",
+    "item_type": "shorts",
+    "color": "white",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:55:16.945Z"
+}

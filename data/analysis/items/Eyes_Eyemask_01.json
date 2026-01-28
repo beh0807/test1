@@ -1,0 +1,51 @@
+{
+  "item_id": "11080029",
+  "name": "Sleep Mask",
+  "metadata": {
+    "item_id": "11080029",
+    "name": "Sleep Mask",
+    "release_date": "2020-04-22",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Labor Day",
+    "game_item_id": "Item_Eyes_Eyemask_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Eyemask_01"
+  },
+  "tags": {
+    "description": "A black sleep mask with a cushioned design and a series of small holes near the center, attached to an elastic strap for secure wear.",
+    "description_ko": "푹신한 디자인과 중앙 근처에 작은 구멍이 있는 검은색 수면 안대이며, 안전한 착용을 위해 탄성 스트랩이 부착되어 있습니다.",
+    "item_type": "glasses",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:01:45.830Z"
+}

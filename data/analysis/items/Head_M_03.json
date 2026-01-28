@@ -1,0 +1,70 @@
+{
+  "item_id": "31060021",
+  "name": "Sunpetal Woven Hat",
+  "metadata": {
+    "item_id": "31060021",
+    "name": "Sunpetal Woven Hat",
+    "release_date": "2021-09-08",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Viewership",
+    "game_item_id": "Item_Head_M_03_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_M_03"
+  },
+  "tags": {
+    "description": "A beige straw hat with a colorful floral print band. The hat has a rounded crown and a slightly curved brim, accented with a ribbon tied in a bow.",
+    "description_ko": "다채로운 플로럴 프린트 밴드가 있는 베이지색 밀짚모자입니다. 모자는 둥근 크라운과 약간 구부러진 챙이 있으며, 리본으로 묶인 끈으로 장식되어 있습니다.",
+    "item_type": "hat",
+    "color": "beige",
+    "secondary_colors": [
+      "blue",
+      "orange",
+      "purple"
+    ],
+    "palette": "midtone",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "ribbon"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "ribbon",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:11:07.632Z"
+}

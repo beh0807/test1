@@ -1,0 +1,73 @@
+{
+  "item_id": "11040114",
+  "name": "Goth Rings",
+  "metadata": {
+    "item_id": "11040114",
+    "name": "Goth Rings",
+    "release_date": "2023-05-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2305 PastelGoth",
+    "game_item_id": "Item_Hands_Venus_03_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Venus_03"
+  },
+  "tags": {
+    "description": "This is a stylized depiction of a pale hand with long, black fingernails, adorned with two metallic rings. One is a simple band, and the other is shaped like an 'X'.",
+    "description_ko": "검은색 긴 손톱과 두 개의 금속 반지가 달린 창백한 손을 스타일리시하게 묘사한 것입니다. 하나는 단순한 밴드이고 다른 하나는 'X'자 모양입니다.",
+    "item_type": "gloves",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "ring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "ring",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:09:47.602Z"
+}

@@ -1,0 +1,70 @@
+{
+  "item_id": "11070170",
+  "name": "Inferno Mask",
+  "metadata": {
+    "item_id": "11070170",
+    "name": "Inferno Mask",
+    "release_date": "2026-05-13",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2605 Payday Test",
+    "game_item_id": "Item_Mask_PD_02_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_PD_02"
+  },
+  "tags": {
+    "description": "This is a red mask with black stripes and golden accents. It has a ferocious expression with sharp teeth, and the mask is secured with black straps.",
+    "description_ko": "검은색 줄무늬와 금색 장식이 있는 빨간색 마스크입니다. 날카로운 이빨로 맹렬한 표정을 짓고 있으며 마스크는 검은색 스트랩으로 고정되어 있습니다.",
+    "item_type": "mask",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "scary"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:00:03.281Z"
+}

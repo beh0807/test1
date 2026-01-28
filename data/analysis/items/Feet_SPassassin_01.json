@@ -1,0 +1,64 @@
+{
+  "item_id": "11030339",
+  "name": "Victorian Assassin Boots",
+  "metadata": {
+    "item_id": "11030339",
+    "name": "Victorian Assassin Boots",
+    "release_date": "2023-04-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2304 SteamPunk",
+    "game_item_id": "Item_Feet_SPassassin_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_SPassassin_01"
+  },
+  "tags": {
+    "description": "These are thigh-high, dark blue boots with a slight heel and multiple black straps with bronze buckles. The boots have a gathered or ruched appearance along the shaft.",
+    "description_ko": "이것은 허벅지까지 오는, 짙은 파란색 부츠로, 약간의 굽과 여러 개의 검은색 스트랩, 청동 버클이 달려 있습니다. 부츠는 샤프트를 따라 주름진 모양을 하고 있습니다.",
+    "item_type": "boots",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "bronze"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:51:49.633Z"
+}

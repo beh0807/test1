@@ -1,0 +1,61 @@
+{
+  "item_id": "11050255",
+  "name": "Sky Captain Jacket",
+  "metadata": {
+    "item_id": "11050255",
+    "name": "Sky Captain Jacket",
+    "release_date": "2023-04-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2304 SteamPunk",
+    "game_item_id": "Item_Jacket_Isaac_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Isaac_01"
+  },
+  "tags": {
+    "description": "This is a brown military-style coat with a double-breasted closure and light gray lapels. It features a wide belt with multiple buckles around the waist, decorative straps and buckles on the sleeves, pockets at the front, and a small chain detail on the chest.",
+    "description_ko": "이것은 더블 브레스트 여밈과 밝은 회색 라펠이 특징인 갈색 밀리터리 스타일 코트입니다. 허리에는 여러 개의 버클이 달린 넓은 벨트, 소매에는 장식 스트랩과 버클, 전면에 포켓, 가슴에는 작은 체인 디테일이 있습니다.",
+    "item_type": "coat",
+    "color": "brown",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "retro",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle",
+      "button",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:29:08.675Z"
+}

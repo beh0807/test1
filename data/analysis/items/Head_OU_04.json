@@ -1,0 +1,74 @@
+{
+  "item_id": "11060118",
+  "name": "Retro Cabbie Hat",
+  "metadata": {
+    "item_id": "11060118",
+    "name": "Retro Cabbie Hat",
+    "release_date": "2021-07-07",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Retro",
+    "game_item_id": "Item_Head_OU_04_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_OU_04"
+  },
+  "tags": {
+    "description": "This is a gray peaked cap, commonly associated with drivers or conductors. It features a black brim and band, a white stripe above the brim, and a decorative badge with a car and traffic light motif.",
+    "description_ko": "이것은 일반적으로 운전사 또는 차장과 관련된 회색 챙 모자입니다. 검은색 챙과 밴드, 챙 위의 흰색 줄무늬, 자동차와 신호등 모티프가 있는 장식 배지가 특징입니다.",
+    "item_type": "cap",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal",
+      "vinyl"
+    ],
+    "texture": "matte",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button"
+    ],
+    "accessory": [
+      "badge",
+      "band"
+    ],
+    "mood": [
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:42:44.517Z"
+}

@@ -1,0 +1,49 @@
+{
+  "item_id": "11070030",
+  "name": "Biker Beard",
+  "metadata": {
+    "item_id": "11070030",
+    "name": "Biker Beard",
+    "release_date": "2019-03-27",
+    "event_name": "",
+    "collection_name": "ranked",
+    "comment1": "Season 3 Reward",
+    "game_item_id": "Item_Mask_Beard_03_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Beard_03"
+  },
+  "tags": {
+    "description": "This is a brown beard mask that covers the face completely with faux fur. It looks bushy and unkempt, giving the wearer a rugged appearance.",
+    "description_ko": "얼굴 전체를 덮는 갈색 털 수염 마스크입니다. 덥수룩하고 헝클어진 스타일로 착용자에게 거친 인상을 줍니다.",
+    "item_type": "mask",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:51:31.355Z"
+}

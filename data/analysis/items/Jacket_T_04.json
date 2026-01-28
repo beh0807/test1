@@ -1,0 +1,65 @@
+{
+  "item_id": "31050157",
+  "name": "Lightning Speed Jacket",
+  "metadata": {
+    "item_id": "31050157",
+    "name": "Lightning Speed Jacket",
+    "release_date": "2025-11-05",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2511 CN",
+    "game_item_id": "Item_Jacket_T_04_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_T_04"
+  },
+  "tags": {
+    "description": "This is a sporty biker jacket with a color block design in gray, black, and blue. It has a 'SPEED' logo on the front and lightning bolt graphics, giving it an energetic, sci-fi vibe.",
+    "description_ko": "이것은 회색, 검정색, 파란색의 컬러 블록 디자인이 있는 스포티한 바이커 재킷입니다. 앞면에 'SPEED' 로고와 번개 그래픽이 있어 활기찬 SF 분위기를 연출합니다.",
+    "item_type": "jacket",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sci-fi",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:09:56.273Z"
+}

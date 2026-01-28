@@ -1,0 +1,56 @@
+{
+  "item_id": "11050335",
+  "name": "Fuzzy Friends Hoodie (Black)",
+  "metadata": {
+    "item_id": "11050335",
+    "name": "Fuzzy Friends Hoodie (Black)",
+    "release_date": "2024-10-10",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2410 SurvivorPass : Bedtime Beasts",
+    "game_item_id": "Item_Jacket_HoodiePajama_02_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_HoodiePajama_02"
+  },
+  "tags": {
+    "description": "This is a fluffy black hoodie with bunny ears and a pink bow at the chest. It also has a small pink pocket on the front.",
+    "description_ko": "토끼 귀와 가슴에 핑크색 리본이 달린 푹신한 검은색 후드티입니다. 앞면에는 작은 핑크색 주머니도 있습니다.",
+    "item_type": "coat",
+    "color": "black",
+    "secondary_colors": [
+      "pink"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "oversized",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:33:18.758Z"
+}

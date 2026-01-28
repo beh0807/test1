@@ -1,0 +1,50 @@
+{
+  "item_id": "11060237",
+  "name": "Bearly Awake Beanie",
+  "metadata": {
+    "item_id": "11060237",
+    "name": "Bearly Awake Beanie",
+    "release_date": "2025-08-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2508 AnimalCos : Store",
+    "game_item_id": "Item_Head_Cottonlace_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Cottonlace_02"
+  },
+  "tags": {
+    "description": "This is a beige bear hat. The hat is fluffy, with rounded bear ears on top and a soft texture, providing a cute and comfortable look.",
+    "description_ko": "이것은 베이지색 곰돌이 모자입니다. 이 모자는 푹신하고 둥근 곰돌이 귀가 달려 있으며 부드러운 질감을 가지고 있어 귀엽고 편안한 느낌을 줍니다.",
+    "item_type": "hat",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:48:30.420Z"
+}

@@ -1,0 +1,57 @@
+{
+  "item_id": "11050331",
+  "name": "PNC 2024 Cropped Jacket",
+  "metadata": {
+    "item_id": "11050331",
+    "name": "PNC 2024 Cropped Jacket",
+    "release_date": "2024-09-04",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "2409 Esports : Store",
+    "game_item_id": "Item_Jacket_24PNC_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_24PNC_01"
+  },
+  "tags": {
+    "description": "This red, white, and black cropped jacket features a race-car design with checkered detailing on the lower sleeves and a white center section with a red logo. The collar and top portion of the sleeves are red, while the lower section of the jacket is black, creating a bold contrast.",
+    "description_ko": "이 레드, 화이트, 블랙 색상의 크롭 자켓은 레이싱카 디자인이 특징이며, 소매 하단에는 체크무늬 디테일이 있고 중앙에는 레드 로고가 있는 흰색 섹션이 있습니다. 칼라와 소매 상단은 빨간색이고 자켓 하단은 검은색으로 대담한 대비를 이룹니다.",
+    "item_type": "jacket",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "blue",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": "cropped",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:33:04.794Z"
+}

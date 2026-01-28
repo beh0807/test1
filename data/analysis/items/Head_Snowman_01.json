@@ -1,0 +1,75 @@
+{
+  "item_id": "11060087",
+  "name": "Stay Frosty Head",
+  "metadata": {
+    "item_id": "11060087",
+    "name": "Stay Frosty Head",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Christmas",
+    "game_item_id": "Item_Head_Snowman_01_C",
+    "category": "Multislot",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "Mask",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Snowman_01"
+  },
+  "tags": {
+    "description": "The image shows a whimsical snowman head. The snowman sports a black top hat with a red plaid band, a red plaid scarf with teal accents, a carrot nose, a pipe, and coal eyes and mouth.",
+    "description_ko": "이미지는 기발한 눈사람 머리를 보여줍니다. 눈사람은 빨간색 격자 무늬 띠가 있는 검은색 탑 햇, 청록색 액센트가 있는 빨간색 격자 무늬 스카프, 당근 코, 파이프, 석탄 눈과 입을 자랑합니다.",
+    "item_type": "hat",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "teal",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [
+      "scarf"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "festive",
+      "whimsical"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "festive",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "whimsical",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:41:02.180Z"
+}

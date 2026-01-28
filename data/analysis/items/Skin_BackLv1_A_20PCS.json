@@ -1,0 +1,59 @@
+{
+  "item_id": "12032030",
+  "name": "PCS1 Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032030",
+    "name": "PCS1 Backpack (Level 1)",
+    "release_date": "2020-06-17",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PCS 2020",
+    "game_item_id": "Item_Skin_BackLv1_A_20PCS_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_A_20PCS"
+  },
+  "tags": {
+    "description": "This is a gray and white backpack with a geometric pattern. It features blue accents and a \"PCS1\" logo on the side.",
+    "description_ko": "기하학적 패턴이 있는 회색과 흰색 백팩입니다. 측면에는 파란색 액센트와 \"PCS1\" 로고가 있습니다.",
+    "item_type": "backpack",
+    "color": "gray",
+    "secondary_colors": [
+      "blue",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:25:41.918Z"
+}

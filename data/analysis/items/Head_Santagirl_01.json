@@ -1,0 +1,51 @@
+{
+  "item_id": "11060164",
+  "name": "Snowbelle Hat",
+  "metadata": {
+    "item_id": "11060164",
+    "name": "Snowbelle Hat",
+    "release_date": "2022-12-06",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survior Pass: Vikendi Reborn",
+    "game_item_id": "Item_Head_Santagirl_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Santagirl_01"
+  },
+  "tags": {
+    "description": "This is a white, U-shaped neck pillow. It has a soft, fluffy texture and provides comfort and support for the neck, likely for travel or relaxation.",
+    "description_ko": "이것은 흰색 U자형 목 베개입니다. 부드럽고 푹신한 질감으로 목을 편안하게 지지해주어 여행이나 휴식 시 유용합니다.",
+    "item_type": "headband",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:45:11.236Z"
+}

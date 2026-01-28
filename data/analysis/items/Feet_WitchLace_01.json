@@ -1,0 +1,62 @@
+{
+  "item_id": "11030368",
+  "name": "Miss Malice Lace Leggings",
+  "metadata": {
+    "item_id": "11030368",
+    "name": "Miss Malice Lace Leggings",
+    "release_date": "2023-10-11",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2310 Halloween",
+    "game_item_id": "Item_Feet_WitchLace_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_WitchLace_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of black lace patterned stockings, paired with black heeled shoes. The overall look suggests an elegant and slightly gothic style.",
+    "description_ko": "검은색 레이스 패턴 스타킹과 검은색 힐 슈즈 한 켤레를 보여주는 이미지입니다. 전체적인 모습은 우아하면서도 약간 고딕적인 스타일을 연상시킵니다.",
+    "item_type": "shoes",
+    "color": "black",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "dark",
+    "pattern": "floral",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "goth",
+    "era": "retro",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:53:35.216Z"
+}

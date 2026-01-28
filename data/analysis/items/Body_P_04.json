@@ -1,0 +1,62 @@
+{
+  "item_id": "11010458",
+  "name": "Deputy's Corset",
+  "metadata": {
+    "item_id": "11010458",
+    "name": "Deputy's Corset",
+    "release_date": "2022-06-08",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "High Noon",
+    "game_item_id": "Item_Body_P_04_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_P_04"
+  },
+  "tags": {
+    "description": "A beige denim bustier with a cropped hem and underwire cups. The shoulder straps are embellished with a row of gold studs.",
+    "description_ko": "베이지색 데님 뷔스티에로, 짧은 밑단과 와이어 컵이 특징입니다. 어깨 스트랩은 금색 스터드 장식으로 장식되어 있습니다.",
+    "item_type": "blouse",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "cropped",
+    "neckline": null,
+    "sleeve": "sleeveless",
+    "material": [
+      "denim",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:50:52.449Z"
+}

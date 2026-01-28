@@ -1,0 +1,60 @@
+{
+  "item_id": "11010549",
+  "name": "PGC 2023 Empress's Nautical Shell",
+  "metadata": {
+    "item_id": "11010549",
+    "name": "PGC 2023 Empress's Nautical Shell",
+    "release_date": "2023-10-11",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "2023 PGC",
+    "game_item_id": "Item_Body_PGCF_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_PGCF_01"
+  },
+  "tags": {
+    "description": "This PUBG game item is a torso armor vest with a predominantly white and navy color scheme. It features gold accents on the shoulders, a 'PGC 23' logo on the chest, and a quilted pattern on the lower half, with gold button accents. The vest has a sporty yet tactical aesthetic.",
+    "description_ko": "이 PUBG 게임 아이템은 주로 흰색과 네이비 색상으로 구성된 몸통 갑옷 조끼입니다. 어깨에는 금색 액센트가 있고, 가슴에는 'PGC 23' 로고가 있으며, 아랫부분에는 퀼팅 패턴과 금색 버튼 액센트가 있습니다. 이 조끼는 스포티하면서도 전술적인 미학을 가지고 있습니다.",
+    "item_type": "tanktop",
+    "color": "white",
+    "secondary_colors": [
+      "gold",
+      "navy"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "padding",
+      "quilting",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:55:50.155Z"
+}

@@ -1,0 +1,68 @@
+{
+  "item_id": "11020501",
+  "name": "Donut Mess With Me Shorts",
+  "metadata": {
+    "item_id": "11020501",
+    "name": "Donut Mess With Me Shorts",
+    "release_date": "2025-09-10",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2509 Donut Debacle : SurvivorPass",
+    "game_item_id": "Item_Legs_DH_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_DH_01"
+  },
+  "tags": {
+    "description": "These are light blue denim shorts with a frayed hem. A brown apron with a pocket and \"Donuts\" label is attached at the waist, which is cinched with a pink belt.",
+    "description_ko": "밑단이 해진 밝은 파란색 데님 반바지입니다. 주머니와 \"Donuts\" 라벨이 달린 갈색 앞치마가 핑크색 벨트로 조여진 허리에 부착되어 있습니다.",
+    "item_type": "shorts",
+    "color": "blue",
+    "secondary_colors": [
+      "brown",
+      "pink"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "buckle",
+      "frill",
+      "patch",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:30:26.552Z"
+}

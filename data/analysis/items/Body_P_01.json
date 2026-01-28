@@ -1,0 +1,64 @@
+{
+  "item_id": "11010034",
+  "name": "Cropped Corset",
+  "metadata": {
+    "item_id": "11010034",
+    "name": "Cropped Corset",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "BOX5(FEVER CRATE)",
+    "game_item_id": "Item_Body_P_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_P_01"
+  },
+  "tags": {
+    "description": "A black leather-like bustier with a padded cup and silver rivets on the bust and straps. It has a corset-like seam down the front.",
+    "description_ko": "가슴 부분과 스트랩에 은색 리벳이 박힌 패딩 컵이 달린 검은색 가죽 느낌의 뷔스티에입니다. 앞면에 코르셋 같은 솔기가 있습니다.",
+    "item_type": "tanktop",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": "sleeveless",
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:31:08.973Z"
+}

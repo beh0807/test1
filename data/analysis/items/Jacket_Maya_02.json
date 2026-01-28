@@ -1,0 +1,58 @@
+{
+  "item_id": "11050197",
+  "name": "Serpent Tongue Jacket",
+  "metadata": {
+    "item_id": "11050197",
+    "name": "Serpent Tongue Jacket",
+    "release_date": "2022-03-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survival Pass Punk Wave",
+    "game_item_id": "Item_Jacket_Maya_02_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Maya_02"
+  },
+  "tags": {
+    "description": "This is a black leather jacket with heavy metal styling. It features numerous rivets, patches, and zippers, giving it a punk, edgy vibe.",
+    "description_ko": "헤비 메탈 스타일의 블랙 가죽 재킷입니다. 수많은 리벳, 패치, 지퍼가 특징이며, 펑크하고 엣지있는 분위기를 연출합니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle",
+      "patch",
+      "pocket",
+      "rivet",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:26:21.492Z"
+}

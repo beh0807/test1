@@ -1,0 +1,92 @@
+{
+  "item_id": "11050020",
+  "name": "Military Jacket (Blue)",
+  "metadata": {
+    "item_id": "11050020",
+    "name": "Military Jacket (Blue)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "new0208",
+    "game_item_id": "Item_Jacket_OU_02_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_OU_02"
+  },
+  "tags": {
+    "description": "The image shows a blue military-style jacket. It features four pockets with gold-colored button closures, as well as gold accents on the collar and cuffs. Several ribbons and shoulder straps adorn the upper left chest and shoulders, respectively.",
+    "description_ko": "이미지는 파란색 군복 스타일 재킷을 보여줍니다. 금색 단추로 잠그는 네 개의 주머니와 칼라와 커프스에 금색 액센트가 특징입니다. 여러 개의 리본과 어깨끈이 각각 왼쪽 가슴 위쪽과 어깨를 장식하고 있습니다.",
+    "item_type": "jacket",
+    "color": "blue",
+    "secondary_colors": [
+      "gold",
+      "red"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "retro",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "combat",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "shoulder strap"
+    ],
+    "accessory": [
+      "ribbon"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "proposed",
+      "value": "shoulder strap",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "ribbon",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:16:25.165Z"
+}

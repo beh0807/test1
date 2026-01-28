@@ -1,0 +1,74 @@
+{
+  "item_id": "12032238",
+  "name": "Tactical Luxury Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032238",
+    "name": "Tactical Luxury Backpack (Level 2)",
+    "release_date": "2024-12-04",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2412 TacticalMaid : Store",
+    "game_item_id": "Item_Skin_BackLv2_C_20_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_C_20"
+  },
+  "tags": {
+    "description": "The black backpack features a decorative gold and silver 'M' emblem, along with gold accents on the straps and zippers. It has a structured shape with mesh side pockets, giving it a stylish and functional appearance.",
+    "description_ko": "검은색 백팩은 장식적인 금색 및 은색 'M' 엠블럼이 특징이며 스트랩과 지퍼에 금색 액센트가 있습니다. 메쉬 사이드 포켓이 있는 구조적인 모양으로 스타일리시하면서도 기능적인 외관을 제공합니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "gold",
+      "gray",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal",
+      "nylon"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "functional"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "functional",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:38:10.490Z"
+}

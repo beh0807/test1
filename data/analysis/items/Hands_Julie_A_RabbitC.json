@@ -1,0 +1,52 @@
+{
+  "item_id": "11040061",
+  "name": "B.A.S.A. Bunny Gloves",
+  "metadata": {
+    "item_id": "11040061",
+    "name": "B.A.S.A. Bunny Gloves",
+    "release_date": "2021-09-08",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Thanksgiving Rabbit",
+    "game_item_id": "Item_Hands_Julie_A_RabbitC_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Julie_A_RabbitC"
+  },
+  "tags": {
+    "description": "These are a pair of pink gloves with geometric patterns on the back of the hand and wrist. The gloves appear to be made of leather or a similar material and have a smooth texture.",
+    "description_ko": "손등과 손목에 기하학적 무늬가 있는 분홍색 장갑 한 켤레입니다. 장갑은 가죽 또는 유사한 소재로 만들어진 것으로 보이며 매끄러운 질감을 가지고 있습니다.",
+    "item_type": "gloves",
+    "color": "pink",
+    "secondary_colors": [],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:06:40.868Z"
+}

@@ -1,0 +1,62 @@
+{
+  "item_id": "11020142",
+  "name": "Awful Good Pants (Silver)",
+  "metadata": {
+    "item_id": "11020142",
+    "name": "Awful Good Pants (Silver)",
+    "release_date": "2020-03-18",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "FBR - Paladin",
+    "game_item_id": "Item_Legs_FBRPala_01_C",
+    "category": "Multislot",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "Feet",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_FBRPala_01"
+  },
+  "tags": {
+    "description": "These are gray tactical pants with ribbing details at the knees, paired with armored boots. The boots feature crumpled silver armor segments secured with gold bands, giving a rugged, futuristic appearance.",
+    "description_ko": "무릎 부분에 립 디테일이 있는 회색의 택티컬 바지이며, 갑옷 부츠와 짝을 이루고 있습니다. 부츠는 금색 밴드로 고정된 구겨진 은색 갑옷 조각이 특징으로, 견고하고 미래적인 외관을 제공합니다.",
+    "item_type": "pants",
+    "color": "gray",
+    "secondary_colors": [
+      "brown",
+      "gold",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "belt",
+      "buckle",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:09:45.273Z"
+}

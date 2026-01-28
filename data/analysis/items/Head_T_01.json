@@ -1,0 +1,60 @@
+{
+  "item_id": "11060016",
+  "name": "Blue Bandana",
+  "metadata": {
+    "item_id": "11060016",
+    "name": "Blue Bandana",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Regular Supply System 1809",
+    "game_item_id": "Item_Head_T_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_T_01"
+  },
+  "tags": {
+    "description": "A blue bandana with a paisley pattern and a decorative border, typically worn as a head covering in a casual or street style.",
+    "description_ko": "캐주얼 또는 스트리트 스타일로 머리에 두르는 파란색 페이즐리 패턴과 장식 테두리가 있는 반다나입니다.",
+    "item_type": "bandana",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:37:15.174Z"
+}

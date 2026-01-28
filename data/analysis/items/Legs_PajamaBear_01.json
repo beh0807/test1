@@ -1,0 +1,76 @@
+{
+  "item_id": "11020453",
+  "name": "Happy Hibernation Flower Bottoms",
+  "metadata": {
+    "item_id": "11020453",
+    "name": "Happy Hibernation Flower Bottoms",
+    "release_date": "2024-10-10",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2410 SurvivorPass : Bedtime Beasts",
+    "game_item_id": "Item_Legs_PajamaBear_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_PajamaBear_01"
+  },
+  "tags": {
+    "description": "These are mint-green shorts with a soft, slightly textured fabric. They feature a gray elastic waistband decorated with white flower appliques and a white ruffled hem. The shorts have a layered, ruffled design on the sides, creating a playful and feminine look.",
+    "description_ko": "부드럽고 약간 질감이 있는 민트 그린색 반바지입니다. 흰색 꽃 아플리케로 장식된 회색 탄성 허리 밴드와 흰색 주름 장식이 특징입니다. 옆면에는 겹겹이 주름진 디자인이 있어 발랄하고 여성스러운 느낌을 줍니다.",
+    "item_type": "shorts",
+    "color": "green",
+    "secondary_colors": [
+      "gray",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "frill"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "elastic waistband",
+      "flower"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "elastic waistband",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "flower",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:27:37.419Z"
+}

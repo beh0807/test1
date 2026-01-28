@@ -1,0 +1,78 @@
+{
+  "item_id": "11020269",
+  "name": "Commando Sweatpants",
+  "metadata": {
+    "item_id": "11020269",
+    "name": "Commando Sweatpants",
+    "release_date": "2021-10-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Freshhood",
+    "game_item_id": "Item_Legs_Training_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Training_01"
+  },
+  "tags": {
+    "description": "These purple trackpants feature a unique pink architectural pattern. They have a black elastic waistband and cuffs, with a drawstring at the waist.",
+    "description_ko": "이 보라색 트랙팬츠는 독특한 핑크색 건축 패턴이 특징입니다. 허리에는 드로스트링이 있으며, 검정색 탄성 허리 밴드와 커프가 있습니다.",
+    "item_type": "trackpants",
+    "color": "purple",
+    "secondary_colors": [
+      "pink"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "drawstring",
+      "elastic waistband"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "drawstring",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "elastic waistband",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:17:09.069Z"
+}

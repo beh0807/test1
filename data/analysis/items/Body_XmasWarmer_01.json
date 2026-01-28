@@ -1,0 +1,59 @@
+{
+  "item_id": "11010627",
+  "name": "Winter Wonder Girl Shirt",
+  "metadata": {
+    "item_id": "11010627",
+    "name": "Winter Wonder Girl Shirt",
+    "release_date": "2024-12-04",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2412 SurvivorPass : Let It Snow",
+    "game_item_id": "Item_Body_XmasWarmer_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_XmasWarmer_01"
+  },
+  "tags": {
+    "description": "A green long-sleeve sweatshirt with a round neckline and ribbed cuffs and hem. The shirt appears to be made of knit or fabric.",
+    "description_ko": "라운드 넥과 골지 커프스 및 밑단이 있는 녹색 긴팔 스웨트셔츠입니다. 셔츠는 니트 또는 천으로 만들어진 것 같습니다.",
+    "item_type": "sweatshirt",
+    "color": "green",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:58:54.685Z"
+}

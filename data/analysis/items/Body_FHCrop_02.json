@@ -1,0 +1,65 @@
+{
+  "item_id": "31019913",
+  "name": "Dino Crop Top",
+  "metadata": {
+    "item_id": "31019913",
+    "name": "Dino Crop Top",
+    "release_date": "2021-10-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Freshhood",
+    "game_item_id": "Item_Body_FHCrop_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_FHCrop_02"
+  },
+  "tags": {
+    "description": "This is a blue crop top t-shirt with a 90s style dinosaur print. The shirt features dinosaurs and abstract shapes in pastel colors, with white stitching details and an 'FH' logo.",
+    "description_ko": "90년대 스타일의 공룡 프린트가 있는 파란색 크롭탑 티셔츠입니다. 셔츠는 파스텔 색상의 공룡과 추상적인 모양이 특징이며 흰색 스티칭 디테일과 'FH' 로고가 있습니다.",
+    "item_type": "tshirt",
+    "color": "blue",
+    "secondary_colors": [
+      "green",
+      "orange",
+      "pink",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "cropped",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:47:38.826Z"
+}

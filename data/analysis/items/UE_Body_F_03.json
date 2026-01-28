@@ -1,0 +1,60 @@
+{
+  "item_id": "1708005",
+  "name": "T-shirt (Striped)",
+  "metadata": {
+    "item_id": "1708005",
+    "name": "T-shirt (Striped)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "",
+    "game_item_id": "Item_UE_Body_F_03_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "UE_Body_F_03"
+  },
+  "tags": {
+    "description": "This is a beige t-shirt with horizontal blue stripes. It has a v-neck and short sleeves. The shirt appears to be made of a soft, worn fabric, giving it a casual and comfortable look.",
+    "description_ko": "파란색 가로 줄무늬가 있는 베이지색 티셔츠입니다. V넥과 반팔 소매가 있으며, 부드럽고 낡은 느낌의 원단으로 만들어져 캐주얼하고 편안한 느낌을 줍니다.",
+    "item_type": "tshirt",
+    "color": "beige",
+    "secondary_colors": [
+      "blue"
+    ],
+    "palette": "muted",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": "v-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:43:11.063Z"
+}

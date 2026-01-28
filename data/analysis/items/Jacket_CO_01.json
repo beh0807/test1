@@ -1,0 +1,62 @@
+{
+  "item_id": "31050052",
+  "name": "Tang Suit Jacket",
+  "metadata": {
+    "item_id": "31050052",
+    "name": "Tang Suit Jacket",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Jacket_CO_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_CO_01"
+  },
+  "tags": {
+    "description": "This is a gray, three-quarter sleeve jacket with a traditional Chinese design, featuring toggles and a stand-up collar. It appears to be made of a fabric material and has a casual style.",
+    "description_ko": "이것은 회색의 3/4 소매 재킷으로 토글과 스탠드업 칼라가 특징인 전통적인 중국 디자인입니다. 패브릭 소재로 만들어졌으며 캐주얼 스타일입니다.",
+    "item_type": "jacket",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "three-quarter",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:03:54.746Z"
+}

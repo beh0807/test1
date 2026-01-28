@@ -1,0 +1,52 @@
+{
+  "item_id": "11050280",
+  "name": "Hollowed Witch Jacket",
+  "metadata": {
+    "item_id": "11050280",
+    "name": "Hollowed Witch Jacket",
+    "release_date": "2023-10-11",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2310 Halloween",
+    "game_item_id": "Item_Jacket_WitchSkull_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_WitchSkull_01"
+  },
+  "tags": {
+    "description": "A dark gray hooded top with a cowl neckline and long sleeves. The garment appears to be made of soft fabric and has a draped design, giving it a comfortable and stylish look.",
+    "description_ko": "코울 네크라인과 긴소매가 있는 다크 그레이 후드 탑입니다. 부드러운 원단으로 만들어진 듯 보이며 드레이프 디자인으로 편안하고 스타일리시한 느낌을 줍니다.",
+    "item_type": "cardigan",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:30:26.797Z"
+}

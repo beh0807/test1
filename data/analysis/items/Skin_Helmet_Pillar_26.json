@@ -1,0 +1,55 @@
+{
+  "item_id": "12031210",
+  "name": "Warbling Warrior - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031210",
+    "name": "Warbling Warrior - Helmet (Level 2)",
+    "release_date": "2025-01-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2501 Spring Fest : Workshop",
+    "game_item_id": "Item_Skin_Helmet_Pillar_26_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Pillar_26"
+  },
+  "tags": {
+    "description": "This is a black combat helmet adorned with golden laurel wreath. The helmet has a textured surface resembling crocodile skin and features golden strap attachments.",
+    "description_ko": "황금 월계관으로 장식된 검은색 전투 헬멧입니다. 헬멧은 악어 가죽을 닮은 질감 있는 표면을 가지고 있으며 금색 스트랩 부착물이 특징입니다.",
+    "item_type": "combat-helmet",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:19:32.965Z"
+}

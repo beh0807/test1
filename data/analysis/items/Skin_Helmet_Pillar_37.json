@@ -1,0 +1,57 @@
+{
+  "item_id": "12031280",
+  "name": "Born to Be Wild - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031280",
+    "name": "Born to Be Wild - Helmet (Level 2)",
+    "release_date": "2026-01-07",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2601 Off Range : SurvivorPass",
+    "game_item_id": "Item_Skin_Helmet_Pillar_37_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Pillar_37"
+  },
+  "tags": {
+    "description": "This is a helmet with a glossy finish and an American theme. It features a bald eagle graphic and the words \"Born to be Wild.\"",
+    "description_ko": "광택 마감과 미국 테마가 있는 헬멧입니다. 흰머리수리 그래픽과 \"Born to be Wild\"라는 단어가 특징입니다.",
+    "item_type": "helmet",
+    "color": "black",
+    "secondary_colors": [
+      "beige",
+      "blue",
+      "brown",
+      "red"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:23:41.801Z"
+}

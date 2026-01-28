@@ -1,0 +1,57 @@
+{
+  "item_id": "31040001",
+  "name": "Green Pattern Fingerless Gloves",
+  "metadata": {
+    "item_id": "31040001",
+    "name": "Green Pattern Fingerless Gloves",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Hands_XB_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_XB_01"
+  },
+  "tags": {
+    "description": "The fingerless gloves feature a gray base with a vibrant green camouflage pattern. The palms appear to be reinforced with a darker, possibly black, material, suggesting durability.",
+    "description_ko": "이 손가락 없는 장갑은 회색 바탕에 생생한 녹색 카무플라주 패턴이 특징입니다. 손바닥은 더 어둡고 아마도 검은색 소재로 강화되어 내구성을 높인 것으로 보입니다.",
+    "item_type": "gloves",
+    "color": "green",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "white"
+    ],
+    "palette": "vivid",
+    "pattern": "camouflage",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:59:05.019Z"
+}

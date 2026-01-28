@@ -1,0 +1,65 @@
+{
+  "item_id": "11020303",
+  "name": "Ezqelusia's Jeans",
+  "metadata": {
+    "item_id": "11020303",
+    "name": "Ezqelusia's Jeans",
+    "release_date": "2022-03-16",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Ezqelusia",
+    "game_item_id": "Item_Legs_Jean_19_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Jean_19"
+  },
+  "tags": {
+    "description": "These are distressed blue denim jeans featuring rips and patches, adorned with green and yellow graphic logos on the thighs. They have a slim fit and a modern, street style.",
+    "description_ko": "찢어진 디테일과 패치가 돋보이는 디스트레스드 블루 데님 진으로, 허벅지 부분에 녹색과 노란색 그래픽 로고로 장식되어 있습니다. 슬림핏에 현대적인 스트리트 스타일입니다.",
+    "item_type": "jeans",
+    "color": "blue",
+    "secondary_colors": [
+      "green",
+      "yellow"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "torn",
+    "feature": [
+      "distressed",
+      "patch",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:19:03.170Z"
+}

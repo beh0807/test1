@@ -1,0 +1,55 @@
+{
+  "item_id": "11030200",
+  "name": "Grandma's Slippers",
+  "metadata": {
+    "item_id": "11030200",
+    "name": "Grandma's Slippers",
+    "release_date": "2021-04-28",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pajama",
+    "game_item_id": "Item_Feet_Camisole_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Camisole_01"
+  },
+  "tags": {
+    "description": "A pair of cream-colored sandals with a flat, slightly worn sole. The upper part of the sandals is adorned with multiple layers of intricate white lace and ruffles, giving them a delicate and feminine appearance.",
+    "description_ko": "크림색 샌들 한 켤레로, 평평하고 약간 닳은 밑창이 있습니다. 샌들 상단은 여러 겹의 복잡한 흰색 레이스와 러플로 장식되어 있어 섬세하고 여성스러운 느낌을 줍니다.",
+    "item_type": "sandals",
+    "color": "cream",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "frill",
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:43:40.121Z"
+}

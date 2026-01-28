@@ -1,0 +1,61 @@
+{
+  "item_id": "31060018",
+  "name": "Snow Beanie (Pink)",
+  "metadata": {
+    "item_id": "31060018",
+    "name": "Snow Beanie (Pink)",
+    "release_date": "2018-12-19",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "VIKENDI Marketing",
+    "game_item_id": "Item_Head_Earmuff_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Earmuff_01"
+  },
+  "tags": {
+    "description": "This is a white winter hat with a pink nordic pattern, featuring deer and geometric shapes. It has a rolled brim and three large pink pom-poms attached by pink strings.",
+    "description_ko": "사슴과 기하학적 도형이 있는 핑크색 노르딕 패턴의 흰색 겨울 모자입니다. 롤업 브림과 핑크색 끈으로 연결된 세 개의 큰 핑크색 폼폼이 있습니다.",
+    "item_type": "hat",
+    "color": "white",
+    "secondary_colors": [
+      "pink"
+    ],
+    "palette": "pastel",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:10:57.835Z"
+}

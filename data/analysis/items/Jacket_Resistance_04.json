@@ -1,0 +1,57 @@
+{
+  "item_id": "11050397",
+  "name": "Doctor Harbinger's Coat",
+  "metadata": {
+    "item_id": "11050397",
+    "name": "Doctor Harbinger's Coat",
+    "release_date": "2026-02-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2602 Spring Fest : Workshop",
+    "game_item_id": "Item_Jacket_Resistance_04_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Resistance_04"
+  },
+  "tags": {
+    "description": "A cream-colored coat with a long, open-front silhouette, it features a lapel collar, long sleeves with brown banded accents, and multiple utility pockets near the hem, giving it a rugged, survivalist appearance.",
+    "description_ko": "크림색 코트로, 앞면이 트인 긴 실루엣이 특징입니다. 라펠 칼라와 갈색 밴드 장식이 있는 긴소매, 밑단 근처에 여러 개의 유틸리티 포켓이 있어 튼튼하고 생존주의적인 느낌을 줍니다.",
+    "item_type": "coat",
+    "color": "cream",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:36:28.296Z"
+}

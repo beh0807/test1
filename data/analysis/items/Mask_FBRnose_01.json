@@ -1,0 +1,84 @@
+{
+  "item_id": "11070053",
+  "name": "Schwizard's Hypno-eyes Glasses",
+  "metadata": {
+    "item_id": "11070053",
+    "name": "Schwizard's Hypno-eyes Glasses",
+    "release_date": "2020-03-18",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "FBR - Wizard",
+    "game_item_id": "Item_Mask_FBRnose_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_FBRnose_01"
+  },
+  "tags": {
+    "description": "A gag mask with black-rimmed glasses featuring swirling, hypnotic patterns and an attached pink nose. The mask is designed for comedic effect.",
+    "description_ko": "검은색 테두리 안경에 최면을 거는 듯한 소용돌이 패턴이 있고 분홍색 코가 부착된 개그 마스크입니다. 코믹한 효과를 위해 디자인된 마스크입니다.",
+    "item_type": "mask",
+    "color": "black",
+    "secondary_colors": [
+      "pink",
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "cute"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "funny",
+      "playful",
+      "silly"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "proposed",
+      "value": "funny",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "silly",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:52:46.996Z"
+}

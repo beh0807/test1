@@ -1,0 +1,62 @@
+{
+  "item_id": "11050158",
+  "name": "Satin Pajama Top",
+  "metadata": {
+    "item_id": "11050158",
+    "name": "Satin Pajama Top",
+    "release_date": "2021-04-28",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pajama",
+    "game_item_id": "Item_Jacket_Sarah_02_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Sarah_02"
+  },
+  "tags": {
+    "description": "This is a copper-colored robe with a paisley pattern and silver trim. It has a loose fit with a belt and short sleeves.",
+    "description_ko": "페이즐리 패턴과 은색 트림이 있는 구리색 로브입니다. 벨트가 있고 반소매의 루즈한 핏입니다.",
+    "item_type": "coat",
+    "color": "brown",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "floral",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "satin"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:24:18.022Z"
+}

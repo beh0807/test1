@@ -1,0 +1,58 @@
+{
+  "item_id": "11080124",
+  "name": "G-DRAGON's Stage Sunglasses",
+  "metadata": {
+    "item_id": "11080124",
+    "name": "G-DRAGON's Stage Sunglasses",
+    "release_date": "2025-09-10",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration G-Dragon",
+    "game_item_id": "Item_Eyes_POW_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_POW_01"
+  },
+  "tags": {
+    "description": "These are black sunglasses with a thick frame and dark lenses. The design features a retro, stylish look.",
+    "description_ko": "두꺼운 프레임과 어두운 렌즈가 있는 검은색 선글라스입니다. 레트로하고 스타일리시한 디자인이 특징입니다.",
+    "item_type": "sunglasses",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:06:40.570Z"
+}

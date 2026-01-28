@@ -1,0 +1,80 @@
+{
+  "item_id": "31020028",
+  "name": "Blue Jean5",
+  "metadata": {
+    "item_id": "31020028",
+    "name": "Blue Jean5",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Twitch Prime",
+    "game_item_id": "Item_Legs_DM_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_DM_01"
+  },
+  "tags": {
+    "description": "These are a pair of blue distressed jeans with a brown belt and rolled-up cuffs. The jeans feature numerous rips, pockets, and a red cartoon mouse graphic on the right thigh.",
+    "description_ko": "갈색 벨트와 롤업된 밑단이 있는 파란색 디스트레스드 진입니다. 이 청바지는 수많은 찢김, 주머니, 오른쪽 허벅지에 빨간색 만화 마우스 그래픽이 특징입니다.",
+    "item_type": "jeans",
+    "color": "blue",
+    "secondary_colors": [
+      "brown",
+      "red"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "torn",
+    "feature": [
+      "belt",
+      "distressed",
+      "pocket",
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:51:34.296Z"
+}

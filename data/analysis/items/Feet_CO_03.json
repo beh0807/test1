@@ -1,0 +1,62 @@
+{
+  "item_id": "11030372",
+  "name": "Cursed Werewolf Rubber Booties",
+  "metadata": {
+    "item_id": "11030372",
+    "name": "Cursed Werewolf Rubber Booties",
+    "release_date": "2023-10-11",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2310 Halloween",
+    "game_item_id": "Item_Feet_CO_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_CO_03"
+  },
+  "tags": {
+    "description": "These are worn and dirty black boots with a brown platform sole. The boots appear to be ankle-length and have a zipper on the side.",
+    "description_ko": "갈색 플랫폼 밑창이 있는 낡고 더러운 검은색 부츠입니다. 부츠는 발목 길이로 보이며 옆면에 지퍼가 있습니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "dirty",
+    "feature": [
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:53:54.491Z"
+}

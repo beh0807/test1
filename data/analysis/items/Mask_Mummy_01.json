@@ -1,0 +1,70 @@
+{
+  "item_id": "11070013",
+  "name": "Ancient Mummy Mask",
+  "metadata": {
+    "item_id": "11070013",
+    "name": "Ancient Mummy Mask",
+    "release_date": "2018-10-24",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2018",
+    "game_item_id": "Item_Mask_Mummy_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Mummy_01"
+  },
+  "tags": {
+    "description": "The image shows a beige mummy mask, constructed of torn and wrapped fabric strips. The mask features a single eye hole and has a worn, bloody appearance, creating a horror-themed aesthetic.",
+    "description_ko": "이미지는 찢어지고 감겨진 천 조각으로 만들어진 베이지색 미라 마스크를 보여줍니다. 마스크는 외눈 구멍이 특징이며 닳고 피 묻은 외관을 가지고 있어 공포 테마의 미학을 연출합니다.",
+    "item_type": "mask",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "bloody",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "torn"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "torn",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:50:36.719Z"
+}

@@ -1,0 +1,61 @@
+{
+  "item_id": "11030428",
+  "name": "PNC 2024 Long Boots",
+  "metadata": {
+    "item_id": "11030428",
+    "name": "PNC 2024 Long Boots",
+    "release_date": "2024-09-04",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "2409 Esports : Store",
+    "game_item_id": "Item_Feet_24PNC_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_24PNC_01"
+  },
+  "tags": {
+    "description": "These are futuristic, sci-fi style boots with a silver metal upper that transitions into red leather. The boots also feature black and white padded elements with laces and a chunky white sole with black treads.",
+    "description_ko": "미래적인 SF 스타일 부츠로, 은색 금속 갑피가 붉은색 가죽으로 이어집니다. 또한 검은색과 흰색의 패딩 요소, 끈, 검은색 트레드가 있는 청키한 흰색 밑창이 특징입니다.",
+    "item_type": "boots",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "silver",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal",
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "lace",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:57:11.102Z"
+}

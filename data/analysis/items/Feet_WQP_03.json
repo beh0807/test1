@@ -1,0 +1,57 @@
+{
+  "item_id": "11030303",
+  "name": "Burning Chicken Festival Studded Boots",
+  "metadata": {
+    "item_id": "11030303",
+    "name": "Burning Chicken Festival Studded Boots",
+    "release_date": "2022-09-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Desert Festival",
+    "game_item_id": "Item_Feet_WQP_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_WQP_03"
+  },
+  "tags": {
+    "description": "The image shows a pair of black, knee-high combat boots with gold accents. They feature lace-up closures, gold rivets along the sides, and thick gold soles.",
+    "description_ko": "이미지에는 금색 액센트가 있는 검정색 무릎 높이 전투화 한 켤레가 있습니다. 옆면에 레이스업 여밈, 금색 리벳, 두꺼운 금색 밑창이 특징입니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace",
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:49:42.152Z"
+}

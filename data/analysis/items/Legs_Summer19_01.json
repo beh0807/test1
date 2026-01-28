@@ -1,0 +1,59 @@
+{
+  "item_id": "11020085",
+  "name": "High Waisted Shorts (Blue)",
+  "metadata": {
+    "item_id": "11020085",
+    "name": "High Waisted Shorts (Blue)",
+    "release_date": "2019-06-26",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "Seasonal Items 2019 Summer",
+    "game_item_id": "Item_Legs_Summer19_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Summer19_01"
+  },
+  "tags": {
+    "description": "These are high-waisted, form-fitting shorts in a glossy blue material, possibly vinyl or leather. They appear simple and modern in design.",
+    "description_ko": "광택이 도는 파란색 소재(아마도 비닐 또는 가죽)로 만들어진 하이웨이스트의 몸에 꼭 맞는 반바지입니다. 심플하고 현대적인 디자인으로 보입니다.",
+    "item_type": "shorts",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "vinyl"
+    ],
+    "texture": "glossy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "modern",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:06:13.480Z"
+}

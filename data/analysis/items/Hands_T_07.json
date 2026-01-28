@@ -1,0 +1,53 @@
+{
+  "item_id": "31040014",
+  "name": "Cyber Rabbit Gloves",
+  "metadata": {
+    "item_id": "31040014",
+    "name": "Cyber Rabbit Gloves",
+    "release_date": "2023-03-15",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "China 6st Event",
+    "game_item_id": "Item_Hands_T_07_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_T_07"
+  },
+  "tags": {
+    "description": "These are futuristic gloves, featuring a white base accented with black and teal digital-inspired graphics and patterns. Black leather palms provide grip and durability, while teal accents on the fingertips add a pop of color and a high-tech feel.",
+    "description_ko": "이것은 미래적인 장갑으로, 흰색 바탕에 검은색과 청록색 디지털에서 영감을 받은 그래픽과 패턴으로 강조되었습니다. 검은색 가죽 손바닥은 그립과 내구성을 제공하며, 손가락 끝의 청록색 액센트는 색상과 첨단 기술 느낌을 더합니다.",
+    "item_type": "gloves",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "teal"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:59:48.003Z"
+}

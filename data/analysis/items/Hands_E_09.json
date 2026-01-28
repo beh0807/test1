@@ -1,0 +1,55 @@
+{
+  "item_id": "11040132",
+  "name": "RASH BeiXi Marry Me Gloves",
+  "metadata": {
+    "item_id": "11040132",
+    "name": "RASH BeiXi Marry Me Gloves",
+    "release_date": "2023-10-11",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Streamer Rash Collaboration",
+    "game_item_id": "Item_Hands_E_09_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_E_09"
+  },
+  "tags": {
+    "description": "These are pink, white, and black racing gloves featuring the word 'RASH' on the right glove and a cherry blossom on the left. They are made from leather with padding on the knuckles and fingers for protection.",
+    "description_ko": "오른쪽 장갑에 'RASH'라는 단어가 있고 왼쪽에는 벚꽃이 있는 핑크, 흰색, 검은색 레이싱 장갑입니다. 너클과 손가락에 보호를 위한 패딩이 덧대어진 가죽으로 만들어졌습니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "pink",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:10:50.393Z"
+}

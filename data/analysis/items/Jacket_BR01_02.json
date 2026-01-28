@@ -1,0 +1,76 @@
+{
+  "item_id": "11050125",
+  "name": "Retro Track Jacket",
+  "metadata": {
+    "item_id": "11050125",
+    "name": "Retro Track Jacket",
+    "release_date": "2020-07-22",
+    "event_name": "store",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #8",
+    "game_item_id": "Item_Jacket_BR01_02_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_BR01_02"
+  },
+  "tags": {
+    "description": "This is a retro-style jacket with a unique color block design, featuring panels of purple, white, teal, and pink. It has a full front zipper, a collar, and pockets, with leopard print detailing on the sides.",
+    "description_ko": "보라색, 흰색, 청록색, 분홍색 패널이 특징인 독특한 컬러 블록 디자인의 레트로 스타일 재킷입니다. 앞면 전체 지퍼, 칼라 및 포켓이 있으며 측면에 표범 무늬 디테일이 있습니다.",
+    "item_type": "jacket",
+    "color": "purple",
+    "secondary_colors": [
+      "pink",
+      "teal",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "unique"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "proposed",
+      "value": "unique",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:22:30.300Z"
+}

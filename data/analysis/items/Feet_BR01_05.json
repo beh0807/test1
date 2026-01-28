@@ -1,0 +1,63 @@
+{
+  "item_id": "31030027",
+  "name": "Pochinki Ursus Tennis Shoes",
+  "metadata": {
+    "item_id": "31030027",
+    "name": "Pochinki Ursus Tennis Shoes",
+    "release_date": "2021-10-06",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Viewership",
+    "game_item_id": "Item_Feet_BR01_05_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BR01_05"
+  },
+  "tags": {
+    "description": "The image shows a pair of red and gray sports shoes with black stripes. The shoes appear worn and dirty, suggesting they have been used extensively.",
+    "description_ko": "이미지는 검은색 줄무늬가 있는 빨간색과 회색 스포츠 신발 한 켤레를 보여줍니다. 신발은 닳고 더러워 보이며, 이는 신발이 광범위하게 사용되었음을 시사합니다.",
+    "item_type": "sneakers",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": null,
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:57:21.406Z"
+}

@@ -1,0 +1,54 @@
+{
+  "item_id": "11060158",
+  "name": "Bunny Academy Sailor Hat",
+  "metadata": {
+    "item_id": "11060158",
+    "name": "Bunny Academy Sailor Hat",
+    "release_date": "2022-08-10",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "22 Thanksgiving Day",
+    "game_item_id": "Item_Head_Sailorbunny_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Sailorbunny_01"
+  },
+  "tags": {
+    "description": "This is a pink bunny hat with goggles attached. The hat is made of a soft, fluffy material and has two bunny ears that stand upright.",
+    "description_ko": "분홍색 토끼 귀가 달린 모자에 고글이 부착되어 있습니다. 모자는 부드럽고 푹신한 소재로 만들어졌으며 똑바로 세워진 두 개의 토끼 귀가 있습니다.",
+    "item_type": "hat",
+    "color": "pink",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:44:51.207Z"
+}

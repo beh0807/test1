@@ -1,0 +1,66 @@
+{
+  "item_id": "11010068",
+  "name": "Sonycast_'s Shirt",
+  "metadata": {
+    "item_id": "11010068",
+    "name": "Sonycast_'s Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_Sonycast_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Sonycast_01"
+  },
+  "tags": {
+    "description": "This is a purple tshirt with a cartoon graphic of a girl holding a knife. The shirt has a worn texture.",
+    "description_ko": "칼을 들고 있는 여자 만화 그래픽이 있는 보라색 티셔츠입니다. 셔츠는 낡은 질감이 있습니다.",
+    "item_type": "tshirt",
+    "color": "purple",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "scary"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:33:16.621Z"
+}

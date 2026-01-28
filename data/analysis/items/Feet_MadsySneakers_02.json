@@ -1,0 +1,59 @@
+{
+  "item_id": "11030102",
+  "name": "Hipster Canvas Shoes",
+  "metadata": {
+    "item_id": "11030102",
+    "name": "Hipster Canvas Shoes",
+    "release_date": "2020-01-22",
+    "event_name": "store",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6 (CONSOLE DLC)",
+    "game_item_id": "Item_Feet_MadsySneakers_02_C",
+    "category": "Feet",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_MadsySneakers_02"
+  },
+  "tags": {
+    "description": "The image showcases a pair of low-top sneakers with a beige canvas upper, dark laces, and a thick, weathered white rubber sole. They have a casual, worn appearance.",
+    "description_ko": "이미지에는 베이지색 캔버스 갑피, 어두운 색 끈, 두껍고 풍화된 흰색 고무 밑창이 있는 로우탑 스니커즈 한 켤레가 있습니다. 캐주얼하고 낡은 느낌을 줍니다.",
+    "item_type": "shorts",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:38:04.474Z"
+}

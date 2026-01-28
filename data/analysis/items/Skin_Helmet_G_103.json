@@ -1,0 +1,62 @@
+{
+  "item_id": "12031250",
+  "name": "PNC 2025 023 - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031250",
+    "name": "PNC 2025 023 - Helmet (Level 3)",
+    "release_date": "2025-07-09",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2507 PNC : Pick'em",
+    "game_item_id": "Item_Skin_Helmet_G_103_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_103"
+  },
+  "tags": {
+    "description": "A red combat helmet, likely used in a PlayerUnknown's Battlegrounds (PUBG) style game. It features 'PNC 2025' written on the front and a white decal on the side, with a dark visor and visible straps.",
+    "description_ko": "PlayerUnknown's Battlegrounds(PUBG) 스타일 게임에서 사용될 것 같은 빨간색 전투 헬멧입니다. 전면에는 'PNC 2025'가 쓰여 있고 측면에는 흰색 데칼이 있으며 어두운 바이저와 눈에 띄는 스트랩이 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:21:56.406Z"
+}

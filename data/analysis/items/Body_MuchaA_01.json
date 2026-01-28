@@ -1,0 +1,52 @@
+{
+  "item_id": "11010633",
+  "name": "Make Love Not War Top",
+  "metadata": {
+    "item_id": "11010633",
+    "name": "Make Love Not War Top",
+    "release_date": "2025-02-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2502 Valentine : Store",
+    "game_item_id": "Item_Body_MuchaA_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_MuchaA_01"
+  },
+  "tags": {
+    "description": "This is a beige long-sleeved blouse featuring a graphic of a woman with flowers in her hair. The blouse has a boat-neck neckline and a slim fit, giving it a retro and stylish look.",
+    "description_ko": "꽃 장식이 있는 여성 그래픽이 특징인 베이지색 긴팔 블라우스입니다. 블라우스는 보트넥 네크라인과 슬림한 핏을 가지고 있어 복고풍의 세련된 느낌을 줍니다.",
+    "item_type": "blouse",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "boat-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:59:04.907Z"
+}

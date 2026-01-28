@@ -1,0 +1,68 @@
+{
+  "item_id": "11020101",
+  "name": "Rabbit Season Leggings",
+  "metadata": {
+    "item_id": "11020101",
+    "name": "Rabbit Season Leggings",
+    "release_date": "2019-08-21",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Rabbit Season",
+    "game_item_id": "Item_Legs_MMoon_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_MMoon_01"
+  },
+  "tags": {
+    "description": "These are white leggings adorned with a pattern of orange carrots with green tops. The leggings feature a green elastic waistband, providing a comfortable and casual look.",
+    "description_ko": "주황색 당근과 초록색 윗부분 패턴으로 장식된 흰색 레깅스입니다. 이 레깅스는 편안하고 캐주얼한 룩을 제공하는 초록색 탄성 허리 밴드가 특징입니다.",
+    "item_type": "leggings",
+    "color": "white",
+    "secondary_colors": [
+      "green",
+      "orange"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "elastic waistband"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "elastic waistband",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:07:06.409Z"
+}

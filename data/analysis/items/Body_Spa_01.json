@@ -1,0 +1,63 @@
+{
+  "item_id": "31010036",
+  "name": "Squiggle Tank",
+  "metadata": {
+    "item_id": "31010036",
+    "name": "Squiggle Tank",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Twitch Prime",
+    "game_item_id": "Item_Body_Spa_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Spa_01"
+  },
+  "tags": {
+    "description": "This is a gray tank top with a purple Twitch logo surrounded by a floral-like pattern on the front. The tank top appears worn with some dirt stains near the bottom.",
+    "description_ko": "앞면에 꽃무늬 패턴으로 둘러싸인 보라색 트위치 로고가 있는 회색 탱크 탑입니다. 탱크 탑은 밑단 근처에 흙 얼룩이 있어 낡아 보입니다.",
+    "item_type": "tanktop",
+    "color": "gray",
+    "secondary_colors": [
+      "purple"
+    ],
+    "palette": "muted",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:45:44.985Z"
+}

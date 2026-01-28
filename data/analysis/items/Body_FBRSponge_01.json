@@ -1,0 +1,52 @@
+{
+  "item_id": "11010228",
+  "name": "Buff Barbarian Top",
+  "metadata": {
+    "item_id": "11010228",
+    "name": "Buff Barbarian Top",
+    "release_date": "2020-03-18",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "FBR - Warrior",
+    "game_item_id": "Item_Body_FBRSponge_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_FBRSponge_01"
+  },
+  "tags": {
+    "description": "A beige, tight-fitting shirt that is designed to resemble a muscular human torso. The shirt has a short sleeve and a round neck.",
+    "description_ko": "근육질의 인간 몸통을 닮도록 디자인된 베이지색의 꽉 끼는 셔츠입니다. 셔츠는 반팔이고 라운드넥입니다.",
+    "item_type": "tshirt",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:42:38.797Z"
+}

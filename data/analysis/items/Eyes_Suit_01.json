@@ -1,0 +1,49 @@
+{
+  "item_id": "11080077",
+  "name": "Apostle Shades",
+  "metadata": {
+    "item_id": "11080077",
+    "name": "Apostle Shades",
+    "release_date": "2022-07-13",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Deston Pass",
+    "game_item_id": "Item_Eyes_Suit_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Suit_01"
+  },
+  "tags": {
+    "description": "These are rectangle-shaped sunglasses with a gold rim and lenses. They look fashionable and stylish.",
+    "description_ko": "직사각형 모양의 선글라스로, 금색 테두리와 렌즈가 있습니다. 패셔너블하고 스타일리시해 보입니다.",
+    "item_type": "sunglasses",
+    "color": "gold",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:04:13.739Z"
+}

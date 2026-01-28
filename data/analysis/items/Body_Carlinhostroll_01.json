@@ -1,0 +1,61 @@
+{
+  "item_id": "11010151",
+  "name": "CarlinhosTroll's Shirt",
+  "metadata": {
+    "item_id": "11010151",
+    "name": "CarlinhosTroll's Shirt",
+    "release_date": "2019-06-26",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR Batch 6",
+    "game_item_id": "Item_Body_Carlinhostroll_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Carlinhostroll_01"
+  },
+  "tags": {
+    "description": "This is a dark green t-shirt with a cartoonish troll face printed on the front. The troll has blue skin, red hair, and tusks, giving it a somewhat menacing look.",
+    "description_ko": "앞면에 만화 스타일의 트롤 얼굴이 프린트된 다크 그린 티셔츠입니다. 트롤은 파란 피부, 빨간 머리, 엄니를 가지고 있어 다소 위협적인 느낌을 줍니다.",
+    "item_type": "tshirt",
+    "color": "green",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "scary",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:38:18.697Z"
+}

@@ -1,0 +1,61 @@
+{
+  "item_id": "11050373",
+  "name": "Midnight Ritual Top",
+  "metadata": {
+    "item_id": "11050373",
+    "name": "Midnight Ritual Top",
+    "release_date": "2025-10-15",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2510 Día de los Muertos : SurvivorPass",
+    "game_item_id": "Item_Jacket_Muertosfemale_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Muertosfemale_01"
+  },
+  "tags": {
+    "description": "This is a red off-shoulder top with frill details and short sleeves. The top is cinched at the waist with a black corset-style belt that features silver buckles. It has a black bow tie detail at the neckline.",
+    "description_ko": "프릴 디테일과 짧은 소매가 있는 레드 오프숄더 탑입니다. 상의는 은색 버클이 달린 블랙 코르셋 스타일 벨트로 허리 라인을 조여 줍니다. 네크라인에는 블랙 보우 타이 디테일이 있습니다.",
+    "item_type": "vest",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "silver",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "off-shoulder",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "fantasy",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle",
+      "frill"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:35:27.229Z"
+}

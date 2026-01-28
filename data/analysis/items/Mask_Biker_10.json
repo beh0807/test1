@@ -1,0 +1,60 @@
+{
+  "item_id": "11070089",
+  "name": "Commando Neck Sleeve",
+  "metadata": {
+    "item_id": "11070089",
+    "name": "Commando Neck Sleeve",
+    "release_date": "2021-10-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Freshhood",
+    "game_item_id": "Item_Mask_Biker_10_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Biker_10"
+  },
+  "tags": {
+    "description": "This is a purple bandana with a pink abstract design. It has a tied knot on the right side.",
+    "description_ko": "핑크색 추상적인 디자인이 있는 보라색 반다나입니다. 오른쪽에는 묶인 매듭이 있습니다.",
+    "item_type": "mask",
+    "color": "purple",
+    "secondary_colors": [
+      "pink"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:55:06.562Z"
+}

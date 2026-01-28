@@ -1,0 +1,57 @@
+{
+  "item_id": "11020139",
+  "name": "Chip Can Quiver Pants (BBQ)",
+  "metadata": {
+    "item_id": "11020139",
+    "name": "Chip Can Quiver Pants (BBQ)",
+    "release_date": "2020-03-18",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "FBR - Ranger",
+    "game_item_id": "Item_Legs_FBRScout_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_FBRScout_02"
+  },
+  "tags": {
+    "description": "The image showcases light blue cargo pants with a brown belt and brown straps around the legs. They are held in place with snack cans.",
+    "description_ko": "이미지는 갈색 벨트와 다리 주위에 갈색 스트랩이 있는 밝은 파란색 카고 바지를 보여줍니다. 스낵 캔으로 고정되어 있습니다.",
+    "item_type": "cargo-pants",
+    "color": "blue",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:09:34.527Z"
+}

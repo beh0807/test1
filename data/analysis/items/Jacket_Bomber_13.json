@@ -1,0 +1,54 @@
+{
+  "item_id": "11050179",
+  "name": "Rainbow Panda Bomber Jacket",
+  "metadata": {
+    "item_id": "11050179",
+    "name": "Rainbow Panda Bomber Jacket",
+    "release_date": "2021-10-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Freshhood",
+    "game_item_id": "Item_Jacket_Bomber_13_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Bomber_13"
+  },
+  "tags": {
+    "description": "This is a silver jacket with a unique design, featuring a panda graphic on the back with a rainbow stripe underneath. The jacket has a hexagon pattern and black cuffs and hem, giving it a modern and eye-catching appearance.",
+    "description_ko": "뒷면에 팬더 그래픽과 무지개 줄무늬가 있는 독특한 디자인의 은색 재킷입니다. 재킷은 육각형 패턴과 검은색 커프스와 밑단이 있어 현대적이고 눈길을 끄는 외관을 제공합니다.",
+    "item_type": "jacket",
+    "color": "silver",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "satin"
+    ],
+    "texture": "glossy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:25:29.582Z"
+}

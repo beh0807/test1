@@ -1,0 +1,67 @@
+{
+  "item_id": "11050068",
+  "name": "PKL 2019 Phase 2 Jacket",
+  "metadata": {
+    "item_id": "11050068",
+    "name": "PKL 2019 Phase 2 Jacket",
+    "release_date": "2019-04-24",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "E-Sports Sales",
+    "game_item_id": "Item_Jacket_PKL_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_PKL_01"
+  },
+  "tags": {
+    "description": "This is a black leather jacket with yellow accents and pinstripes. It features a \"Korea League PUBG\" logo on the back and has a slightly worn appearance.",
+    "description_ko": "검은색 가죽 재킷으로 노란색 액센트와 가는 줄무늬가 있습니다. 뒷면에는 \"Korea League PUBG\" 로고가 있으며 약간 낡은 느낌을 줍니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:19:02.629Z"
+}

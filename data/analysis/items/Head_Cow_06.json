@@ -1,0 +1,69 @@
+{
+  "item_id": "11060152",
+  "name": "Urban Cowgirl Hat",
+  "metadata": {
+    "item_id": "11060152",
+    "name": "Urban Cowgirl Hat",
+    "release_date": "2022-06-08",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "High Noon",
+    "game_item_id": "Item_Head_Cow_06_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Cow_06"
+  },
+  "tags": {
+    "description": "This is a rugged cowboy hat featuring a gray suede-like finish on the crown and a striped pattern on the brim. It has a brown band with a decorative silver buckle, presenting a worn, vintage style.",
+    "description_ko": "크라운은 회색 스웨이드 느낌으로 마감 처리되었고 챙에는 줄무늬 패턴이 있는 견고한 카우보이 모자입니다. 브라운 밴드와 장식적인 은색 버클이 달려 있어 빈티지 스타일을 보여줍니다.",
+    "item_type": "hat",
+    "color": "gray",
+    "secondary_colors": [
+      "beige",
+      "brown"
+    ],
+    "palette": "muted",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal",
+      "suede"
+    ],
+    "texture": "rough",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle"
+    ],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:44:31.728Z"
+}

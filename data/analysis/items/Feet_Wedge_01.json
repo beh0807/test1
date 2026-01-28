@@ -1,0 +1,52 @@
+{
+  "item_id": "11030354",
+  "name": "Captain's Daughter Sandals",
+  "metadata": {
+    "item_id": "11030354",
+    "name": "Captain's Daughter Sandals",
+    "release_date": "2023-07-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Marine Look",
+    "game_item_id": "Item_Feet_Wedge_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Wedge_01"
+  },
+  "tags": {
+    "description": "This is a pair of beige-colored espadrille shoes with ankle straps. The shoes have a woven sole and are a simple, casual style.",
+    "description_ko": "발목 스트랩이 달린 베이지색 에스파드리유 신발 한 켤레입니다. 신발은 엮은 밑창으로 되어 있으며 심플하고 캐주얼한 스타일입니다.",
+    "item_type": "sandals",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:52:44.734Z"
+}

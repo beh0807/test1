@@ -1,0 +1,63 @@
+{
+  "item_id": "11010109",
+  "name": "Ugly Holiday Sweater",
+  "metadata": {
+    "item_id": "11010109",
+    "name": "Ugly Holiday Sweater",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Body_Xmas_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Xmas_02"
+  },
+  "tags": {
+    "description": "A beige knit sweater with a geometric blue pattern, featuring PUBG-related graphics of helmets and frying pans. The sweater has a round neck and long sleeves, giving off a casual and comfortable vibe.",
+    "description_ko": "기하학적인 파란색 패턴과 헬멧, 프라이팬 등 PUBG 관련 그래픽이 특징인 베이지색 니트 스웨터입니다. 라운드넥과 긴 소매로 캐주얼하고 편안한 느낌을 줍니다.",
+    "item_type": "sweatshirt",
+    "color": "beige",
+    "secondary_colors": [
+      "blue"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:35:46.641Z"
+}

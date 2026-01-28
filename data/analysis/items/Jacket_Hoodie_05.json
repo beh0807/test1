@@ -1,0 +1,54 @@
+{
+  "item_id": "31050029",
+  "name": "\"PGI 2018 \"\"AVANGAR\"\" Hoodie\"",
+  "metadata": {
+    "item_id": "31050029",
+    "name": "\"PGI 2018 \"\"AVANGAR\"\" Hoodie\"",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "esports",
+    "comment1": "PGI team",
+    "game_item_id": "Item_Jacket_Hoodie_05_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Hoodie_05"
+  },
+  "tags": {
+    "description": "The image shows a navy blue hoodie with a red logo on the chest. It features a full zipper closure and a hood, with a sporty and casual aesthetic.",
+    "description_ko": "이미지는 가슴에 빨간색 로고가 있는 네이비 블루 후드티를 보여줍니다. 풀 지퍼 여밈과 후드가 있으며, 스포티하고 캐주얼한 미학이 특징입니다.",
+    "item_type": "jacket",
+    "color": "navy",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:02:28.551Z"
+}

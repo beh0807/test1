@@ -1,0 +1,53 @@
+{
+  "item_id": "31070021",
+  "name": "Rabbit Mask",
+  "metadata": {
+    "item_id": "31070021",
+    "name": "Rabbit Mask",
+    "release_date": "2021-11-03",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Viewership",
+    "game_item_id": "Item_Mask_RabbitA_02_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_RabbitA_02"
+  },
+  "tags": {
+    "description": "This is a white face mask with a cute, cartoonish design featuring a pink tongue sticking out and three pink dashes above, resembling whiskers. The mask has ear loops and a contoured shape.",
+    "description_ko": "이것은 귀여운 만화 디자인이 특징인 흰색 마스크로, 혀를 내밀고 있는 분홍색 혀와 윗부분에 수염을 닮은 세 개의 분홍색 대시가 있습니다. 마스크에는 귀걸이와 윤곽이 있는 모양이 있습니다.",
+    "item_type": "mask",
+    "color": "white",
+    "secondary_colors": [
+      "pink"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:14:12.773Z"
+}

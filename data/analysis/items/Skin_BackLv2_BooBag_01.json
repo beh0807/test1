@@ -1,0 +1,58 @@
+{
+  "item_id": "12032266",
+  "name": "Bearly Awake Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032266",
+    "name": "Bearly Awake Backpack (Level 2)",
+    "release_date": "2025-08-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2508 AnimalCos : Store",
+    "game_item_id": "Item_Skin_BackLv2_BooBag_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_BooBag_01"
+  },
+  "tags": {
+    "description": "This is a cute beige teddy bear backpack with leopard print accents on the feet. It has a black collar with a heart-shaped lock and leather straps.",
+    "description_ko": "발바닥에 표범 무늬 장식이 있는 귀여운 베이지색 테디 베어 백팩입니다. 하트 모양 자물쇠가 달린 검은색 칼라와 가죽 스트랩이 있습니다.",
+    "item_type": "backpack",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [
+      "necklace"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:39:52.526Z"
+}

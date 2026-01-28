@@ -1,0 +1,74 @@
+{
+  "item_id": "31050133",
+  "name": "Come On! Hoodie",
+  "metadata": {
+    "item_id": "31050133",
+    "name": "Come On! Hoodie",
+    "release_date": "2024-05-14",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2405 OES",
+    "game_item_id": "Item_Jacket_HoodieXL_18_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_HoodieXL_18"
+  },
+  "tags": {
+    "description": "This colorful PUBG hoodie features a purple hood with a green interior and a lively pattern of cartoonish graphics in green, orange, and purple. It has a casual streetwear style with a modern era aesthetic.",
+    "description_ko": "이 다채로운 PUBG 후드티는 보라색 후드와 녹색 내부, 녹색, 주황색, 보라색의 생동감 넘치는 만화 그래픽 패턴이 특징입니다. 현대적인 시대의 미학을 가진 캐주얼 스트리트웨어 스타일입니다.",
+    "color": "purple",
+    "secondary_colors": [
+      "green",
+      "orange"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "hoodie"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "hoodie",
+      "from": "item_type",
+      "reason": "not in item_type.Outer"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:08:28.465Z"
+}

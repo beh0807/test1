@@ -1,0 +1,63 @@
+{
+  "item_id": "11030209",
+  "name": "Crimson Cadet Boots",
+  "metadata": {
+    "item_id": "11030209",
+    "name": "Crimson Cadet Boots",
+    "release_date": "2021-07-07",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Retro",
+    "game_item_id": "Item_Feet_Ranger_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Ranger_01"
+  },
+  "tags": {
+    "description": "A pair of mid-calf length boots, colored in gray with a metal cuff, featuring a low heel. They have a matte texture and appear modern in style.",
+    "description_ko": "회색의 중간 종아리 길이 부츠로, 금속 커프와 낮은 굽이 특징입니다. 무광택 질감이며 현대적인 스타일로 보입니다.",
+    "item_type": "boots",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "low heel"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "low heel",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:44:13.090Z"
+}

@@ -1,0 +1,69 @@
+{
+  "item_id": "11050173",
+  "name": "Crew Cropped Hoodie",
+  "metadata": {
+    "item_id": "11050173",
+    "name": "Crew Cropped Hoodie",
+    "release_date": "2021-10-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Freshhood",
+    "game_item_id": "Item_Jacket_HoodieMidCrop_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_HoodieMidCrop_01"
+  },
+  "tags": {
+    "description": "This cropped PUBG hoodie features a pink helmet graphic on a light blue background with cityscape and falling figure prints. It has black long sleeves with the PUBG Battlegrounds logo in pink on one sleeve and a gray lined hood with a salmon-colored star pattern.",
+    "description_ko": "이 크롭 PUBG 후드티는 하늘색 배경에 분홍색 헬멧 그래픽이 있고, 도시 풍경과 낙하하는 인물 프린트가 특징입니다. 한쪽 소매에는 분홍색 PUBG 배틀그라운드 로고가 있는 검은색 긴 소매와 연어색 별 패턴이 있는 회색 안감 후드가 있습니다.",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "pink"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": "cropped",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "hoodie"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "hoodie",
+      "from": "item_type",
+      "reason": "not in item_type.Outer"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:25:06.964Z"
+}

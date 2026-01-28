@@ -1,0 +1,68 @@
+{
+  "item_id": "11030139",
+  "name": "Malevolent Mime Leggings",
+  "metadata": {
+    "item_id": "11030139",
+    "name": "Malevolent Mime Leggings",
+    "release_date": "2020-09-16",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2020",
+    "game_item_id": "Item_Feet_Stocking_04_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Stocking_04"
+  },
+  "tags": {
+    "description": "This image features a pair of black leather shoes with red stockings. One stocking has a red and black vertical stripe pattern, while the other has a red and black diamond pattern.",
+    "description_ko": "이 이미지는 빨간색 스타킹과 검은색 가죽 신발 한 켤레를 보여줍니다. 한쪽 스타킹은 빨간색과 검은색 세로 줄무늬 패턴이 있고, 다른 쪽은 빨간색과 검은색 다이아몬드 패턴이 있습니다.",
+    "item_type": "shoes",
+    "color": "black",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "buckle"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:40:01.756Z"
+}

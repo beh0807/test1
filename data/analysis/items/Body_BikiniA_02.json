@@ -1,0 +1,81 @@
+{
+  "item_id": "11010251",
+  "name": "Checkered Swimsuit (Red)",
+  "metadata": {
+    "item_id": "11010251",
+    "name": "Checkered Swimsuit (Red)",
+    "release_date": "2020-06-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer Set",
+    "game_item_id": "Item_Body_BikiniA_02_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_BikiniA_02"
+  },
+  "tags": {
+    "description": "This is a red and white checkered swimsuit with a halter top and blue ruffled trim. It features a bow at the center of the bust.",
+    "description_ko": "홀터넥 스타일과 파란색 러플 장식이 있는 빨간색과 흰색 체크 무늬 수영복입니다. 가슴 중앙에 리본이 달려 있습니다.",
+    "item_type": "bodysuit",
+    "color": "red",
+    "secondary_colors": [
+      "blue",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "check",
+    "fit": "slim",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "frill",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "bow"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "neckline",
+      "reason": "not in neckline.values (strict)"
+    },
+    {
+      "action": "proposed",
+      "value": "bow",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:43:54.351Z"
+}

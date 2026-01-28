@@ -1,0 +1,70 @@
+{
+  "item_id": "12032175",
+  "name": "Deadly Dollhouse Jammer Pack",
+  "metadata": {
+    "item_id": "12032175",
+    "name": "Deadly Dollhouse Jammer Pack",
+    "release_date": "2023-05-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2305 PastelGoth",
+    "game_item_id": "Item_Skin_Back_BlueBlocker_01_C",
+    "category": "EquipSkin",
+    "preview_category": "JAMMERPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Back_BlueBlocker_01"
+  },
+  "tags": {
+    "description": "This is a pink and blue sci-fi style Jammerpack that includes a control panel with buttons and a small screen. The pack features a cute bunny graphic and a strap system for comfortable wearing.",
+    "description_ko": "이것은 버튼과 작은 스크린이 있는 제어판을 포함하는 핑크색과 파란색의 SF 스타일의 재머팩입니다. 팩은 귀여운 토끼 그래픽과 편안한 착용을 위한 스트랩 시스템을 특징으로 합니다.",
+    "color": "pink",
+    "secondary_colors": [
+      "beige",
+      "blue",
+      "purple"
+    ],
+    "palette": "pastel",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "cute",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "jammerpack"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "jammerpack",
+      "from": "item_type",
+      "reason": "not in item_type.Jammerpack"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:34:20.534Z"
+}

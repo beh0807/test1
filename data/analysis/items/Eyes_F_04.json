@@ -1,0 +1,51 @@
+{
+  "item_id": "31080006",
+  "name": "Premiere Glasses",
+  "metadata": {
+    "item_id": "31080006",
+    "name": "Premiere Glasses",
+    "release_date": "2020-04-28",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "",
+    "game_item_id": "Item_Eyes_F_04_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_F_04"
+  },
+  "tags": {
+    "description": "These are futuristic sunglasses with red lenses and white frames. They have a logo on the side of the frame, giving them a distinct and stylish look.",
+    "description_ko": "빨간색 렌즈와 흰색 프레임이 있는 미래적인 선글라스입니다. 프레임 옆면에 로고가 있어 독특하고 스타일리시한 느낌을 줍니다.",
+    "item_type": "sunglasses",
+    "color": "red",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:15:25.247Z"
+}

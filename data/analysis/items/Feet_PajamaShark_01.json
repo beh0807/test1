@@ -1,0 +1,53 @@
+{
+  "item_id": "11030437",
+  "name": "Baby Blue Jaws Pajama Slippers",
+  "metadata": {
+    "item_id": "11030437",
+    "name": "Baby Blue Jaws Pajama Slippers",
+    "release_date": "2024-10-10",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2410 SurvivorPass : Bedtime Beasts",
+    "game_item_id": "Item_Feet_PajamaShark_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_PajamaShark_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of novelty shark-shaped slippers. They are primarily blue with white soles and teeth details, featuring a shark fin on top and a tail at the back.",
+    "description_ko": "이미지는 상어 모양의 슬리퍼 한 켤레를 보여줍니다. 주로 파란색이며 흰색 밑창과 이빨 디테일이 있고, 상어 지느러미가 위에 있으며 꼬리가 뒤쪽에 있습니다.",
+    "item_type": "shoes",
+    "color": "blue",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:57:42.649Z"
+}

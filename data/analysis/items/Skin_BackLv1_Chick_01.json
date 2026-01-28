@@ -1,0 +1,53 @@
+{
+  "item_id": "12032161",
+  "name": "LINE FRIENDS SALLY Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032161",
+    "name": "LINE FRIENDS SALLY Backpack (Level 1)",
+    "release_date": "2022-12-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Line Friends",
+    "game_item_id": "Item_Skin_BackLv1_Chick_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_Chick_01"
+  },
+  "tags": {
+    "description": "This is an orange backpack with a yellow front pocket featuring a cartoon duck face with black eyes and an orange beak. It looks like a child's backpack due to the cartoon character design.",
+    "description_ko": "검은 눈과 주황색 부리를 가진 만화 오리 얼굴이 특징인 노란색 앞주머니가 달린 주황색 배낭입니다. 만화 캐릭터 디자인으로 인해 어린이용 배낭처럼 보입니다.",
+    "item_type": "backpack",
+    "color": "orange",
+    "secondary_colors": [
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:33:28.576Z"
+}

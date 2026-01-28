@@ -1,0 +1,82 @@
+{
+  "item_id": "11050062",
+  "name": "Biker Jacket (Blue)",
+  "metadata": {
+    "item_id": "11050062",
+    "name": "Biker Jacket (Blue)",
+    "release_date": "2019-03-27",
+    "event_name": "",
+    "collection_name": "ranked",
+    "comment1": "Season 3 Reward",
+    "game_item_id": "Item_Jacket_H_03_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_H_03"
+  },
+  "tags": {
+    "description": "This is a blue denim vest with a brown fur collar and lining. It features multiple pockets and various patches and medals, giving it a rugged and worn appearance.",
+    "description_ko": "갈색 털 칼라와 안감이 있는 파란색 데님 조끼입니다. 여러 개의 포켓과 다양한 패치 및 메달이 있어 견고하고 닳은 느낌을 줍니다.",
+    "item_type": "vest",
+    "color": "blue",
+    "secondary_colors": [
+      "beige",
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "sleeveless",
+    "material": [
+      "denim",
+      "fur",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "padding",
+      "patch",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "medal"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "medal",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:18:40.596Z"
+}

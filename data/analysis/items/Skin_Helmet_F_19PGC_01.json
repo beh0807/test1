@@ -1,0 +1,64 @@
+{
+  "item_id": "12031022",
+  "name": "PGC 2019 - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031022",
+    "name": "PGC 2019 - Helmet (Level 2)",
+    "release_date": "2019-10-23",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PGC 2019",
+    "game_item_id": "Item_Skin_Helmet_F_19PGC_01_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_19PGC_01"
+  },
+  "tags": {
+    "description": "This is a combat helmet featuring a red base color with black stripe patterns and a silver logo on the side. It has a worn, rugged appearance.",
+    "description_ko": "이것은 빨간색 바탕에 검은색 줄무늬 패턴이 있고 측면에 은색 로고가 있는 전투 헬멧입니다. 낡고 험악한 외관을 가지고 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:08:33.016Z"
+}

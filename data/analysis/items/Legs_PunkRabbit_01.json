@@ -1,0 +1,66 @@
+{
+  "item_id": "11020498",
+  "name": "The Bad Hare Pants",
+  "metadata": {
+    "item_id": "11020498",
+    "name": "The Bad Hare Pants",
+    "release_date": "2025-09-10",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2509 Thanksgiving Bunny : Store",
+    "game_item_id": "Item_Legs_PunkRabbit_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_PunkRabbit_01"
+  },
+  "tags": {
+    "description": "These are black shorts with purple trim and suspender-like straps. They feature metal hardware and a brand label on one leg.",
+    "description_ko": "보라색 트림과 멜빵 스타일 스트랩이 있는 검은색 반바지입니다. 금속 장식과 한쪽 다리에 브랜드 라벨이 있습니다.",
+    "item_type": "shorts",
+    "color": "black",
+    "secondary_colors": [
+      "purple",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:30:15.233Z"
+}

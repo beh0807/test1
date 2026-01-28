@@ -1,0 +1,64 @@
+{
+  "item_id": "12031008",
+  "name": "Custom Lightning - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031008",
+    "name": "Custom Lightning - Helmet (Level 2)",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Skin_Helmet_F_04_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_04"
+  },
+  "tags": {
+    "description": "The image displays a well-worn, black PUBG helmet with a 'Custom Air' graphic and jagged white design on the side, showing signs of wear and tear. It presents a rugged, military-style appearance.",
+    "description_ko": "이미지는 'Custom Air' 그래픽과 측면에 들쭉날쭉한 흰색 디자인이 있는, 마모된 검은색 PUBG 헬멧을 보여줍니다. 험악한 군대 스타일의 외관을 나타냅니다.",
+    "item_type": "helmet",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:07:42.593Z"
+}

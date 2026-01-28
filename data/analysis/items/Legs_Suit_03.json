@@ -1,0 +1,70 @@
+{
+  "item_id": "11020430",
+  "name": "Protector of Tombs Suit Pants",
+  "metadata": {
+    "item_id": "11020430",
+    "name": "Protector of Tombs Suit Pants",
+    "release_date": "2024-05-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2405 Egypt : Store",
+    "game_item_id": "Item_Legs_Suit_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Suit_03"
+  },
+  "tags": {
+    "description": "These are dark gray slacks with gold trim and vertical stripes down the side. The bottom of the pants are detailed with green, gold, and blue patterns.",
+    "description_ko": "측면에 금색 트림과 세로 줄무늬가 있는 짙은 회색 슬랙스입니다. 바지 하단은 녹색, 금색, 파란색 패턴으로 장식되어 있습니다.",
+    "item_type": "slacks",
+    "color": "gray",
+    "secondary_colors": [
+      "blue",
+      "gold",
+      "green"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "retro",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:26:18.237Z"
+}

@@ -1,0 +1,70 @@
+{
+  "item_id": "11020376",
+  "name": "Candlelit Sinner Pants",
+  "metadata": {
+    "item_id": "11020376",
+    "name": "Candlelit Sinner Pants",
+    "release_date": "2023-06-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2306 Horror",
+    "game_item_id": "Item_Legs_CandleMan_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_CandleMan_01"
+  },
+  "tags": {
+    "description": "These are dirty, worn green trackpants. The pants have a relaxed fit and elastic cuffs at the ankles and waistband.",
+    "description_ko": "더럽고 낡은 녹색 트레이닝 바지입니다. 편안한 핏에 발목과 허리 밴드에 신축성 있는 커프가 있습니다.",
+    "item_type": "trackpants",
+    "color": "green",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "dirty",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "elastic cuffs",
+      "elastic waistband"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "elastic cuffs",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "elastic waistband",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:23:20.759Z"
+}

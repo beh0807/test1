@@ -1,0 +1,74 @@
+{
+  "item_id": "12032232",
+  "name": "Aixleft's Cat Lover Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032232",
+    "name": "Aixleft's Cat Lover Backpack (Level 1)",
+    "release_date": "2024-11-06",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Collaboration Streamer Aixleft",
+    "game_item_id": "Item_Skin_BackLv1_Summer_05_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_Summer_05"
+  },
+  "tags": {
+    "description": "This is a white quilted backpack with a teal trim and straps. It features a stylized graphic of a black cat with neon pink, yellow, and teal highlights, giving it a playful and modern appearance.",
+    "description_ko": "이것은 흰색 퀼팅 백팩으로, 청록색 트림과 스트랩이 있습니다. 네온 핑크, 노란색, 청록색 하이라이트가 있는 스타일리시한 검은 고양이 그래픽이 특징이며, 장난스럽고 현대적인 느낌을 줍니다.",
+    "item_type": "backpack",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "teal"
+    ],
+    "palette": "neon",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "modern",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:37:48.126Z"
+}

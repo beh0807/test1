@@ -1,0 +1,67 @@
+{
+  "item_id": "11010168",
+  "name": "Vintage Desert Combat Tunic",
+  "metadata": {
+    "item_id": "11010168",
+    "name": "Vintage Desert Combat Tunic",
+    "release_date": "2019-07-24",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #4",
+    "game_item_id": "Item_Body_Roland_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Roland_01"
+  },
+  "tags": {
+    "description": "A beige short-sleeved military jacket with a tie waist belt. It features button closures and multiple pockets, layered over a black turtleneck-like undershirt with long sleeves.",
+    "description_ko": "허리에 묶는 벨트가 있는 베이지색 반소매 밀리터리 재킷입니다. 단추 여밈과 여러 개의 주머니가 특징이며, 검은색 터틀넥 같은 긴팔 속셔츠 위에 레이어드되어 있습니다.",
+    "item_type": "shirt",
+    "color": "beige",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric",
+      "suede"
+    ],
+    "texture": "soft",
+    "style": "military",
+    "era": "modern",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle",
+      "built-in-belt",
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "discarded",
+      "value": "casual",
+      "from": "formality",
+      "reason": "not in formality.values (strict)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:39:27.503Z"
+}

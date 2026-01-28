@@ -1,0 +1,59 @@
+{
+  "item_id": "11010320",
+  "name": "Red's Hood",
+  "metadata": {
+    "item_id": "11010320",
+    "name": "Red's Hood",
+    "release_date": "2021-02-09",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "valentine",
+    "game_item_id": "Item_Body_Redhood_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Redhood_01"
+  },
+  "tags": {
+    "description": "This is a dark fantasy-style outfit consisting of a long-sleeved, ribbed black shirt with lace-up detailing at the neckline, paired with a red hooded cape and a plaid kilt secured with buckled belts. The outfit appears worn and rugged, suitable for a medieval or fantasy setting.",
+    "description_ko": "검은색 긴팔 셔츠에 레이스업 디테일이 있는 어두운 판타지 스타일 의상이며, 빨간색 후드 케이프와 버클 벨트로 고정된 체크무늬 킬트가 함께 제공됩니다. 이 의상은 낡고 험준해 보이며 중세 또는 판타지 배경에 적합합니다.",
+    "item_type": "shirt",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "blue"
+    ],
+    "palette": "dark",
+    "pattern": "check",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "fantasy",
+    "era": "medieval",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "hood",
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:46:26.811Z"
+}

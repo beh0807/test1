@@ -1,0 +1,68 @@
+{
+  "item_id": "11060082",
+  "name": "El Pozo Pollos Locos Hat",
+  "metadata": {
+    "item_id": "11060082",
+    "name": "El Pozo Pollos Locos Hat",
+    "release_date": "2020-10-21",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Baseball",
+    "game_item_id": "Item_Head_C_13_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_C_13"
+  },
+  "tags": {
+    "description": "This is a black baseball cap with an orange brim and a stylized silver letter 'E' on the front. The cap has a classic sporty look and appears to be in new condition.",
+    "description_ko": "검정색 야구 모자로, 챙은 주황색이며 앞면에는 스타일리시한 은색 'E' 글자가 있습니다. 클래식한 스포티룩을 가지고 있으며, 새 제품 상태로 보입니다.",
+    "item_type": "cap",
+    "color": "black",
+    "secondary_colors": [
+      "orange",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:40:49.023Z"
+}

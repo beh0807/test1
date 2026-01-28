@@ -1,0 +1,60 @@
+{
+  "item_id": "11010060",
+  "name": "Ashek's Shirt",
+  "metadata": {
+    "item_id": "11010060",
+    "name": "Ashek's Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_Ashek_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Ashek_01"
+  },
+  "tags": {
+    "description": "This is a gray t-shirt with a graphic print of a potato wearing headphones on the chest. The shirt appears worn and slightly dirty.",
+    "description_ko": "가슴에 헤드폰을 쓴 감자 그래픽 프린트가 있는 회색 티셔츠입니다. 셔츠는 낡고 약간 더러워 보입니다.",
+    "item_type": "tshirt",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:32:46.312Z"
+}

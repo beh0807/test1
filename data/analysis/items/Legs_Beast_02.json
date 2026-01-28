@@ -1,0 +1,60 @@
+{
+  "item_id": "11020213",
+  "name": "Hazardous Pants",
+  "metadata": {
+    "item_id": "11020213",
+    "name": "Hazardous Pants",
+    "release_date": "2021-01-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "graffiti",
+    "game_item_id": "Item_Legs_Beast_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Beast_02"
+  },
+  "tags": {
+    "description": "The cargo pants are beige with a muted palette, featuring knee pads, a chain accessory, and visible wear and dirt. They evoke a rugged, survival style.",
+    "description_ko": "이 카고 바지는 베이지색이며 차분한 팔레트를 가지고 있습니다. 무릎 패드, 체인 액세서리가 특징이며 눈에 띄는 마모와 먼지가 있습니다. 튼튼하고 생존적인 스타일을 연출합니다.",
+    "item_type": "cargo-pants",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal",
+      "rubber"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "dirty",
+    "feature": [
+      "buckle",
+      "padding",
+      "pocket",
+      "roll-up"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:13:51.644Z"
+}

@@ -1,0 +1,55 @@
+{
+  "item_id": "11010334",
+  "name": "One Love Shirt",
+  "metadata": {
+    "item_id": "11010334",
+    "name": "One Love Shirt",
+    "release_date": "2021-03-31",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "hippie",
+    "game_item_id": "Item_Body_D_12_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_D_12"
+  },
+  "tags": {
+    "description": "This is a long-sleeve shirt with an intricate brown and beige pattern. It has a classic collar and button-down front, with a small pocket detail on the sleeve, offering a stylish yet rugged appearance.",
+    "description_ko": "복잡한 갈색 및 베이지색 패턴이 있는 긴팔 셔츠입니다. 클래식한 칼라와 버튼다운 앞면이 있으며 소매에 작은 주머니 디테일이 있어 스타일리시하면서도 견고한 외관을 제공합니다.",
+    "item_type": "shirt",
+    "color": "beige",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:46:45.133Z"
+}

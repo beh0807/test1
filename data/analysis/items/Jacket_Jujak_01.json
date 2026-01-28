@@ -1,0 +1,76 @@
+{
+  "item_id": "11050246",
+  "name": "Phoenix Jacket",
+  "metadata": {
+    "item_id": "11050246",
+    "name": "Phoenix Jacket",
+    "release_date": "2023-01-18",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "SPRING FEST 2023: Skin Workshop",
+    "game_item_id": "Item_Jacket_Jujak_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Jujak_01"
+  },
+  "tags": {
+    "description": "This is a short, white leather jacket with gold zippers and buckles. It has a quilted pattern on the upper arm and decorative straps, creating a stylish and edgy look.",
+    "description_ko": "이 제품은 짧은 흰색 가죽 재킷으로, 금색 지퍼와 버클이 달려 있습니다. 윗팔에는 퀼팅 패턴이 있으며 장식용 스트랩이 있어 스타일리시하고 엣지있는 룩을 연출합니다.",
+    "item_type": "jacket",
+    "color": "white",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "cropped",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "quilted"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "quilted",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:28:39.133Z"
+}

@@ -1,0 +1,56 @@
+{
+  "item_id": "11040160",
+  "name": "Aixleft's Cat Lover Gloves",
+  "metadata": {
+    "item_id": "11040160",
+    "name": "Aixleft's Cat Lover Gloves",
+    "release_date": "2024-11-06",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Collaboration Streamer Aixleft",
+    "game_item_id": "Item_Hands_E_16_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_E_16"
+  },
+  "tags": {
+    "description": "The image shows a pair of stylish gloves in bright blue and purple colors with padding on the fingers and knuckles. They have a gaming-themed design, featuring elements like a controller and a teddy bear.",
+    "description_ko": "이미지에는 손가락과 너클에 패딩이 있는 밝은 파란색과 보라색의 세련된 장갑 한 켤레가 있습니다. 컨트롤러와 테디 베어와 같은 요소를 특징으로 하는 게임 테마 디자인을 가지고 있습니다.",
+    "item_type": "gloves",
+    "color": "blue",
+    "secondary_colors": [
+      "gold",
+      "purple",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:12:27.740Z"
+}

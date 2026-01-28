@@ -1,0 +1,56 @@
+{
+  "item_id": "11020061",
+  "name": "Military Hotpants",
+  "metadata": {
+    "item_id": "11020061",
+    "name": "Military Hotpants",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_legs_VK_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "legs_VK_02"
+  },
+  "tags": {
+    "description": "These are tight-fitting men's briefs with a military-style camouflage pattern in shades of green, brown, and beige. They have a dark waistband.",
+    "description_ko": "남성용 드로어즈 스타일의 속옷으로, 몸에 딱 맞는 핏이며, 녹색, 갈색, 베이지색이 혼합된 밀리터리 스타일의 카무플라주 패턴이 특징입니다. 허리 밴드는 어두운 색상입니다.",
+    "item_type": "shorts",
+    "color": "green",
+    "secondary_colors": [
+      "beige",
+      "brown"
+    ],
+    "palette": "muted",
+    "pattern": "camouflage",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "comfortable",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:04:50.937Z"
+}

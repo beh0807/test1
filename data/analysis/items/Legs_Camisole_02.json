@@ -1,0 +1,61 @@
+{
+  "item_id": "11020283",
+  "name": "APEACH's Shorts",
+  "metadata": {
+    "item_id": "11020283",
+    "name": "APEACH's Shorts",
+    "release_date": "2021-12-01",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "KAKAO FRIENDS",
+    "game_item_id": "Item_Legs_Camisole_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Camisole_02"
+  },
+  "tags": {
+    "description": "These are pink pajama shorts with an elastic white waistband and ruffled leg openings. The shorts are decorated with various cartoon face and cherry prints.",
+    "description_ko": "이것은 신축성 있는 흰색 허리 밴드와 러플 레그 오프닝이 있는 분홍색 파자마 반바지입니다. 반바지는 다양한 만화 얼굴과 체리 프린트로 장식되어 있습니다.",
+    "item_type": "shorts",
+    "color": "pink",
+    "secondary_colors": [],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "frill",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:17:53.852Z"
+}

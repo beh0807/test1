@@ -1,0 +1,87 @@
+{
+  "item_id": "11030464",
+  "name": "Minx Mandy's Boots",
+  "metadata": {
+    "item_id": "11030464",
+    "name": "Minx Mandy's Boots",
+    "release_date": "2025-03-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2503 Magical : Store",
+    "game_item_id": "Item_Feet_Sailorbunny_04_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Sailorbunny_04"
+  },
+  "tags": {
+    "description": "These are ankle boots featuring a light blue glossy leather upper and a thick black platform sole. They are paired with dark gray, ribbed leg warmers that have a decorative yellow pom-pom attached to the side of one leg.",
+    "description_ko": "이것은 밝은 파란색 광택 가죽 갑피와 두꺼운 검은색 플랫폼 밑창이 특징인 앵클 부츠입니다. 한쪽 다리 측면에 장식용 노란색 폼폼이 부착된 짙은 회색의 골지 레그 워머와 짝을 이룹니다.",
+    "item_type": "boots",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "platform sole"
+    ],
+    "accessory": [
+      "pom-pom"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "platform sole",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "pom-pom",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:59:16.275Z"
+}

@@ -1,0 +1,59 @@
+{
+  "item_id": "11050245",
+  "name": "Azure Dragon Jacket",
+  "metadata": {
+    "item_id": "11050245",
+    "name": "Azure Dragon Jacket",
+    "release_date": "2023-01-18",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "SPRING FEST 2023: Skin Workshop",
+    "game_item_id": "Item_Jacket_BlueDragon_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_BlueDragon_01"
+  },
+  "tags": {
+    "description": "This is a black puffer jacket with light blue accents on the hood lining and pockets. It features white claw-like designs on the sleeves and flame-like stitching on the upper chest, with a central zipper closure and rectangular zipper pockets.",
+    "description_ko": "이것은 후드 안감과 주머니에 밝은 파란색 액센트가 있는 검은색 패딩 재킷입니다. 소매에는 흰색 발톱 모양 디자인이, 가슴 위쪽에는 불꽃 모양 스티칭이 특징이며 중앙 지퍼 잠금장치와 직사각형 지퍼 포켓이 있습니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "padding",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:28:35.776Z"
+}

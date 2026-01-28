@@ -1,0 +1,54 @@
+{
+  "item_id": "31020049",
+  "name": "PAI Dragon Pants",
+  "metadata": {
+    "item_id": "31020049",
+    "name": "PAI Dragon Pants",
+    "release_date": "2018-12-19",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Legs_Xmas_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Xmas_03"
+  },
+  "tags": {
+    "description": "These are black pants with a slim fit, featuring a detailed dragon graphic on the left leg. The pants have a button closure at the waist and appear to be textured with dirt or weathering.",
+    "description_ko": "슬림핏의 검정색 바지이며, 왼쪽 다리에 디테일한 용 그래픽이 특징입니다. 허리에는 버튼으로 잠그게 되어 있으며, 먼지나 풍화된 듯한 질감이 느껴집니다.",
+    "item_type": "pants",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "dirty",
+    "feature": [
+      "button",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:52:36.422Z"
+}

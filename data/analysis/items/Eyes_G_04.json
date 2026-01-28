@@ -1,0 +1,68 @@
+{
+  "item_id": "11080022",
+  "name": "Gold Frame Sunglasses",
+  "metadata": {
+    "item_id": "11080022",
+    "name": "Gold Frame Sunglasses",
+    "release_date": "2019-11-20",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Christmas 2019",
+    "game_item_id": "Item_Eyes_G_04_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_G_04"
+  },
+  "tags": {
+    "description": "These are a pair of sunglasses with a classic rectangular frame and dark lenses. The frame is a shiny, textured gold color.",
+    "description_ko": "클래식한 사각형 프레임과 어두운 렌즈를 가진 선글라스입니다. 프레임은 반짝이는 질감의 금색입니다.",
+    "item_type": "sunglasses",
+    "color": "gold",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "urban"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "modern",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "proposed",
+      "value": "urban",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:01:23.493Z"
+}

@@ -1,0 +1,56 @@
+{
+  "item_id": "11030104",
+  "name": "Golden Dragon Boots",
+  "metadata": {
+    "item_id": "11030104",
+    "name": "Golden Dragon Boots",
+    "release_date": "2020-01-22",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "Chunjie",
+    "game_item_id": "Item_Feet_Loong_01_C",
+    "category": "Feet",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Loong_01"
+  },
+  "tags": {
+    "description": "This is a pair of black tactical boots with gold accents, likely designed for rugged use. The boots have a high-top design with black laces and a thick sole.",
+    "description_ko": "험준한 사용을 위해 설계된 것으로 보이는 금색 액센트가 있는 검은색 전술 부츠 한 켤레입니다. 부츠는 검은색 끈과 두꺼운 밑창이 있는 하이탑 디자인입니다.",
+    "item_type": "pants",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:38:11.482Z"
+}

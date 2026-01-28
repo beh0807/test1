@@ -1,0 +1,56 @@
+{
+  "item_id": "12031251",
+  "name": "PNC 2025 024 - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031251",
+    "name": "PNC 2025 024 - Helmet (Level 3)",
+    "release_date": "2025-07-09",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2507 PNC : Pick'em",
+    "game_item_id": "Item_Skin_Helmet_G_104_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_104"
+  },
+  "tags": {
+    "description": "The PUBG Level 3 helmet is red with yellow accents and \"PNC 2025\" printed on the front. It has a black visor and an adjustable chin strap.",
+    "description_ko": "PUBG 레벨 3 헬멧은 빨간색 바탕에 노란색 액센트가 있으며 앞면에 \"PNC 2025\"가 인쇄되어 있습니다. 검은색 바이저와 조절 가능한 턱끈이 있습니다.",
+    "item_type": "helmet",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:21:59.916Z"
+}

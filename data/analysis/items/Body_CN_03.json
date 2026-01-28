@@ -1,0 +1,63 @@
+{
+  "item_id": "31010019",
+  "name": "Mask",
+  "metadata": {
+    "item_id": "31010019",
+    "name": "Mask",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Exclusive",
+    "game_item_id": "Item_Body_CN_03_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_CN_03"
+  },
+  "tags": {
+    "description": "A black fitted t-shirt featuring a stylized gold and white graphic print resembling a traditional mask. The shirt has short sleeves and a round neckline.",
+    "description_ko": "검은색 슬림핏 티셔츠로, 전통적인 가면을 닮은 금색과 흰색의 스타일화된 그래픽 프린트가 특징입니다. 반팔에 라운드넥 디자인입니다.",
+    "item_type": "tshirt",
+    "color": "black",
+    "secondary_colors": [
+      "gold",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:44:52.337Z"
+}

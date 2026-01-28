@@ -1,0 +1,77 @@
+{
+  "item_id": "31020022",
+  "name": "Guard Pants",
+  "metadata": {
+    "item_id": "31020022",
+    "name": "Guard Pants",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Sanhok",
+    "game_item_id": "Item_Legs_BR02_04_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR02_04"
+  },
+  "tags": {
+    "description": "Olive green, slim-fit slacks with a built-in black belt. The pants have a thigh holster on the right leg and are lightly textured, giving them a worn appearance.",
+    "description_ko": "올리브 그린 색상의 슬림핏 슬랙스로, 검정색 벨트가 내장되어 있습니다. 오른쪽 다리에는 허벅지 권총집이 있으며, 가벼운 질감으로 인해 낡은 느낌을 줍니다.",
+    "item_type": "slacks",
+    "color": "green",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "built-in-belt",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "holster"
+    ],
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "holster",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:51:15.988Z"
+}

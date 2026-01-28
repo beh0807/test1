@@ -1,0 +1,68 @@
+{
+  "item_id": "11010647",
+  "name": "Sidekick Second Baseman Uniform",
+  "metadata": {
+    "item_id": "11010647",
+    "name": "Sidekick Second Baseman Uniform",
+    "release_date": "2025-04-09",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2504 Contender : Workshop",
+    "game_item_id": "Item_Body_CasualCatcher_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_CasualCatcher_01"
+  },
+  "tags": {
+    "description": "This is a white and black striped baseball shirt with the letters 'JUN' and the number 21. It is worn over a graphic tee with a black tie and necklace, giving it a stylish, edgy look.",
+    "description_ko": "흰색과 검은색 줄무늬 야구 셔츠로, 'JUN'이라는 글자와 숫자 21이 있습니다. 그래픽 티셔츠 위에 검은색 넥타이와 목걸이를 착용하여 스타일리시하고 엣지있는 룩을 연출합니다.",
+    "item_type": "shirt",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "blue",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "patch"
+    ],
+    "accessory": [
+      "necklace",
+      "tie"
+    ],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:59:45.479Z"
+}

@@ -1,0 +1,55 @@
+{
+  "item_id": "11030313",
+  "name": "Wasted Future Shoes",
+  "metadata": {
+    "item_id": "11030313",
+    "name": "Wasted Future Shoes",
+    "release_date": "2022-11-09",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2211 Skin Workshop",
+    "game_item_id": "Item_Feet_NoInfection_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_NoInfection_01"
+  },
+  "tags": {
+    "description": "A pair of gray combat boots featuring a chunky sole, laced closure, and a subtle red stripe accent on the side. The boots have a worn and rugged appearance, suggesting durability.",
+    "description_ko": "청키한 밑창, 레이스 잠금, 측면의 미묘한 빨간색 스트라이프 액센트가 특징인 회색 전투화 한 켤레입니다. 부츠는 닳고 험한 외관을 가지고 있어 내구성이 뛰어납니다.",
+    "item_type": "boots",
+    "color": "gray",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:50:17.098Z"
+}

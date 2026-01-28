@@ -1,0 +1,80 @@
+{
+  "item_id": "11040133",
+  "name": "Miss Malice Hands",
+  "metadata": {
+    "item_id": "11040133",
+    "name": "Miss Malice Hands",
+    "release_date": "2023-10-11",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2310 Halloween",
+    "game_item_id": "Item_Hands_WitchLace_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_WitchLace_01"
+  },
+  "tags": {
+    "description": "The image showcases a pair of gray hands adorned with black bracelets and rings. One hand features a skull ring and the other has a skull ring along with a simple band, accentuating a goth style.",
+    "description_ko": "이미지는 검은색 팔찌와 반지를 착용한 회색 손 한 쌍을 보여줍니다. 한 손에는 해골 반지가 있고 다른 손에는 해골 반지와 심플한 밴드가 있어 고스 스타일을 강조합니다.",
+    "item_type": "wristband",
+    "color": "gray",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": null,
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "edgy",
+      "scary",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "ring",
+      "bracelet"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "ring",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "bracelet",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:10:53.755Z"
+}

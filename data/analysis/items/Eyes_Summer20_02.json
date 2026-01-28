@@ -1,0 +1,85 @@
+{
+  "item_id": "11080032",
+  "name": "Sassy Shades (Red)",
+  "metadata": {
+    "item_id": "11080032",
+    "name": "Sassy Shades (Red)",
+    "release_date": "2020-06-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer Set",
+    "game_item_id": "Item_Eyes_Summer20_02_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Summer20_02"
+  },
+  "tags": {
+    "description": "A pair of red cat-eye sunglasses with a teardrop-shaped jewel pendant and a matching red diamond-shaped earring with white polka dots. The frames are a bright red color with gray trim, creating a retro yet elegant aesthetic.",
+    "description_ko": "눈물방울 모양의 보석 펜던트가 달린 빨간색 캣아이 선글라스와 흰색 물방울 무늬가 있는 빨간색 다이아몬드 모양 귀걸이 한 짝입니다. 프레임은 밝은 빨간색이며 회색 테두리가 있어 복고풍이면서도 우아한 미학을 연출합니다.",
+    "item_type": "sunglasses",
+    "color": "red",
+    "secondary_colors": [
+      "gray",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "dot",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "formal",
+    "era": "retro",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "pendant"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "removed",
+      "value": "null",
+      "from": "accessory",
+      "reason": "empty/none value"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "pendant",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:01:55.607Z"
+}

@@ -1,0 +1,74 @@
+{
+  "item_id": "11070110",
+  "name": "\"Dead by Daylight \"\"The Clown\"\" Mask\"",
+  "metadata": {
+    "item_id": "11070110",
+    "name": "\"Dead by Daylight \"\"The Clown\"\" Mask\"",
+    "release_date": "2022-10-12",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration DEAD BY DAYLIGHT",
+    "game_item_id": "Item_Mask_CiucusClown_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_CiucusClown_01"
+  },
+  "tags": {
+    "description": "The mask is a grotesque clown face with white and grey skin, cracked texture, and worn features. It has distinct clown makeup with a red nose, dark eyes, and a blue and red painted mouth, along with sparse, dirty gray hair, creating a horrifying aesthetic.",
+    "description_ko": "이 마스크는 흰색과 회색 피부, 갈라진 질감, 닳은 특징을 가진 기괴한 광대 얼굴입니다. 붉은 코, 어두운 눈, 파란색과 빨간색으로 칠해진 입술과 함께 듬성듬성하고 더러운 회색 머리카락이 있어 끔찍한 미학을 만들어냅니다.",
+    "item_type": "mask",
+    "color": "gray",
+    "secondary_colors": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "painted"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "painted",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:56:39.783Z"
+}

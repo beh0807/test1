@@ -1,0 +1,62 @@
+{
+  "item_id": "11030399",
+  "name": "Protector of Tombs Suit Shoes",
+  "metadata": {
+    "item_id": "11030399",
+    "name": "Protector of Tombs Suit Shoes",
+    "release_date": "2024-05-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2405 Egypt : Store",
+    "game_item_id": "Item_Feet_Anubis_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Anubis_01"
+  },
+  "tags": {
+    "description": "A pair of dazzling golden dress shoes with a glossy texture, thick black soles, and lace-up closures, embodying a modern and stylish look.",
+    "description_ko": "광택 있는 질감, 두꺼운 검정색 밑창, 끈으로 묶는 디자인이 특징인 눈부신 황금색 드레스 신발 한 켤레로 현대적이고 스타일리시한 느낌을 줍니다.",
+    "item_type": "shoes",
+    "color": "gold",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "formal",
+    "era": "modern",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:55:29.188Z"
+}

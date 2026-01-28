@@ -1,0 +1,67 @@
+{
+  "item_id": "11070004",
+  "name": "Cloth Mask (Leopard)",
+  "metadata": {
+    "item_id": "11070004",
+    "name": "Cloth Mask (Leopard)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box4",
+    "game_item_id": "Item_Mask_PU_02_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_PU_02"
+  },
+  "tags": {
+    "description": "This is a leopard print mask or scarf. It is beige with black spots and has a fringed edge.",
+    "description_ko": "표범 무늬 마스크 또는 스카프입니다. 베이지색 바탕에 검은색 반점이 있고 프린지 장식이 있습니다.",
+    "item_type": "mask",
+    "color": "beige",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "dot",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [
+      "scarf"
+    ],
+    "mood": [
+      "active",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "fringe"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "fringe",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:50:07.249Z"
+}

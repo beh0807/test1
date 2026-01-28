@@ -1,0 +1,58 @@
+{
+  "item_id": "11080095",
+  "name": "Sun Wukong's Glasses",
+  "metadata": {
+    "item_id": "11080095",
+    "name": "Sun Wukong's Glasses",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : WORKSHOP",
+    "game_item_id": "Item_Eyes_Wukong_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Wukong_01"
+  },
+  "tags": {
+    "description": "Round sunglasses with red lenses and a thin, dark-colored metal frame. The sunglasses have a retro style.",
+    "description_ko": "빨간색 렌즈와 얇고 어두운 색상의 금속 프레임이 있는 둥근 선글라스입니다. 복고풍 스타일의 선글라스입니다.",
+    "item_type": "sunglasses",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": null,
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:05:09.313Z"
+}

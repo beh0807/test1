@@ -1,0 +1,58 @@
+{
+  "item_id": "11020480",
+  "name": "Bee a Baddie Pants",
+  "metadata": {
+    "item_id": "11020480",
+    "name": "Bee a Baddie Pants",
+    "release_date": "2025-05-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2505 Bee : Store",
+    "game_item_id": "Item_Legs_BR01_11_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR01_11"
+  },
+  "tags": {
+    "description": "Orange pants featuring a honeycomb pattern. The pants are a relaxed fit with elasticated cuffs and waistband, giving them a comfortable and sporty look.",
+    "description_ko": "벌집 무늬가 있는 오렌지색 바지입니다. 바지는 편안한 핏에 탄성 있는 커프스와 허리 밴드가 있어 편안하고 스포티한 룩을 연출합니다.",
+    "item_type": "pants",
+    "color": "orange",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:29:12.223Z"
+}

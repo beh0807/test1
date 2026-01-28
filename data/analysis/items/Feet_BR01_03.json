@@ -1,0 +1,66 @@
+{
+  "item_id": "11030213",
+  "name": "Retro Sneakers",
+  "metadata": {
+    "item_id": "11030213",
+    "name": "Retro Sneakers",
+    "release_date": "2021-07-07",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Retro",
+    "game_item_id": "Item_Feet_BR01_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BR01_03"
+  },
+  "tags": {
+    "description": "The image features a pair of worn sneakers with a beige base, accentuated by yellow and teal stripes along the sides, and a leopard print panel. The shoes have velcro straps and are paired with gray socks.",
+    "description_ko": "이미지는 베이지색 바탕에 옆면에 노란색과 청록색 줄무늬, 표범 무늬 패널로 포인트를 준 낡은 운동화 한 켤레를 보여줍니다. 이 신발은 벨크로 스트랩이 있으며 회색 양말과 함께 착용합니다.",
+    "item_type": "sneakers",
+    "color": "beige",
+    "secondary_colors": [
+      "gray",
+      "teal",
+      "yellow"
+    ],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "rubber"
+    ],
+    "texture": "rigid",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:44:27.361Z"
+}

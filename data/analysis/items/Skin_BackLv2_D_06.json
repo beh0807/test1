@@ -1,0 +1,69 @@
+{
+  "item_id": "12032091",
+  "name": "Hiding Bunny Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032091",
+    "name": "Hiding Bunny Backpack (Level 2)",
+    "release_date": "2021-08-04",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "School",
+    "game_item_id": "Item_Skin_BackLv2_D_06_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_D_06"
+  },
+  "tags": {
+    "description": "This is a pink backpack with a playful and cute aesthetic. It features a camouflage pattern on the upper part, a shiny metallic section with a bunny illustration, and a lower section with star accents. The backpack includes functional zippers and side pockets.",
+    "description_ko": "귀엽고 장난기 넘치는 핑크색 백팩입니다. 상단에는 위장 패턴이, 중간에는 토끼 그림이 그려진 반짝이는 메탈릭 섹션이, 하단에는 별 모양 장식이 있습니다. 백팩에는 지퍼와 사이드 포켓이 있습니다.",
+    "item_type": "backpack",
+    "color": "pink",
+    "secondary_colors": [
+      "gold",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "camouflage",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "glossy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:29:19.711Z"
+}

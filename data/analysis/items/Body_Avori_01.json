@@ -1,0 +1,53 @@
+{
+  "item_id": "11010150",
+  "name": "Avori's Shirt",
+  "metadata": {
+    "item_id": "11010150",
+    "name": "Avori's Shirt",
+    "release_date": "2019-06-26",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR Batch 6",
+    "game_item_id": "Item_Body_Avori_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Avori_01"
+  },
+  "tags": {
+    "description": "A light blue t-shirt with a white rectangular graphic on the front, featuring four avocados depicted in various character roles: one wearing a hat, another with a gun, another with a chef hat, and the last one with boxing gloves. The shirt has a worn and slightly dirty appearance.",
+    "description_ko": "앞면에 흰색 사각형 그래픽이 있는 밝은 파란색 티셔츠로, 모자를 쓴 아보카도, 총을 든 아보카도, 요리사 모자를 쓴 아보카도, 그리고 권투 글러브를 낀 아보카도 등 다양한 캐릭터 역할로 묘사된 네 개의 아보카도가 특징입니다. 셔츠는 낡고 약간 더러운 외관을 가지고 있습니다.",
+    "item_type": "tshirt",
+    "color": "blue",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:38:15.385Z"
+}

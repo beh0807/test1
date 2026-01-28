@@ -1,0 +1,64 @@
+{
+  "item_id": "11050132",
+  "name": "Shiba Crew Hoodie (Golden)",
+  "metadata": {
+    "item_id": "11050132",
+    "name": "Shiba Crew Hoodie (Golden)",
+    "release_date": "2020-10-21",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Guanggun",
+    "game_item_id": "Item_Jacket_Sinba_A_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Sinba_A_01"
+  },
+  "tags": {
+    "description": "A tan hoodie designed with a Shiba Inu theme, featuring dog ear details on the hood, a cartoon face, and a white panel on the front. It includes a yellow bandana with white stars.",
+    "description_ko": "후드에 강아지 귀 디테일, 만화 얼굴, 앞면에 흰색 패널이 특징인 시바견 테마로 디자인된 황갈색 후드티입니다. 흰색 별이 있는 노란색 반다나가 포함되어 있습니다.",
+    "item_type": "jacket",
+    "color": "beige",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": "cropped",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood"
+    ],
+    "accessory": [
+      "scarf"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:22:51.308Z"
+}

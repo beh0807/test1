@@ -1,0 +1,50 @@
+{
+  "item_id": "11080065",
+  "name": "Moon Rabbit Shades",
+  "metadata": {
+    "item_id": "11080065",
+    "name": "Moon Rabbit Shades",
+    "release_date": "2021-09-08",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Thanksgiving Rabbit",
+    "game_item_id": "Item_Eyes_RabbitC_02_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_RabbitC_02"
+  },
+  "tags": {
+    "description": "The image displays a dark blue visor-style eyewear, reminiscent of a futuristic accessory. It is a simple, solid-colored band designed to cover the eyes without traditional lenses or frames.",
+    "description_ko": "이미지는 미래적인 액세서리를 연상시키는 진한 파란색 바이저 스타일의 안경을 보여줍니다. 렌즈나 프레임 없이 눈을 가리도록 디자인된 심플한 단색 밴드입니다.",
+    "item_type": "sunglasses",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:03:35.269Z"
+}

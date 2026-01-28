@@ -1,0 +1,62 @@
+{
+  "item_id": "11020200",
+  "name": "Bellbottoms (White)",
+  "metadata": {
+    "item_id": "11020200",
+    "name": "Bellbottoms (White)",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Legs_P_17_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_P_17"
+  },
+  "tags": {
+    "description": "These are worn-looking white denim bell-bottom jeans. The jeans have a light green belt, a distressed area on the upper thigh, and are visibly dirty, especially toward the flared hems.",
+    "description_ko": "낡아 보이는 흰색 데님 나팔바지입니다. 이 청바지는 연한 녹색 벨트가 있고, 허벅지 위쪽에 헤진 부분이 있으며, 특히 나팔 모양의 밑단 쪽으로 갈수록 눈에 띄게 더럽습니다.",
+    "item_type": "jeans",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rough",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "distressed"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:13:05.164Z"
+}

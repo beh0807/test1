@@ -1,0 +1,54 @@
+{
+  "item_id": "31050094",
+  "name": "PUBG 5th Anniversary Jacket",
+  "metadata": {
+    "item_id": "31050094",
+    "name": "PUBG 5th Anniversary Jacket",
+    "release_date": "2022-03-16",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "5th OES",
+    "game_item_id": "Item_Jacket_Tracksuit_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Tracksuit_01"
+  },
+  "tags": {
+    "description": "This is a mustard yellow jacket with a geometric pattern, featuring black side panels and a commemorative 5th-anniversary patch. It has a zip-up closure, a ribbed collar, and short sleeves.",
+    "description_ko": "기하학적 패턴이 있는 머스타드 옐로우 재킷으로, 블랙 측면 패널과 5주년 기념 패치가 특징입니다. 지퍼 잠금, 골지 칼라, 반팔 소매가 있습니다.",
+    "item_type": "jacket",
+    "color": "yellow",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "bright",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "patch",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:06:34.993Z"
+}

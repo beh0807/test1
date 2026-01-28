@@ -1,0 +1,69 @@
+{
+  "item_id": "11050251",
+  "name": "Natus Vincere Jacket",
+  "metadata": {
+    "item_id": "11050251",
+    "name": "Natus Vincere Jacket",
+    "release_date": "2023-04-12",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2304 PGS",
+    "game_item_id": "Item_Jacket_Bomber_15_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Bomber_15"
+  },
+  "tags": {
+    "description": "This is a striking yellow jacket with black accents, featuring the \"NAVI\" logo prominently on the chest. Graffiti-style graphics add a unique, edgy touch, while the overall design suggests a sporty and stylish look.",
+    "description_ko": "가슴에 \"NAVI\" 로고가 돋보이는 강렬한 노란색 재킷으로, 블랙 액센트가 특징입니다. 그래피티 스타일의 그래픽이 독특하고 엣지있는 느낌을 더하며, 전체적인 디자인은 스포티하고 스타일리시한 룩을 연출합니다.",
+    "item_type": "jacket",
+    "color": "yellow",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:28:53.524Z"
+}

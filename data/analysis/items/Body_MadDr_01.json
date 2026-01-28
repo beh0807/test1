@@ -1,0 +1,68 @@
+{
+  "item_id": "11010505",
+  "name": "Mad Science Jacket",
+  "metadata": {
+    "item_id": "11010505",
+    "name": "Mad Science Jacket",
+    "release_date": "2023-03-15",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Mad Scientist",
+    "game_item_id": "Item_Body_MadDr_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_MadDr_01"
+  },
+  "tags": {
+    "description": "This is a white lab coat with pink accents and blood spatter details, giving it a sci-fi horror aesthetic. It features a grey belt with a distinctive buckle, adding to its utilitarian but stylish design.",
+    "description_ko": "분홍색 악센트와 핏자국 디테일이 있는 흰색 실험실 코트로, SF 호러 미학을 제공합니다. 독특한 버클이 달린 회색 벨트가 특징으로, 실용적이면서도 세련된 디자인을 더합니다.",
+    "item_type": "shirt",
+    "color": "white",
+    "secondary_colors": [
+      "gray",
+      "pink"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "horror",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "bloody",
+    "feature": [
+      "belt",
+      "buckle",
+      "pocket"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:52:54.214Z"
+}

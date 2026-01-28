@@ -1,0 +1,77 @@
+{
+  "item_id": "11020408",
+  "name": "Blood Hunter Skirt",
+  "metadata": {
+    "item_id": "11020408",
+    "name": "Blood Hunter Skirt",
+    "release_date": "2024-01-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2401 Eclipse",
+    "game_item_id": "Item_Legs_Sailor_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Sailor_03"
+  },
+  "tags": {
+    "description": "This is a red and black pleated skirt with two black leather belts featuring silver buckles. The skirt's black panels are decorated with silver diamond patterns.",
+    "description_ko": "실버 버클이 달린 두 개의 검은색 가죽 벨트가 있는 빨간색과 검은색 주름 스커트입니다. 스커트의 검은색 패널은 은색 다이아몬드 패턴으로 장식되어 있습니다.",
+    "item_type": "skirt",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": null,
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "pleated"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "pleated",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:25:07.302Z"
+}

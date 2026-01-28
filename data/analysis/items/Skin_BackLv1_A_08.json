@@ -1,0 +1,59 @@
+{
+  "item_id": "12032098",
+  "name": "Bunny Aeronautics Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032098",
+    "name": "Bunny Aeronautics Backpack (Level 1)",
+    "release_date": "2021-09-08",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Thanksgiving Rabbit",
+    "game_item_id": "Item_Skin_BackLv1_A_08_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_A_08"
+  },
+  "tags": {
+    "description": "This is a BASA brand backpack with a light gray body covered in small white dots. The backpack features black straps and trim, with red accents on the interior and drawstrings. It has a futuristic, sci-fi aesthetic.",
+    "description_ko": "이것은 작은 흰색 점으로 덮인 밝은 회색 몸체를 가진 BASA 브랜드 배낭입니다. 이 배낭은 검은색 스트랩과 트림이 특징이며 내부와 드로우스트링에 빨간색 액센트가 있습니다. 미래 지향적인 공상 과학 미학을 가지고 있습니다.",
+    "item_type": "backpack",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "dot",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:29:44.219Z"
+}

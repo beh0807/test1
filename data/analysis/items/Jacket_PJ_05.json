@@ -1,0 +1,57 @@
+{
+  "item_id": "11050279",
+  "name": "RASH BeiXi Xtra Tough Jacket",
+  "metadata": {
+    "item_id": "11050279",
+    "name": "RASH BeiXi Xtra Tough Jacket",
+    "release_date": "2023-10-11",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Streamer Rash Collaboration",
+    "game_item_id": "Item_Jacket_PJ_05_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_PJ_05"
+  },
+  "tags": {
+    "description": "This is a pink hooded jacket with dark brown accents on the hood and sleeves. The jacket features a \"RASH\" patch on the chest and a cartoon patch on the sleeve.",
+    "description_ko": "핑크색 후드 재킷으로 후드와 소매에 다크 브라운 색상이 포인트로 들어가 있습니다. 가슴에는 \"RASH\" 패치가 있고 소매에는 만화 패치가 부착되어 있습니다.",
+    "item_type": "jacket",
+    "color": "pink",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "patch",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:30:23.241Z"
+}

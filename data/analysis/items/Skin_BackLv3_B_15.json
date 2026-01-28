@@ -1,0 +1,60 @@
+{
+  "item_id": "12032128",
+  "name": "Lawman Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032128",
+    "name": "Lawman Backpack (Level 3)",
+    "release_date": "2022-06-08",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "High Noon",
+    "game_item_id": "Item_Skin_BackLv3_B_15_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_B_15"
+  },
+  "tags": {
+    "description": "The backpack is a dark gray color with snake print detailing on the sides and teal accents. It has multiple pockets and compartments, accented with brass rivets, and a gold snake embellishment on the front pocket.",
+    "description_ko": "이 백팩은 어두운 회색이며 측면에 뱀 프린트 디테일과 청록색 액센트가 있습니다. 여러 개의 포켓과 칸막이가 있으며, 황동 리벳으로 강조되어 있고 앞쪽 포켓에는 금색 뱀 장식이 있습니다.",
+    "item_type": "backpack",
+    "color": "gray",
+    "secondary_colors": [
+      "gold",
+      "teal"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "pocket",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:31:29.873Z"
+}

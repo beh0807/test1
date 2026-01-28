@@ -1,0 +1,77 @@
+{
+  "item_id": "11050188",
+  "name": "Santa Selfie Hoodie",
+  "metadata": {
+    "item_id": "11050188",
+    "name": "Santa Selfie Hoodie",
+    "release_date": "2021-12-01",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Christmas 2021",
+    "game_item_id": "Item_Jacket_HoodieXL_10_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_HoodieXL_10"
+  },
+  "tags": {
+    "description": "A casual-style jacket with a red hood and denim body features a Santa Claus graphic on the front and a reindeer patch on the sleeve, with a plaid patch at the bottom. It gives off a playful and festive vibe.",
+    "description_ko": "빨간색 후드와 데님 바디가 있는 캐주얼 스타일의 재킷은 전면에 산타클로스 그래픽이 있고 소매에 순록 패치가 있으며 하단에 격자 무늬 패치가 있습니다. 장난스럽고 축제적인 분위기를 풍깁니다.",
+    "item_type": "jacket",
+    "color": "blue",
+    "secondary_colors": [
+      "beige",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "denim",
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "hood",
+      "patch",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "festive"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "festive",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:25:54.358Z"
+}

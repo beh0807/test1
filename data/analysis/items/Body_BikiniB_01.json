@@ -1,0 +1,53 @@
+{
+  "item_id": "11010252",
+  "name": "Summer Bikini (Black)",
+  "metadata": {
+    "item_id": "11010252",
+    "name": "Summer Bikini (Black)",
+    "release_date": "2020-06-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer Set",
+    "game_item_id": "Item_Body_BikiniB_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_BikiniB_01"
+  },
+  "tags": {
+    "description": "A black leather two-piece swimsuit featuring a triangle top with criss-cross straps and matching high-waisted bottoms with similar strap details. The outfit gives a sleek and edgy appearance.",
+    "description_ko": "검은색 가죽 소재의 투피스 수영복으로, 교차 스트랩이 있는 삼각형 상의와 유사한 스트랩 디테일이 있는 하이 웨이스트 하의가 특징입니다. 매끄럽고 엣지있는 느낌을 줍니다.",
+    "item_type": "bodysuit",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "v-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:43:57.804Z"
+}

@@ -1,0 +1,67 @@
+{
+  "item_id": "11030088",
+  "name": "Badlands Gold Trim Boots",
+  "metadata": {
+    "item_id": "11030088",
+    "name": "Badlands Gold Trim Boots",
+    "release_date": "2019-10-23",
+    "event_name": "store",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #5",
+    "game_item_id": "Item_Feet_TD_Cartel_01_C",
+    "category": "Feet",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_TD_Cartel_01"
+  },
+  "tags": {
+    "description": "These are a pair of brown, leather combat boots with golden accents. They have laces and a small heel, giving them a slightly retro or fantasy look.",
+    "description_ko": "이것은 금색 액센트가 있는 갈색 가죽 전투화 한 켤레입니다. 끈과 작은 굽이 있어 약간 복고풍 또는 판타지 느낌을 줍니다.",
+    "color": "brown",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "fantasy",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "null"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "null",
+      "from": "item_type",
+      "reason": "not in item_type.Legs"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:37:16.225Z"
+}

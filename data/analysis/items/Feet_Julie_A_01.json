@@ -1,0 +1,70 @@
+{
+  "item_id": "11030134",
+  "name": "Julie's Boots",
+  "metadata": {
+    "item_id": "11030134",
+    "name": "Julie's Boots",
+    "release_date": "2020-07-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #8",
+    "game_item_id": "Item_Feet_Julie_A_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Julie_A_01"
+  },
+  "tags": {
+    "description": "A pair of vintage-looking black ankle boots with a glossy finish and visible wear and tear, featuring a block heel and a simple, classic design. They appear worn and have a somewhat dirty texture.",
+    "description_ko": "빈티지 스타일의 검정색 앵클 부츠로, 광택이 있으며 눈에 띄는 마모 흔적이 있습니다. 블록 힐과 단순하고 클래식한 디자인이 특징입니다. 낡아 보이며 다소 더러운 질감을 가지고 있습니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "semi-formal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "block heel"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "proposed",
+      "value": "block heel",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:39:45.093Z"
+}

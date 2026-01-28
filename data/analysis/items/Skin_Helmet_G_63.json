@@ -1,0 +1,65 @@
+{
+  "item_id": "12031186",
+  "name": "Digital Delivery - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031186",
+    "name": "Digital Delivery - Helmet (Level 3)",
+    "release_date": "2024-05-14",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Off the Grid",
+    "game_item_id": "Item_Skin_Helmet_G_63_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_63"
+  },
+  "tags": {
+    "description": "This is a sci-fi style combat helmet, predominantly gray with blue accents, featuring a digital visor displaying 'X' symbols. It has a robust, futuristic design with visible straps and a secure fit, suitable for combat scenarios.",
+    "description_ko": "이것은 SF 스타일의 전투 헬멧으로, 주로 회색이며 파란색 액센트가 있고, 'X' 기호를 표시하는 디지털 바이저가 특징입니다. 튼튼하고 미래적인 디자인으로 눈에 띄는 스트랩과 안전한 착용감이 있어 전투 시나리오에 적합합니다.",
+    "item_type": "combat-helmet",
+    "color": "gray",
+    "secondary_colors": [
+      "blue"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber",
+      "special"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sci-fi",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:18:09.334Z"
+}

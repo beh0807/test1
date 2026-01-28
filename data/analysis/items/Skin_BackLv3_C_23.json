@@ -1,0 +1,58 @@
+{
+  "item_id": "12032211",
+  "name": "Flirty Flower Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032211",
+    "name": "Flirty Flower Backpack (Level 3)",
+    "release_date": "2024-07-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2407 Oriental Beachwear : Store",
+    "game_item_id": "Item_Skin_BackLv3_C_23_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_C_23"
+  },
+  "tags": {
+    "description": "This is a vintage style backpack. The backpack features a floral pattern with pink, blue, and yellow flowers, accented with gray bottom and straps. It has pockets, zippers, and silver clover-shaped accents on the bottom.",
+    "description_ko": "빈티지 스타일의 백팩입니다. 핑크색, 파란색, 노란색 꽃무늬 패턴이 특징이며 회색 하단과 스트랩으로 강조되었습니다. 주머니, 지퍼, 은색 클로버 모양의 하단 장식이 있습니다.",
+    "item_type": "backpack",
+    "color": "pink",
+    "secondary_colors": [
+      "gray",
+      "silver"
+    ],
+    "palette": "pastel",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:36:33.096Z"
+}

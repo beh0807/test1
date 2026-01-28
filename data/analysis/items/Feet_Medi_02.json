@@ -1,0 +1,52 @@
+{
+  "item_id": "11030103",
+  "name": "Jamila Kontra Shoes",
+  "metadata": {
+    "item_id": "11030103",
+    "name": "Jamila Kontra Shoes",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass_console",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6 (CONSOLE DLC)",
+    "game_item_id": "Item_Feet_Medi_02_C",
+    "category": "Feet",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Medi_02"
+  },
+  "tags": {
+    "description": "These are a pair of green slip-on shoes, possibly slippers or loafers, featuring a pointed toe and a flat sole. They are adorned with silver floral patterns on the upper surface.",
+    "description_ko": "이것은 녹색 슬립온 슈즈 한 켤레로, 슬리퍼나 로퍼일 가능성이 있으며, 뾰족한 앞코와 평평한 밑창이 특징입니다. 갑피 표면에는 은색 꽃무늬가 장식되어 있습니다.",
+    "item_type": "shorts",
+    "color": "green",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:38:07.862Z"
+}

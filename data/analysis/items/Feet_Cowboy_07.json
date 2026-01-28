@@ -1,0 +1,70 @@
+{
+  "item_id": "11030506",
+  "name": "Midnight Ritual Boots",
+  "metadata": {
+    "item_id": "11030506",
+    "name": "Midnight Ritual Boots",
+    "release_date": "2025-10-15",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2510 Día de los Muertos : SurvivorPass",
+    "game_item_id": "Item_Feet_Cowboy_07_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Cowboy_07"
+  },
+  "tags": {
+    "description": "The image showcases a pair of beige cowboy boots with colorful decorations. The boots feature blue, red, and yellow accents in geometric and sunburst patterns, giving them a decorative and stylish appearance.",
+    "description_ko": "이미지는 다채로운 장식이 돋보이는 베이지색 카우보이 부츠 한 켤레를 보여줍니다. 이 부츠는 기하학적 무늬와 햇살 무늬로 파란색, 빨간색, 노란색 액센트가 특징이며, 장식적이고 스타일리시한 외관을 제공합니다.",
+    "item_type": "boots",
+    "color": "beige",
+    "secondary_colors": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "embroidery"
+    ],
+    "accessory": [],
+    "mood": [
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:01:44.544Z"
+}

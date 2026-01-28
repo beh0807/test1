@@ -1,0 +1,74 @@
+{
+  "item_id": "11010427",
+  "name": "Mad Love Vest",
+  "metadata": {
+    "item_id": "11010427",
+    "name": "Mad Love Vest",
+    "release_date": "2022-01-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Valentine",
+    "game_item_id": "Item_Body_CircusMaster_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_CircusMaster_02"
+  },
+  "tags": {
+    "description": "This is a red military-style vest worn over a white shirt with a black tie and a red gem accessory. The vest has gold buttons and gray cord details.",
+    "description_ko": "검정색 넥타이와 빨간색 보석 장식이 있는 흰색 셔츠 위에 입는 빨간색 밀리터리 스타일 조끼입니다. 조끼에는 금색 단추와 회색 코드 디테일이 있습니다.",
+    "item_type": "shirt",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "gray",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:49:44.252Z"
+}

@@ -1,0 +1,55 @@
+{
+  "item_id": "11010154",
+  "name": "Moczy's Shirt",
+  "metadata": {
+    "item_id": "11010154",
+    "name": "Moczy's Shirt",
+    "release_date": "2019-06-26",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR Batch 6",
+    "game_item_id": "Item_Body_Moczy_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Moczy_01"
+  },
+  "tags": {
+    "description": "This is a yellow t-shirt with a black MX logo on the front. The t-shirt appears worn and slightly dirty, giving it a rugged look.",
+    "description_ko": "전면에 검은색 MX 로고가 있는 노란색 티셔츠입니다. 티셔츠는 낡고 약간 더러워 보이며 튼튼한 느낌을 줍니다.",
+    "item_type": "tshirt",
+    "color": "yellow",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:38:28.723Z"
+}

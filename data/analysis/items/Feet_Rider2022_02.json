@@ -1,0 +1,61 @@
+{
+  "item_id": "11030381",
+  "name": "Serpent Queen Stockings",
+  "metadata": {
+    "item_id": "11030381",
+    "name": "Serpent Queen Stockings",
+    "release_date": "2024-01-10",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Dragon's Rise",
+    "game_item_id": "Item_Feet_Rider2022_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Rider2022_02"
+  },
+  "tags": {
+    "description": "These are a pair of snakeskin-patterned thigh-high heeled boots. The snakeskin pattern is in shades of beige and dark brown, with a matte texture.",
+    "description_ko": "뱀피 무늬가 있는 허벅지 높이의 힐 부츠 한 켤레입니다. 뱀피 무늬는 베이지색과 짙은 갈색 음영으로 되어 있으며 무광택 질감입니다.",
+    "item_type": "boots",
+    "color": "brown",
+    "secondary_colors": [
+      "beige",
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "retro",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:54:26.102Z"
+}

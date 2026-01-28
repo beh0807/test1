@@ -1,0 +1,68 @@
+{
+  "item_id": "11060205",
+  "name": "DANIELLE's PUBG x NewJeans Beanie",
+  "metadata": {
+    "item_id": "11060205",
+    "name": "DANIELLE's PUBG x NewJeans Beanie",
+    "release_date": "2024-06-12",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration NewJeans",
+    "game_item_id": "Item_Head_NJDN_01_C",
+    "category": "Multislot",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "Mask",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_NJDN_01"
+  },
+  "tags": {
+    "description": "A pastel-colored beanie with cat ears and dangling straps featuring star-shaped ends. The beanie has a light blue and pink swirl pattern with navy blue stars and a single white charm dangling from the side.",
+    "description_ko": "고양이 귀 모양과 별 모양 끝이 달린 늘어진 끈이 특징인 파스텔 색상의 비니입니다. 비니는 밝은 파란색과 분홍색 소용돌이 무늬에 남색 별이 있고, 옆쪽에는 흰색 장식이 하나 달려 있습니다.",
+    "item_type": "hat",
+    "color": "blue",
+    "secondary_colors": [
+      "navy",
+      "pink"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "charm"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "charm",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:46:53.692Z"
+}

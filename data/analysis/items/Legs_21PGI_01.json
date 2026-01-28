@@ -1,0 +1,60 @@
+{
+  "item_id": "11020210",
+  "name": "PGI.S Tactical Skirt",
+  "metadata": {
+    "item_id": "11020210",
+    "name": "PGI.S Tactical Skirt",
+    "release_date": "2021-01-13",
+    "event_name": "store_exclusive",
+    "collection_name": "esports",
+    "comment1": "PGI",
+    "game_item_id": "Item_Legs_21PGI_01_C",
+    "category": "Multislot",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "Feet",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_21PGI_01"
+  },
+  "tags": {
+    "description": "This is a goth-style outfit for legs consisting of a pleated black mini skirt with a gun holster on the side, sheer tights with tattoo-like prints, socks with blue stripes, and black lace-up boots. The overall appearance is edgy and combat-ready.",
+    "description_ko": "이 아이템은 고스 스타일의 하의로, 주름 장식이 있는 블랙 미니스커트와 옆쪽에 총집이 달려 있고, 문신 같은 프린트가 있는 시스루 스타킹, 파란색 줄무늬가 있는 양말, 블랙 레이스업 부츠로 구성되어 있습니다. 전체적인 외관은 엣지있고 전투 준비가 된 모습입니다.",
+    "item_type": "skirt",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:13:41.177Z"
+}

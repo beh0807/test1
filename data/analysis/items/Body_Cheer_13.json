@@ -1,0 +1,75 @@
+{
+  "item_id": "31019970",
+  "name": "The Most Holiday Sweater Ever Sweater",
+  "metadata": {
+    "item_id": "31019970",
+    "name": "The Most Holiday Sweater Ever Sweater",
+    "release_date": "2024-12-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2412 OES",
+    "game_item_id": "Item_Body_Cheer_13_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Cheer_13"
+  },
+  "tags": {
+    "description": "This red Christmas sweater features green sleeves and trim, with a white snowflake pattern and the words \"INFINITE RIZZ\" emblazoned on the chest in white and green. It is a casual and festive piece.",
+    "description_ko": "이 빨간색 크리스마스 스웨터는 녹색 소매와 트림이 특징이며, 흰색 눈송이 패턴과 가슴에 흰색과 녹색으로 새겨진 \"INFINITE RIZZ\"라는 단어가 있습니다. 캐주얼하고 축제적인 분위기의 옷입니다.",
+    "item_type": "sweatshirt",
+    "color": "red",
+    "secondary_colors": [
+      "green",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "festive"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "festive",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:49:57.734Z"
+}

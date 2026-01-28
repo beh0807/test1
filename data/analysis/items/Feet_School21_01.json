@@ -1,0 +1,63 @@
+{
+  "item_id": "11030222",
+  "name": "Proper Pink Shoes with Leggings",
+  "metadata": {
+    "item_id": "11030222",
+    "name": "Proper Pink Shoes with Leggings",
+    "release_date": "2021-08-04",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "School",
+    "game_item_id": "Item_Feet_School21_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_School21_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of brown Mary Jane shoes with a strap and low heel, worn with white knee-high socks. The shoes are simple and classic in design.",
+    "description_ko": "이미지는 스트랩과 낮은 굽이 있는 갈색 메리 제인 신발 한 켤레를 보여주며 흰색 니삭스와 함께 착용합니다. 신발은 디자인이 단순하고 클래식합니다.",
+    "item_type": "shoes",
+    "color": "brown",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "vintage",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:44:57.937Z"
+}

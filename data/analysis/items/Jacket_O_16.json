@@ -1,0 +1,57 @@
+{
+  "item_id": "31050155",
+  "name": "Not a Chicken Hoodie",
+  "metadata": {
+    "item_id": "31050155",
+    "name": "Not a Chicken Hoodie",
+    "release_date": "2025-09-10",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2509 PHQ",
+    "game_item_id": "Item_Jacket_O_16_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_O_16"
+  },
+  "tags": {
+    "description": "This is a beige hoodie with red details designed to resemble a chicken. It features a hood with a chicken comb and is complemented by white accents at the cuffs and hem, creating a playful and unique outerwear piece.",
+    "description_ko": "이것은 닭을 닮도록 디자인된 빨간색 디테일이 있는 베이지색 후드티입니다. 닭 볏이 달린 후드가 특징이며 커프스와 밑단의 흰색 액센트가 조화를 이루어 장난스럽고 독특한 겉옷을 연출합니다.",
+    "item_type": "jacket",
+    "color": "beige",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:09:48.774Z"
+}

@@ -1,0 +1,58 @@
+{
+  "item_id": "12032111",
+  "name": "Queen of Hearts Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032111",
+    "name": "Queen of Hearts Backpack (Level 1)",
+    "release_date": "2022-01-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Valentine",
+    "game_item_id": "Item_Skin_BackLv1_A_09_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_A_09"
+  },
+  "tags": {
+    "description": "This is a black and red PUBG backpack with a Queen of Hearts card design. The backpack has black straps with red stripes and features a buckle on the front.",
+    "description_ko": "하트 여왕 카드 디자인이 특징인 검정색과 빨간색 PUBG 백팩입니다. 이 백팩은 빨간색 줄무늬가 있는 검정색 스트랩이 달려 있으며 앞면에 버클이 있습니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "print",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:30:29.464Z"
+}

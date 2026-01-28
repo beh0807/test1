@@ -1,0 +1,59 @@
+{
+  "item_id": "11030251",
+  "name": "PGC 2021 Giltslate Contagion Boots",
+  "metadata": {
+    "item_id": "11030251",
+    "name": "PGC 2021 Giltslate Contagion Boots",
+    "release_date": "2021-11-03",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PGC 2021",
+    "game_item_id": "Item_Feet_21PGC_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_21PGC_01"
+  },
+  "tags": {
+    "description": "These are a pair of black combat boots featuring a gold toe cap and accents. The boots have a chunky sole and a lace-up design with metal hardware, conveying a rugged and stylish appearance.",
+    "description_ko": "골드 토 캡과 장식이 특징인 검은색 전투화 한 켤레입니다. 부츠는 두꺼운 밑창과 금속 하드웨어가 있는 레이스업 디자인으로 견고하고 스타일리시한 외관을 전달합니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "lace",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:46:38.217Z"
+}

@@ -1,0 +1,56 @@
+{
+  "item_id": "11080055",
+  "name": "Satin Sleep Mask",
+  "metadata": {
+    "item_id": "11080055",
+    "name": "Satin Sleep Mask",
+    "release_date": "2021-04-28",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pajama",
+    "game_item_id": "Item_Eyes_Blinder_02_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Blinder_02"
+  },
+  "tags": {
+    "description": "A pink sleep mask with eyelash embroidery, featuring a black trim and matching elastic band. The mask appears soft and plush, designed for comfortable wear.",
+    "description_ko": "검은색 테두리와 어울리는 탄성 밴드가 특징인 속눈썹 자수가 있는 핑크색 수면 마스크입니다. 마스크는 부드럽고 플러시 천처럼 보이며 편안한 착용을 위해 설계되었습니다.",
+    "item_type": "glasses",
+    "color": "pink",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "satin"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "embroidery"
+    ],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:03:05.929Z"
+}

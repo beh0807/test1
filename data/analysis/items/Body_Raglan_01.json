@@ -1,0 +1,61 @@
+{
+  "item_id": "11010045",
+  "name": "Raglan T-shirt (Red/White)",
+  "metadata": {
+    "item_id": "11010045",
+    "name": "Raglan T-shirt (Red/White)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "BOX6(MILITIA CRATE)",
+    "game_item_id": "Item_Body_Raglan_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Raglan_01"
+  },
+  "tags": {
+    "description": "A beige baseball tee featuring a white body and reddish-brown raglan sleeves. The shirt is worn and slightly dirty, giving it a casual, rugged look.",
+    "description_ko": "흰색 몸통과 적갈색 래글런 소매가 특징인 베이지색 야구 티셔츠입니다. 셔츠는 낡고 약간 더러워 캐주얼하고 튼튼한 느낌을 줍니다.",
+    "item_type": "tshirt",
+    "color": "beige",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "muted",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:31:42.984Z"
+}

@@ -1,0 +1,62 @@
+{
+  "item_id": "31010013",
+  "name": "Pioneer Shirt",
+  "metadata": {
+    "item_id": "31010013",
+    "name": "Pioneer Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Body_EA_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_EA_01"
+  },
+  "tags": {
+    "description": "This is a black t-shirt featuring a \"Winner Winner Chicken Dinner\" graphic print in a vintage style. The print includes a chicken in a frying pan with wings and stars.",
+    "description_ko": "빈티지 스타일의 \"Winner Winner Chicken Dinner\" 그래픽 프린트가 특징인 검은색 티셔츠입니다. 프린트에는 날개와 별이 달린 프라이팬에 담긴 닭이 포함되어 있습니다.",
+    "item_type": "tshirt",
+    "color": "black",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:44:34.831Z"
+}

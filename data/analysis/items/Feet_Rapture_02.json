@@ -1,0 +1,56 @@
+{
+  "item_id": "11030133",
+  "name": "Duncan's Boots",
+  "metadata": {
+    "item_id": "11030133",
+    "name": "Duncan's Boots",
+    "release_date": "2020-07-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #8",
+    "game_item_id": "Item_Feet_Rapture_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Rapture_02"
+  },
+  "tags": {
+    "description": "The image shows a pair of brown leather combat boots with black soles. They feature yellow laces and a rugged design, suggesting they are worn and durable.",
+    "description_ko": "이미지는 검은색 밑창이 있는 한 쌍의 갈색 가죽 전투 부츠를 보여줍니다. 노란색 끈과 튼튼한 디자인이 특징이며, 닳고 내구성이 있음을 암시합니다.",
+    "item_type": "boots",
+    "color": "brown",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:39:41.802Z"
+}

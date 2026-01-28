@@ -1,0 +1,73 @@
+{
+  "item_id": "31050012",
+  "name": "PUBG5 Jacket",
+  "metadata": {
+    "item_id": "31050012",
+    "name": "PUBG5 Jacket",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Jacket_XB_02_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_XB_02"
+  },
+  "tags": {
+    "description": "This is a green varsity jacket with black leather sleeves. It features a gold number '5' on the chest and white striped ribbing at the cuffs and hem, conveying a sporty and retro aesthetic.",
+    "description_ko": "검은색 가죽 소매가 달린 녹색 야구 점퍼입니다. 가슴에 금색 숫자 '5'가 있고 커프스와 밑단에 흰색 스트라이프 리브가 있어 스포티하고 복고풍적인 미학을 전달합니다.",
+    "item_type": "jacket",
+    "color": "green",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:01:30.113Z"
+}

@@ -1,0 +1,78 @@
+{
+  "item_id": "11040206",
+  "name": "Woodland Scout Rings",
+  "metadata": {
+    "item_id": "11040206",
+    "name": "Woodland Scout Rings",
+    "release_date": "2026-01-07",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2601 Off Range : SurvivorPass",
+    "game_item_id": "Item_Hands_Wukong_03_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Wukong_03"
+  },
+  "tags": {
+    "description": "The image showcases a hand adorned with four rings. The first ring features a turquoise stone, the second has a geometric design, and the remaining two have intricate linked patterns, all set against a neutral, gray-toned hand.",
+    "description_ko": "이미지는 네 개의 반지를 착용한 손을 보여줍니다. 첫 번째 반지는 청록색 스톤을, 두 번째는 기하학적 디자인을, 나머지 두 개는 복잡하게 연결된 패턴을 가지고 있으며, 모두 중립적인 회색조의 손을 배경으로 합니다.",
+    "item_type": "gloves",
+    "color": "gray",
+    "secondary_colors": [
+      "blue",
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "medieval",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "ring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "removed",
+      "value": "null",
+      "from": "feature",
+      "reason": "empty/none value"
+    },
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "ring",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:15:05.434Z"
+}

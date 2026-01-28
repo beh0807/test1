@@ -1,0 +1,65 @@
+{
+  "item_id": "11070028",
+  "name": "\"\"\"Baby Bear\"\" Face Mask\"",
+  "metadata": {
+    "item_id": "11070028",
+    "name": "\"\"\"Baby Bear\"\" Face Mask\"",
+    "release_date": "2019-01-30",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "EAST ERANGEL POLICE CRATE",
+    "game_item_id": "Item_Mask_F_03_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_F_03"
+  },
+  "tags": {
+    "description": "A silver-colored facemask with a cartoonish design featuring a black half-circle 'mouth' and a pink tongue sticking out. The mask has white elastic straps.",
+    "description_ko": "검은색 반원 '입'과 분홍색 혀가 튀어나온 만화 디자인이 특징인 은색 안면 마스크입니다. 마스크에는 흰색 고무 밴드 스트랩이 있습니다.",
+    "item_type": "facemask",
+    "color": "silver",
+    "secondary_colors": [
+      "black",
+      "pink",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:51:24.181Z"
+}

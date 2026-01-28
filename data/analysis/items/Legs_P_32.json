@@ -1,0 +1,63 @@
+{
+  "item_id": "11020527",
+  "name": "Dramatic Flair Pants",
+  "metadata": {
+    "item_id": "11020527",
+    "name": "Dramatic Flair Pants",
+    "release_date": "2026-01-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2601 Elegance : Store",
+    "game_item_id": "Item_Legs_P_32_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_P_32"
+  },
+  "tags": {
+    "description": "These are a pair of blue leather bell-bottom pants with a dark brown belt. The pants have a glossy texture, reflecting light and emphasizing their flared design.",
+    "description_ko": "다크 브라운 벨트가 달린 파란색 가죽 나팔바지입니다. 바지는 광택이 나는 질감으로 빛을 반사하며 플레어 디자인을 강조합니다.",
+    "item_type": "pants",
+    "color": "blue",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "built-in-belt"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:31:53.778Z"
+}

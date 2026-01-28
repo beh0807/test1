@@ -1,0 +1,61 @@
+{
+  "item_id": "11030146",
+  "name": "Cheerleader Shoes",
+  "metadata": {
+    "item_id": "11030146",
+    "name": "Cheerleader Shoes",
+    "release_date": "2020-10-21",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Baseball",
+    "game_item_id": "Item_Feet_Golfshoes_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Golfshoes_01"
+  },
+  "tags": {
+    "description": "These are a pair of white, mid-top sneakers with laces. They appear to be worn and dirty, adding to their rugged appearance.",
+    "description_ko": "레이스업이 있는 흰색 미드탑 스니커즈 한 켤레입니다. 낡고 더러워 보이며 험한 외관을 더합니다.",
+    "item_type": "sneakers",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "dirty",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:40:27.486Z"
+}

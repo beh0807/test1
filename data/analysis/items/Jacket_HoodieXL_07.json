@@ -1,0 +1,65 @@
+{
+  "item_id": "11050180",
+  "name": "Pupperscruff Hoodie",
+  "metadata": {
+    "item_id": "11050180",
+    "name": "Pupperscruff Hoodie",
+    "release_date": "2021-11-03",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Singles Day",
+    "game_item_id": "Item_Jacket_HoodieXL_07_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_HoodieXL_07"
+  },
+  "tags": {
+    "description": "This is a brown hooded jacket featuring a \"Golden Nugget\" graphic and a dog illustration on the front. It has long sleeves and a zipper closure, with a fluffy texture and dog ears on the hood.",
+    "description_ko": "전면에 \"골든 너겟\" 그래픽과 강아지 그림이 있는 갈색 후드 재킷입니다. 긴 소매와 지퍼 잠금 장치가 있으며, 푹신한 질감과 후드에 강아지 귀가 있습니다.",
+    "item_type": "jacket",
+    "color": "brown",
+    "secondary_colors": [
+      "beige",
+      "gold"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:25:33.059Z"
+}

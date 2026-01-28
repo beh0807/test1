@@ -1,0 +1,67 @@
+{
+  "item_id": "11050316",
+  "name": "Protector of Tombs Suit Jacket",
+  "metadata": {
+    "item_id": "11050316",
+    "name": "Protector of Tombs Suit Jacket",
+    "release_date": "2024-05-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2405 Egypt : Store",
+    "game_item_id": "Item_Jacket_Suit_03_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Suit_03"
+  },
+  "tags": {
+    "description": "This is a black striped blazer with ornate gold and blue detailing on the shoulders and cuffs. It has a tie with a marbled blue pattern and gold spikes on the collar.",
+    "description_ko": "어깨와 커프스에 화려한 금색과 파란색 디테일이 있는 검은색 스트라이프 블레이저입니다. 마블 블루 패턴의 타이가 있고 칼라에 금색 스파이크가 있습니다.",
+    "item_type": "blazer",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "rivet"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:32:11.527Z"
+}

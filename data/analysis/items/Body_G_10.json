@@ -1,0 +1,56 @@
+{
+  "item_id": "31019921",
+  "name": "Highside Slick Top",
+  "metadata": {
+    "item_id": "31019921",
+    "name": "Highside Slick Top",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Pre-booking Quiz",
+    "game_item_id": "Item_Body_G_10_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_G_10"
+  },
+  "tags": {
+    "description": "This is a PUBG Battlegrounds themed long-sleeve shirt featuring a white base color with blue side panels and checkered shoulders. It has various logos printed on the chest and sleeves, and a race-inspired design.",
+    "description_ko": "PUBG 배틀그라운드 테마의 긴팔 셔츠로, 흰색 바탕에 파란색 옆면 패널과 체크무늬 어깨가 특징입니다. 가슴과 소매에 다양한 로고가 인쇄되어 있으며, 레이싱에서 영감을 받은 디자인입니다.",
+    "item_type": "tshirt",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "blue",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:48:03.129Z"
+}

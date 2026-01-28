@@ -1,0 +1,62 @@
+{
+  "item_id": "11060162",
+  "name": "McLaren Hat (White)",
+  "metadata": {
+    "item_id": "11060162",
+    "name": "McLaren Hat (White)",
+    "release_date": "2022-09-07",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "McLaren Pass",
+    "game_item_id": "Item_Head_C_23_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_C_23"
+  },
+  "tags": {
+    "description": "This is a white and orange baseball cap. It features a white crown with the McLaren logo embroidered in black on the front, and an orange brim with stitched detailing.",
+    "description_ko": "이것은 흰색과 주황색 야구 모자입니다. 흰색 크라운에는 전면에 검은색으로 수 놓은 McLaren 로고가 있고, 주황색 챙에는 스티치 디테일이 있습니다.",
+    "item_type": "cap",
+    "color": "white",
+    "secondary_colors": [
+      "orange"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "embroidery"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:45:04.053Z"
+}

@@ -1,0 +1,78 @@
+{
+  "item_id": "11020474",
+  "name": "Minx Mindy's Shorts",
+  "metadata": {
+    "item_id": "11020474",
+    "name": "Minx Mindy's Shorts",
+    "release_date": "2025-03-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2503 Magical : Store",
+    "game_item_id": "Item_Legs_CatGirl_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_CatGirl_01"
+  },
+  "tags": {
+    "description": "These are pink denim shorts with a high, chevron-patterned waistband and white lace trim at the hem. The shorts also feature a stylized black tail, creating a unique and playful design.",
+    "description_ko": "높은 쉐브론 패턴의 허리 밴드와 흰색 레이스 트리밍이 있는 핑크색 데님 반바지입니다. 또한 독특하고 장난기 넘치는 디자인을 만들어내는 스타일리시한 검은색 꼬리가 특징입니다.",
+    "item_type": "shorts",
+    "color": "pink",
+    "secondary_colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful"
+    ],
+    "feature": [
+      "tail"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "tail",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:28:52.423Z"
+}

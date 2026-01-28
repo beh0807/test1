@@ -1,0 +1,71 @@
+{
+  "item_id": "11010448",
+  "name": "Bunny Express Uniform Top",
+  "metadata": {
+    "item_id": "11010448",
+    "name": "Bunny Express Uniform Top",
+    "release_date": "2022-04-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2022-04 Mayday",
+    "game_item_id": "Item_Body_M_12_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_M_12"
+  },
+  "tags": {
+    "description": "This is a red and white polo shirt with short sleeves and a gray collar and sleeve trim. The shirt features a \"Bunny Express\" logo on the upper chest.",
+    "description_ko": "회색 칼라와 소매 트림이 있는 반소매의 빨간색과 흰색 폴로 셔츠입니다. 셔츠 상단 가슴에 \"Bunny Express\" 로고가 있습니다.",
+    "item_type": "shirt",
+    "color": "red",
+    "secondary_colors": [
+      "gray",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:50:27.540Z"
+}

@@ -1,0 +1,58 @@
+{
+  "item_id": "11010314",
+  "name": "Hazardous Top",
+  "metadata": {
+    "item_id": "11010314",
+    "name": "Hazardous Top",
+    "release_date": "2021-01-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "graffiti",
+    "game_item_id": "Item_Body_Durar_05_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Durar_05"
+  },
+  "tags": {
+    "description": "This is a dark, cropped tank top with a yellow X-Men logo in the center. It has yellow stripes at the top and paint splatter details in blue, purple, and yellow, plus a distressed hem.",
+    "description_ko": "중앙에 노란색 엑스맨 로고가 있는 어두운 크롭 탱크 탑입니다. 상단에 노란색 줄무늬가 있고 파란색, 보라색, 노란색 페인트 얼룩 디테일과 찢어진 밑단이 있습니다.",
+    "item_type": "tanktop",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "purple",
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "cropped",
+    "neckline": "v-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "torn",
+    "feature": [
+      "distressed",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:46:19.162Z"
+}

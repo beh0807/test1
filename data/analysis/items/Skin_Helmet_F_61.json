@@ -1,0 +1,83 @@
+{
+  "item_id": "12031263",
+  "name": "Deadly Daisy - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031263",
+    "name": "Deadly Daisy - Helmet (Level 2)",
+    "release_date": "2025-10-15",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2510 Día de los Muertos : SurvivorPass",
+    "game_item_id": "Item_Skin_Helmet_F_61_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_61"
+  },
+  "tags": {
+    "description": "This is a black helmet adorned with a colorful skull pattern. The design includes white triangles along the edge, flowers, swirls, and other decorative elements in red, blue, green, orange, and white.",
+    "description_ko": "이것은 다채로운 해골 패턴으로 장식된 검은색 헬멧입니다. 디자인에는 가장자리를 따라 흰색 삼각형, 꽃, 소용돌이 모양, 빨간색, 파란색, 녹색, 주황색 및 흰색의 기타 장식 요소가 포함됩니다.",
+    "item_type": "helmet",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "green",
+      "orange",
+      "red",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful",
+      "vivid",
+      "unique"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "vivid",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "unique",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:22:42.930Z"
+}

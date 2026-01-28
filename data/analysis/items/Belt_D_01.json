@@ -1,0 +1,60 @@
+{
+  "item_id": "21090001",
+  "name": "Utility Belt",
+  "metadata": {
+    "item_id": "21090001",
+    "name": "Utility Belt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Basic costume. Unable to sell.",
+    "game_item_id": "Item_Belt_D_01_C",
+    "category": "Belt",
+    "preview_category": "",
+    "equipslot_id": "Belt",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Belt_D_01"
+  },
+  "tags": {
+    "description": "This is a black leather utility belt with multiple adjustable straps and pouches. It appears rugged and suitable for carrying tools or equipment.",
+    "description_ko": "조절 가능한 스트랩과 파우치가 여러 개 달린 검은색 가죽 유틸리티 벨트입니다. 견고해 보이며 도구나 장비를 휴대하기에 적합합니다.",
+    "item_type": "belt",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:44:04.880Z"
+}

@@ -1,0 +1,58 @@
+{
+  "item_id": "11010373",
+  "name": "Gulfwatch Lifeguard Swim Top",
+  "metadata": {
+    "item_id": "11010373",
+    "name": "Gulfwatch Lifeguard Swim Top",
+    "release_date": "2021-07-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer",
+    "game_item_id": "Item_Body_Summer19_03_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Summer19_03"
+  },
+  "tags": {
+    "description": "A red lifeguard sports bra with black side panels. The word \"LIFEGUARD\" is printed in white across the front, and a red whistle hangs from a black lanyard.",
+    "description_ko": "검은색 측면 패널이 있는 빨간색 라이프가드 스포츠 브라입니다. 전면에 흰색으로 \"LIFEGUARD\"라는 단어가 인쇄되어 있고 빨간색 호루라기가 검은색 끈에 걸려 있습니다.",
+    "item_type": "tanktop",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [
+      "necklace"
+    ],
+    "mood": [
+      "active",
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:48:12.834Z"
+}

@@ -1,0 +1,57 @@
+{
+  "item_id": "12031155",
+  "name": "White Tiger - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031155",
+    "name": "White Tiger - Helmet (Level 2)",
+    "release_date": "2023-01-18",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "SPRING FEST 2023: StepUp",
+    "game_item_id": "Item_Skin_Helmet_Pillar_15_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Pillar_15"
+  },
+  "tags": {
+    "description": "This is a white combat helmet with black splotches on the top and light blue decorative lines around the edges. The helmet has a chin strap and gold buckle.",
+    "description_ko": "상단에 검은 얼룩이 있고 가장자리에 밝은 파란색 장식선이 있는 흰색 전투 헬멧입니다. 헬멧에는 턱끈과 금색 버클이 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "blue"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:16:18.097Z"
+}

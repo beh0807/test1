@@ -1,0 +1,69 @@
+{
+  "item_id": "31020018",
+  "name": "Golden Tracksuit Pants",
+  "metadata": {
+    "item_id": "31020018",
+    "name": "Golden Tracksuit Pants",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "GC",
+    "game_item_id": "Item_Legs_BR05_01_XB_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR05_01_XB"
+  },
+  "tags": {
+    "description": "These are beige track pants featuring a cropped length, elastic cuffs, and a buttoned side stripe. The pants have a casual style and appear worn, contributing to a rugged aesthetic.",
+    "description_ko": "베이지색 트랙 팬츠로, 짧은 길이, 탄성 있는 커프, 단추가 달린 옆면 줄무늬가 특징입니다. 캐주얼한 스타일이며 낡아 보이는 외관이 튼튼한 미적 감각을 더합니다.",
+    "item_type": "trackpants",
+    "color": "beige",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "muted",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "rugged"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:51:03.858Z"
+}

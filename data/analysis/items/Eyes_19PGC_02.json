@@ -1,0 +1,55 @@
+{
+  "item_id": "11080115",
+  "name": "Stinger Sweetheart Glasses",
+  "metadata": {
+    "item_id": "11080115",
+    "name": "Stinger Sweetheart Glasses",
+    "release_date": "2025-05-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2505 Bee : Store",
+    "game_item_id": "Item_Eyes_19PGC_02_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_19PGC_02"
+  },
+  "tags": {
+    "description": "The image shows a pair of goggles with a transparent, honeycomb-patterned lens and an orange frame. The goggles are secured by a brown strap. A golden hexagon is positioned to the right.",
+    "description_ko": "이미지는 투명한 벌집 무늬 렌즈와 주황색 프레임이 있는 고글 한 쌍을 보여줍니다. 고글은 갈색 스트랩으로 고정되어 있습니다. 금색 육각형이 오른쪽에 배치되어 있습니다.",
+    "item_type": "goggles",
+    "color": "orange",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:06:13.352Z"
+}

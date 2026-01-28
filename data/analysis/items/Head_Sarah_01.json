@@ -1,0 +1,49 @@
+{
+  "item_id": "11060065",
+  "name": "Newsboy Hat",
+  "metadata": {
+    "item_id": "11060065",
+    "name": "Newsboy Hat",
+    "release_date": "2020-04-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Head_Sarah_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Sarah_01"
+  },
+  "tags": {
+    "description": "This is a brown newsboy cap with a classic, slightly rounded shape. The cap has a subtle texture suggesting a woven material and a short, curved brim.",
+    "description_ko": "클래식하고 약간 둥근 모양의 갈색 뉴스보이 캡입니다. 이 캡은 짠 소재를 암시하는 미묘한 질감과 짧고 곡선형 챙이 있습니다.",
+    "item_type": "cap",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:39:51.880Z"
+}

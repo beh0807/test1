@@ -1,0 +1,55 @@
+{
+  "item_id": "11030154",
+  "name": "Karakin Local Boots",
+  "metadata": {
+    "item_id": "11030154",
+    "name": "Karakin Local Boots",
+    "release_date": "2020-11-18",
+    "event_name": "minipass",
+    "collection_name": "pass",
+    "comment1": "Mini Pass",
+    "game_item_id": "Item_Feet_T_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_T_03"
+  },
+  "tags": {
+    "description": "These are a pair of beige, military-style boots with visible wear and tear. They feature beige laces, a side zipper, and a rugged sole, giving them a combat and survival-ready aesthetic.",
+    "description_ko": "이것은 눈에 띄는 마모 흔적이 있는 베이지색의 군용 스타일 부츠 한 켤레입니다. 베이지색 끈, 옆면 지퍼, 견고한 밑창이 특징이며 전투 및 생존에 적합한 미학을 제공합니다.",
+    "item_type": "boots",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:40:56.087Z"
+}

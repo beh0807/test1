@@ -1,0 +1,60 @@
+{
+  "item_id": "11060258",
+  "name": "Romantic Flair Beret",
+  "metadata": {
+    "item_id": "11060258",
+    "name": "Romantic Flair Beret",
+    "release_date": "2026-01-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2601 Elegance : Store",
+    "game_item_id": "Item_Head_Beret_06_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Beret_06"
+  },
+  "tags": {
+    "description": "This is a black and gray checkered beret. It has a leather-like band around the base.",
+    "description_ko": "검정색과 회색의 체크 무늬 베레모입니다. 밑단에는 가죽 느낌의 띠가 있습니다.",
+    "item_type": "beret",
+    "color": "black",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:49:44.360Z"
+}

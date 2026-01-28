@@ -1,0 +1,55 @@
+{
+  "item_id": "11020036",
+  "name": "Miramar Biker Pants",
+  "metadata": {
+    "item_id": "11020036",
+    "name": "Miramar Biker Pants",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Regular Supply System 1809",
+    "game_item_id": "Item_Legs_T_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_T_02"
+  },
+  "tags": {
+    "description": "These are slim-fit, black pants with a textured finish. The pants feature red and gray stripes down the sides and zippers on the upper thighs.",
+    "description_ko": "질감 있는 마감의 슬림핏 블랙 바지입니다. 바지 옆면에는 빨간색과 회색 줄무늬가 있고 허벅지 위쪽에는 지퍼가 있습니다.",
+    "item_type": "pants",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:03:27.190Z"
+}

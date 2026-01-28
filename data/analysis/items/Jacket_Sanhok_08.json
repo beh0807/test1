@@ -1,0 +1,73 @@
+{
+  "item_id": "11050152",
+  "name": "Far Out Shirt",
+  "metadata": {
+    "item_id": "11050152",
+    "name": "Far Out Shirt",
+    "release_date": "2021-03-31",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "hippie",
+    "game_item_id": "Item_Jacket_Sanhok_08_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Sanhok_08"
+  },
+  "tags": {
+    "description": "This is a short-sleeved shirt with an open front, featuring a vibrant and intricate pattern of geometric shapes and stripes in various earth-tone colors. The shirt has a collar and button-up design, and the pattern gives it a retro or vintage vibe.",
+    "description_ko": "다채로운 기하학적 모양과 스트라이프 패턴이 돋보이는 짧은 소매 셔츠로, 앞면이 열려 있습니다. 흙색조의 색상이 다양하게 사용되었으며, 칼라와 버튼업 디자인이 특징입니다. 이 패턴은 복고풍 또는 빈티지한 분위기를 연출합니다.",
+    "item_type": "blazer",
+    "color": "brown",
+    "secondary_colors": [
+      "beige",
+      "blue",
+      "green",
+      "orange",
+      "red",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:23:56.857Z"
+}

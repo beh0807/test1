@@ -1,0 +1,62 @@
+{
+  "item_id": "11010487",
+  "name": "Neymar Jr.'s Jersey",
+  "metadata": {
+    "item_id": "11010487",
+    "name": "Neymar Jr.'s Jersey",
+    "release_date": "2022-11-09",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Neymar Jr",
+    "game_item_id": "Item_Body_FootBall_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_FootBall_01"
+  },
+  "tags": {
+    "description": "This is a yellow and green PUBG Neymar Jersey. It has the name Neymar printed all over it.",
+    "description_ko": "이것은 노란색과 초록색의 PUBG 네이마르 저지입니다. 저지 전체에 네이마르라는 이름이 프린트되어 있습니다.",
+    "item_type": "tshirt",
+    "color": "yellow",
+    "secondary_colors": [
+      "green"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "v-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:52:18.917Z"
+}

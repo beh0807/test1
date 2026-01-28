@@ -1,0 +1,70 @@
+{
+  "item_id": "11020103",
+  "name": "Badlands Royalty Double Belted Pencil Skirt",
+  "metadata": {
+    "item_id": "11020103",
+    "name": "Badlands Royalty Double Belted Pencil Skirt",
+    "release_date": "2019-10-23",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #5",
+    "game_item_id": "Item_Legs_Cartel_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Cartel_01"
+  },
+  "tags": {
+    "description": "This is a short, black leather skirt with two buckled straps at the waist. It features a slit down the front with metal stud details.",
+    "description_ko": "허리에 버클 스트랩 두 개가 달린 짧은 검정색 가죽 스커트입니다. 앞면에 금속 스터드 디테일이 있는 슬릿이 있습니다.",
+    "item_type": "skirt",
+    "color": "black",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "slit"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "slit",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:07:13.449Z"
+}

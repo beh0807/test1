@@ -1,0 +1,70 @@
+{
+  "item_id": "31030049",
+  "name": "My Time To Shine Bottom",
+  "metadata": {
+    "item_id": "31030049",
+    "name": "My Time To Shine Bottom",
+    "release_date": "2023-12-06",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2312 PHQ",
+    "game_item_id": "Item_Feet_Jujak_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Jujak_02"
+  },
+  "tags": {
+    "description": "The image showcases a pair of futuristic pink boots worn with white fishnet stockings. The boots feature light blue trim, white soles with gold accents, and a lace-up front. The stockings include a pink garter belt on the right leg.",
+    "description_ko": "이미지는 흰색 망사 스타킹과 함께 신은 미래적인 분홍색 부츠 한 켤레를 보여줍니다. 부츠는 하늘색 트림, 금색 액센트가 있는 흰색 밑창, 레이스업 프런트가 특징입니다. 스타킹에는 오른쪽 다리에 분홍색 가터 벨트가 있습니다.",
+    "item_type": "boots",
+    "color": "pink",
+    "secondary_colors": [
+      "blue",
+      "gold",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:58:29.850Z"
+}

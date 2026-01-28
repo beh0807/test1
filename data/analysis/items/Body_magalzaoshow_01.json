@@ -1,0 +1,59 @@
+{
+  "item_id": "11010073",
+  "name": "magalzaoshow's Shirt",
+  "metadata": {
+    "item_id": "11010073",
+    "name": "magalzaoshow's Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_magalzaoshow_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_magalzaoshow_01"
+  },
+  "tags": {
+    "description": "This is a black t-shirt with a print that says \"ShouShow\" in a colorful, neon-style font. The t-shirt appears to be a slim or regular fit and has short sleeves.",
+    "description_ko": "화려한 네온 스타일 글꼴로 \"ShouShow\"라고 쓰여진 프린트가 있는 검정색 티셔츠입니다. 티셔츠는 슬림핏 또는 레귤러 핏으로 보이며 반팔입니다.",
+    "item_type": "tshirt",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:33:35.552Z"
+}

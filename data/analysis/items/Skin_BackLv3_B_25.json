@@ -1,0 +1,57 @@
+{
+  "item_id": "12032279",
+  "name": "GPT 2025 Gen.G Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032279",
+    "name": "GPT 2025 Gen.G Backpack (Level 3)",
+    "release_date": "2025-10-15",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2510 Esports GPT",
+    "game_item_id": "Item_Skin_BackLv3_B_25_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_B_25"
+  },
+  "tags": {
+    "description": "This is a yellow backpack with black accents and a cartoon bear face on the front pocket. The backpack has multiple straps and buckles, and a small pouch attached to one of the shoulder straps.",
+    "description_ko": "앞주머니에 만화 캐릭터 곰돌이 얼굴이 그려진 검은색 액센트가 있는 노란색 백팩입니다. 가방에는 여러 개의 스트랩과 버클이 달려 있으며, 어깨 스트랩 중 하나에 작은 파우치가 부착되어 있습니다.",
+    "item_type": "backpack",
+    "color": "yellow",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:40:39.772Z"
+}

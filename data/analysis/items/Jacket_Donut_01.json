@@ -1,0 +1,54 @@
+{
+  "item_id": "11050372",
+  "name": "Unsettling Glaze Shirt",
+  "metadata": {
+    "item_id": "11050372",
+    "name": "Unsettling Glaze Shirt",
+    "release_date": "2025-09-10",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2509 Donut Debacle : SurvivorPass",
+    "game_item_id": "Item_Jacket_Donut_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Donut_01"
+  },
+  "tags": {
+    "description": "This is an Outer item. The image features a light blue t-shirt paired with a beige apron. The apron has brown straps and a logo that reads \"Mr. Donut\".",
+    "description_ko": "이것은 Outer 아이템입니다. 이미지에는 밝은 파란색 티셔츠와 베이지색 앞치마가 있습니다. 앞치마에는 갈색 스트랩과 \"Mr. Donut\"이라고 적힌 로고가 있습니다.",
+    "item_type": "vest",
+    "color": "beige",
+    "secondary_colors": [
+      "blue"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:35:23.008Z"
+}

@@ -1,0 +1,56 @@
+{
+  "item_id": "31070035",
+  "name": "Cyber Candy Mask",
+  "metadata": {
+    "item_id": "31070035",
+    "name": "Cyber Candy Mask",
+    "release_date": "2025-10-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2510 CN",
+    "game_item_id": "Item_Mask_Ditroit_04_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Ditroit_04"
+  },
+  "tags": {
+    "description": "This is a futuristic-style facemask. It features a pink and gray color scheme with black and teal accents. The mask appears to be made of a combination of fabric and metal, and has a graphic pattern with a hexagonal grid, along with vent holes in the gray metal area.",
+    "description_ko": "미래적인 스타일의 마스크입니다. 핑크색과 회색을 기본으로 검은색과 청록색 액센트가 있습니다. 마스크는 천과 금속의 조합으로 만들어진 것으로 보이며 육각형 그리드와 회색 금속 영역에 통풍구가 있는 그래픽 패턴이 특징입니다.",
+    "item_type": "mask",
+    "color": "pink",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "teal",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:14:58.012Z"
+}

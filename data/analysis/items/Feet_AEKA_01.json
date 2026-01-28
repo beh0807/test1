@@ -1,0 +1,83 @@
+{
+  "item_id": "11030483",
+  "name": "KARINA's Boots",
+  "metadata": {
+    "item_id": "11030483",
+    "name": "KARINA's Boots",
+    "release_date": "2025-07-09",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Aespa",
+    "game_item_id": "Item_Feet_AEKA_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_AEKA_01"
+  },
+  "tags": {
+    "description": "The image showcases a pair of black leather boots with a wedge heel, each adorned with a silver metal ankle cuff featuring adjustable hardware. Extra cuffs are included.",
+    "description_ko": "이미지는 웨지힐이 있는 검은색 가죽 부츠 한 켤레를 보여줍니다. 각 부츠는 조절 가능한 하드웨어가 특징인 은색 금속 발목 커프스로 장식되어 있습니다. 추가 커프스도 포함되어 있습니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle"
+    ],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "wedge heel"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "wedge heel",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:00:21.609Z"
+}

@@ -1,0 +1,62 @@
+{
+  "item_id": "11060092",
+  "name": "Cow Boy Hat (Brown)",
+  "metadata": {
+    "item_id": "11060092",
+    "name": "Cow Boy Hat (Brown)",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "NewYear",
+    "game_item_id": "Item_Head_Cow_05_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Cow_05"
+  },
+  "tags": {
+    "description": "This is a brown and white cowboy hat with a cow-like pattern. It features a dark band around the base of the crown and is detailed with visible stitching along the edges.",
+    "description_ko": "갈색과 흰색 카우보이 모자로, 소와 비슷한 패턴이 특징입니다. 크라운 밑부분에 어두운 띠가 있으며, 가장자리를 따라 눈에 띄는 스티칭으로 디테일을 더했습니다.",
+    "item_type": "hat",
+    "color": "brown",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:41:18.570Z"
+}

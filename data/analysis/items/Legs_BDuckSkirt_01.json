@@ -1,0 +1,69 @@
+{
+  "item_id": "11020312",
+  "name": "B.Duck Skirt",
+  "metadata": {
+    "item_id": "11020312",
+    "name": "B.Duck Skirt",
+    "release_date": "2022-05-11",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Bduck",
+    "game_item_id": "Item_Legs_BDuckSkirt_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BDuckSkirt_01"
+  },
+  "tags": {
+    "description": "This is a short, pleated skirt in a solid beige color. It has a wide waistband and the pleats give it a playful, sporty look.",
+    "description_ko": "베이지색 단색의 짧은 주름 스커트입니다. 넓은 허리 밴드가 있으며 주름이 있어 발랄하고 스포티한 느낌을 줍니다.",
+    "item_type": "skirt",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "pleated"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "pleated",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:19:33.461Z"
+}

@@ -1,0 +1,65 @@
+{
+  "item_id": "11020357",
+  "name": "Demon Biker Leggings",
+  "metadata": {
+    "item_id": "11020357",
+    "name": "Demon Biker Leggings",
+    "release_date": "2023-03-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2303 Skin Workshop",
+    "game_item_id": "Item_Legs_Goat_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Goat_01"
+  },
+  "tags": {
+    "description": "These black leather chaps feature a high-cut design with attached dark shorts. They are embellished with metal studs and cut-out details revealing a fishnet fabric underneath, creating a punk-inspired aesthetic.",
+    "description_ko": "이 블랙 가죽 챕스는 하이컷 디자인에 어두운 색상의 반바지가 부착되어 있습니다. 메탈 스터드와 컷아웃 디테일로 장식되어 있으며, 내부에는 망사 소재가 드러나 펑크 스타일의 미학을 연출합니다.",
+    "item_type": "pants",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:22:13.758Z"
+}

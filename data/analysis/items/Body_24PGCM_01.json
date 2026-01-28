@@ -1,0 +1,71 @@
+{
+  "item_id": "11010624",
+  "name": "PGC 2024 High-Tech Shirt",
+  "metadata": {
+    "item_id": "11010624",
+    "name": "PGC 2024 High-Tech Shirt",
+    "release_date": "2024-11-06",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "2411 Esports : Store",
+    "game_item_id": "Item_Body_24PGCM_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_24PGCM_01"
+  },
+  "tags": {
+    "description": "This is a gray, long-sleeved tactical shirt with a high collar and a short zipper at the front. The shirt features a combination of matte and textured fabric, straps over the shoulders, a pocket on the upper left sleeve, and a device on the left forearm with orange details.",
+    "description_ko": "이것은 회색 긴팔 전술 셔츠로, 높은 칼라와 앞면에 짧은 지퍼가 있습니다. 이 셔츠는 무광택 및 질감 있는 원단 조합, 어깨 위 스트랩, 왼쪽 위 소매에 있는 주머니, 그리고 주황색 디테일이 있는 왼쪽 팔뚝의 장치가 특징입니다.",
+    "item_type": "shirt",
+    "color": "gray",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "tactical"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "tactical",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:58:47.384Z"
+}

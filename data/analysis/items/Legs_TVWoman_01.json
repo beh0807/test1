@@ -1,0 +1,71 @@
+{
+  "item_id": "11020509",
+  "name": "TV Woman's Pants",
+  "metadata": {
+    "item_id": "11020509",
+    "name": "TV Woman's Pants",
+    "release_date": "2025-10-15",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Skibidi Toilet : EventPass",
+    "game_item_id": "Item_Legs_TVWoman_01_C",
+    "category": "Multislot",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "Feet",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_TVWoman_01"
+  },
+  "tags": {
+    "description": "These are black slacks paired with tall black boots that feature purple accents at the top. The pants have a slim fit, and the overall style suggests a formal or semi-formal attire with a hint of fantasy or retro.",
+    "description_ko": "보라색 장식이 있는 검은색 롱 부츠와 짝을 이룬 검은색 슬랙스입니다. 바지는 슬림핏이며 전체적인 스타일은 판타지나 복고풍의 느낌이 가미된 포멀하거나 세미 포멀한 복장을 나타냅니다.",
+    "item_type": "slacks",
+    "color": "black",
+    "secondary_colors": [
+      "purple"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:30:53.935Z"
+}

@@ -1,0 +1,67 @@
+{
+  "item_id": "12031032",
+  "name": "Poetic Babel Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031032",
+    "name": "Poetic Babel Helmet (Level 2)",
+    "release_date": "2020-04-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Skin_Helmet_F_12_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_12"
+  },
+  "tags": {
+    "description": "This is a worn combat helmet with a grey base and dark grey/black abstract patterns, likely from a video game such as PUBG. It features a rope-like band around its circumference and visible chin straps with buckles, suggesting a military or combat-oriented design.",
+    "description_ko": "이것은 PUBG와 같은 비디오 게임에서 볼 수 있는 낡은 전투 헬멧입니다. 회색 베이스에 어두운 회색/검은색 추상 패턴이 있습니다. 헬멧 둘레에 로프 형태의 밴드가 있고 버클이 달린 턱끈이 있어 군사 또는 전투 지향적인 디자인을 연상시킵니다.",
+    "item_type": "combat-helmet",
+    "color": "gray",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:09:08.119Z"
+}

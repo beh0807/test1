@@ -1,0 +1,64 @@
+{
+  "item_id": "31019980",
+  "name": "ENERGY BOOST T-shirt",
+  "metadata": {
+    "item_id": "31019980",
+    "name": "ENERGY BOOST T-shirt",
+    "release_date": "2025-06-11",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2506 OES",
+    "game_item_id": "Item_Body_Half_43_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Half_43"
+  },
+  "tags": {
+    "description": "This is a black T-shirt with a graphic print. The graphic features a helmet above the word \"Bacchus\" in red on a white oval background.",
+    "description_ko": "검정색 티셔츠에 그래픽 프린트가 있습니다. 그래픽은 흰색 타원형 배경에 빨간색으로 \"Bacchus\"라는 단어 위에 헬멧이 특징입니다.",
+    "item_type": "tshirt",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "texture",
+      "reason": "not in texture.values (strict)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:50:17.240Z"
+}

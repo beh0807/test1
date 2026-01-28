@@ -1,0 +1,61 @@
+{
+  "item_id": "11050105",
+  "name": "Golden Dragon Tang Shirt With Tattoos",
+  "metadata": {
+    "item_id": "11050105",
+    "name": "Golden Dragon Tang Shirt With Tattoos",
+    "release_date": "2020-01-22",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "Chunjie",
+    "game_item_id": "Item_Jacket_Loong_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Loong_01"
+  },
+  "tags": {
+    "description": "This is a red jacket with gold dragon patterns. It features long sleeves with tattoos on the visible arms and black toggles down the front.",
+    "description_ko": "금색 용 무늬가 있는 빨간색 재킷입니다. 보이는 팔에 문신이 있는 긴 소매와 앞면에 검은색 토글이 특징입니다.",
+    "item_type": "jacket",
+    "color": "red",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:21:19.113Z"
+}

@@ -1,0 +1,61 @@
+{
+  "item_id": "11020042",
+  "name": "P4wnyhof's Hotpants",
+  "metadata": {
+    "item_id": "11020042",
+    "name": "P4wnyhof's Hotpants",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Legs_BR02_P4wnyhof_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR02_P4wnyhof_01"
+  },
+  "tags": {
+    "description": "These are shiny gray high-waisted shorts with five buttons down the front, pockets, and a textured finish. They appear modern and stylish, suitable for casual wear.",
+    "description_ko": "앞면에 단추 다섯 개가 달린 반짝이는 회색 하이웨이스트 반바지로, 주머니가 있고 질감 있는 마감입니다. 현대적이고 세련되어 보이며 캐주얼하게 입기에 적합합니다.",
+    "item_type": "shorts",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "glossy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:03:48.237Z"
+}

@@ -1,0 +1,63 @@
+{
+  "item_id": "11040095",
+  "name": "PGC 2022 Iridescent Danger Gloves",
+  "metadata": {
+    "item_id": "11040095",
+    "name": "PGC 2022 Iridescent Danger Gloves",
+    "release_date": "2022-10-12",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PGC 2022",
+    "game_item_id": "Item_Hands_22PGC_Suit_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_22PGC_Suit_01"
+  },
+  "tags": {
+    "description": "The image showcases a pair of sleek, black leather gloves with metallic accents on the fingers and upper wrist. The gloves have a futuristic aesthetic and look armored, suggesting a sci-fi or combat theme.",
+    "description_ko": "이미지는 손가락과 손목 상단에 금속 장식이 있는 매끄러운 검은색 가죽 장갑 한 켤레를 보여줍니다. 장갑은 미래 지향적인 미학을 가지고 있으며 SF 또는 전투 테마를 암시하는 갑옷을 입은 것처럼 보입니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "futuristic",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:08:41.219Z"
+}

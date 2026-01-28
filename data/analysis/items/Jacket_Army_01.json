@@ -1,0 +1,67 @@
+{
+  "item_id": "11050076",
+  "name": "GI Army Jacket",
+  "metadata": {
+    "item_id": "11050076",
+    "name": "GI Army Jacket",
+    "release_date": "2019-07-24",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #4",
+    "game_item_id": "Item_Jacket_Army_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Army_01"
+  },
+  "tags": {
+    "description": "This is a military-style jacket in a dark gray color, featuring short sleeves with rolled-up cuffs and several pockets. It includes a brown belt with pouches and shoulder straps, giving it a combat-ready appearance.",
+    "description_ko": "이것은 어두운 회색의 군복 스타일 재킷으로, 롤업 커프가 있는 반팔 소매와 여러 개의 주머니가 특징입니다. 갈색 벨트와 파우치, 어깨 스트랩이 달려 있어 전투 준비가 된 듯한 모습입니다.",
+    "item_type": "jacket",
+    "color": "gray",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle",
+      "pocket",
+      "roll-up",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:19:28.685Z"
+}

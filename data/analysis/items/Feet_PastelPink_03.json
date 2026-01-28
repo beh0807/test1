@@ -1,0 +1,64 @@
+{
+  "item_id": "11030422",
+  "name": "Astro Bunny Boots",
+  "metadata": {
+    "item_id": "11030422",
+    "name": "Astro Bunny Boots",
+    "release_date": "2024-09-04",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2409 Thanksgiving Day : Store",
+    "game_item_id": "Item_Feet_PastelPink_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_PastelPink_03"
+  },
+  "tags": {
+    "description": "The item is a pair of high-top boots with glossy green leg coverings that bunch around the ankles, paired with chunky white soles featuring black treads. The shoes give off a futuristic and edgy vibe.",
+    "description_ko": "이 아이템은 발목 주위에 뭉쳐지는 광택 있는 녹색 다리 덮개와 검은색 트레드가 있는 청키한 흰색 밑창이 있는 하이탑 부츠 한 켤레입니다. 이 신발은 미래적이고 엣지있는 분위기를 풍깁니다.",
+    "item_type": "boots",
+    "color": "green",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "neon",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber",
+      "vinyl"
+    ],
+    "texture": "glossy",
+    "style": "street",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:56:50.048Z"
+}

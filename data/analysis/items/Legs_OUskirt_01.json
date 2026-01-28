@@ -1,0 +1,50 @@
+{
+  "item_id": "11020024",
+  "name": "Military Skirt (Black)",
+  "metadata": {
+    "item_id": "11020024",
+    "name": "Military Skirt (Black)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "BOX6( MILITIA CRATE)",
+    "game_item_id": "Item_Legs_OUskirt_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_OUskirt_01"
+  },
+  "tags": {
+    "description": "A gray denim mini skirt with a close fit, featuring a solid pattern. Its design suggests a blend of modern and casual style, ideal for a fashionable yet simple look.",
+    "description_ko": "회색 데님 미니 스커트로 몸에 잘 맞으며 솔리드 패턴이 특징입니다. 모던하면서도 캐주얼한 스타일이 혼합되어 있어 패셔너블하면서도 심플한 룩에 이상적입니다.",
+    "item_type": "skirt",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:02:50.003Z"
+}

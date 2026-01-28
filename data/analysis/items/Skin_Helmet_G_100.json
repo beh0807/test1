@@ -1,0 +1,55 @@
+{
+  "item_id": "12031247",
+  "name": "PNC 2025 020 - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031247",
+    "name": "PNC 2025 020 - Helmet (Level 3)",
+    "release_date": "2025-07-09",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2507 PNC : Pick'em",
+    "game_item_id": "Item_Skin_Helmet_G_100_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_100"
+  },
+  "tags": {
+    "description": "A red level 3 helmet with yellow stripe pattern, and black visor and neck guard. The helmet has 'PNC 2025' written on the front and a small white label with some letters on the right side.",
+    "description_ko": "빨간색 3레벨 헬멧으로 노란색 줄무늬 패턴과 검은색 바이저 및 넥 가드가 있습니다. 헬멧 전면에는 'PNC 2025'가 쓰여 있고 오른쪽에는 몇 글자가 있는 작은 흰색 라벨이 붙어 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "red",
+    "secondary_colors": [
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:21:44.862Z"
+}

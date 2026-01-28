@@ -1,0 +1,59 @@
+{
+  "item_id": "11060123",
+  "name": "Studious Fedora",
+  "metadata": {
+    "item_id": "11060123",
+    "name": "Studious Fedora",
+    "release_date": "2021-08-04",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "School",
+    "game_item_id": "Item_Head_Fedora_School21_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Fedora_School21"
+  },
+  "tags": {
+    "description": "A beige and brown plaid fedora hat with a classic silhouette, featuring a mid-width brim and a slightly indented crown. The pattern is a traditional check, and the overall look is casual yet stylish.",
+    "description_ko": "베이지색과 갈색 격자무늬 중절모는 중간 너비의 챙과 약간 들어간 크라운이 특징인 클래식한 실루엣을 가지고 있습니다. 패턴은 전통적인 체크이며, 전체적인 외관은 캐주얼하면서도 스타일리시합니다.",
+    "item_type": "hat",
+    "color": "beige",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:43:00.690Z"
+}

@@ -1,0 +1,61 @@
+{
+  "item_id": "11030274",
+  "name": "Punk Princess Boots",
+  "metadata": {
+    "item_id": "11030274",
+    "name": "Punk Princess Boots",
+    "release_date": "2022-03-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survival Pass Punk Wave",
+    "game_item_id": "Item_Feet_Major_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Major_02"
+  },
+  "tags": {
+    "description": "The image showcases a pair of gray, leather-like ankle boots with a lace-up design, complemented by striped stockings. The stockings feature vertical stripes and a subtly textured appearance.",
+    "description_ko": "이미지는 레이스업 디자인의 회색 가죽 느낌 앵클 부츠와 줄무늬 스타킹을 보여줍니다. 스타킹은 세로 줄무늬와 은은하게 질감이 있는 외관이 특징입니다.",
+    "item_type": "boots",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:48:00.181Z"
+}

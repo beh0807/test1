@@ -1,0 +1,70 @@
+{
+  "item_id": "31020056",
+  "name": "Pochinki Ursus Sports Leggings",
+  "metadata": {
+    "item_id": "31020056",
+    "name": "Pochinki Ursus Sports Leggings",
+    "release_date": "2021-10-06",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Viewership",
+    "game_item_id": "Item_Legs_Jean_15_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Jean_15"
+  },
+  "tags": {
+    "description": "These are slim-fit leggings primarily in a dark gray or blue color with pink stripes down the sides, adorned with the word 'POCHINKI TUBSUB' vertically along one side. They appear to be made of a smooth, possibly synthetic material.",
+    "description_ko": "이 레깅스는 슬림핏으로 주로 어두운 회색 또는 파란색이며 측면에 분홍색 줄무늬가 있고 한쪽 면에는 'POCHINKI TUBSUB'라는 단어가 세로로 장식되어 있습니다. 매끄럽고 합성 소재로 보이는 재질로 제작되었습니다.",
+    "item_type": "leggings",
+    "color": "blue",
+    "secondary_colors": [
+      "pink"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:53:01.590Z"
+}

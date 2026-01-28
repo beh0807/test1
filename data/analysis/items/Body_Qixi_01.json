@@ -1,0 +1,55 @@
+{
+  "item_id": "11010247",
+  "name": "Koi Print Tang",
+  "metadata": {
+    "item_id": "11010247",
+    "name": "Koi Print Tang",
+    "release_date": "2020-05-20",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "7/7 Event",
+    "game_item_id": "Item_Body_Qixi_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Qixi_01"
+  },
+  "tags": {
+    "description": "This is a white shirt with golden accents, featuring a mandarin collar, short sleeves, and frog closures down the front. A golden koi fish is prominently embroidered on the front, adding an elegant touch.",
+    "description_ko": "만다린 칼라, 반팔, 앞면의 개구리 여밈이 특징인 황금색 액센트가 있는 흰색 셔츠입니다. 황금색 잉어 자수가 앞면에 눈에 띄게 수 놓여 있어 우아함을 더합니다.",
+    "item_type": "shirt",
+    "color": "white",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "embroidery"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:43:39.515Z"
+}

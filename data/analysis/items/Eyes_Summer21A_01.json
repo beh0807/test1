@@ -1,0 +1,72 @@
+{
+  "item_id": "11080061",
+  "name": "Summer Lovin' Sunglasses",
+  "metadata": {
+    "item_id": "11080061",
+    "name": "Summer Lovin' Sunglasses",
+    "release_date": "2021-07-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer",
+    "game_item_id": "Item_Eyes_Summer21A_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Summer21A_01"
+  },
+  "tags": {
+    "description": "Pink heart-shaped sunglasses with blue lenses, featuring a small gold heart charm nearby. They have a retro style and a cute, fashionable appearance.",
+    "description_ko": "파란색 렌즈가 있는 분홍색 하트 모양 선글라스이며, 근처에 작은 금색 하트 장식이 있습니다. 복고풍 스타일의 귀엽고 세련된 외관을 가지고 있습니다.",
+    "item_type": "sunglasses",
+    "color": "pink",
+    "secondary_colors": [
+      "blue",
+      "gold"
+    ],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": null,
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "fashionable"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "proposed",
+      "value": "fashionable",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:03:22.467Z"
+}

@@ -1,0 +1,67 @@
+{
+  "item_id": "11040067",
+  "name": "Silent Knight Gloves",
+  "metadata": {
+    "item_id": "11040067",
+    "name": "Silent Knight Gloves",
+    "release_date": "2021-10-06",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2021",
+    "game_item_id": "Item_Hands_IronHead_02_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_IronHead_02"
+  },
+  "tags": {
+    "description": "The image shows a pair of brown leather gauntlets with a medieval style. The gauntlets are adorned with square panels and rivet details and wrapped with dark red bandages around the wrist.",
+    "description_ko": "이미지는 중세 스타일의 갈색 가죽 건틀릿 한 쌍을 보여줍니다. 건틀릿은 사각형 패널과 리벳 디테일로 장식되어 있으며 손목 주위에는 짙은 빨간색 붕대가 감겨져 있습니다.",
+    "item_type": "gauntlet",
+    "color": "brown",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "medieval",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:07:03.162Z"
+}

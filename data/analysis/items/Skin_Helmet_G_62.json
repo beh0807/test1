@@ -1,0 +1,58 @@
+{
+  "item_id": "12031185",
+  "name": "Golden Glyph - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031185",
+    "name": "Golden Glyph - Helmet (Level 3)",
+    "release_date": "2024-05-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2405 Egypt : Store",
+    "game_item_id": "Item_Skin_Helmet_G_62_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_62"
+  },
+  "tags": {
+    "description": "This is a black and gold Anubis helmet from PUBG. It is shaped like the head of the Egyptian god Anubis, complete with long, pointed ears, and an ornamental eye design on the visor.",
+    "description_ko": "이것은 PUBG의 검은색과 금색 아누비스 헬멧입니다. 이집트 신 아누비스의 머리 모양으로, 길고 뾰족한 귀와 바이저에 장식적인 눈 디자인이 있습니다.",
+    "item_type": "helmet",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "scary",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:18:05.786Z"
+}

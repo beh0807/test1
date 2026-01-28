@@ -1,0 +1,69 @@
+{
+  "item_id": "11040192",
+  "name": "Marigold Mayhem Gloves",
+  "metadata": {
+    "item_id": "11040192",
+    "name": "Marigold Mayhem Gloves",
+    "release_date": "2025-10-15",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2510 Día de los Muertos : SurvivorPass",
+    "game_item_id": "Item_Hands_Phoenix_07_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Phoenix_07"
+  },
+  "tags": {
+    "description": "The image features a pair of black gloves adorned with festive embroidery. One glove displays a poinsettia design on the hand and geometric squares on the forearm, while the other is plain.",
+    "description_ko": "이 이미지는 축제 분위기의 자수로 장식된 한 쌍의 검은색 장갑을 보여줍니다. 한쪽 장갑은 손에 포인세티아 디자인이, 팔뚝에는 기하학적 사각형이 있고, 다른 쪽은 평범합니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "beige",
+      "green",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "floral",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "embroidery"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "festive"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "festive",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:14:17.605Z"
+}

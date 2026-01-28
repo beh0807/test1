@@ -1,0 +1,60 @@
+{
+  "item_id": "11010565",
+  "name": "Tang Sanzang's Top",
+  "metadata": {
+    "item_id": "11010565",
+    "name": "Tang Sanzang's Top",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : STEPUP",
+    "game_item_id": "Item_Body_Sanzang_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Hands",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Sanzang_01"
+  },
+  "tags": {
+    "description": "This is a purple crop top with long, detachable sleeves and a black, padded bustier section with gold trim. It features a white waistband with 'ANZANG' printed on it and a necklace made of gold-colored beads.",
+    "description_ko": "보라색 크롭탑으로, 탈부착 가능한 긴소매와 금색 트리밍이 있는 검은색 패딩 뷔스티에 부분이 특징입니다. 'ANZANG'이 인쇄된 흰색 허리 밴드와 금색 구슬로 만든 목걸이가 있습니다.",
+    "item_type": "blouse",
+    "color": "purple",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "cropped",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "padding"
+    ],
+    "accessory": [
+      "necklace"
+    ],
+    "mood": [
+      "active",
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:56:31.042Z"
+}

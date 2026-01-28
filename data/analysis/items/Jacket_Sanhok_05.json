@@ -1,0 +1,79 @@
+{
+  "item_id": "11050121",
+  "name": "Retro Fern Shirt",
+  "metadata": {
+    "item_id": "11050121",
+    "name": "Retro Fern Shirt",
+    "release_date": "2020-06-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer Set",
+    "game_item_id": "Item_Jacket_Sanhok_05_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Sanhok_05"
+  },
+  "tags": {
+    "description": "This is an open short-sleeved shirt with a colorblock pattern featuring red, white, and blue, adorned with a palm leaf print on the upper portion. The shirt has a worn texture, adding a casual and vintage vibe to its appearance.",
+    "description_ko": "이 셔츠는 빨강, 흰색, 파란색의 컬러블록 패턴이 특징인 오픈형 반팔 셔츠이며, 상단 부분에는 야자수 잎 프린트가 장식되어 있습니다. 낡은 듯한 질감은 캐주얼하고 빈티지한 느낌을 더합니다.",
+    "color": "red",
+    "secondary_colors": [
+      "blue",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "shirt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "proposed",
+      "value": "shirt",
+      "from": "item_type",
+      "reason": "not in item_type.Outer"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:22:16.325Z"
+}

@@ -1,0 +1,53 @@
+{
+  "item_id": "11010164",
+  "name": "Aftermath Long Sleeve Shirt",
+  "metadata": {
+    "item_id": "11010164",
+    "name": "Aftermath Long Sleeve Shirt",
+    "release_date": "2019-07-24",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #4",
+    "game_item_id": "Item_Body_Maya_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Maya_01"
+  },
+  "tags": {
+    "description": "This is a beige, long-sleeved shirt that appears worn and torn, giving it a rugged look. It features a simple, round neckline and a small pocket on one of the sleeves.",
+    "description_ko": "베이지색 긴팔 셔츠로, 닳고 찢어진 듯한 모습이 거친 느낌을 줍니다. 단순한 라운드 네크라인과 소매에 작은 주머니가 있습니다.",
+    "item_type": "shirt",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "torn",
+    "feature": [
+      "distressed",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:39:12.251Z"
+}

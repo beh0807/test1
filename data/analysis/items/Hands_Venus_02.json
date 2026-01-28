@@ -1,0 +1,69 @@
+{
+  "item_id": "11040096",
+  "name": "Cat Burglar Gloves",
+  "metadata": {
+    "item_id": "11040096",
+    "name": "Cat Burglar Gloves",
+    "release_date": "2022-11-09",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "22 Black Friday",
+    "game_item_id": "Item_Hands_Venus_02_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Venus_02"
+  },
+  "tags": {
+    "description": "The image shows a set of black faux nails with gold embellishments. These include bands and geometrical shapes placed on several nails, giving them a decorated look.",
+    "description_ko": "이미지는 금색 장식이 있는 검은색 인조 손톱 세트를 보여줍니다. 여러 손톱에 밴드와 기하학적 모양이 배치되어 장식적인 느낌을 줍니다.",
+    "item_type": "gauntlet",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "enamel",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:08:44.341Z"
+}

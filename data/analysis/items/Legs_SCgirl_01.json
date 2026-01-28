@@ -1,0 +1,54 @@
+{
+  "item_id": "11020375",
+  "name": "Wretched Rag Doll Pants",
+  "metadata": {
+    "item_id": "11020375",
+    "name": "Wretched Rag Doll Pants",
+    "release_date": "2023-06-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2306 Horror",
+    "game_item_id": "Item_Legs_SCgirl_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_SCgirl_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of quilted pants in a muted gray color. The pants have a distinct hexagonal quilting pattern and feature a button-up closure at the waistband, indicating a blend of comfort and practicality.",
+    "description_ko": "이미지는 차분한 회색 컬러의 퀼팅 바지를 보여줍니다. 이 바지는 독특한 육각형 퀼팅 패턴을 가지고 있으며 허리 밴드에 버튼으로 여미는 방식이 특징으로, 편안함과 실용성이 조화를 이루고 있습니다.",
+    "item_type": "pants",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "padding",
+      "quilting"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:23:17.725Z"
+}

@@ -1,0 +1,63 @@
+{
+  "item_id": "11020373",
+  "name": "Beach Bro Shorts",
+  "metadata": {
+    "item_id": "11020373",
+    "name": "Beach Bro Shorts",
+    "release_date": "2023-06-14",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Water Festival",
+    "game_item_id": "Item_Legs_Water3_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Water3_01"
+  },
+  "tags": {
+    "description": "These are light blue denim shorts with a distressed, torn look. They feature black graphic prints, including 'XX' marks, stars, writing, and a lightning bolt, giving them a street style aesthetic.",
+    "description_ko": "찢어진 듯한 디스트레스 스타일의 밝은 파란색 데님 반바지입니다. 'XX' 마크, 별, 글씨, 번개 모양 등 검은색 그래픽 프린트가 특징이며, 스트리트 스타일의 미학을 보여줍니다.",
+    "item_type": "shorts",
+    "color": "blue",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "torn",
+    "feature": [
+      "distressed",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:23:11.081Z"
+}

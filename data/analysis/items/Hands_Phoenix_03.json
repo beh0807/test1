@@ -1,0 +1,60 @@
+{
+  "item_id": "11040050",
+  "name": "Fairied Away Gloves",
+  "metadata": {
+    "item_id": "11040050",
+    "name": "Fairied Away Gloves",
+    "release_date": "2021-02-09",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "AprilFool",
+    "game_item_id": "Item_Hands_Phoenix_03_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Phoenix_03"
+  },
+  "tags": {
+    "description": "These are a pair of blue gloves with a decorative pattern of rivet accents near the wrist. The gloves have a glossy appearance and fit closely to the hand.",
+    "description_ko": "손목 부분에 장식적인 리벳 패턴이 있는 파란색 장갑 한 켤레입니다. 장갑은 광택이 있고 손에 꼭 맞습니다.",
+    "item_type": "gloves",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "fantasy",
+    "era": "futuristic",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:06:03.983Z"
+}

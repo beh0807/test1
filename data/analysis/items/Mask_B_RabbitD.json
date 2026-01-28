@@ -1,0 +1,54 @@
+{
+  "item_id": "11070085",
+  "name": "Moon Rabbit Mask",
+  "metadata": {
+    "item_id": "11070085",
+    "name": "Moon Rabbit Mask",
+    "release_date": "2021-09-08",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Thanksgiving Rabbit",
+    "game_item_id": "Item_Mask_B_RabbitD_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_B_RabbitD"
+  },
+  "tags": {
+    "description": "This is a gray PUBG game item identified as a gas mask. It features blue accents on the filters and a metal frame with straps.",
+    "description_ko": "이것은 가스 마스크로 식별되는 회색 PUBG 게임 아이템입니다. 필터에 파란색 액센트가 있고 스트랩이 있는 금속 프레임이 특징입니다.",
+    "item_type": "gasmask",
+    "color": "gray",
+    "secondary_colors": [
+      "blue"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:54:52.988Z"
+}

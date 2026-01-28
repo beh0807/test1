@@ -1,0 +1,58 @@
+{
+  "item_id": "11050043",
+  "name": "Winter Windbreaker",
+  "metadata": {
+    "item_id": "11050043",
+    "name": "Winter Windbreaker",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Jacket_Q_03_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Q_03"
+  },
+  "tags": {
+    "description": "This is a black and grey hooded jacket with red accents, designed in a half-zip style. The jacket features a chest pocket, red stripes on the sleeves, and a dirty, worn texture.",
+    "description_ko": "이것은 검정색과 회색 후드 재킷으로, 빨간색 포인트가 있으며 하프 지퍼 스타일로 디자인되었습니다. 가슴 포켓과 소매에 빨간색 줄무늬가 있으며, 더럽고 닳은 질감이 특징입니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "dirty",
+    "feature": [
+      "hood",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:17:37.453Z"
+}

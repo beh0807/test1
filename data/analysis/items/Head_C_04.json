@@ -1,0 +1,63 @@
+{
+  "item_id": "31060005",
+  "name": "PUBG 5 Cap",
+  "metadata": {
+    "item_id": "31060005",
+    "name": "PUBG 5 Cap",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Only XB",
+    "game_item_id": "Item_Head_C_04_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_C_04"
+  },
+  "tags": {
+    "description": "This is a PUBG baseball cap with a green front panel and a beige side panel. The cap has a prominent number '5' on the front and on the side, indicating it might be part of a set or represent a team affiliation.",
+    "description_ko": "이것은 PUBG 야구 모자로, 앞면은 녹색 패널이고 옆면은 베이지색 패널입니다. 모자 앞면과 옆면에 숫자 '5'가 눈에 띄게 표시되어 있으며, 이는 세트의 일부이거나 팀 소속을 나타낼 수 있습니다.",
+    "item_type": "cap",
+    "color": "green",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "muted",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:10:18.723Z"
+}

@@ -1,0 +1,64 @@
+{
+  "item_id": "11010036",
+  "name": "Retro Polo Shirt",
+  "metadata": {
+    "item_id": "11010036",
+    "name": "Retro Polo Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "BOX5(FEVER CRATE)",
+    "game_item_id": "Item_Body_M_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_M_01"
+  },
+  "tags": {
+    "description": "This is a short-sleeve polo shirt with horizontal stripes in beige, orange, red, and gray. The shirt has a small button-up placket at the neckline and a classic polo collar.",
+    "description_ko": "베이지색, 주황색, 빨간색, 회색 가로 줄무늬가 있는 반팔 폴로 셔츠입니다. 셔츠는 네크라인에 작은 단추 잠금 장치가 있고 클래식한 폴로 칼라가 있습니다.",
+    "item_type": "shirt",
+    "color": "beige",
+    "secondary_colors": [
+      "gray",
+      "orange",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:31:15.022Z"
+}

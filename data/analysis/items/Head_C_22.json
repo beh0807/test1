@@ -1,0 +1,61 @@
+{
+  "item_id": "11060161",
+  "name": "McLaren Hat (Orange)",
+  "metadata": {
+    "item_id": "11060161",
+    "name": "McLaren Hat (Orange)",
+    "release_date": "2022-09-07",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "McLaren highest package",
+    "game_item_id": "Item_Head_C_22_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_C_22"
+  },
+  "tags": {
+    "description": "This is a McLaren branded cap, featuring a bright orange top and a dark gray bill. The McLaren logo is prominently displayed on the front of the cap.",
+    "description_ko": "밝은 오렌지색 상단과 어두운 회색 챙이 특징인 McLaren 브랜드 캡입니다. McLaren 로고가 캡 전면에 눈에 띄게 표시되어 있습니다.",
+    "item_type": "cap",
+    "color": "orange",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:45:00.793Z"
+}

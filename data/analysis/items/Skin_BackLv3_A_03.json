@@ -1,0 +1,64 @@
+{
+  "item_id": "12032056",
+  "name": "Cow Print Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032056",
+    "name": "Cow Print Backpack (Level 3)",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "NewYear",
+    "game_item_id": "Item_Skin_BackLv3_A_03_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_A_03"
+  },
+  "tags": {
+    "description": "This is a cow-patterned backpack with a \"Milk\" label, featuring brown straps, two front pockets with buckles, and a metal ring attached to the main compartment. The backpack has a rugged and slightly worn appearance.",
+    "description_ko": "젖소 무늬의 배낭으로, \"Milk\" 라벨이 붙어 있고, 갈색 스트랩, 버클이 달린 두 개의 앞주머니, 메인 수납 공간에 금속 링이 부착되어 있습니다. 이 배낭은 튼튼하고 약간 낡은 외관을 가지고 있습니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "beige",
+      "brown",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "patch",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:27:12.223Z"
+}

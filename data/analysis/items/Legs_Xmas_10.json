@@ -1,0 +1,54 @@
+{
+  "item_id": "11020130",
+  "name": "Sunswiped Shorts",
+  "metadata": {
+    "item_id": "11020130",
+    "name": "Sunswiped Shorts",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6",
+    "game_item_id": "Item_Legs_Xmas_10_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Xmas_10"
+  },
+  "tags": {
+    "description": "These are a pair of striped shorts. They are light gray with beige stripes and feature a button closure.",
+    "description_ko": "줄무늬 반바지입니다. 밝은 회색 바탕에 베이지색 줄무늬가 있으며 단추 여밈이 특징입니다.",
+    "item_type": "shorts",
+    "color": "beige",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "muted",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:08:48.236Z"
+}

@@ -1,0 +1,63 @@
+{
+  "item_id": "31020070",
+  "name": "Hot Pockets Camo Pants",
+  "metadata": {
+    "item_id": "31020070",
+    "name": "Hot Pockets Camo Pants",
+    "release_date": "2022-02-16",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "NA-HP",
+    "game_item_id": "Item_Legs_Leggings_21_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Leggings_21"
+  },
+  "tags": {
+    "description": "These form-fitting leggings feature a red and tan camouflage pattern with a solid red stripe down the sides. The pants have a grey waistband with red logo detail.",
+    "description_ko": "이 몸에 꼭 맞는 레깅스는 빨간색과 황갈색 위장 무늬가 특징이며 옆면에는 단색 빨간색 줄무늬가 있습니다. 바지는 빨간색 로고 디테일이 있는 회색 허리 밴드를 가지고 있습니다.",
+    "item_type": "leggings",
+    "color": "red",
+    "secondary_colors": [
+      "beige",
+      "yellow"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:53:49.992Z"
+}

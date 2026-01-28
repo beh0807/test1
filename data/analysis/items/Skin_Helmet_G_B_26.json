@@ -1,0 +1,59 @@
+{
+  "item_id": "12031092",
+  "name": "PCS5 Gunmetal Grit - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031092",
+    "name": "PCS5 Gunmetal Grit - Helmet (Level 3)",
+    "release_date": "2021-09-08",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "PCS5",
+    "game_item_id": "Item_Skin_Helmet_G_B_26_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_B_26"
+  },
+  "tags": {
+    "description": "This is a level 3 tactical helmet from PUBG, featuring a black color scheme with white scratch marks and teal graphic accents, and a red strap. The visor is metallic silver, and the overall impression is of a rugged, combat-ready piece of equipment.",
+    "description_ko": "PUBG의 레벨 3 전술 헬멧으로, 흰색 스크래치 자국과 청록색 그래픽 강조가 있는 검은색 색상 구성과 빨간색 스트랩이 특징입니다. 바이저는 금속성 은색이며 전체적인 인상은 튼튼하고 전투 준비가 된 장비입니다.",
+    "item_type": "tactical-helmet",
+    "color": "black",
+    "secondary_colors": [
+      "red",
+      "silver",
+      "teal",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:12:39.121Z"
+}

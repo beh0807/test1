@@ -1,0 +1,63 @@
+{
+  "item_id": "31050039",
+  "name": "\"PGI 2018 \"\"Honey Badger Nation\"\" Hoodie\"",
+  "metadata": {
+    "item_id": "31050039",
+    "name": "\"PGI 2018 \"\"Honey Badger Nation\"\" Hoodie\"",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "esports",
+    "comment1": "PGI team",
+    "game_item_id": "Item_Jacket_Hoodie_15_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Hoodie_15"
+  },
+  "tags": {
+    "description": "This is a dark maroon hoodie with a full zipper. It features a graphic of a cartoon wolf wearing a military helmet on the upper right chest.",
+    "description_ko": "이것은 전체 지퍼가 달린 짙은 밤색 후드티입니다. 오른쪽 가슴 상단에는 군용 헬멧을 쓴 만화 늑대 그래픽이 있습니다.",
+    "item_type": "jacket",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket",
+      "print",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:03:05.819Z"
+}

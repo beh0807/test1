@@ -1,0 +1,58 @@
+{
+  "item_id": "11080116",
+  "name": "Mrs. Fix It Safety Goggles",
+  "metadata": {
+    "item_id": "11080116",
+    "name": "Mrs. Fix It Safety Goggles",
+    "release_date": "2025-06-11",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2506 Service : Store",
+    "game_item_id": "Item_Eyes_Welder_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Welder_01"
+  },
+  "tags": {
+    "description": "These are red-framed goggles with a dark lens and a printed orange strap. They appear worn and dirty, giving them a rugged, combat-ready look.",
+    "description_ko": "어두운 렌즈와 프린트된 주황색 스트랩이 있는 빨간색 프레임 고글입니다. 낡고 더러워 보이며 견고하고 전투 준비가 된 듯한 느낌을 줍니다.",
+    "item_type": "goggles",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "orange"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "dirty",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:06:16.735Z"
+}

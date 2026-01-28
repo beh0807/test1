@@ -1,0 +1,58 @@
+{
+  "item_id": "31050091",
+  "name": "PUBG Creed Vest",
+  "metadata": {
+    "item_id": "31050091",
+    "name": "PUBG Creed Vest",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Local Business",
+    "game_item_id": "Item_Jacket_PaddedVest_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_PaddedVest_01"
+  },
+  "tags": {
+    "description": "This is a yellow and black puffer vest. The vest has a hood, a zipper closure, and patches of logo on the chest and left hem, giving off a street style look.",
+    "description_ko": "노란색과 검은색의 패딩 조끼입니다. 이 조끼는 후드, 지퍼 클로저, 가슴과 왼쪽 밑단에 로고 패치가 있어 스트리트 스타일의 느낌을 줍니다.",
+    "item_type": "vest",
+    "color": "yellow",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "sleeveless",
+    "material": [
+      "nylon"
+    ],
+    "texture": "glossy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood",
+      "padding",
+      "patch",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:06:24.117Z"
+}

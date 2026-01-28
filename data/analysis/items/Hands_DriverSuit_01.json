@@ -1,0 +1,64 @@
+{
+  "item_id": "11040147",
+  "name": "Lamborghini Legends Gloves",
+  "metadata": {
+    "item_id": "11040147",
+    "name": "Lamborghini Legends Gloves",
+    "release_date": "2024-07-10",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "2407 Lamborghini : Workshop",
+    "game_item_id": "Item_Hands_DriverSuit_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_DriverSuit_01"
+  },
+  "tags": {
+    "description": "These are a pair of black and white racing gloves with OMP logos and silver accents. They appear to be made of a durable material, designed for protection and grip.",
+    "description_ko": "OMP 로고와 은색 액센트가 있는 검정색과 흰색 레이싱 장갑입니다. 보호와 그립을 위해 디자인되었으며 내구성이 뛰어난 소재로 만들어진 것으로 보입니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "silver",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:11:42.542Z"
+}

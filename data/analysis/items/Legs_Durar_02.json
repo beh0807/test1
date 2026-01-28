@@ -1,0 +1,66 @@
+{
+  "item_id": "11020282",
+  "name": "Santa Selfie Pants",
+  "metadata": {
+    "item_id": "11020282",
+    "name": "Santa Selfie Pants",
+    "release_date": "2021-12-01",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Christmas 2021",
+    "game_item_id": "Item_Legs_Durar_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Durar_02"
+  },
+  "tags": {
+    "description": "These are blue denim pants with plaid panels on the sides. They have a brown waistband and hem, and a small orange graphic on one side.",
+    "description_ko": "옆면에 격자 무늬 패널이 있는 파란색 데님 바지입니다. 갈색 허리 밴드와 밑단이 있고 한쪽 면에 작은 주황색 그래픽이 있습니다.",
+    "item_type": "pants",
+    "color": "blue",
+    "secondary_colors": [
+      "beige",
+      "brown",
+      "red"
+    ],
+    "palette": "muted",
+    "pattern": "check",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:17:50.641Z"
+}

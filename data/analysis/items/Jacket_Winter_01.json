@@ -1,0 +1,53 @@
+{
+  "item_id": "11050241",
+  "name": "Snow Slick Jacket",
+  "metadata": {
+    "item_id": "11050241",
+    "name": "Snow Slick Jacket",
+    "release_date": "2022-12-06",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survior Pass: Vikendi Reborn",
+    "game_item_id": "Item_Jacket_Winter_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Winter_01"
+  },
+  "tags": {
+    "description": "This is a long, dark gray coat with a striking blue-gray fur trim. The coat features small silver rivets along the edges and cuffs, adding a unique touch.",
+    "description_ko": "짙은 회색 롱 코트로, 눈에 띄는 청회색 털 트리밍이 특징입니다. 코트 가장자리와 소매 커프스에는 작은 은색 리벳이 장식되어 독특한 느낌을 더합니다.",
+    "item_type": "coat",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "long",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fur",
+      "leather"
+    ],
+    "texture": "soft",
+    "style": "fantasy",
+    "era": "medieval",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:28:21.593Z"
+}

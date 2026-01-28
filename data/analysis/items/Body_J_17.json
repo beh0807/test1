@@ -1,0 +1,70 @@
+{
+  "item_id": "11010434",
+  "name": "Bad to the Bone Top",
+  "metadata": {
+    "item_id": "11010434",
+    "name": "Bad to the Bone Top",
+    "release_date": "2022-03-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survival Pass Punk Wave",
+    "game_item_id": "Item_Body_J_17_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_J_17"
+  },
+  "tags": {
+    "description": "This is a black leather-like jacket with a skeleton rib cage design printed on the front. The jacket has a turtleneck and decorative straps with buckles across the chest. It also comes with detached long sleeves.",
+    "description_ko": "앞면에 해골 갈비뼈 디자인이 프린트된 검은색 가죽 질감의 재킷입니다. 이 재킷은 목을 덮는 디자인이며 가슴에 버클이 달린 장식 스트랩이 있습니다. 또한 분리된 긴 소매가 함께 제공됩니다.",
+    "item_type": "blouse",
+    "color": "black",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "turtleneck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "scary",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:50:02.186Z"
+}

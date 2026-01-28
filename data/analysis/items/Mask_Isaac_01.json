@@ -1,0 +1,58 @@
+{
+  "item_id": "11070125",
+  "name": "Sky Captain Mask",
+  "metadata": {
+    "item_id": "11070125",
+    "name": "Sky Captain Mask",
+    "release_date": "2023-04-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2304 SteamPunk",
+    "game_item_id": "Item_Mask_Isaac_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Isaac_01"
+  },
+  "tags": {
+    "description": "This is a brown leather gasmask with gold-colored metallic accents. It features a corrugated tube on the side and straps with buckles for fastening.",
+    "description_ko": "금색 금속 장식이 있는 갈색 가죽 방독면입니다. 측면에 주름진 튜브가 있고 고정을 위한 버클이 있는 스트랩이 있습니다.",
+    "item_type": "gasmask",
+    "color": "brown",
+    "secondary_colors": [
+      "gold",
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:57:31.307Z"
+}

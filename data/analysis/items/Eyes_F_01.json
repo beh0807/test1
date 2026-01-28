@@ -1,0 +1,52 @@
+{
+  "item_id": "11080011",
+  "name": "Tinted Biker Shades",
+  "metadata": {
+    "item_id": "11080011",
+    "name": "Tinted Biker Shades",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Regular Supply System 1809",
+    "game_item_id": "Item_Eyes_F_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_F_01"
+  },
+  "tags": {
+    "description": "These are black sunglasses with large lenses. The lenses have a reflective gold tint, and the frame has a solid, modern design.",
+    "description_ko": "큰 렌즈가 달린 검은색 선글라스입니다. 렌즈는 반사되는 금색 색조를 띠고 있으며 프레임은 견고하고 현대적인 디자인입니다.",
+    "item_type": "sunglasses",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:00:51.778Z"
+}

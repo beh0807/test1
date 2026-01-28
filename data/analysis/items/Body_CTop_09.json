@@ -1,0 +1,66 @@
+{
+  "item_id": "11010387",
+  "name": "Blinged-out Crop Top (Black)",
+  "metadata": {
+    "item_id": "11010387",
+    "name": "Blinged-out Crop Top (Black)",
+    "release_date": "2021-09-08",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Club DJ",
+    "game_item_id": "Item_Body_CTop_09_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_CTop_09"
+  },
+  "tags": {
+    "description": "This is a black tank top with a white \"SPORDOGS\" logo print on the front. It features a gold chain necklace with a round pendant, giving it a street style look.",
+    "description_ko": "전면에 흰색 \"SPORDOGS\" 로고 프린트가 있는 검은색 탱크탑입니다. 골드 체인 목걸이와 둥근 펜던트가 특징이며 스트리트 스타일의 룩을 연출합니다.",
+    "item_type": "tanktop",
+    "color": "black",
+    "secondary_colors": [
+      "gold",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [
+      "chain",
+      "necklace"
+    ],
+    "mood": [
+      "active",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:48:38.639Z"
+}

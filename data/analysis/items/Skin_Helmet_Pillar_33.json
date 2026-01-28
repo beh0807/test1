@@ -1,0 +1,65 @@
+{
+  "item_id": "12031274",
+  "name": "Balenciaga Faux Fur - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031274",
+    "name": "Balenciaga Faux Fur - Helmet (Level 2)",
+    "release_date": "2025-12-03",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Balenciaga",
+    "game_item_id": "Item_Skin_Helmet_Pillar_33_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Pillar_33"
+  },
+  "tags": {
+    "description": "This is a blue Balenciaga helmet that features a furry outer layer. The helmet also features adjustable straps.",
+    "description_ko": "퍼가 덮인 파란색 발렌시아가 헬멧입니다. 헬멧에는 조절 가능한 스트랩도 있습니다.",
+    "item_type": "helmet",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "adjustable"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "adjustable",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:23:21.293Z"
+}

@@ -1,0 +1,58 @@
+{
+  "item_id": "32031024",
+  "name": "Crazed Maw - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "32031024",
+    "name": "Crazed Maw - Helmet (Level 1)",
+    "release_date": "2022-09-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2209 OES",
+    "game_item_id": "Item_Skin_Helmet_Biker_A_29_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_A_29"
+  },
+  "tags": {
+    "description": "A vintage-style motorcycle helmet in black with white graphic accents resembling teeth, an eye, and lightning bolts, featuring brown leather padding and chin straps, giving it a rugged and edgy look.",
+    "description_ko": "검은색 바탕에 이빨, 눈, 번개 모양의 흰색 그래픽 장식이 있는 빈티지 스타일의 오토바이 헬멧입니다. 갈색 가죽 패딩과 턱끈이 있어 튼튼하고 엣지있는 느낌을 줍니다.",
+    "item_type": "motorcycle-helmet",
+    "color": "black",
+    "secondary_colors": [
+      "brown",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:17:33.461Z"
+}

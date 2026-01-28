@@ -1,0 +1,66 @@
+{
+  "item_id": "11060032",
+  "name": "Floral Jeonmo",
+  "metadata": {
+    "item_id": "11060032",
+    "name": "Floral Jeonmo",
+    "release_date": "2019-01-30",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "Lunar New Year 2019",
+    "game_item_id": "Item_Head_Hanbok_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Hanbok_01"
+  },
+  "tags": {
+    "description": "This is a traditional Asian conical hat, adorned with a delicate cherry blossom design. The hat features a pale blue hue with a yellow trim and a matching green chinstrap, blending cultural heritage with a touch of elegance.",
+    "description_ko": "섬세한 벚꽃 디자인으로 장식된 전통적인 아시아 원뿔형 모자입니다. 이 모자는 옅은 파란색 색조에 노란색 트림과 어울리는 녹색 턱끈이 특징이며 문화 유산과 우아함을 조화롭게 결합했습니다.",
+    "item_type": "hat",
+    "color": "blue",
+    "secondary_colors": [
+      "green",
+      "yellow"
+    ],
+    "palette": "pastel",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "cultural"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "cultural",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:38:00.538Z"
+}

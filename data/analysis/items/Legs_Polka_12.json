@@ -1,0 +1,79 @@
+{
+  "item_id": "11020533",
+  "name": "Doctor Harbinger's Pants",
+  "metadata": {
+    "item_id": "11020533",
+    "name": "Doctor Harbinger's Pants",
+    "release_date": "2026-02-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2602 Spring Fest : Workshop",
+    "game_item_id": "Item_Legs_Polka_12_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Polka_12"
+  },
+  "tags": {
+    "description": "The image depicts a pair of brown slacks with a regular fit. They feature a belt, cuffed hems, and a formal style.",
+    "description_ko": "이미지는 레귤러 핏의 갈색 슬랙스를 묘사합니다. 벨트, 커프스 밑단 및 포멀 스타일이 특징입니다.",
+    "item_type": "slacks",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:32:14.399Z"
+}

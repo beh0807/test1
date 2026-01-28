@@ -1,0 +1,54 @@
+{
+  "item_id": "11050127",
+  "name": "Julie's Duster",
+  "metadata": {
+    "item_id": "11050127",
+    "name": "Julie's Duster",
+    "release_date": "2020-07-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #8",
+    "game_item_id": "Item_Jacket_Julie_A_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Julie_A_01"
+  },
+  "tags": {
+    "description": "This is a long, black leather coat with a hood. It has a glossy texture and a worn, dirty condition, suggesting a rugged and survival style.",
+    "description_ko": "이것은 후드가 달린 긴 검은색 가죽 코트입니다. 광택이 있는 질감과 낡고 더러운 상태로 거친 생존 스타일을 암시합니다.",
+    "item_type": "coat",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "dirty",
+    "feature": [
+      "button",
+      "hood",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:22:37.104Z"
+}

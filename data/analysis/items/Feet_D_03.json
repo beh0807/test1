@@ -1,0 +1,63 @@
+{
+  "item_id": "11030051",
+  "name": "Biker Boots (Black)",
+  "metadata": {
+    "item_id": "11030051",
+    "name": "Biker Boots (Black)",
+    "release_date": "2019-03-27",
+    "event_name": "",
+    "collection_name": "ranked",
+    "comment1": "Season 3 Reward",
+    "game_item_id": "Item_Feet_D_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_D_03"
+  },
+  "tags": {
+    "description": "These are ankle-high black leather boots with a rugged, worn appearance. They feature a rounded toe, decorative buttons, and a buckle strap, lending a vintage military style.",
+    "description_ko": "이것은 낡고 거친 느낌의 발목 높이 검은색 가죽 부츠입니다. 둥근 앞코, 장식용 버튼, 버클 스트랩이 특징이며 빈티지한 밀리터리 스타일을 연출합니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "button",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:35:08.560Z"
+}

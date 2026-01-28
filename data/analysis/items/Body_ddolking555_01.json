@@ -1,0 +1,52 @@
+{
+  "item_id": "11010078",
+  "name": "ddolking555's Shirt",
+  "metadata": {
+    "item_id": "11010078",
+    "name": "ddolking555's Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_ddolking555_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_ddolking555_01"
+  },
+  "tags": {
+    "description": "This is a red t-shirt with a gold 'DK' logo and a crown on the chest. The shirt has a worn texture and appears to be in a used condition.",
+    "description_ko": "가슴에 금색 'DK' 로고와 왕관이 있는 빨간색 티셔츠입니다. 셔츠는 닳은 질감을 가지고 있으며 사용된 상태로 보입니다.",
+    "item_type": "tshirt",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "distressed"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:33:53.795Z"
+}

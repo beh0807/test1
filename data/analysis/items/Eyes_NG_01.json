@@ -1,0 +1,58 @@
+{
+  "item_id": "11080121",
+  "name": "Moonlight Nomad Earrings",
+  "metadata": {
+    "item_id": "11080121",
+    "name": "Moonlight Nomad Earrings",
+    "release_date": "2025-08-13",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2508 minority : Survivorpass",
+    "game_item_id": "Item_Eyes_NG_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_NG_01"
+  },
+  "tags": {
+    "description": "This item appears to be a pair of silver metal earrings. One earring is a thick, rounded horseshoe shape, while the other is an elongated, pointed teardrop shape.",
+    "description_ko": "이 아이템은 은색 금속 귀걸이 한 쌍으로 보입니다. 한쪽 귀걸이는 굵고 둥근 말발굽 모양이고, 다른 한쪽은 길쭉한 뾰족한 눈물방울 모양입니다.",
+    "item_type": "glasses",
+    "color": "silver",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:06:31.945Z"
+}

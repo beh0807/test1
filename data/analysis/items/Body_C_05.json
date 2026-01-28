@@ -1,0 +1,69 @@
+{
+  "item_id": "11010018",
+  "name": "Princess Power Tank Top",
+  "metadata": {
+    "item_id": "11010018",
+    "name": "Princess Power Tank Top",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box3",
+    "game_item_id": "Item_Body_C_05_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_C_05"
+  },
+  "tags": {
+    "description": "This is a beige tank top with red trim around the neck and armholes. It features a cartoon graphic with 'Princess Powers' text on the front. The tank top has a worn, dirty texture, giving it a retro vibe.",
+    "description_ko": "목과 암홀에 붉은색 트림이 있는 베이지색 탱크탑입니다. 앞면에는 'Princess Powers' 텍스트가 있는 만화 그래픽이 특징입니다. 탱크탑은 낡고 더러운 질감으로 복고풍의 분위기를 냅니다.",
+    "item_type": "tanktop",
+    "color": "beige",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:30:21.683Z"
+}

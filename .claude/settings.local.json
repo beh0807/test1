@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm install:*)",
+      "Bash(npm install)",
+      "Bash(npm install:*)",
+      "Bash(npm run test:image-analysis:*)",
+      "Bash(node -e:*)",
+      "Bash(mkdir:*)",
+      "Bash(if exist \"c:\\\\Users\\\\e.baek\\\\2026-AI-HKT\\\\test1\\\\packages\\\\backend\\\\analysis-results.json\" move \"c:\\\\Users\\\\e.baek\\\\2026-AI-HKT\\\\test1\\\\packages\\\\backend\\\\analysis-results.json\" \"c:\\\\Users\\\\e.baek\\\\2026-AI-HKT\\\\test1\\\\data\"\" && if exist \"c:Userse.baek2026-AI-HKTtest1packagesbackendnew-values-log.json\" move \"c:Userse.baek2026-AI-HKTtest1packagesbackendnew-values-log.json\" \"c:Userse.baek2026-AI-HKTtest1data\"\")",
+      "Bash(cat:*)",
+      "Bash(move:*)",
+      "Bash(dir /s /b \"c:\\\\Users\\\\e.baek\\\\2026-AI-HKT\\\\test1\\\\packages\\\\frontend\")",
+      "Bash(tree:*)",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(pnpm run build:*)",
+      "Bash(npx tsx:*)",
+      "Bash(pnpm run dev)",
+      "Bash(pnpm --filter backend run analyze:selected)",
+      "Bash(netstat:*)",
+      "Bash(taskkill //F //PID 58572)",
+      "Bash(curl:*)",
+      "Bash(npx tsc:*)",
+      "Bash(grep:*)",
+      "Bash(pnpm run build:backend:*)",
+      "Bash(pnpm exec tsc:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(taskkill //F //PID 123168)",
+      "Bash(taskkill //F //PID 196092)",
+      "Bash(del \"c:\\\\Users\\\\e.baek\\\\2026-AI-HKT\\\\test1\\\\docs\\\\prompts\\\\frontend-ui-prompt.md\")",
+      "Bash(git init:*)",
+      "Bash(git checkout:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

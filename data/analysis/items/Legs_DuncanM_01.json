@@ -1,0 +1,60 @@
+{
+  "item_id": "11020169",
+  "name": "Duncan's Pants",
+  "metadata": {
+    "item_id": "11020169",
+    "name": "Duncan's Pants",
+    "release_date": "2020-07-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #8",
+    "game_item_id": "Item_Legs_DuncanM_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_DuncanM_01"
+  },
+  "tags": {
+    "description": "These beige cargo pants feature multiple pockets, a belt, and a tactical pouch attached to the thigh. They also have armored knee pads, providing a military-style appearance.",
+    "description_ko": "이 베이지색 카고 바지는 여러 개의 포켓, 벨트, 허벅지에 부착된 전술 파우치가 특징입니다. 또한 군사 스타일의 외관을 제공하는 장갑 무릎 패드가 있습니다.",
+    "item_type": "cargo-pants",
+    "color": "beige",
+    "secondary_colors": [
+      "gray",
+      "green"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "belt",
+      "buckle",
+      "padding",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:11:20.575Z"
+}

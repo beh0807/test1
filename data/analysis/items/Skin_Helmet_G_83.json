@@ -1,0 +1,58 @@
+{
+  "item_id": "12031230",
+  "name": "PNC 2025 003 - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031230",
+    "name": "PNC 2025 003 - Helmet (Level 3)",
+    "release_date": "2025-07-09",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2507 PNC : Pick'em",
+    "game_item_id": "Item_Skin_Helmet_G_83_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_83"
+  },
+  "tags": {
+    "description": "This is a level 3 tactical helmet from PUBG, featuring a green base with yellow camouflage-like patterns on top. The helmet also has a black visor and the text \"PNC 2025\" printed on the front.",
+    "description_ko": "이것은 PUBG의 3레벨 전술 헬멧으로, 녹색 바탕에 상단에 노란색 위장무늬 패턴이 있습니다. 헬멧에는 검은색 바이저와 전면에 \"PNC 2025\"라는 텍스트가 인쇄되어 있습니다.",
+    "item_type": "tactical-helmet",
+    "color": "green",
+    "secondary_colors": [
+      "black",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "camouflage",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:20:44.084Z"
+}

@@ -1,0 +1,70 @@
+{
+  "item_id": "11090007",
+  "name": "Hip Hugger Beach Belt",
+  "metadata": {
+    "item_id": "11090007",
+    "name": "Hip Hugger Beach Belt",
+    "release_date": "2023-06-14",
+    "event_name": "",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Water Festival",
+    "game_item_id": "Item_Belt_Madsy_02_C",
+    "category": "Belt",
+    "preview_category": "BELT",
+    "equipslot_id": "Belt",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Belt_Madsy_02"
+  },
+  "tags": {
+    "description": "A white PUBG belt features black stars, a green dinosaur graphic, and the text \"DO YOU LOVE ME 1996\" in green and black. It is a unique and stylish accessory.",
+    "description_ko": "흰색의 펍지 벨트는 검은색 별, 녹색 공룡 그래픽, 녹색과 검은색으로 된 \"DO YOU LOVE ME 1996\" 문구를 특징으로 합니다. 독특하고 스타일리쉬한 액세서리입니다.",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "green"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "buckle",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "Belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "Belt",
+      "from": "item_type",
+      "reason": "not in item_type.Belt"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:07:16.956Z"
+}

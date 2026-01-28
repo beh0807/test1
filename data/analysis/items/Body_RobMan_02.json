@@ -1,0 +1,75 @@
+{
+  "item_id": "11010557",
+  "name": "Black Dragon Shirt and Pants",
+  "metadata": {
+    "item_id": "11010557",
+    "name": "Black Dragon Shirt and Pants",
+    "release_date": "2024-01-10",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Dragon's Rise",
+    "game_item_id": "Item_Body_RobMan_02_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_RobMan_02"
+  },
+  "tags": {
+    "description": "This is a black, long-sleeve shirt and pants set with a golden stripe down the front of the shirt, complete with a belt. The pants have a dark, swirling pattern throughout.",
+    "description_ko": "검정색 긴팔 셔츠와 바지 세트로, 셔츠 앞면에는 금색 줄무늬가 있고 벨트가 함께 제공됩니다. 바지 전체에는 어두운 소용돌이 무늬가 있습니다.",
+    "item_type": "shirt",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "satin"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "built-in-belt",
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:56:16.147Z"
+}

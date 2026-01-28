@@ -1,0 +1,55 @@
+{
+  "item_id": "11050106",
+  "name": "Bright Moon Hanbok Jacket",
+  "metadata": {
+    "item_id": "11050106",
+    "name": "Bright Moon Hanbok Jacket",
+    "release_date": "2020-01-22",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "Seollal 2020",
+    "game_item_id": "Item_Jacket_Hanbok_03_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Hanbok_03"
+  },
+  "tags": {
+    "description": "This is a light blue satin jacket with black trim and white accent designs on the upper left arm. The jacket has a wide, open front and long sleeves, suggesting a robe-like design.",
+    "description_ko": "이것은 옅은 파란색 새틴 재킷으로 검은색 트림과 왼쪽 위 팔에 흰색 액센트 디자인이 있습니다. 이 재킷은 넓고 열린 앞면과 긴 소매가 있어 로브와 같은 디자인을 연상시킵니다.",
+    "item_type": "jacket",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "floral",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "satin"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:21:22.594Z"
+}

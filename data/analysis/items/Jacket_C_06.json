@@ -1,0 +1,58 @@
+{
+  "item_id": "11050006",
+  "name": "Padded Jacket (Gray)",
+  "metadata": {
+    "item_id": "11050006",
+    "name": "Padded Jacket (Gray)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Used on Pioneer crate",
+    "game_item_id": "Item_Jacket_C_06_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_C_06"
+  },
+  "tags": {
+    "description": "This is a gray padded parka jacket with a hood trimmed with faux fur. It features a colorblock design with darker gray shoulders and upper chest, along with pockets on the lower front and adjustable straps on the shoulders.",
+    "description_ko": "인조 모피로 장식된 후드가 달린 회색 패딩 파카 재킷입니다. 어두운 회색 어깨와 가슴 상단으로 컬러 블록 디자인이 특징이며, 하단 전면에 포켓이 있고 어깨에 조절 가능한 스트랩이 있습니다.",
+    "item_type": "parka",
+    "color": "gray",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "fur"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood",
+      "padding",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:15:44.871Z"
+}

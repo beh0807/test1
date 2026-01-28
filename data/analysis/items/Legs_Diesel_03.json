@@ -1,0 +1,63 @@
+{
+  "item_id": "11020205",
+  "name": "Lunchmeat's Infiltrator Pants",
+  "metadata": {
+    "item_id": "11020205",
+    "name": "Lunchmeat's Infiltrator Pants",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Legs_Diesel_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Diesel_03"
+  },
+  "tags": {
+    "description": "The image shows a pair of gray denim cargo pants with a regular fit. They feature visible stitching and a button closure, conveying a rugged and casual style.",
+    "description_ko": "이미지는 레귤러 핏의 회색 데님 카고 바지를 보여줍니다. 눈에 띄는 스티칭과 단추 잠금이 특징이며, 견고하고 캐주얼한 스타일을 전달합니다.",
+    "item_type": "cargo-pants",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rigid",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "padding",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:13:22.365Z"
+}

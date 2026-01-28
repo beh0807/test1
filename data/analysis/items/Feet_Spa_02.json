@@ -1,0 +1,58 @@
+{
+  "item_id": "31030014",
+  "name": "Spa Sandals",
+  "metadata": {
+    "item_id": "31030014",
+    "name": "Spa Sandals",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Twitch Prime",
+    "game_item_id": "Item_Feet_Spa_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Spa_02"
+  },
+  "tags": {
+    "description": "These are purple slide sandals with a quilted footbed. The top strap features a logo of a chat bubble with a crown, presumably a branded design.",
+    "description_ko": "퀼팅 처리된 풋베드를 가진 보라색 슬라이드 샌들입니다. 상단 스트랩에는 왕관이 있는 채팅 버블 로고가 특징이며, 브랜드 디자인으로 추정됩니다.",
+    "item_type": "sandals",
+    "color": "purple",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "rigid",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:56:45.104Z"
+}

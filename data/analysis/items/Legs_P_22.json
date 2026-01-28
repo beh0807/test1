@@ -1,0 +1,76 @@
+{
+  "item_id": "11020261",
+  "name": "Sequin Swiftcolor Flares",
+  "metadata": {
+    "item_id": "11020261",
+    "name": "Sequin Swiftcolor Flares",
+    "release_date": "2021-09-08",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Club DJ",
+    "game_item_id": "Item_Legs_P_22_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_P_22"
+  },
+  "tags": {
+    "description": "These are sparkly flared pants featuring a vibrant color palette of purple, green, and blue, with a speckled pattern. The pants have a modern, stylish design, suitable for casual or retro-themed occasions.",
+    "description_ko": "이 바지는 반짝이는 플레어 팬츠로, 보라색, 녹색, 파란색의 생생한 색상 팔레트와 얼룩덜룩한 패턴이 특징입니다. 캐주얼 또는 복고풍 테마 행사에 적합한 현대적이고 스타일리시한 디자인을 가지고 있습니다.",
+    "item_type": "pants",
+    "color": "blue",
+    "secondary_colors": [
+      "green",
+      "purple"
+    ],
+    "palette": "bright",
+    "pattern": "other",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "vibrant"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "texture",
+      "reason": "not in texture.values (strict)"
+    },
+    {
+      "action": "proposed",
+      "value": "vibrant",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:16:41.885Z"
+}

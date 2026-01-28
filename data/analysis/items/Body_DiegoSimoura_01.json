@@ -1,0 +1,59 @@
+{
+  "item_id": "11010091",
+  "name": "DiegoSimoura's Shirt",
+  "metadata": {
+    "item_id": "11010091",
+    "name": "DiegoSimoura's Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_DiegoSimoura_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_DiegoSimoura_01"
+  },
+  "tags": {
+    "description": "A purple t-shirt with a graphic print of a scared cartoon carrot on the front. The shirt has a round neck and short sleeves, appearing slightly worn with a matte texture.",
+    "description_ko": "앞면에 겁먹은 만화 당근 그래픽 프린트가 있는 보라색 티셔츠입니다. 둥근 넥과 짧은 소매가 있으며, 약간 낡은 듯한 무광택 질감입니다.",
+    "item_type": "tshirt",
+    "color": "purple",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:34:41.621Z"
+}

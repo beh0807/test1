@@ -1,0 +1,94 @@
+{
+  "item_id": "11080069",
+  "name": "Queen of Hearts Glasses",
+  "metadata": {
+    "item_id": "11080069",
+    "name": "Queen of Hearts Glasses",
+    "release_date": "2022-01-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Valentine",
+    "game_item_id": "Item_Eyes_Summer21A_02_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Summer21A_02"
+  },
+  "tags": {
+    "description": "Red heart-shaped sunglasses with black lenses and a small golden heart charm. The glasses have a glossy finish and a retro vibe.",
+    "description_ko": "검은색 렌즈와 작은 금색 하트 장식이 달린 빨간색 하트 모양 선글라스입니다. 광택이 있는 마감과 복고풍 분위기를 가지고 있습니다.",
+    "item_type": "sunglasses",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful",
+      "trendy",
+      "fun"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "removed",
+      "value": "null",
+      "from": "accessory",
+      "reason": "empty/none value"
+    },
+    {
+      "action": "removed",
+      "value": "null",
+      "from": "feature",
+      "reason": "empty/none value"
+    },
+    {
+      "action": "discarded",
+      "value": "plastic",
+      "from": "material",
+      "reason": "not in material.values (strict)"
+    },
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "trendy",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "fun",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:03:48.288Z"
+}

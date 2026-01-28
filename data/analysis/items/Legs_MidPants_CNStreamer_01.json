@@ -1,0 +1,68 @@
+{
+  "item_id": "11020070",
+  "name": "XDD’s Tracksuit Pants",
+  "metadata": {
+    "item_id": "11020070",
+    "name": "XDD’s Tracksuit Pants",
+    "release_date": "2019-02-27",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "CN Streamer League 2019",
+    "game_item_id": "Item_Legs_MidPants_CNStreamer_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_MidPants_CNStreamer_01"
+  },
+  "tags": {
+    "description": "These are gray cropped trackpants with a muted color palette, featuring a pattern of overlapping circles and lines. The pants have a blue stripe down the side and appear to be made of a soft fabric, giving them a casual and comfortable style.",
+    "description_ko": "이것은 회색 크롭 트랙팬츠로, 차분한 색조로 겹치는 원과 선 패턴이 특징입니다. 바지 옆면에는 파란색 줄무늬가 있으며 부드러운 천으로 만들어져 캐주얼하고 편안한 스타일을 연출합니다.",
+    "item_type": "trackpants",
+    "color": "gray",
+    "secondary_colors": [
+      "blue"
+    ],
+    "palette": "muted",
+    "pattern": "stripe",
+    "fit": "cropped",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:05:20.750Z"
+}

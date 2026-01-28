@@ -1,0 +1,51 @@
+{
+  "item_id": "11020235",
+  "name": "Grandma's Pajama Shorts",
+  "metadata": {
+    "item_id": "11020235",
+    "name": "Grandma's Pajama Shorts",
+    "release_date": "2021-04-28",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pajama",
+    "game_item_id": "Item_Legs_Camisole_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Camisole_01"
+  },
+  "tags": {
+    "description": "These are a pair of beige shorts with lace trim. The shorts have a gathered waist and leg openings, giving them a slightly puffed shape and a vintage look.",
+    "description_ko": "레이스 트림이 있는 베이지색 반바지입니다. 허리와 다리 부분이 셔링으로 처리되어 약간 부풀어 오른 모양과 빈티지한 느낌을 줍니다.",
+    "item_type": "shorts",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:15:10.248Z"
+}

@@ -1,0 +1,66 @@
+{
+  "item_id": "11030413",
+  "name": "Blooming Blue Sandals",
+  "metadata": {
+    "item_id": "11030413",
+    "name": "Blooming Blue Sandals",
+    "release_date": "2024-07-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2407 Oriental Beachwear : Store",
+    "game_item_id": "Item_Feet_Summer20_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Summer20_03"
+  },
+  "tags": {
+    "description": "This is a pair of blue and white patterned flip-flops, each adorned with a white bow. The sandals have a casual and stylish look, suitable for relaxed or summer outfits.",
+    "description_ko": "흰색 리본으로 장식된 파란색과 흰색 패턴의 플립플랍 한 켤레입니다. 이 샌들은 캐주얼하고 스타일리시한 외관을 가지고 있어 편안하거나 여름 복장에 적합합니다.",
+    "item_type": "sandals",
+    "color": "blue",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "bow"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "bow",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:56:18.662Z"
+}

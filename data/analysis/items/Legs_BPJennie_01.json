@@ -1,0 +1,72 @@
+{
+  "item_id": "11020255",
+  "name": "JENNIE's BLACKPINK Shorts",
+  "metadata": {
+    "item_id": "11020255",
+    "name": "JENNIE's BLACKPINK Shorts",
+    "release_date": "2021-08-04",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "BLACKPINK",
+    "game_item_id": "Item_Legs_BPJennie_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BPJennie_01"
+  },
+  "tags": {
+    "description": "These are white shorts with a studded belt. The belt features rows of square and triangular studs, adding a punk or edgy aesthetic to the garment.",
+    "description_ko": "스터드 벨트가 달린 흰색 반바지입니다. 벨트는 사각형과 삼각형 스터드 장식이 특징이며, 의상에 펑크 또는 엣지있는 미학을 더합니다.",
+    "item_type": "shorts",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "rebellious"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "rebellious",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:16:20.404Z"
+}

@@ -1,0 +1,64 @@
+{
+  "item_id": "11010603",
+  "name": "Ali the Fox Peach Top",
+  "metadata": {
+    "item_id": "11010603",
+    "name": "Ali the Fox Peach Top",
+    "release_date": "2024-08-07",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration AliTheFox",
+    "game_item_id": "Item_Body_AliPeach_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_AliPeach_01"
+  },
+  "tags": {
+    "description": "This is a yellow cropped sleeveless top with a white collar. It features a light yellow check pattern, a button on the chest, and a pink logo with the text \"Peach\" and a cake graphic.",
+    "description_ko": "이것은 흰색 칼라가 달린 노란색 크롭 민소매 탑입니다. 밝은 노란색 체크 패턴, 가슴에 단추, \"Peach\"라는 텍스트와 케이크 그래픽이 있는 분홍색 로고가 특징입니다.",
+    "item_type": "blouse",
+    "color": "yellow",
+    "secondary_colors": [
+      "pink",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "logo",
+    "fit": "cropped",
+    "neckline": "collar",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:57:53.219Z"
+}

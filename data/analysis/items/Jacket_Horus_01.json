@@ -1,0 +1,65 @@
+{
+  "item_id": "11050320",
+  "name": "Pharaoh's Guardian Jacket",
+  "metadata": {
+    "item_id": "11050320",
+    "name": "Pharaoh's Guardian Jacket",
+    "release_date": "2024-05-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2405 Egypt : Store",
+    "game_item_id": "Item_Jacket_Horus_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Horus_01"
+  },
+  "tags": {
+    "description": "This is a black leather coat with gold trim and an ornate gold and blue wing design on the chest. It features decorative straps, buckles, and gemstone accents, giving it a stylish and somewhat armored appearance.",
+    "description_ko": "가슴에 화려한 금색과 파란색 날개 디자인이 있는 금색 트림의 검은색 가죽 코트입니다. 장식 스트랩, 버클, 보석 액센트가 특징이며 세련되고 약간 갑옷 같은 외관을 제공합니다.",
+    "item_type": "coat",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:32:26.270Z"
+}

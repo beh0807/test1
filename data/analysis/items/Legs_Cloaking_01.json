@@ -1,0 +1,60 @@
+{
+  "item_id": "11020531",
+  "name": "Obscura's Shorts",
+  "metadata": {
+    "item_id": "11020531",
+    "name": "Obscura's Shorts",
+    "release_date": "2026-02-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2602 Spring Fest : Workshop",
+    "game_item_id": "Item_Legs_Cloaking_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Cloaking_01"
+  },
+  "tags": {
+    "description": "These are black fitted shorts with a subtle ridged texture and a decorative button detail on the waistband. They appear to be in new condition and have a semi-formal style.",
+    "description_ko": "미묘한 능선 질감과 허리 밴드에 장식적인 단추 디테일이 있는 검은색 피트되는 반바지입니다. 새 제품이며 세미 포멀 스타일인 것 같습니다.",
+    "item_type": "shorts",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:32:07.562Z"
+}

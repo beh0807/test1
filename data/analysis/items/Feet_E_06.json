@@ -1,0 +1,59 @@
+{
+  "item_id": "11030057",
+  "name": "Madsy BG1 Defenders",
+  "metadata": {
+    "item_id": "11030057",
+    "name": "Madsy BG1 Defenders",
+    "release_date": "2019-06-26",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Oliver Jones Edition",
+    "game_item_id": "Item_Feet_E_06_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_E_06"
+  },
+  "tags": {
+    "description": "The image showcases a pair of high-top sneakers with a camouflage pattern in orange, gray, and white. The shoes feature navy blue accents, tan padding around the ankle, and matching navy laces, giving them a rugged yet stylish appearance.",
+    "description_ko": "이미지는 오렌지색, 회색 및 흰색 위장 패턴이 있는 하이탑 스니커즈 한 켤레를 보여줍니다. 신발은 네이비 블루 액센트, 발목 주위의 황갈색 패딩, 어울리는 네이비색 끈이 특징이며, 견고하면서도 스타일리시한 외관을 제공합니다.",
+    "item_type": "sneakers",
+    "color": "blue",
+    "secondary_colors": [
+      "gray",
+      "orange",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "camouflage",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:35:30.504Z"
+}

@@ -1,0 +1,51 @@
+{
+  "item_id": "31070013",
+  "name": "Esports Cat Face Mask",
+  "metadata": {
+    "item_id": "31070013",
+    "name": "Esports Cat Face Mask",
+    "release_date": "2019-01-30",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Mask_F_04_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_F_04"
+  },
+  "tags": {
+    "description": "A black fabric face mask featuring a white cartoon cat face design. The mask has ear loops for securing it to the face.",
+    "description_ko": "흰색 만화 고양이 얼굴 디자인이 특징인 검은색 천 마스크입니다. 마스크에는 얼굴에 고정하기 위한 귀걸이가 있습니다.",
+    "item_type": "mask",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:13:49.291Z"
+}

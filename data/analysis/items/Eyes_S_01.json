@@ -1,0 +1,51 @@
+{
+  "item_id": "11080037",
+  "name": "Mal's Sunglasses",
+  "metadata": {
+    "item_id": "11080037",
+    "name": "Mal's Sunglasses",
+    "release_date": "2020-10-21",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "SurvivorPass #9",
+    "game_item_id": "Item_Eyes_S_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_S_01"
+  },
+  "tags": {
+    "description": "These are black sunglasses with a sporty, wraparound design. The frames are thick and angular, and the lenses are dark and reflective.",
+    "description_ko": "스포티한 랩어라운드 디자인의 검은색 선글라스입니다. 프레임은 두껍고 각이 져 있으며 렌즈는 어둡고 반사됩니다.",
+    "item_type": "sunglasses",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:02:11.167Z"
+}

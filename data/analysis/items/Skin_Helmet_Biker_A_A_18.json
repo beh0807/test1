@@ -1,0 +1,79 @@
+{
+  "item_id": "12031084",
+  "name": "Captain Celestial - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031084",
+    "name": "Captain Celestial - Helmet (Level 1)",
+    "release_date": "2021-07-07",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Retro",
+    "game_item_id": "Item_Skin_Helmet_Biker_A_A_18_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_A_A_18"
+  },
+  "tags": {
+    "description": "This is a futuristic sci-fi helmet with a round shape, featuring a two-tone design with purple and pink panels, a silver arrow graphic, and a pair of antennas. It is also equipped with tinted goggles and gray ear covers with visible details and buttons.",
+    "description_ko": "둥근 모양의 미래적인 공상 과학 헬멧으로, 보라색과 분홍색 패널이 있는 투톤 디자인, 은색 화살표 그래픽, 한 쌍의 안테나가 특징입니다. 또한 색조 고글과 보이는 디테일과 버튼이 있는 회색 귀 덮개가 장착되어 있습니다.",
+    "item_type": "helmet",
+    "color": "purple",
+    "secondary_colors": [
+      "gray",
+      "pink",
+      "silver"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber",
+      "vinyl"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "antenna",
+      "goggles"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "antenna",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "goggles",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:12:11.059Z"
+}

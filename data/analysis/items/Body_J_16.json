@@ -1,0 +1,71 @@
+{
+  "item_id": "31019931",
+  "name": "Hot Pockets Camo Shirt",
+  "metadata": {
+    "item_id": "31019931",
+    "name": "Hot Pockets Camo Shirt",
+    "release_date": "2022-02-16",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "NA-HP",
+    "game_item_id": "Item_Body_J_16_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_J_16"
+  },
+  "tags": {
+    "description": "This is a long-sleeved shirt from PUBG, featuring a red and beige camouflage pattern. It has a red collar with a buttoned closure, and the 'HOT POCKETS' logo is visible on the right sleeve.",
+    "description_ko": "이것은 PUBG의 긴팔 셔츠로, 빨간색과 베이지색의 카모플라주 패턴이 특징입니다. 빨간색 칼라에는 버튼으로 잠그는 방식이며 오른쪽 소매에는 'HOT POCKETS' 로고가 보입니다.",
+    "item_type": "shirt",
+    "color": "red",
+    "secondary_colors": [
+      "beige",
+      "yellow"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:48:40.268Z"
+}

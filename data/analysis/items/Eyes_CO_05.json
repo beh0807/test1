@@ -1,0 +1,60 @@
+{
+  "item_id": "11080092",
+  "name": "Dressed to Kill Glasses",
+  "metadata": {
+    "item_id": "11080092",
+    "name": "Dressed to Kill Glasses",
+    "release_date": "2023-12-06",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Rondo",
+    "game_item_id": "Item_Eyes_CO_05_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_CO_05"
+  },
+  "tags": {
+    "description": "Round framed sunglasses with amber lenses, a thin gold frame, and black accents on the earpieces. These glasses have a vintage style.",
+    "description_ko": "호박색 렌즈, 얇은 금색 프레임, 다리 부분에 검은색 액센트가 있는 둥근 프레임 선글라스입니다. 빈티지 스타일의 안경입니다.",
+    "item_type": "sunglasses",
+    "color": "gold",
+    "secondary_colors": [
+      "black",
+      "orange"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": null,
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:05:00.174Z"
+}

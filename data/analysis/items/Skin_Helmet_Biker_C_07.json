@@ -1,0 +1,59 @@
+{
+  "item_id": "32031013",
+  "name": "\"Orbital Vanguard \"\"Cadet Pink\"\" - Helmet (Level 1)\"",
+  "metadata": {
+    "item_id": "32031013",
+    "name": "\"Orbital Vanguard \"\"Cadet Pink\"\" - Helmet (Level 1)\"",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Co-Makerting",
+    "game_item_id": "Item_Skin_Helmet_Biker_C_07_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_C_07"
+  },
+  "tags": {
+    "description": "This is a full-face motorcycle helmet with a futuristic design. It features a pink and gray color scheme with a dark tinted visor, giving it a sleek and modern appearance.",
+    "description_ko": "미래적인 디자인의 풀페이스 오토바이 헬멧입니다. 핑크와 회색의 색상 조합과 어두운 색조의 바이저가 특징이며, 세련되고 현대적인 외관을 보여줍니다.",
+    "item_type": "motorcycle-helmet",
+    "color": "pink",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "silver"
+    ],
+    "palette": "vivid",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:16:54.882Z"
+}

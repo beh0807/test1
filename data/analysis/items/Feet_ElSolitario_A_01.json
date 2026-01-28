@@ -1,0 +1,59 @@
+{
+  "item_id": "11030201",
+  "name": "El Solitario Biker Boots (Tan)",
+  "metadata": {
+    "item_id": "11030201",
+    "name": "El Solitario Biker Boots (Tan)",
+    "release_date": "2021-06-02",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "ElSolitario",
+    "game_item_id": "Item_Feet_ElSolitario_A_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_ElSolitario_A_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of knee-high combat boots with a black leather base and tan leather accents on the upper shaft. They feature metal armor plates with an embossed pattern on the front and buckle straps on the sides.",
+    "description_ko": "이미지에는 검은색 가죽 베이스와 윗부분에 황갈색 가죽 액센트가 있는 무릎 높이 전투화 한 켤레가 보입니다. 앞면에 엠보싱 패턴이 있는 금속 갑옷판과 측면에 버클 스트랩이 특징입니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "brown",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "buckle",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:43:44.130Z"
+}

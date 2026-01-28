@@ -1,0 +1,66 @@
+{
+  "item_id": "11050392",
+  "name": "Casual Rancher Jacket",
+  "metadata": {
+    "item_id": "11050392",
+    "name": "Casual Rancher Jacket",
+    "release_date": "2026-01-07",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2601 Off Range : SurvivorPass",
+    "game_item_id": "Item_Jacket_Flannel_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Flannel_01"
+  },
+  "tags": {
+    "description": "This is a worn and distressed blue plaid flannel shirt. It features long sleeves, a button-up front, a chest pocket, and a tattered hem, suggesting a rugged and casual style.",
+    "description_ko": "낡고 해진 느낌의 파란색 체크무늬 플란넬 셔츠입니다. 긴 소매, 버튼 업 스타일, 가슴 포켓, 찢어진 듯한 밑단이 특징이며, 거친 느낌의 캐주얼 스타일을 연출합니다.",
+    "item_type": "coat",
+    "color": "blue",
+    "secondary_colors": [
+      "beige",
+      "gray"
+    ],
+    "palette": "muted",
+    "pattern": "check",
+    "fit": "oversized",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "distressed",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:36:11.627Z"
+}

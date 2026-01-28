@@ -1,0 +1,50 @@
+{
+  "item_id": "11020395",
+  "name": "Hollowed Witch Skirt",
+  "metadata": {
+    "item_id": "11020395",
+    "name": "Hollowed Witch Skirt",
+    "release_date": "2023-10-11",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2310 Halloween",
+    "game_item_id": "Item_Legs_WitchSkull_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_WitchSkull_01"
+  },
+  "tags": {
+    "description": "This is a short, draped black skirt with a gathered design, creating a slightly asymmetrical hem. It appears to be made of a matte fabric with a soft texture.",
+    "description_ko": "짧고 드레이프가 잡힌 검정색 스커트로, 주름 디자인이 특징이며 약간 비대칭적인 밑단을 형성합니다. 부드러운 질감의 매트한 소재로 만들어진 것으로 보입니다.",
+    "item_type": "skirt",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:24:22.614Z"
+}

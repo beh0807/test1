@@ -1,0 +1,60 @@
+{
+  "item_id": "11020155",
+  "name": "Naval Officer Skirt",
+  "metadata": {
+    "item_id": "11020155",
+    "name": "Naval Officer Skirt",
+    "release_date": "2020-05-20",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "NAVAL OFFICER ATTIRE SET",
+    "game_item_id": "Item_Legs_Marine_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Marine_02"
+  },
+  "tags": {
+    "description": "This is a short, white denim skirt with a distressed appearance. It has a simple design and a slightly worn texture, suitable for casual wear.",
+    "description_ko": "심플한 디자인과 약간 낡은 질감의 짧은 흰색 데님 스커트입니다. 캐주얼한 의상에 적합합니다.",
+    "item_type": "skirt",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "distressed"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:10:31.828Z"
+}

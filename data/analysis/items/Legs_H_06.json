@@ -1,0 +1,61 @@
+{
+  "item_id": "31020094",
+  "name": "Year of the Dragon Camo Pants",
+  "metadata": {
+    "item_id": "31020094",
+    "name": "Year of the Dragon Camo Pants",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : OES",
+    "game_item_id": "Item_Legs_H_06_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_H_06"
+  },
+  "tags": {
+    "description": "These are red camouflage cargo pants with a unique graphic design of a dragon's head on both legs. The pants have multiple pockets, a belt, and rolled-up cuffs, giving them a rugged appearance.",
+    "description_ko": "이것은 다리 부분에 독특한 용 머리 그래픽 디자인이 있는 빨간색 위장 카고 바지입니다. 이 바지에는 여러 개의 주머니, 벨트, 롤업 커프가 있어 거친 느낌을 줍니다.",
+    "item_type": "cargo-pants",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "camouflage",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle",
+      "pocket",
+      "print",
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:55:13.725Z"
+}

@@ -1,0 +1,63 @@
+{
+  "item_id": "11040146",
+  "name": "Flirty Flower Bracelet",
+  "metadata": {
+    "item_id": "11040146",
+    "name": "Flirty Flower Bracelet",
+    "release_date": "2024-07-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2407 Oriental Beachwear : Store",
+    "game_item_id": "Item_Hands_24SummerOne_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_24SummerOne_01"
+  },
+  "tags": {
+    "description": "A delicate bracelet featuring red beads and flower-shaped embellishments is displayed on a gray mannequin hand. The hand is adorned with red nail polish.",
+    "description_ko": "붉은색 비즈와 꽃 모양 장식이 특징인 섬세한 팔찌가 회색 마네킹 손에 착용되어 있습니다. 손에는 붉은색 매니큐어가 칠해져 있습니다.",
+    "item_type": "wristband",
+    "color": "red",
+    "secondary_colors": [
+      "beige",
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:11:39.159Z"
+}

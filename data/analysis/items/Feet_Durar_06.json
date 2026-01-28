@@ -1,0 +1,51 @@
+{
+  "item_id": "11030218",
+  "name": "Gulfwatch Lifeguard Flip-flops",
+  "metadata": {
+    "item_id": "11030218",
+    "name": "Gulfwatch Lifeguard Flip-flops",
+    "release_date": "2021-07-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer",
+    "game_item_id": "Item_Feet_Durar_06_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Durar_06"
+  },
+  "tags": {
+    "description": "A pair of worn red sandals with a white circle logo, one featuring an 'H' and the other appearing to have another initial, exhibit a distressed and weathered appearance, suggesting usage in harsh conditions.",
+    "description_ko": "흰색 원형 로고가 있는 낡은 빨간색 샌들 한 켤레로, 하나는 'H'가 있고 다른 하나는 다른 이니셜이 있는 것으로 보이며, 열악한 조건에서 사용되었음을 암시하는 고통스럽고 풍화된 모습을 보여줍니다.",
+    "item_type": "sandals",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:44:43.641Z"
+}

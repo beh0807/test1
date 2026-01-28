@@ -1,0 +1,80 @@
+{
+  "item_id": "11020249",
+  "name": "Tie Dye Beach Shorts",
+  "metadata": {
+    "item_id": "11020249",
+    "name": "Tie Dye Beach Shorts",
+    "release_date": "2021-07-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer",
+    "game_item_id": "Item_Legs_BR05_10_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR05_10"
+  },
+  "tags": {
+    "description": "The tie-dye shorts feature horizontal stripes in a vibrant mix of red, purple, blue, green, and yellow. These casual shorts have an elastic waistband, giving off a retro vibe.",
+    "description_ko": "이 홀치기 염색 반바지는 빨간색, 보라색, 파란색, 초록색, 노란색이 생생하게 혼합된 가로 줄무늬가 특징입니다. 캐주얼한 이 반바지는 허리 밴드가 고무줄로 되어 있어 복고풍 분위기를 풍깁니다.",
+    "item_type": "shorts",
+    "color": "purple",
+    "secondary_colors": [
+      "blue",
+      "green",
+      "red",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "elastic waistband"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "elastic waistband",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:15:58.665Z"
+}

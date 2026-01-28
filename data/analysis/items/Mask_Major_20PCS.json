@@ -1,0 +1,59 @@
+{
+  "item_id": "11070062",
+  "name": "PCS1 Mask",
+  "metadata": {
+    "item_id": "11070062",
+    "name": "PCS1 Mask",
+    "release_date": "2020-06-17",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "PCS 2020",
+    "game_item_id": "Item_Mask_Major_20PCS_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Major_20PCS"
+  },
+  "tags": {
+    "description": "The image showcases a PUBG Continental Series 20 gas mask, featuring a white and gray geometric pattern on the face. It has dark goggles with gray frames and a filter canister with the PUBG Continental logo. The mask has an overall rugged and survivalist appearance.",
+    "description_ko": "이미지는 PUBG Continental Series 20 가스 마스크를 보여주며, 얼굴 부분에 흰색과 회색의 기하학적 패턴이 특징입니다. 회색 프레임이 있는 어두운 고글과 PUBG Continental 로고가 있는 필터 캐니스터가 있습니다. 마스크는 전반적으로 튼튼하고 생존주의적인 외관을 가지고 있습니다.",
+    "item_type": "gasmask",
+    "color": "white",
+    "secondary_colors": [
+      "blue",
+      "gold",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:53:17.219Z"
+}

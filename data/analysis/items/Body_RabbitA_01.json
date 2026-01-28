@@ -1,0 +1,59 @@
+{
+  "item_id": "11010268",
+  "name": "Floptop Tank",
+  "metadata": {
+    "item_id": "11010268",
+    "name": "Floptop Tank",
+    "release_date": "2020-09-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Lunar 2020",
+    "game_item_id": "Item_Body_RabbitA_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_RabbitA_01"
+  },
+  "tags": {
+    "description": "A gray tank top with a low neckline and thick straps. It features a row of pouches at the bottom and a necklace with a small pendant.",
+    "description_ko": "로우 네크라인과 두꺼운 스트랩이 있는 회색 탱크 탑입니다. 하단에는 파우치 줄이 있고 작은 펜던트가 달린 목걸이가 특징입니다.",
+    "item_type": "tanktop",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [
+      "necklace"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:44:38.116Z"
+}

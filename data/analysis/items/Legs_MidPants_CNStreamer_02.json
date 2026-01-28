@@ -1,0 +1,51 @@
+{
+  "item_id": "11020071",
+  "name": "XingHun’s Tracksuit Pants",
+  "metadata": {
+    "item_id": "11020071",
+    "name": "XingHun’s Tracksuit Pants",
+    "release_date": "2019-02-27",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "CN Streamer League 2019",
+    "game_item_id": "Item_Legs_MidPants_CNStreamer_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_MidPants_CNStreamer_02"
+  },
+  "tags": {
+    "description": "These are cropped pants featuring a blue galaxy print. The pants have an elastic waistband and a graphic symbol on the right thigh. They appear to be made of a soft fabric, giving them a comfortable and stylish look.",
+    "description_ko": "푸른 은하수 프린트가 특징인 크롭트 팬츠입니다. 허리 밴드는 탄력성이 있으며 오른쪽 허벅지에는 그래픽 심볼이 있습니다. 부드러운 소재로 만들어져 편안하고 스타일리시해 보입니다.",
+    "item_type": "pants",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:05:24.447Z"
+}

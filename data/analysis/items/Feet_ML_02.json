@@ -1,0 +1,57 @@
+{
+  "item_id": "11030419",
+  "name": "Rainbow Rover Shoes",
+  "metadata": {
+    "item_id": "11030419",
+    "name": "Rainbow Rover Shoes",
+    "release_date": "2024-08-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2408 PupsPlushBag: Store",
+    "game_item_id": "Item_Feet_ML_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_ML_02"
+  },
+  "tags": {
+    "description": "The image features a pair of high-top sneakers with a vibrant, multicolored design. One sneaker showcases a dog graphic with sunglasses, while the other boasts an abstract pattern. They feature a black toe cap and a two-tone sole.",
+    "description_ko": "이미지는 생생한 멀티 컬러 디자인이 돋보이는 하이탑 스니커즈 한 켤레를 보여줍니다. 한 스니커즈는 선글라스를 낀 강아지 그래픽을, 다른 하나는 추상적인 패턴을 자랑합니다. 블랙 토 캡과 투톤 솔이 특징입니다.",
+    "item_type": "sneakers",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "purple",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": null,
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:56:39.008Z"
+}

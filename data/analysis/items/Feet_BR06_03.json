@@ -1,0 +1,56 @@
+{
+  "item_id": "11030196",
+  "name": "Hiker's Shoes",
+  "metadata": {
+    "item_id": "11030196",
+    "name": "Hiker's Shoes",
+    "release_date": "2021-04-28",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Discovery",
+    "game_item_id": "Item_Feet_BR06_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BR06_03"
+  },
+  "tags": {
+    "description": "A pair of gray ankle boots with knit sock liners and lace-up closures. The boots feature a chunky rubber sole and a rugged, worn appearance, suggesting durability and a utilitarian style.",
+    "description_ko": "니트 양말 안감과 끈으로 묶는 회색 앵클 부츠 한 켤레입니다. 이 부츠는 두툼한 고무 밑창과 튼튼하고 낡은 외관이 특징이며 내구성과 실용적인 스타일을 암시합니다.",
+    "item_type": "boots",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit",
+      "rubber",
+      "suede"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:43:25.697Z"
+}

@@ -1,0 +1,50 @@
+{
+  "item_id": "11020398",
+  "name": "Cursed Werewolf Sweat Shorts",
+  "metadata": {
+    "item_id": "11020398",
+    "name": "Cursed Werewolf Sweat Shorts",
+    "release_date": "2023-10-11",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2310 Halloween",
+    "game_item_id": "Item_Legs_SHM_04_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_SHM_04"
+  },
+  "tags": {
+    "description": "These are a pair of brown sports shorts with a dirty, worn texture, suggesting they have been used outdoors or in rugged conditions. The shorts have a simple design with an elastic waistband.",
+    "description_ko": "갈색 스포츠 반바지로, 더럽고 닳은 질감으로 보아 야외나 험한 환경에서 사용되었을 가능성이 있습니다. 이 반바지는 단순한 디자인에 탄성 허리 밴드가 있습니다.",
+    "item_type": "shorts",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "dirty",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "rugged"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:24:33.233Z"
+}

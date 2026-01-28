@@ -1,0 +1,57 @@
+{
+  "item_id": "11030519",
+  "name": "Polar Expedition Boots",
+  "metadata": {
+    "item_id": "11030519",
+    "name": "Polar Expedition Boots",
+    "release_date": "2025-12-03",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2512 Erangel Subzero : SurvivorPass",
+    "game_item_id": "Item_Feet_T_09_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_T_09"
+  },
+  "tags": {
+    "description": "These are a pair of gray combat boots with black toe caps and soles. They feature a lace-up design with metal eyelets and a side zipper for easy wear.",
+    "description_ko": "검은색 토 캡과 밑창이 있는 회색 전투화 한 켤레입니다. 금속 아일릿이 있는 끈 디자인과 쉽게 착용할 수 있는 측면 지퍼가 특징입니다.",
+    "item_type": "boots",
+    "color": "gray",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:02:27.433Z"
+}

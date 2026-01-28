@@ -1,0 +1,58 @@
+{
+  "item_id": "11080018",
+  "name": "Smart Glasses (Brown)",
+  "metadata": {
+    "item_id": "11080018",
+    "name": "Smart Glasses (Brown)",
+    "release_date": "2019-07-24",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #4",
+    "game_item_id": "Item_Eyes_G_03_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_G_03"
+  },
+  "tags": {
+    "description": "These are a pair of round, brown-rimmed glasses. The lenses are clear and reflect a bit of light. They appear to be a retro style.",
+    "description_ko": "둥근 갈색 테 안경입니다. 렌즈는 투명하고 약간의 빛을 반사합니다. 복고풍 스타일로 보입니다.",
+    "item_type": "glasses",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:01:11.062Z"
+}

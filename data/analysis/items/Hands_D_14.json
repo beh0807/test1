@@ -1,0 +1,55 @@
+{
+  "item_id": "11040200",
+  "name": "Brazen Bandit Gloves",
+  "metadata": {
+    "item_id": "11040200",
+    "name": "Brazen Bandit Gloves",
+    "release_date": "2025-11-05",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2511 Robber : Store",
+    "game_item_id": "Item_Hands_D_14_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_D_14"
+  },
+  "tags": {
+    "description": "These are fingerless gloves that are primarily black with a bright pink painted X design on the front. They appear rugged and stylish, suitable for combat or street style.",
+    "description_ko": "이것은 주로 검은색이며 앞면에 밝은 분홍색으로 X자 모양이 그려진 핑거리스 장갑입니다. 튼튼하고 스타일리시하며 전투 또는 스트리트 스타일에 적합해 보입니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "pink"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:14:45.204Z"
+}

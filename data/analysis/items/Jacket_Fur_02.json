@@ -1,0 +1,50 @@
+{
+  "item_id": "11050040",
+  "name": "Heavy Fur Coat (Black)",
+  "metadata": {
+    "item_id": "11050040",
+    "name": "Heavy Fur Coat (Black)",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Jacket_Fur_02_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Fur_02"
+  },
+  "tags": {
+    "description": "This is a black fur coat. It has a wide lapel and an oversized fit.",
+    "description_ko": "검정색 털 코트입니다. 넓은 라펠과 오버사이즈 핏을 가지고 있습니다.",
+    "item_type": "coat",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "oversized",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:17:27.783Z"
+}

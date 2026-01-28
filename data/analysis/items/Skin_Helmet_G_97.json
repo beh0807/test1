@@ -1,0 +1,58 @@
+{
+  "item_id": "12031244",
+  "name": "PNC 2025 017 - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031244",
+    "name": "PNC 2025 017 - Helmet (Level 3)",
+    "release_date": "2025-07-09",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2507 PNC : Pick'em",
+    "game_item_id": "Item_Skin_Helmet_G_97_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_97"
+  },
+  "tags": {
+    "description": "This is a white level 3 combat helmet from PUBG, with a red visor and accents. It features \"PNC 2025\" printed on the front visor and has a functional, military-inspired design.",
+    "description_ko": "이것은 PUBG의 흰색 3레벨 전투 헬멧으로, 빨간색 바이저와 액센트가 특징입니다. 전면 바이저에 \"PNC 2025\"가 인쇄되어 있으며 기능적인 군사 스타일 디자인을 갖추고 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "white",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:21:33.505Z"
+}

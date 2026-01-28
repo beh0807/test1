@@ -1,0 +1,71 @@
+{
+  "item_id": "12031053",
+  "name": "Starred Antler - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031053",
+    "name": "Starred Antler - Helmet (Level 3)",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Christmas",
+    "game_item_id": "Item_Skin_Helmet_G_A_13_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_A_13"
+  },
+  "tags": {
+    "description": "This is a Level 3 helmet from PUBG, designed for the holiday season. The helmet is predominantly brown with red stitching and reindeer antlers, accented with gold patches on the antlers, creating a festive, battle-ready appearance.",
+    "description_ko": "이것은 홀리데이 시즌을 위해 디자인된 PUBG의 레벨 3 헬멧입니다. 헬멧은 주로 갈색이며 빨간색 스티칭과 순록 뿔이 특징이며, 뿔에는 금색 패치가 강조되어 축제 분위기를 연출하면서 전투 준비가 완료된 모습입니다.",
+    "item_type": "helmet",
+    "color": "brown",
+    "secondary_colors": [
+      "gold",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "buckle",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "festive"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "festive",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:10:21.798Z"
+}

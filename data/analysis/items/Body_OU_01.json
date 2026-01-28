@@ -1,0 +1,55 @@
+{
+  "item_id": "11010035",
+  "name": "Military Shirt (Gray)",
+  "metadata": {
+    "item_id": "11010035",
+    "name": "Military Shirt (Gray)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "BOX6(MILITIA CRATE)",
+    "game_item_id": "Item_Body_OU_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_OU_01"
+  },
+  "tags": {
+    "description": "A grey shirt with a visible texture and a tie is an example of a classic style. The shirt is slightly creased, giving it a casual yet put-together appearance.",
+    "description_ko": "회색 셔츠에 눈에 띄는 질감과 타이가 있는 클래식 스타일의 예입니다. 셔츠는 약간 주름져 있어 캐주얼하면서도 잘 갖춰진 느낌을 줍니다.",
+    "item_type": "shirt",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:31:11.823Z"
+}

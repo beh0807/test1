@@ -1,0 +1,63 @@
+{
+  "item_id": "11040022",
+  "name": "Scarecrow Gloves",
+  "metadata": {
+    "item_id": "11040022",
+    "name": "Scarecrow Gloves",
+    "release_date": "2019-09-25",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2019",
+    "game_item_id": "Item_Hands_Scarecrow_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Scarecrow_01"
+  },
+  "tags": {
+    "description": "The image showcases a pair of gray fabric gloves. They feature rope detailing around the wrist area, adding a touch of ruggedness to the gloves.",
+    "description_ko": "이미지는 회색 직물 장갑 한 켤레를 보여줍니다. 손목 부분에 밧줄 디테일이 있어 장갑에 견고함을 더합니다.",
+    "item_type": "gloves",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "rope"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "rope",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:04:24.515Z"
+}

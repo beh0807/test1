@@ -1,0 +1,72 @@
+{
+  "item_id": "11060086",
+  "name": "Holiday Hat",
+  "metadata": {
+    "item_id": "11060086",
+    "name": "Holiday Hat",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Christmas",
+    "game_item_id": "Item_Head_Noel_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Noel_01"
+  },
+  "tags": {
+    "description": "A classic Santa hat with a plush white fur trim and pom-pom, and a deep red velvet-like upper portion. The hat is slightly angled, showcasing its soft, folded shape.",
+    "description_ko": "플러시 흰색 털 트리밍과 퐁퐁이가 달린 클래식한 산타 모자로, 윗부분은 짙은 빨간색 벨벳과 같습니다. 모자는 부드러운 접힌 모양을 보여주며 약간 기울어져 있습니다.",
+    "item_type": "hat",
+    "color": "red",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "fur"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "festive",
+      "cheerful"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "festive",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "cheerful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:40:58.762Z"
+}

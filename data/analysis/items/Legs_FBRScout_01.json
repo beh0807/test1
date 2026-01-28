@@ -1,0 +1,57 @@
+{
+  "item_id": "11020136",
+  "name": "Chip Can Quiver Pants (Original)",
+  "metadata": {
+    "item_id": "11020136",
+    "name": "Chip Can Quiver Pants (Original)",
+    "release_date": "2020-03-18",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "FBR - Ranger",
+    "game_item_id": "Item_Legs_FBRScout_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_FBRScout_01"
+  },
+  "tags": {
+    "description": "These are grey cargo pants with brown straps around the lower legs and a matching belt. They have a rugged, survival-themed appearance.",
+    "description_ko": "이것은 회색 카고 바지로, 다리 아랫부분에 갈색 스트랩이 있고 어울리는 벨트가 있습니다. 험악한 생존 테마의 외관을 가지고 있습니다.",
+    "item_type": "cargo-pants",
+    "color": "gray",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:09:23.681Z"
+}

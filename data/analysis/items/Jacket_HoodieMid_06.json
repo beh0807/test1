@@ -1,0 +1,57 @@
+{
+  "item_id": "11050200",
+  "name": "RASH BeiXi's Hoodie",
+  "metadata": {
+    "item_id": "11050200",
+    "name": "RASH BeiXi's Hoodie",
+    "release_date": "2022-04-13",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "CN Streamer",
+    "game_item_id": "Item_Jacket_HoodieMid_06_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_HoodieMid_06"
+  },
+  "tags": {
+    "description": "This beige hoodie features a cartoon character print on the front with a mask-like design covering the lower face area. The sleeves have reddish-brown claw mark graphics, and the hood also has a simple cartoon design on the upper left side.",
+    "description_ko": "이 베이지색 후드티는 앞면에 만화 캐릭터 프린트가 있으며, 마스크 디자인이 얼굴 하단 영역을 덮고 있습니다. 소매에는 적갈색 발톱 자국 그래픽이 있으며, 후드 왼쪽 상단에도 간단한 만화 디자인이 있습니다.",
+    "item_type": "jacket",
+    "color": "beige",
+    "secondary_colors": [
+      "brown",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood",
+      "pocket",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:26:31.945Z"
+}

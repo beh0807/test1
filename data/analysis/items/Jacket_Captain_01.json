@@ -1,0 +1,69 @@
+{
+  "item_id": "11050084",
+  "name": "Pirate Captain Jacket",
+  "metadata": {
+    "item_id": "11050084",
+    "name": "Pirate Captain Jacket",
+    "release_date": "2019-09-25",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2019",
+    "game_item_id": "Item_Jacket_Captain_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Captain_01"
+  },
+  "tags": {
+    "description": "This is a dark brown pirate coat with a long, open-front design. It features decorative gold buttons and trim along the front and cuffs, giving it a vintage and somewhat formal appearance.",
+    "description_ko": "이것은 길고 앞이 트인 디자인의 짙은 갈색 해적 코트입니다. 앞면과 커프스에 장식적인 금색 단추와 트림이 있어 빈티지하면서도 다소 격식 있는 외관을 제공합니다.",
+    "item_type": "coat",
+    "color": "brown",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "formal",
+    "era": "vintage",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:20:03.675Z"
+}

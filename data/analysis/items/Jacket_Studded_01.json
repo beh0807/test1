@@ -1,0 +1,57 @@
+{
+  "item_id": "11050391",
+  "name": "Woodland Scout Jacket",
+  "metadata": {
+    "item_id": "11050391",
+    "name": "Woodland Scout Jacket",
+    "release_date": "2026-01-07",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2601 Off Range : SurvivorPass",
+    "game_item_id": "Item_Jacket_Studded_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Studded_01"
+  },
+  "tags": {
+    "description": "This is a denim jacket with camouflage sleeves and silver rivet details. The jacket appears worn and rugged, adding to its distinctive style.",
+    "description_ko": "카모플라주 소매와 은색 리벳 디테일이 있는 데님 재킷입니다. 재킷은 낡고 튼튼해 보이며 독특한 스타일을 더합니다.",
+    "item_type": "jacket",
+    "color": "blue",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "camouflage",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "denim"
+    ],
+    "texture": "rigid",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "pocket",
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:36:07.818Z"
+}

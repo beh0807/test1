@@ -1,0 +1,67 @@
+{
+  "item_id": "11030294",
+  "name": "Hunter's Shoes",
+  "metadata": {
+    "item_id": "11030294",
+    "name": "Hunter's Shoes",
+    "release_date": "2022-07-13",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Deston Pass",
+    "game_item_id": "Item_Feet_Resistance_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Resistance_01"
+  },
+  "tags": {
+    "description": "A pair of worn, red leather heeled shoes with a gold and blue metal accent on the toe. The shoes have a retro style and appear to be slightly dirty and worn.",
+    "description_ko": "발가락에 금색과 파란색 금속 장식이 있는 낡은 빨간색 가죽 힐 신발 한 켤레입니다. 이 신발은 복고풍 스타일이며 약간 더럽고 닳아 보입니다.",
+    "item_type": "shoes",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "vintage",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "semi-formal",
+    "condition": "worn",
+    "feature": [
+      "buckle"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:49:09.957Z"
+}

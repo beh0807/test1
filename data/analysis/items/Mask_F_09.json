@@ -1,0 +1,69 @@
+{
+  "item_id": "11070074",
+  "name": "Hazardous Mask",
+  "metadata": {
+    "item_id": "11070074",
+    "name": "Hazardous Mask",
+    "release_date": "2021-01-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "graffiti",
+    "game_item_id": "Item_Mask_F_09_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_F_09"
+  },
+  "tags": {
+    "description": "This is a black leather facemask with silver spikes covering the front. It has a rigid, punk style and looks like it's made for combat.",
+    "description_ko": "앞면에 은색 스파이크가 덮여 있는 검은색 가죽 마스크입니다. 펑크 스타일이고 전투용으로 제작된 것 같습니다.",
+    "item_type": "mask",
+    "color": "black",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "spike"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "spike",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:53:57.813Z"
+}

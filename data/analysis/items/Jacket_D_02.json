@@ -1,0 +1,54 @@
+{
+  "item_id": "11050008",
+  "name": "Coat (Gray)",
+  "metadata": {
+    "item_id": "11050008",
+    "name": "Coat (Gray)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box2",
+    "game_item_id": "Item_Jacket_D_02_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_D_02"
+  },
+  "tags": {
+    "description": "This is a gray, long coat with a button-up front, featuring a collared neckline. It appears to be made of leather with a matte texture, giving it a worn, rugged style, and has armored shoulder pieces.",
+    "description_ko": "단추로 여미는 스타일의 긴 회색 코트로, 칼라가 있는 네크라인이 특징입니다. 가죽 소재에 무광택 질감으로 제작되어 낡고 튼튼한 스타일을 연출하며, 어깨 부분에는 갑옷 형태의 장식이 있습니다.",
+    "item_type": "coat",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:15:51.400Z"
+}

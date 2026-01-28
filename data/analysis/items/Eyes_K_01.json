@@ -1,0 +1,62 @@
+{
+  "item_id": "11080010",
+  "name": "Vintage Aviator Goggles",
+  "metadata": {
+    "item_id": "11080010",
+    "name": "Vintage Aviator Goggles",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "AVIATOR CRATE",
+    "game_item_id": "Item_Eyes_K_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_K_01"
+  },
+  "tags": {
+    "description": "The item is a pair of worn-out, round-framed sunglasses with dark lenses. The frames have a rough, aged metal appearance, giving them a retro and rugged look.",
+    "description_ko": "낡고 닳은 둥근 프레임에 어두운 렌즈가 달린 선글라스입니다. 프레임은 거칠고 오래된 금속 외관을 가지고 있어 복고풍의 견고한 느낌을 줍니다.",
+    "item_type": "sunglasses",
+    "color": "black",
+    "secondary_colors": [
+      "brown",
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:00:48.756Z"
+}

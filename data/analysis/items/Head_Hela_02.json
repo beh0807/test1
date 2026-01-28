@@ -1,0 +1,76 @@
+{
+  "item_id": "11060064",
+  "name": "Sweet Statement Cap",
+  "metadata": {
+    "item_id": "11060064",
+    "name": "Sweet Statement Cap",
+    "release_date": "2020-04-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Head_Hela_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Hela_02"
+  },
+  "tags": {
+    "description": "This is a knitted beanie hat with a striped pattern in shades of brown, orange, and beige, adorned with white dots. It features a large pom-pom on top and smaller ones hanging as earflaps, giving it a warm and playful appearance.",
+    "description_ko": "갈색, 주황색, 베이지색 음영으로 이루어진 줄무늬 패턴의 니트 비니 모자로, 흰색 점으로 장식되어 있습니다. 상단에는 큰 폼폼이 달려 있고 귀덮개로 작은 폼폼들이 매달려 있어 따뜻하고 장난기 넘치는 느낌을 줍니다.",
+    "item_type": "hat",
+    "color": "brown",
+    "secondary_colors": [
+      "beige",
+      "orange",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur",
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "warm"
+    ],
+    "feature": [
+      "pom-pom"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "warm",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "pom-pom",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:39:48.663Z"
+}

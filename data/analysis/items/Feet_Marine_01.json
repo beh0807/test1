@@ -1,0 +1,55 @@
+{
+  "item_id": "11030122",
+  "name": "Naval Officer Lace-up Boots",
+  "metadata": {
+    "item_id": "11030122",
+    "name": "Naval Officer Lace-up Boots",
+    "release_date": "2020-05-20",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "NAVAL OFFICER ATTIRE SET",
+    "game_item_id": "Item_Feet_Marine_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Marine_01"
+  },
+  "tags": {
+    "description": "These are gray combat boots with black laces and soles. They have a mid-calf length and a rugged, military-style design, suggesting durability and protection.",
+    "description_ko": "검은색 끈과 밑창이 있는 회색 전투화입니다. 종아리 중간 길이이며 내구성과 보호력을 암시하는 견고한 밀리터리 스타일 디자인이 특징입니다.",
+    "item_type": "boots",
+    "color": "gray",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:39:05.754Z"
+}

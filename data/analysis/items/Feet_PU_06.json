@@ -1,0 +1,54 @@
+{
+  "item_id": "11030065",
+  "name": "White Tiger Hi-top Sneakers",
+  "metadata": {
+    "item_id": "11030065",
+    "name": "White Tiger Hi-top Sneakers",
+    "release_date": "2019-07-24",
+    "event_name": "",
+    "collection_name": "ranked",
+    "comment1": "Season 4 Reward",
+    "game_item_id": "Item_Feet_PU_06_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_PU_06"
+  },
+  "tags": {
+    "description": "A pair of high-top sneakers featuring a black and silver zebra stripe pattern. The sneakers have a black tongue and laces, with a white sole and accents.",
+    "description_ko": "검은색과 은색 얼룩말 줄무늬 패턴이 특징인 하이탑 스니커즈 한 켤레입니다. 스니커즈는 검은색 텅과 끈이 있고 흰색 밑창과 액센트가 있습니다.",
+    "item_type": "sneakers",
+    "color": "silver",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:35:58.027Z"
+}

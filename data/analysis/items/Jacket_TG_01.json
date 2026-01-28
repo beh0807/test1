@@ -1,0 +1,63 @@
+{
+  "item_id": "31050053",
+  "name": "Modern Hanbok Jacket",
+  "metadata": {
+    "item_id": "31050053",
+    "name": "Modern Hanbok Jacket",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Jacket_TG_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_TG_01"
+  },
+  "tags": {
+    "description": "This is a cream-colored blazer with gold trim along the cuffs and bottom edge. It features a black pocket square and has a formal style.",
+    "description_ko": "커프스와 밑단 가장자리를 따라 금색 트림이 있는 크림색 블레이저입니다. 블랙 포켓 스퀘어가 특징이며 포멀한 스타일입니다.",
+    "item_type": "blazer",
+    "color": "cream",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "formal",
+    "era": "modern",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:03:58.004Z"
+}

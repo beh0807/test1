@@ -1,0 +1,51 @@
+{
+  "item_id": "11010584",
+  "name": "Giza Getaway T-Shirt",
+  "metadata": {
+    "item_id": "11010584",
+    "name": "Giza Getaway T-Shirt",
+    "release_date": "2024-05-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2405 Egypt : Store",
+    "game_item_id": "Item_Body_Half_36_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Half_36"
+  },
+  "tags": {
+    "description": "This is a beige t-shirt with a graphic print featuring an Egyptian pyramid and the words \"GOD OF THE SUN.\" The t-shirt also has a subtle hieroglyphic pattern printed all over it.",
+    "description_ko": "이것은 이집트 피라미드와 \"GOD OF THE SUN\"이라는 단어가 특징인 그래픽 프린트가 있는 베이지색 티셔츠입니다. 티셔츠 전체에 미묘한 상형 문자 패턴도 인쇄되어 있습니다.",
+    "item_type": "tshirt",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:57:18.645Z"
+}

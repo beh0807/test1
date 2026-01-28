@@ -1,0 +1,75 @@
+{
+  "item_id": "11030265",
+  "name": "Mad Love Boots",
+  "metadata": {
+    "item_id": "11030265",
+    "name": "Mad Love Boots",
+    "release_date": "2022-01-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Valentine",
+    "game_item_id": "Item_Feet_Cowboy_04_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Cowboy_04"
+  },
+  "tags": {
+    "description": "These black leather cowboy boots feature an ivory upper adorned with red heart and blue floral designs. The boots have a classic Western style with decorative stitching on the toe and a contrasting color scheme.",
+    "description_ko": "검은색 가죽 카우보이 부츠는 빨간색 하트와 파란색 꽃무늬 디자인으로 장식된 아이보리색 갑피가 특징입니다. 이 부츠는 발가락 부분에 장식 스티치가 있고 대비되는 색상 구성표로 클래식한 웨스턴 스타일을 가지고 있습니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "ivory",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "embroidery"
+    ],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "stitching"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "proposed",
+      "value": "stitching",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:47:27.195Z"
+}

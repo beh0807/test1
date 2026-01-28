@@ -1,0 +1,60 @@
+{
+  "item_id": "11030166",
+  "name": "OCW Slippers",
+  "metadata": {
+    "item_id": "11030166",
+    "name": "OCW Slippers",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass_console",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Feet_Slipper_05_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Slipper_05"
+  },
+  "tags": {
+    "description": "A pair of gray sandals with the letters \"DCW\" printed on the strap. The sandals have a simple, casual design, suggesting a comfortable and relaxed style.",
+    "description_ko": "\"DCW\" 글자가 스트랩에 인쇄된 회색 샌들 한 켤레입니다. 샌들은 편안하고 여유로운 스타일을 제안하는 심플하고 캐주얼한 디자인을 가지고 있습니다.",
+    "item_type": "sandals",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:41:40.645Z"
+}

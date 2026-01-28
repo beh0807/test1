@@ -1,0 +1,63 @@
+{
+  "item_id": "11030025",
+  "name": "Slippers (Black)",
+  "metadata": {
+    "item_id": "11030025",
+    "name": "Slippers (Black)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "FALL 2018 CRATE",
+    "game_item_id": "Item_Feet_Slipper_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Slipper_01"
+  },
+  "tags": {
+    "description": "These are dark gray flip-flops with a copper-colored strap. They appear worn, suggesting they've seen some use.",
+    "description_ko": "이것은 구리색 스트랩이 달린 어두운 회색 쪼리입니다. 닳아 보이는 것이 어느 정도 사용된 것을 암시합니다.",
+    "item_type": "sandals",
+    "color": "gray",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:33:35.204Z"
+}

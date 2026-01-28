@@ -1,0 +1,74 @@
+{
+  "item_id": "11010462",
+  "name": "Pillar Security Uniform",
+  "metadata": {
+    "item_id": "11010462",
+    "name": "Pillar Security Uniform",
+    "release_date": "2022-07-13",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Deston Pass",
+    "game_item_id": "Item_Body_Security_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Security_01"
+  },
+  "tags": {
+    "description": "A two-piece uniform set featuring a gray long-sleeved shirt with black shoulders and sleeves, accented by a yellow stripe, and black pants. The shirt has a central black stripe, pockets, and a 'PILLAR' patch, paired with black pants and a belt with pouches, offering a tactical and serious look.",
+    "description_ko": "노란색 줄무늬로 강조된 검은색 어깨와 소매가 있는 회색 긴소매 셔츠와 검은색 바지가 특징인 투피스 유니폼 세트입니다. 셔츠는 중앙에 검은색 줄무늬, 주머니, 'PILLAR' 패치가 있으며, 검은색 바지, 파우치가 달린 벨트와 함께 전술적이고 진지한 느낌을 줍니다.",
+    "item_type": "shirt",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "buckle",
+      "button",
+      "pocket"
+    ],
+    "accessory": [
+      "badge",
+      "tie"
+    ],
+    "mood": [
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "serious"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "serious",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:51:08.159Z"
+}

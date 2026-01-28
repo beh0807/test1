@@ -1,0 +1,56 @@
+{
+  "item_id": "31040028",
+  "name": "LFLong's Unmatchable Talent Gloves",
+  "metadata": {
+    "item_id": "31040028",
+    "name": "LFLong's Unmatchable Talent Gloves",
+    "release_date": "2024-09-04",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Collaboration StreamerLFLong",
+    "game_item_id": "Item_Hands_E_15_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_E_15"
+  },
+  "tags": {
+    "description": "A pair of black leather gloves with gold accents. The gloves feature a black body with golden scaled patterns on the knuckles and fingers, with additional gold accents on the wrist and back of the hand, giving them a stylish and armored look.",
+    "description_ko": "금색 장식이 있는 검은색 가죽 장갑 한 켤레입니다. 이 장갑은 손가락과 손가락 관절에 금색 비늘 패턴이 있는 검은색 몸체를 특징으로 하며 손목과 손등에 금색 장식이 추가되어 세련되고 갑옷을 입은 듯한 느낌을 줍니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:00:38.813Z"
+}

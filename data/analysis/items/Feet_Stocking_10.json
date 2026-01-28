@@ -1,0 +1,53 @@
+{
+  "item_id": "11030409",
+  "name": "Not in the Mood Boots",
+  "metadata": {
+    "item_id": "11030409",
+    "name": "Not in the Mood Boots",
+    "release_date": "2024-06-12",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "SurvivorPass : Grunge Queen",
+    "game_item_id": "Item_Feet_Stocking_10_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Stocking_10"
+  },
+  "tags": {
+    "description": "These are knee-high pink boots with multiple straps and buckles. The boots have a rugged, punk style and appear worn, with some white and pink paint splatters.",
+    "description_ko": "여러 개의 스트랩과 버클이 달린 무릎 높이의 핑크색 부츠입니다. 이 부츠는 펑크 스타일로 험준해 보이며 흰색과 핑크색 페인트가 흩뿌려져 있어 낡아 보입니다.",
+    "item_type": "boots",
+    "color": "pink",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:56:04.909Z"
+}

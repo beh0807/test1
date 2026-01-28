@@ -1,0 +1,56 @@
+{
+  "item_id": "11020091",
+  "name": "GI Army Pants",
+  "metadata": {
+    "item_id": "11020091",
+    "name": "GI Army Pants",
+    "release_date": "2019-07-24",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #4",
+    "game_item_id": "Item_Legs_H_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_H_03"
+  },
+  "tags": {
+    "description": "These are dark gray cargo pants with multiple pockets on the thighs and lower legs. They feature roll-up cuffs, a prominent belt buckle, and a slightly worn texture, giving them a rugged and functional appearance.",
+    "description_ko": "허벅지와 하단 다리에 여러 개의 포켓이 있는 짙은 회색의 카고 바지입니다. 롤업 커프스와 눈에 띄는 벨트 버클이 특징이며 약간 닳은 듯한 질감으로 견고하고 기능적인 느낌을 줍니다.",
+    "item_type": "cargo-pants",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "buckle",
+      "pocket",
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:06:35.044Z"
+}

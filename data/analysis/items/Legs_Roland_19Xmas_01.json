@@ -1,0 +1,58 @@
+{
+  "item_id": "11020118",
+  "name": "North Pole Operator Pants",
+  "metadata": {
+    "item_id": "11020118",
+    "name": "North Pole Operator Pants",
+    "release_date": "2019-11-20",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Christmas 2019",
+    "game_item_id": "Item_Legs_Roland_19Xmas_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Roland_19Xmas_01"
+  },
+  "tags": {
+    "description": "These cropped pants feature a red and brown plaid pattern on the front, with solid green sides. They have brown suspender straps and multiple pockets, creating a rugged and distinctive look.",
+    "description_ko": "이 크롭트 팬츠는 앞면에 빨간색과 갈색의 격자 무늬가 있고, 옆면은 단색 녹색입니다. 갈색 멜빵 끈과 여러 개의 주머니가 있어 견고하고 독특한 느낌을 줍니다.",
+    "item_type": "pants",
+    "color": "red",
+    "secondary_colors": [
+      "brown",
+      "green"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": "cropped",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:08:07.212Z"
+}

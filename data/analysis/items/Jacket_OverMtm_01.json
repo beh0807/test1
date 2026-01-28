@@ -1,0 +1,56 @@
+{
+  "item_id": "11050360",
+  "name": "Bearly Awake Sweater",
+  "metadata": {
+    "item_id": "11050360",
+    "name": "Bearly Awake Sweater",
+    "release_date": "2025-08-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2508 AnimalCos : Store",
+    "game_item_id": "Item_Jacket_OverMtm_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_OverMtm_01"
+  },
+  "tags": {
+    "description": "This is a cream-colored oversized sweatshirt with a fluffy tan \"B\" patch on the front. It features a crew neck and long sleeves, with a small teddy bear peeking out from under one sleeve.",
+    "description_ko": "앞면에 푹신한 황갈색 \"B\" 패치가 있는 크림색 오버사이즈 스웨트셔츠입니다. 크루넥과 긴소매가 특징이며, 작은 테디 베어가 한쪽 소매 아래에서 살짝 보입니다.",
+    "item_type": "cardigan",
+    "color": "cream",
+    "secondary_colors": [
+      "beige",
+      "brown"
+    ],
+    "palette": "muted",
+    "pattern": "logo",
+    "fit": "oversized",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "fur"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:34:39.686Z"
+}

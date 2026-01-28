@@ -1,0 +1,62 @@
+{
+  "item_id": "31020083",
+  "name": "Retro Rewind Shorts",
+  "metadata": {
+    "item_id": "31020083",
+    "name": "Retro Rewind Shorts",
+    "release_date": "2023-01-18",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2301 PHQ",
+    "game_item_id": "Item_Legs_U_12_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_U_12"
+  },
+  "tags": {
+    "description": "These are blue denim shorts with a modern style, featuring distressed details with rips and tears.  A vibrant graphic print with the words 'STAYING ALIVE' adds a bold touch to the right leg.",
+    "description_ko": "찢어진 디테일이 있는 모던 스타일의 블루 데님 반바지입니다. 'STAYING ALIVE'라는 문구가 있는 생생한 그래픽 프린트가 오른쪽 다리에 포인트를 더합니다.",
+    "item_type": "shorts",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": null,
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "torn",
+    "feature": [
+      "distressed",
+      "pocket",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:54:36.445Z"
+}

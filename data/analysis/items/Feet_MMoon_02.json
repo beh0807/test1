@@ -1,0 +1,67 @@
+{
+  "item_id": "11030165",
+  "name": "Crash Test Sneakers",
+  "metadata": {
+    "item_id": "11030165",
+    "name": "Crash Test Sneakers",
+    "release_date": "2020-12-16",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "Promotion",
+    "game_item_id": "Item_Feet_MMoon_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_MMoon_02"
+  },
+  "tags": {
+    "description": "A pair of high-top sneakers in a dark, possibly black or dark gray, color with white soles. They have a flame graphic on the sides and are laced up, appearing worn or distressed, suggesting a punk or edgy style.",
+    "description_ko": "흰색 밑창이 있는 어두운 색상(검정색 또는 짙은 회색일 가능성 있음)의 하이탑 스니커즈 한 켤레입니다. 측면에 불꽃 그래픽이 있고 끈으로 묶여 있으며 닳았거나 디스트레스드 스타일로 보이며 펑크 또는 엣지있는 스타일을 암시합니다.",
+    "item_type": "sneakers",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:41:37.443Z"
+}

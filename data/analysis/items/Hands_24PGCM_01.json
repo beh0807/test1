@@ -1,0 +1,70 @@
+{
+  "item_id": "11040161",
+  "name": "PGC 2024 Gloves",
+  "metadata": {
+    "item_id": "11040161",
+    "name": "PGC 2024 Gloves",
+    "release_date": "2024-11-06",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "2411 Esports : Store",
+    "game_item_id": "Item_Hands_24PGCM_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_24PGCM_01"
+  },
+  "tags": {
+    "description": "These are gray gloves with camouflage pattern on the upper hand and fingers. They feature reinforced fingers and a padded back with a small red accent.",
+    "description_ko": "손등과 손가락에 위장 무늬가 있는 회색 장갑입니다. 강화된 손가락과 작은 빨간색 액센트가 있는 패딩 처리된 뒷면이 특징입니다.",
+    "item_type": "gloves",
+    "color": "gray",
+    "secondary_colors": [
+      "beige",
+      "black",
+      "green"
+    ],
+    "palette": "midtone",
+    "pattern": "camouflage",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "reinforced fingers"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "reinforced fingers",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:12:31.559Z"
+}

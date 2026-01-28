@@ -1,0 +1,52 @@
+{
+  "item_id": "11010059",
+  "name": "JennaJulien's Shirt",
+  "metadata": {
+    "item_id": "11010059",
+    "name": "JennaJulien's Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_JennaJulien_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_JennaJulien_01"
+  },
+  "tags": {
+    "description": "This is a worn-looking blue t-shirt with a pastel-colored logo on the chest. The logo features a silhouette of a dog within a circle that has a crown-like emblem on top.",
+    "description_ko": "가슴에 파스텔 색상의 로고가 있는 낡아 보이는 파란색 티셔츠입니다. 로고는 왕관 모양의 엠블럼이 있는 원 안에 개의 실루엣을 특징으로 합니다.",
+    "item_type": "tshirt",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:32:42.564Z"
+}

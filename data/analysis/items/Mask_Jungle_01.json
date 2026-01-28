@@ -1,0 +1,57 @@
+{
+  "item_id": "31070008",
+  "name": "Tiger Print Bandana",
+  "metadata": {
+    "item_id": "31070008",
+    "name": "Tiger Print Bandana",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Twitch Prime",
+    "game_item_id": "Item_Mask_Jungle_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Jungle_01"
+  },
+  "tags": {
+    "description": "A gold and black patterned mask with a silver and purple band. The mask is wrapped and draped, giving a slightly rugged appearance.",
+    "description_ko": "금색과 검은색 패턴이 있는 마스크이며 은색과 보라색 밴드가 있습니다. 마스크는 감싸여져 있고 늘어져 있어 약간 험악한 느낌을 줍니다.",
+    "item_type": "mask",
+    "color": "gold",
+    "secondary_colors": [
+      "black",
+      "purple",
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:13:31.384Z"
+}

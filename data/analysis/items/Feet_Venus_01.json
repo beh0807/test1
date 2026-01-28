@@ -1,0 +1,59 @@
+{
+  "item_id": "11030234",
+  "name": "Venus Club Leggings",
+  "metadata": {
+    "item_id": "11030234",
+    "name": "Venus Club Leggings",
+    "release_date": "2021-09-08",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Club DJ",
+    "game_item_id": "Item_Feet_Venus_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Venus_01"
+  },
+  "tags": {
+    "description": "These are a pair of high-top sneakers in a light blue hue, featuring white laces and a thick white sole. One shoe has a black bow, while the other has a red heart, adding a whimsical touch to their design.",
+    "description_ko": "밝은 파란색의 하이탑 스니커즈로, 흰색 끈과 두꺼운 흰색 밑창이 특징입니다. 한쪽 신발에는 검은색 리본이, 다른 쪽 신발에는 빨간색 하트가 달려 있어 디자인에 기발한 느낌을 더합니다.",
+    "item_type": "sneakers",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace",
+      "zipper"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:45:39.400Z"
+}

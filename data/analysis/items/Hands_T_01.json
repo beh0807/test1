@@ -1,0 +1,58 @@
+{
+  "item_id": "11040008",
+  "name": "Blue Biker Gloves",
+  "metadata": {
+    "item_id": "11040008",
+    "name": "Blue Biker Gloves",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Regular Supply System 1809",
+    "game_item_id": "Item_Hands_T_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_T_01"
+  },
+  "tags": {
+    "description": "A pair of dark blue and black gloves with leather palms and finger accents. The gloves feature reinforced knuckles, a Erangel logo on the back of the hand, and cutouts on the fingers for dexterity.",
+    "description_ko": "가죽 손바닥과 손가락 액센트가 있는 진한 파란색과 검은색 장갑 한 켤레입니다. 이 장갑은 강화된 너클, 손등에 Erangel 로고, 손재주를 위한 손가락 절개부가 특징입니다.",
+    "item_type": "gloves",
+    "color": "blue",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "nylon"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:03:37.909Z"
+}

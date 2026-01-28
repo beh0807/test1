@@ -1,0 +1,84 @@
+{
+  "item_id": "11010556",
+  "name": "Taking Care of Business Jacket",
+  "metadata": {
+    "item_id": "11010556",
+    "name": "Taking Care of Business Jacket",
+    "release_date": "2023-12-06",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Rondo",
+    "game_item_id": "Item_Body_Julie_B_03_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Julie_B_03"
+  },
+  "tags": {
+    "description": "This is a black, short-sleeved jacket with gold accents and a red sash. It features an open front and gold detailing along the collar, sleeves, and hem, plus a small pocket on the chest.",
+    "description_ko": "검은색 바탕에 금색 장식과 빨간색 허리띠가 있는 반소매 재킷입니다. 앞면이 오픈되어 있고 칼라, 소매, 밑단에 금색 디테일이 있으며 가슴에는 작은 주머니가 있습니다.",
+    "item_type": "shirt",
+    "color": "black",
+    "secondary_colors": [
+      "gold",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "sophisticated"
+    ],
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "sophisticated",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:56:12.498Z"
+}

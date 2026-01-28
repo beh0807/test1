@@ -1,0 +1,60 @@
+{
+  "item_id": "11030175",
+  "name": "Colorful Chaos Shoes",
+  "metadata": {
+    "item_id": "11030175",
+    "name": "Colorful Chaos Shoes",
+    "release_date": "2021-01-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "graffiti",
+    "game_item_id": "Item_Feet_BR02_08_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BR02_08"
+  },
+  "tags": {
+    "description": "These are a pair of worn, military-style high-top sneakers in a dark green color with black toe caps and soles. They feature gray socks peeking out from the top and are adorned with small splatters of blue, orange, and yellow paint.",
+    "description_ko": "검은색 토캡과 밑창이 있는 짙은 녹색의 낡은 밀리터리 스타일 하이탑 스니커즈입니다. 상단에서 회색 양말이 살짝 보이며 파란색, 주황색, 노란색 페인트가 작게 흩뿌려져 있습니다.",
+    "item_type": "sneakers",
+    "color": "green",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "lace",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:42:12.611Z"
+}

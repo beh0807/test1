@@ -1,0 +1,64 @@
+{
+  "item_id": "11040135",
+  "name": "Hollowed Witch Gloves",
+  "metadata": {
+    "item_id": "11040135",
+    "name": "Hollowed Witch Gloves",
+    "release_date": "2023-10-11",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2310 Halloween",
+    "game_item_id": "Item_Hands_WitchSkull_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_WitchSkull_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of black leather gloves with silver, claw-like adornments at the fingertips. The gloves extend up the arms and give off a dark and edgy aesthetic.",
+    "description_ko": "이미지는 손가락 끝에 은색 발톱 모양 장식이 있는 검은색 가죽 장갑 한 켤레를 보여줍니다. 장갑은 팔 위로 뻗어 있어 어둡고 엣지있는 미학을 자아냅니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "scary",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:11:01.066Z"
+}

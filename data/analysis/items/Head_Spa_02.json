@@ -1,0 +1,60 @@
+{
+  "item_id": "31060009",
+  "name": "Hair Towel",
+  "metadata": {
+    "item_id": "31060009",
+    "name": "Hair Towel",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Twitch Prime",
+    "game_item_id": "Item_Head_Spa_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Spa_02"
+  },
+  "tags": {
+    "description": "A gray hood with the Twitch logo prominently displayed on the front. It appears to be made of a soft, pliable fabric, and its design is simple and casual.",
+    "description_ko": "회색 후드티로 앞면에 Twitch 로고가 눈에 띄게 표시되어 있습니다. 부드럽고 유연한 천으로 만들어진 것 같으며 디자인은 단순하고 캐주얼합니다.",
+    "item_type": "hood",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:10:30.393Z"
+}

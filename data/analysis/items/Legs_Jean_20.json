@@ -1,0 +1,63 @@
+{
+  "item_id": "11020383",
+  "name": "Twisted Minds Pants",
+  "metadata": {
+    "item_id": "11020383",
+    "name": "Twisted Minds Pants",
+    "release_date": "2023-07-12",
+    "event_name": "",
+    "collection_name": "esports",
+    "comment1": "PGS2",
+    "game_item_id": "Item_Legs_Jean_20_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Jean_20"
+  },
+  "tags": {
+    "description": "These are black slim-fit pants with a bright teal waistband and a matching graphic pattern along the right leg. The pants appear modern and stylish, suitable for casual or street style.",
+    "description_ko": "이 바지는 밝은 청록색 허리 밴드와 오른쪽 다리를 따라 같은 색상의 그래픽 패턴이 있는 검은색 슬림핏 바지입니다. 이 바지는 캐주얼 또는 스트리트 스타일에 적합한 현대적이고 세련된 스타일입니다.",
+    "item_type": "pants",
+    "color": "black",
+    "secondary_colors": [
+      "teal"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:23:44.637Z"
+}

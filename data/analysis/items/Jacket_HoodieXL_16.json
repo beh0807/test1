@@ -1,0 +1,65 @@
+{
+  "item_id": "11050239",
+  "name": "LINE FRIENDS CHOCO Hoodie",
+  "metadata": {
+    "item_id": "11050239",
+    "name": "LINE FRIENDS CHOCO Hoodie",
+    "release_date": "2022-12-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Line Friends",
+    "game_item_id": "Item_Jacket_HoodieXL_16_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_HoodieXL_16"
+  },
+  "tags": {
+    "description": "This is a blue and beige color-blocked hoodie with a cartoon bear print and lollipop patterns. It features a hood and a kangaroo pocket, giving off a cute and casual vibe.",
+    "description_ko": "만화 곰돌이 프린트와 롤리팝 패턴이 있는 파란색과 베이지색 컬러 블록 후드티입니다. 후드와 캥거루 포켓이 있어 귀엽고 캐주얼한 느낌을 줍니다.",
+    "item_type": "jacket",
+    "color": "blue",
+    "secondary_colors": [
+      "beige",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:28:14.686Z"
+}

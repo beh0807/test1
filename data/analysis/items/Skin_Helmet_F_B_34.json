@@ -1,0 +1,65 @@
+{
+  "item_id": "12031119",
+  "name": "Spring Dragon - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031119",
+    "name": "Spring Dragon - Helmet (Level 2)",
+    "release_date": "2022-05-11",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Flowering",
+    "game_item_id": "Item_Skin_Helmet_F_B_34_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_B_34"
+  },
+  "tags": {
+    "description": "This is a military-style helmet, primarily black with a distinctive white and red graphic on the side that resembles a dragon or serpent. It features a classic helmet shape with a sturdy build and chinstraps.",
+    "description_ko": "이것은 군대 스타일 헬멧으로, 주로 검은색이며 옆면에 용이나 뱀을 연상시키는 독특한 흰색과 빨간색 그래픽이 있습니다. 튼튼한 구조와 턱끈이 있는 클래식한 헬멧 형태가 특징입니다.",
+    "item_type": "combat-helmet",
+    "color": "black",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:14:09.186Z"
+}

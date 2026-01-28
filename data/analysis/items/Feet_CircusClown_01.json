@@ -1,0 +1,59 @@
+{
+  "item_id": "11030308",
+  "name": "\"Dead by Daylight \"\"The Clown\"\" Boots\"",
+  "metadata": {
+    "item_id": "11030308",
+    "name": "\"Dead by Daylight \"\"The Clown\"\" Boots\"",
+    "release_date": "2022-10-12",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration DEAD BY DAYLIGHT",
+    "game_item_id": "Item_Feet_CircusClown_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_CircusClown_01"
+  },
+  "tags": {
+    "description": "These are a pair of matte black leather boots with a slightly worn appearance. They feature a mid-calf length, with subtle wrinkles and creases giving them a rugged and functional look.",
+    "description_ko": "약간 닳은 듯한 무광 검정색 가죽 부츠입니다. 종아리 중간 길이이며, 미세한 주름과 접힘이 있어 튼튼하고 기능적인 느낌을 줍니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:50:00.047Z"
+}

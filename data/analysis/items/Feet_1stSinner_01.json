@@ -1,0 +1,82 @@
+{
+  "item_id": "11030509",
+  "name": "Fanatic Disciple Shoes",
+  "metadata": {
+    "item_id": "11030509",
+    "name": "Fanatic Disciple Shoes",
+    "release_date": "2025-10-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2510 Contender : Workshop",
+    "game_item_id": "Item_Feet_1stSinner_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_1stSinner_01"
+  },
+  "tags": {
+    "description": "The image showcases a pair of black, punk-style boots with barbed wire patterned socks. The boots feature studded detailing and a thick, rugged sole, giving them an edgy and aggressive appearance.",
+    "description_ko": "이미지에는 가시 철사 패턴 양말과 스터드 장식 디테일과 두껍고 튼튼한 밑창이 특징인 검은색 펑크 스타일 부츠 한 켤레가 있습니다. 엣지있고 공격적인 느낌을 줍니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal",
+      "rubber"
+    ],
+    "texture": "rigid",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "scary"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "spiked"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "spiked",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:01:54.295Z"
+}

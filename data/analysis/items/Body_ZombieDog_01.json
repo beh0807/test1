@@ -1,0 +1,53 @@
+{
+  "item_id": "11010547",
+  "name": "Cursed K9 Tee",
+  "metadata": {
+    "item_id": "11010547",
+    "name": "Cursed K9 Tee",
+    "release_date": "2023-10-11",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2310 Halloween",
+    "game_item_id": "Item_Body_ZombieDog_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_ZombieDog_01"
+  },
+  "tags": {
+    "description": "This is a dark gray, worn-looking t-shirt with a round neck and short sleeves. It features a fiery cross graphic on the chest and a ring graphic on the right sleeve.",
+    "description_ko": "라운드넥과 반소매가 있는 짙은 회색의 낡아 보이는 티셔츠입니다. 가슴에는 불타는 듯한 십자가 그래픽이, 오른쪽 소매에는 링 그래픽이 있습니다.",
+    "item_type": "tshirt",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:54:38.247Z"
+}

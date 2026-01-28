@@ -1,0 +1,54 @@
+{
+  "item_id": "11010494",
+  "name": "LINE FRIENDS SALLY Dress",
+  "metadata": {
+    "item_id": "11010494",
+    "name": "LINE FRIENDS SALLY Dress",
+    "release_date": "2022-12-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Line Friends",
+    "game_item_id": "Item_Body_Qipao_04_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Qipao_04"
+  },
+  "tags": {
+    "description": "This is a yellow long-sleeve shirt and orange skirt outfit with fast food graphics. The shirt has an orange collar and cuffs, and the skirt has a cute chicken graphic on it.",
+    "description_ko": "노란색 긴팔 셔츠와 주황색 치마 세트로, 패스트푸드 그래픽이 그려져 있습니다. 셔츠는 주황색 칼라와 커프스가 있고, 치마에는 귀여운 닭 그래픽이 있습니다.",
+    "item_type": "dress",
+    "color": "yellow",
+    "secondary_colors": [
+      "orange"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:52:36.042Z"
+}

@@ -1,0 +1,72 @@
+{
+  "item_id": "12033012",
+  "name": "Bon Voyage Vest (Level 2)",
+  "metadata": {
+    "item_id": "12033012",
+    "name": "Bon Voyage Vest (Level 2)",
+    "release_date": "2023-07-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Marine Look",
+    "game_item_id": "Item_Skin_Armor_D_Skin_A_04_C",
+    "category": "EquipSkin",
+    "preview_category": "VEST",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Armor_D_Skin_A_04"
+  },
+  "tags": {
+    "description": "This is a white tactical vest with navy and red nautical-themed accents. It features blue stripes, red bands, an anchor logo on the chest, and several blue pouches.",
+    "description_ko": "이것은 네이비 및 빨간색 해양 테마 액센트가 있는 흰색 전술 조끼입니다. 파란색 줄무늬, 빨간색 밴드, 가슴에 닻 로고 및 여러 개의 파란색 파우치가 특징입니다.",
+    "color": "white",
+    "secondary_colors": [
+      "navy",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "buckle",
+      "padding",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "Vest"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "Vest",
+      "from": "item_type",
+      "reason": "not in item_type.Vest"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:42:41.377Z"
+}

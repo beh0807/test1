@@ -1,0 +1,63 @@
+{
+  "item_id": "11010339",
+  "name": "Survivors Biker Shirt",
+  "metadata": {
+    "item_id": "11010339",
+    "name": "Survivors Biker Shirt",
+    "release_date": "2021-04-28",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Discovery",
+    "game_item_id": "Item_Body_F_11_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_F_11"
+  },
+  "tags": {
+    "description": "This is a gray, short-sleeved t-shirt with a button-up neckline, giving it a casual and slightly rugged look. It appears to be made of a textured fabric and has a worn or slightly dirty condition.",
+    "description_ko": "단추로 여닫는 스타일의 네크라인이 있는 회색 반팔 티셔츠로, 캐주얼하면서도 약간은 거친 느낌을 줍니다. 질감이 있는 원단으로 만들어졌으며, 착용감이 있거나 약간 더러워 보입니다.",
+    "item_type": "tshirt",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "v-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button"
+    ],
+    "accessory": [
+      "necklace"
+    ],
+    "mood": [
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:46:59.442Z"
+}

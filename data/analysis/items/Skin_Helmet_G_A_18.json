@@ -1,0 +1,71 @@
+{
+  "item_id": "12031065",
+  "name": "PGI.S Tactical - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031065",
+    "name": "PGI.S Tactical - Helmet (Level 3)",
+    "release_date": "2021-01-13",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "PGI",
+    "game_item_id": "Item_Skin_Helmet_G_A_18_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_A_18"
+  },
+  "tags": {
+    "description": "A black carbon fiber tactical helmet with a metallic silver visor and a perforated metal mouthguard. It has a modern and sci-fi style with armored features and a dark palette.",
+    "description_ko": "메탈릭 실버 바이저와 구멍이 뚫린 금속 마스크가 달린 검은색 탄소 섬유 전술 헬멧입니다. 갑옷 기능과 어두운 팔레트가 있는 현대적이고 공상과학 스타일입니다.",
+    "item_type": "tactical-helmet",
+    "color": "black",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "special"
+    ],
+    "texture": "rigid",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "visor"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "visor",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:11:03.891Z"
+}

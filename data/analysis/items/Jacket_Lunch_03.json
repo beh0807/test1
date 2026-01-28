@@ -1,0 +1,55 @@
+{
+  "item_id": "11050214",
+  "name": "Chiawei1031's Hoodie",
+  "metadata": {
+    "item_id": "11050214",
+    "name": "Chiawei1031's Hoodie",
+    "release_date": "2022-07-13",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Streamer Chiawei1031",
+    "game_item_id": "Item_Jacket_Lunch_03_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Lunch_03"
+  },
+  "tags": {
+    "description": "This is a black hooded vest with a sci-fi space theme design. It features white graphic images of planets, stars, and the number '1031', offering a futuristic and stylish look.",
+    "description_ko": "이것은 공상 과학 우주 테마 디자인의 검은색 후드 조끼입니다. 행성, 별, 숫자 '1031'의 흰색 그래픽 이미지가 특징이며 미래적이고 세련된 외관을 제공합니다.",
+    "item_type": "vest",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood",
+      "pocket",
+      "print",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:27:17.721Z"
+}

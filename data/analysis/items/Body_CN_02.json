@@ -1,0 +1,56 @@
+{
+  "item_id": "31010018",
+  "name": "china launch",
+  "metadata": {
+    "item_id": "31010018",
+    "name": "china launch",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Body_CN_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_CN_02"
+  },
+  "tags": {
+    "description": "This is a military-style t-shirt with a camouflage pattern on the upper chest and sleeves and a beige color on the lower torso. There is a small logo printed on the chest of the shirt.",
+    "description_ko": "이것은 밀리터리 스타일의 티셔츠로, 상단 가슴과 소매에는 위장 패턴이 있고 하단 몸통에는 베이지색이 있습니다. 셔츠 가슴에는 작은 로고가 프린트되어 있습니다.",
+    "item_type": "tshirt",
+    "color": "beige",
+    "secondary_colors": [
+      "brown",
+      "green"
+    ],
+    "palette": "muted",
+    "pattern": "camouflage",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:44:49.597Z"
+}

@@ -1,0 +1,71 @@
+{
+  "item_id": "11010343",
+  "name": "Ringmaster's Vest",
+  "metadata": {
+    "item_id": "11010343",
+    "name": "Ringmaster's Vest",
+    "release_date": "2021-04-28",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Circus",
+    "game_item_id": "Item_Body_CircusMaster_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_CircusMaster_01"
+  },
+  "tags": {
+    "description": "This is a vintage-style brown vest worn over a white long-sleeved shirt. The vest is adorned with gold buttons and rope-like detailing and features a decorative brooch at the collar.",
+    "description_ko": "흰색 긴팔 셔츠 위에 덧입은 빈티지 스타일의 갈색 조끼입니다. 조끼는 금색 단추와 로프 디테일로 장식되어 있으며, 옷깃에는 장식 브로치가 있습니다.",
+    "item_type": "shirt",
+    "color": "brown",
+    "secondary_colors": [
+      "gold",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "vintage",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "button"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:47:09.711Z"
+}

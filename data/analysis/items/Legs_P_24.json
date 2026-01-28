@@ -1,0 +1,65 @@
+{
+  "item_id": "31020079",
+  "name": "XINYI's Shorts",
+  "metadata": {
+    "item_id": "31020079",
+    "name": "XINYI's Shorts",
+    "release_date": "2022-11-09",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2211 CN Streaming Platform",
+    "game_item_id": "Item_Legs_P_24_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_P_24"
+  },
+  "tags": {
+    "description": "These are pink and black sports shorts with a heart pattern on the side and black drawstrings. The shorts appear to be made of a soft, athletic fabric, providing a comfortable fit for active wear.",
+    "description_ko": "이것은 옆면에 하트 패턴이 있고 검은색 드로스트링이 있는 핑크색과 검은색 스포츠 반바지입니다. 이 반바지는 부드러운 운동복 소재로 만들어져 활동적인 착용에 편안한 착용감을 제공합니다.",
+    "item_type": "shorts",
+    "color": "pink",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "drawstring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "drawstring",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:54:20.571Z"
+}

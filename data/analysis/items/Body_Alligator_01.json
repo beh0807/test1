@@ -1,0 +1,73 @@
+{
+  "item_id": "11010503",
+  "name": "Demon Thrall Vest",
+  "metadata": {
+    "item_id": "11010503",
+    "name": "Demon Thrall Vest",
+    "release_date": "2023-03-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2303 Skin Workshop",
+    "game_item_id": "Item_Body_Alligator_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Armor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Alligator_01"
+  },
+  "tags": {
+    "description": "This is a black puffer vest with a beige faux fur collar and a thick silver chain necklace with a square pendant. The vest has a matte texture and a padded design, giving it a rugged, street style appearance.",
+    "description_ko": "베이지색 인조 모피 칼라와 사각형 펜던트가 달린 두꺼운 은색 체인 목걸이가 있는 검은색 패딩 조끼입니다. 조끼는 무광택 질감과 패딩 디자인으로 견고하고 스트리트 스타일의 느낌을 줍니다.",
+    "color": "black",
+    "secondary_colors": [
+      "beige",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric",
+      "fur",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [
+      "chain",
+      "necklace"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "null"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "null",
+      "from": "item_type",
+      "reason": "not in item_type.Torso"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:52:50.319Z"
+}

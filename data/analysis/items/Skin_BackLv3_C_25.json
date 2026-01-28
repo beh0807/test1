@@ -1,0 +1,59 @@
+{
+  "item_id": "12032258",
+  "name": "Aloha from Paradise Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032258",
+    "name": "Aloha from Paradise Backpack (Level 3)",
+    "release_date": "2025-07-09",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2507 Kiss the Sun : SurvivorPass",
+    "game_item_id": "Item_Skin_BackLv3_C_25_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_C_25"
+  },
+  "tags": {
+    "description": "This is a blue backpack with a floral pattern of hibiscus and monstera leaves. It features purple straps and the word \"Aloha\" written in pink script, suggesting a Hawaiian theme.",
+    "description_ko": "히비스커스와 몬스테라 잎의 플로럴 패턴이 있는 파란색 백팩입니다. 보라색 스트랩과 핑크색 글씨로 쓰여진 \"Aloha\"라는 단어가 특징이며, 하와이 테마를 암시합니다.",
+    "item_type": "backpack",
+    "color": "blue",
+    "secondary_colors": [
+      "pink",
+      "purple",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "print",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:39:23.511Z"
+}

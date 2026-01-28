@@ -1,0 +1,59 @@
+{
+  "item_id": "12032040",
+  "name": "Tribal Empire Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032040",
+    "name": "Tribal Empire Backpack (Level 1)",
+    "release_date": "2020-10-21",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "SurvivorPass #9",
+    "game_item_id": "Item_Skin_Back_E_04_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Back_E_04"
+  },
+  "tags": {
+    "description": "This is a black military-style backpack with brown straps and geometric pattern. The backpack shows turquoise, white, and brown geometric designs on its lower front panel.",
+    "description_ko": "이것은 갈색 스트랩과 기하학적 패턴이 있는 검은색 밀리터리 스타일의 백팩입니다. 백팩 하단 전면 패널에는 터키석색, 흰색, 갈색의 기하학적 디자인이 보입니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "brown",
+      "teal",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:26:17.148Z"
+}

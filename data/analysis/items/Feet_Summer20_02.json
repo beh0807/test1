@@ -1,0 +1,72 @@
+{
+  "item_id": "11030128",
+  "name": "Summer Flippy Floppies (Blue)",
+  "metadata": {
+    "item_id": "11030128",
+    "name": "Summer Flippy Floppies (Blue)",
+    "release_date": "2020-06-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer Set",
+    "game_item_id": "Item_Feet_Summer20_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Summer20_02"
+  },
+  "tags": {
+    "description": "A pair of blue flip-flops decorated with a light blue bow and red and white stripes on the strap. They appear well-used and somewhat worn.",
+    "description_ko": "스트랩에 하늘색 리본과 빨간색 및 흰색 줄무늬로 장식된 파란색 쪼리 한 켤레입니다. 사용감이 있고 다소 낡아 보입니다.",
+    "item_type": "sandals",
+    "color": "blue",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "bow"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "bow",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:39:25.307Z"
+}

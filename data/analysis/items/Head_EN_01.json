@@ -1,0 +1,60 @@
+{
+  "item_id": "11060066",
+  "name": "Jockey Hat",
+  "metadata": {
+    "item_id": "11060066",
+    "name": "Jockey Hat",
+    "release_date": "2020-04-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Head_EN_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_EN_01"
+  },
+  "tags": {
+    "description": "A solid black jockey helmet with a matte finish, features a rounded top with a small bump at the apex and a short, flat visor. The helmet has a chin strap with a simple buckle design.",
+    "description_ko": "무광 마감의 단색 검정색 승마 헬멧은 둥근 윗부분에 작은 돌기가 있고 짧고 평평한 챙이 특징입니다. 헬멧에는 단순한 버클 디자인의 턱 끈이 있습니다.",
+    "item_type": "hat",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "plain",
+      "rugged"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:39:55.297Z"
+}

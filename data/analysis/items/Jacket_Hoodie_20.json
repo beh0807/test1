@@ -1,0 +1,65 @@
+{
+  "item_id": "31050044",
+  "name": "\"PGI 2018 \"\"ahq e-Sports Club\"\" Hoodie\"",
+  "metadata": {
+    "item_id": "31050044",
+    "name": "\"PGI 2018 \"\"ahq e-Sports Club\"\" Hoodie\"",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "esports",
+    "comment1": "PGI team",
+    "game_item_id": "Item_Jacket_Hoodie_20_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Hoodie_20"
+  },
+  "tags": {
+    "description": "This is a gray zip-up hoodie featuring a red cartoon dragon graphic on the chest. The hoodie has a hood, long sleeves, and front pockets, presenting a casual and sporty look.",
+    "description_ko": "이것은 가슴에 빨간색 만화 용 그래픽이 있는 회색 지퍼업 후드티입니다. 후드티는 후드, 긴 소매, 앞면 포켓이 있으며 캐주얼하고 스포티한 느낌을 줍니다.",
+    "item_type": "jacket",
+    "color": "gray",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:03:25.780Z"
+}

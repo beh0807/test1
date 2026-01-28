@@ -1,0 +1,53 @@
+{
+  "item_id": "11040122",
+  "name": "Luke's Gloves",
+  "metadata": {
+    "item_id": "11040122",
+    "name": "Luke's Gloves",
+    "release_date": "2023-07-12",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Street Fighter Collaboration",
+    "game_item_id": "Item_Hands_MartialLK_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_MartialLK_01"
+  },
+  "tags": {
+    "description": "These are orange and black fingerless gloves with the letters 'USA' printed on the black wristband. The gloves appear worn, suitable for combat.",
+    "description_ko": "검정색 손목 밴드에 'USA' 글자가 인쇄된 주황색과 검정색의 핑거리스 장갑입니다. 장갑은 닳아 보이며 전투에 적합합니다.",
+    "item_type": "gloves",
+    "color": "orange",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:10:15.123Z"
+}

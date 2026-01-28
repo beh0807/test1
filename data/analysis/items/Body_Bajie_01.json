@@ -1,0 +1,68 @@
+{
+  "item_id": "11010567",
+  "name": "Zhu Bajie's Top",
+  "metadata": {
+    "item_id": "11010567",
+    "name": "Zhu Bajie's Top",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : WORKSHOP",
+    "game_item_id": "Item_Body_Bajie_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Hands",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Bajie_01"
+  },
+  "tags": {
+    "description": "This item appears to be a golden breastplate paired with black leather gloves and sleeves. The breastplate is adorned with golden chains and a pendant featuring a hand holding a red gem, while the gloves are decorated with multiple gold bracelets and rings.",
+    "description_ko": "이 아이템은 검은색 가죽 장갑 및 소매와 짝을 이룬 황금색 흉갑으로 보입니다. 흉갑은 금색 사슬과 붉은 보석을 들고 있는 손이 특징인 펜던트로 장식되어 있으며 장갑은 여러 개의 금색 팔찌와 반지로 장식되어 있습니다.",
+    "item_type": "blouse",
+    "color": "gold",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "cropped",
+    "neckline": "square-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [
+      "band",
+      "chain",
+      "necklace",
+      "scarf"
+    ],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:56:37.623Z"
+}

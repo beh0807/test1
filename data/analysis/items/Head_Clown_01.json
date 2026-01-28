@@ -1,0 +1,51 @@
+{
+  "item_id": "11060018",
+  "name": "Killer Clown Wig",
+  "metadata": {
+    "item_id": "11060018",
+    "name": "Killer Clown Wig",
+    "release_date": "2018-10-24",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2018",
+    "game_item_id": "Item_Head_Clown_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Clown_01"
+  },
+  "tags": {
+    "description": "This is a helmet with a light beige color and a rounded shape, surrounded by a large, bright red, woolly mane that frames the helmet. The helmet appears worn and slightly dirty, giving it a vintage look.",
+    "description_ko": "밝은 베이지색의 둥근 헬멧으로, 크고 밝은 적색의 양모 갈기가 헬멧을 감싸고 있습니다. 헬멧은 낡고 약간 더러워 보이며 빈티지한 느낌을 줍니다.",
+    "item_type": "wig",
+    "color": "beige",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "fluffy",
+    "style": "fantasy",
+    "era": "medieval",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:37:21.568Z"
+}

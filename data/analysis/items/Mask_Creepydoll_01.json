@@ -1,0 +1,68 @@
+{
+  "item_id": "11070067",
+  "name": "Carrionette Mask",
+  "metadata": {
+    "item_id": "11070067",
+    "name": "Carrionette Mask",
+    "release_date": "2020-09-16",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2020",
+    "game_item_id": "Item_Mask_Creepydoll_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Eyes",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Creepydoll_01"
+  },
+  "tags": {
+    "description": "This is a horror-style doll mask. The mask is a beige with white cracks, red lips, and blue eyes. The black tears are streaming down the cheeks and chin, creating a scary atmosphere.",
+    "description_ko": "이것은 공포 스타일의 인형 마스크입니다. 마스크는 베이지색 바탕에 흰색 균열, 빨간 입술, 파란 눈을 가지고 있습니다. 검은 눈물이 뺨과 턱을 타고 흘러내려 무서운 분위기를 연출합니다.",
+    "item_type": "mask",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "red",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rigid",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "scary"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:53:33.684Z"
+}

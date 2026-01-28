@@ -1,0 +1,69 @@
+{
+  "item_id": "31050047",
+  "name": "China SuperStar Jacket (Gold)",
+  "metadata": {
+    "item_id": "31050047",
+    "name": "China SuperStar Jacket (Gold)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Exclusive",
+    "game_item_id": "Item_Jacket_PJ_02_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_PJ_02"
+  },
+  "tags": {
+    "description": "This is a golden jacket with a complex geometric pattern on the front. It features a black hood and long sleeves with black ribbed cuffs, and various patches, giving it a stylish, urban look.",
+    "description_ko": "전면에 복잡한 기하학적 패턴이 있는 골드 색상의 재킷입니다. 블랙 후드와 블랙 골지 커프스가 있는 긴 소매가 특징이며 다양한 패치가 있어 스타일리시하고 도시적인 느낌을 줍니다.",
+    "item_type": "jacket",
+    "color": "gold",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "patch",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "urban"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "urban",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:03:35.681Z"
+}

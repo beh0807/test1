@@ -1,0 +1,51 @@
+{
+  "item_id": "11030078",
+  "name": "Swashbuckler Sandals",
+  "metadata": {
+    "item_id": "11030078",
+    "name": "Swashbuckler Sandals",
+    "release_date": "2019-09-25",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2019",
+    "game_item_id": "Item_Feet_Pirate_01_C",
+    "category": "Feet",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Pirate_01"
+  },
+  "tags": {
+    "description": "This image depicts a pair of worn brown leather gladiator sandals. The sandals feature a flat sole with multiple straps that wrap around the foot and ankle, giving them a rugged, medieval appearance.",
+    "description_ko": "이 이미지는 낡은 갈색 가죽 검투사 샌들을 묘사합니다. 이 샌들은 평평한 밑창과 발과 발목을 감싸는 여러 개의 스트랩이 특징이며, 튼튼한 중세 시대의 느낌을 줍니다.",
+    "item_type": "shorts",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "medieval",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:36:42.175Z"
+}

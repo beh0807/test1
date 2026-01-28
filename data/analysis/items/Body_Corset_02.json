@@ -1,0 +1,95 @@
+{
+  "item_id": "11010563",
+  "name": "Guardian Angel Top",
+  "metadata": {
+    "item_id": "11010563",
+    "name": "Guardian Angel Top",
+    "release_date": "2024-01-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2401 Eclipse",
+    "game_item_id": "Item_Body_Corset_02_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Corset_02"
+  },
+  "tags": {
+    "description": "This is a white military-style blouse or shirt, featuring gold buttons, wing-like embellishments on the shoulders, and a black belt with chain. It presents a semi-formal, stylish look with a hint of fantasy.",
+    "description_ko": "흰색 밀리터리 스타일의 블라우스 또는 셔츠로, 금색 단추, 어깨의 날개 모양 장식, 체인이 달린 검은색 벨트가 특징입니다. 판타지 느낌이 가미된 세미 포멀하고 스타일리시한 룩을 연출합니다.",
+    "item_type": "blouse",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "button",
+      "pocket"
+    ],
+    "accessory": [
+      "chain",
+      "tie"
+    ],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:56:27.492Z"
+}

@@ -1,0 +1,75 @@
+{
+  "item_id": "11010209",
+  "name": "Festive Wish Sweater",
+  "metadata": {
+    "item_id": "11010209",
+    "name": "Festive Wish Sweater",
+    "release_date": "2019-11-20",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Christmas 2019",
+    "game_item_id": "Item_Body_Xmas_19Xmas_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Xmas_19Xmas_01"
+  },
+  "tags": {
+    "description": "This Christmas-themed sweater features a cream-colored body with \"JINGLE ALL THE WAY\" printed in orange across the chest. It has green bands around the sleeves and torso, with red trim and decorative patterns of snowmen, Christmas trees, and pickaxes.",
+    "description_ko": "이 크리스마스 테마 스웨터는 크림색 몸체에 가슴에 주황색으로 \"JINGLE ALL THE WAY\"가 인쇄되어 있습니다. 소매와 몸통 주위에 녹색 띠가 있고 빨간색 테두리와 눈사람, 크리스마스 트리, 곡괭이 장식 패턴이 있습니다.",
+    "item_type": "sweatshirt",
+    "color": "beige",
+    "secondary_colors": [
+      "green",
+      "orange",
+      "red",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "festive",
+      "cheerful"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "festive",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "cheerful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:41:38.806Z"
+}

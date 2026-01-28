@@ -1,0 +1,55 @@
+{
+  "item_id": "11020434",
+  "name": "Byte Me Leggings",
+  "metadata": {
+    "item_id": "11020434",
+    "name": "Byte Me Leggings",
+    "release_date": "2024-05-14",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Off the Grid",
+    "game_item_id": "Item_Legs_Leggings_25_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Leggings_25"
+  },
+  "tags": {
+    "description": "These are slim-fit leggings featuring a black to orange gradient with a geometric triangle pattern. They have a bright pink strap detail around the waist and thigh.",
+    "description_ko": "검은색에서 주황색으로의 그라데이션과 기하학적 삼각형 패턴이 특징인 슬림핏 레깅스입니다. 허리와 허벅지에는 밝은 분홍색 스트랩 디테일이 있습니다.",
+    "item_type": "leggings",
+    "color": "pink",
+    "secondary_colors": [
+      "black",
+      "orange"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:26:31.461Z"
+}

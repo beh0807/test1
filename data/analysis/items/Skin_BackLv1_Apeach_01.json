@@ -1,0 +1,56 @@
+{
+  "item_id": "12032106",
+  "name": "APEACH's Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032106",
+    "name": "APEACH's Backpack (Level 1)",
+    "release_date": "2021-12-01",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "KAKAO FRIENDS",
+    "game_item_id": "Item_Skin_BackLv1_Apeach_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_Apeach_01"
+  },
+  "tags": {
+    "description": "A pink peach character is wearing a brown camouflage backpack and hugging a rope that's shaped like a heart, creating a cute and slightly rugged aesthetic.",
+    "description_ko": "분홍색 복숭아 캐릭터가 갈색 위장 백팩을 메고 하트 모양의 로프를 안고 있어 귀엽고 약간 튼튼한 미학을 연출합니다.",
+    "item_type": "backpack",
+    "color": "beige",
+    "secondary_colors": [
+      "brown",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "camouflage",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:30:11.632Z"
+}

@@ -1,0 +1,51 @@
+{
+  "item_id": "11010105",
+  "name": "fuffenz's Shirt",
+  "metadata": {
+    "item_id": "11010105",
+    "name": "fuffenz's Shirt",
+    "release_date": "2018-11-21",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_TBR_fuffenz_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_TBR_fuffenz_01"
+  },
+  "tags": {
+    "description": "This is a navy blue t-shirt with the text \"OOF\" printed in pink on the front. The shirt has short sleeves and a round neckline.",
+    "description_ko": "앞면에 분홍색으로 \"OOF\" 텍스트가 인쇄된 남색 티셔츠입니다. 셔츠는 반소매와 라운드 네크라인이 있습니다.",
+    "item_type": "tshirt",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:35:33.447Z"
+}

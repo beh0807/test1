@@ -1,0 +1,74 @@
+{
+  "item_id": "11020507",
+  "name": "Fanatic Disciple Skirt",
+  "metadata": {
+    "item_id": "11020507",
+    "name": "Fanatic Disciple Skirt",
+    "release_date": "2025-10-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2510 Contender : Workshop",
+    "game_item_id": "Item_Legs_1stSinner_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_1stSinner_01"
+  },
+  "tags": {
+    "description": "This is a black mini skirt made of leather with metal zipper and eyelet details. It has a punk style and gives off an edgy mood.",
+    "description_ko": "가죽 소재에 금속 지퍼와 아일렛 디테일이 있는 블랙 미니스커트입니다. 펑크 스타일이며 엣지있는 분위기를 연출합니다.",
+    "item_type": "skirt",
+    "color": "black",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "rivet",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "rebellious"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "rebellious",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:30:47.465Z"
+}

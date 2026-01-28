@@ -1,0 +1,66 @@
+{
+  "item_id": "11030349",
+  "name": "Beach Babe Sandals",
+  "metadata": {
+    "item_id": "11030349",
+    "name": "Beach Babe Sandals",
+    "release_date": "2023-06-14",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Water Festival",
+    "game_item_id": "Item_Feet_Diva_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Diva_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of white sandals with black socks that have a yellow stripe at the top. The sandals have blue laces and a chunky, textured sole, giving them a sci-fi street style appearance.",
+    "description_ko": "이미지는 상단에 노란색 줄무늬가 있는 검은색 양말과 흰색 샌들 한 켤레를 보여줍니다. 샌들은 파란색 끈과 두툼하고 질감이 있는 밑창을 가지고 있어 SF 스트리트 스타일의 외관을 제공합니다.",
+    "item_type": "sandals",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "blue",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "rigid",
+    "style": "street",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:52:26.744Z"
+}

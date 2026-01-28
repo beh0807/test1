@@ -1,0 +1,53 @@
+{
+  "item_id": "11070020",
+  "name": "Wool Scarf (Brown)",
+  "metadata": {
+    "item_id": "11070020",
+    "name": "Wool Scarf (Brown)",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Mask_Xmas_02_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Xmas_02"
+  },
+  "tags": {
+    "description": "A beige knit scarf with fringes serves as a face mask. The scarf is intricately woven and features prominent fringes at its end, providing a warm and textured appearance.",
+    "description_ko": "술이 달린 베이지색 니트 스카프가 안면 마스크 역할을 합니다. 이 스카프는 복잡하게 짜여져 있으며 끝에 눈에 띄는 프린지가 있어 따뜻하고 질감 있는 외관을 제공합니다.",
+    "item_type": "mask",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [
+      "scarf"
+    ],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:50:57.437Z"
+}

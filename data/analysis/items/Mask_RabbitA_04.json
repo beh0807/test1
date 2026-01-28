@@ -1,0 +1,62 @@
+{
+  "item_id": "11070107",
+  "name": "PCS7 Mask",
+  "metadata": {
+    "item_id": "11070107",
+    "name": "PCS7 Mask",
+    "release_date": "2022-09-07",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PCS7",
+    "game_item_id": "Item_Mask_RabbitA_04_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_RabbitA_04"
+  },
+  "tags": {
+    "description": "A gray fabric mask features black graphic designs across its surface. The mask is simple in design, covering the lower face and secured by loops around the ears.",
+    "description_ko": "회색 천 마스크는 표면에 검은색 그래픽 디자인이 특징입니다. 마스크는 단순한 디자인으로 얼굴 아랫부분을 덮고 귀 주변의 고리로 고정됩니다.",
+    "item_type": "mask",
+    "color": "gray",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:56:29.590Z"
+}

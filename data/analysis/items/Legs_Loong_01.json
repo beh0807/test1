@@ -1,0 +1,63 @@
+{
+  "item_id": "11020133",
+  "name": "Golden Dragon Motorcycle Pants",
+  "metadata": {
+    "item_id": "11020133",
+    "name": "Golden Dragon Motorcycle Pants",
+    "release_date": "2020-01-22",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "Chunjie",
+    "game_item_id": "Item_Legs_Loong_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Loong_01"
+  },
+  "tags": {
+    "description": "The image features a pair of gray trackpants with a golden stripe running down the side of each leg. The pants have a slim fit and are detailed with angled seams on the upper thighs, giving them a somewhat sporty look.",
+    "description_ko": "이미지에는 각 다리 측면을 따라 금색 줄무늬가 있는 회색 트랙 팬츠 한 벌이 있습니다. 이 바지는 슬림핏이며 허벅지 위쪽에 각진 솔기로 디테일을 더해 스포티한 느낌을 줍니다.",
+    "item_type": "trackpants",
+    "color": "gray",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:09:13.236Z"
+}

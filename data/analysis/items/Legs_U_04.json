@@ -1,0 +1,77 @@
+{
+  "item_id": "11020066",
+  "name": "Festive Shorts (Purple)",
+  "metadata": {
+    "item_id": "11020066",
+    "name": "Festive Shorts (Purple)",
+    "release_date": "2019-01-17",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (Console)",
+    "game_item_id": "Item_Legs_U_04_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_U_04"
+  },
+  "tags": {
+    "description": "This item is a pair of purple shorts with a brown belt and gray and black striped leggings underneath. The shorts appear worn and dirty, giving them a rugged and survivalist look.",
+    "description_ko": "이 아이템은 갈색 벨트가 달린 보라색 반바지와 회색 및 검은색 줄무늬 레깅스입니다. 반바지는 낡고 더러워 보이며 험악하고 생존주의적인 느낌을 줍니다.",
+    "item_type": "leggings",
+    "color": "purple",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "dirty",
+    "feature": [
+      "belt"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "worn"
+    ],
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "worn",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:05:07.778Z"
+}

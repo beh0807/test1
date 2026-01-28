@@ -1,0 +1,60 @@
+{
+  "item_id": "11040047",
+  "name": "Crash Test Handwraps",
+  "metadata": {
+    "item_id": "11040047",
+    "name": "Crash Test Handwraps",
+    "release_date": "2020-12-16",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "Promotion",
+    "game_item_id": "Item_Hands_F_04_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_F_04"
+  },
+  "tags": {
+    "description": "The image shows a pair of beige bandage-like gloves, featuring handwritten messages and drawings. The drawings include a smiley face, musical notes, a peace sign, and various other symbols.",
+    "description_ko": "이미지에는 손으로 쓴 메시지와 그림이 특징인 베이지색 붕대 같은 장갑 한 켤레가 있습니다. 그림에는 웃는 얼굴, 음표, 평화 기호 및 기타 다양한 기호가 포함되어 있습니다.",
+    "item_type": "gloves",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:05:54.717Z"
+}

@@ -1,0 +1,54 @@
+{
+  "item_id": "11040074",
+  "name": "Battle-hardened Legacy Gloves",
+  "metadata": {
+    "item_id": "11040074",
+    "name": "Battle-hardened Legacy Gloves",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Legacy Reward",
+    "game_item_id": "Item_Hands_Legacy_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Legacy_01"
+  },
+  "tags": {
+    "description": "The image features a pair of fingerless gloves. They are black and made of leather, with laced accents and straps with metal detailing on the wrists.",
+    "description_ko": "이미지는 손가락이 없는 장갑 한 켤레를 보여줍니다. 검은색 가죽으로 만들어졌으며, 끈으로 묶은 액센트와 손목에 금속 디테일이 있는 스트랩이 특징입니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:07:28.259Z"
+}

@@ -1,0 +1,52 @@
+{
+  "item_id": "11030292",
+  "name": "Urban Cowgirl Boots",
+  "metadata": {
+    "item_id": "11030292",
+    "name": "Urban Cowgirl Boots",
+    "release_date": "2022-06-08",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "High Noon",
+    "game_item_id": "Item_Feet_EN_05_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_EN_05"
+  },
+  "tags": {
+    "description": "A pair of knee-high leather boots in a dark gray or black color. One boot features a decorative panel at the top with metallic square studs, offering a slightly punk or goth-inspired look.",
+    "description_ko": "짙은 회색 또는 검은색의 무릎 높이 가죽 부츠 한 켤레입니다. 한쪽 부츠의 상단에는 금속 사각형 스터드가 있는 장식 패널이 있어 약간 펑크 또는 고스 스타일의 느낌을 줍니다.",
+    "item_type": "boots",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "rivet"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:49:03.587Z"
+}

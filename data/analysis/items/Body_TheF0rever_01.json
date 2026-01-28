@@ -1,0 +1,62 @@
+{
+  "item_id": "11010075",
+  "name": "TheF0rever's Shirt",
+  "metadata": {
+    "item_id": "11010075",
+    "name": "TheF0rever's Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_TheF0rever_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_TheF0rever_01"
+  },
+  "tags": {
+    "description": "The image features a black t-shirt with a graphic logo on the front. The logo is a red square with a white letter 'F' outlined in black and red.",
+    "description_ko": "이미지에는 앞면에 그래픽 로고가 있는 검은색 티셔츠가 있습니다. 로고는 검은색과 빨간색으로 윤곽이 그려진 흰색 문자 'F'가 있는 빨간색 사각형입니다.",
+    "item_type": "tshirt",
+    "color": "black",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:33:42.410Z"
+}

@@ -1,0 +1,67 @@
+{
+  "item_id": "31020085",
+  "name": "Miss Marine Skirt",
+  "metadata": {
+    "item_id": "31020085",
+    "name": "Miss Marine Skirt",
+    "release_date": "2023-07-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Boosting",
+    "game_item_id": "Item_Legs_Marine_05_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Marine_05"
+  },
+  "tags": {
+    "description": "This is a blue mini skirt with an orange and light blue grid pattern. The fabric appears to be a thick, textured weave, giving the skirt a casual and slightly retro feel.",
+    "description_ko": "오렌지색과 하늘색 격자 무늬가 있는 파란색 미니스커트입니다. 직물은 두꺼운 질감의 직조로 보이며, 스커트에 캐주얼하고 약간 복고풍의 느낌을 줍니다.",
+    "item_type": "skirt",
+    "color": "blue",
+    "secondary_colors": [
+      "orange"
+    ],
+    "palette": "midtone",
+    "pattern": "check",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:54:43.867Z"
+}

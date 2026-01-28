@@ -1,0 +1,85 @@
+{
+  "item_id": "11040094",
+  "name": "PGC 2022 Tac-Tech Gloves",
+  "metadata": {
+    "item_id": "11040094",
+    "name": "PGC 2022 Tac-Tech Gloves",
+    "release_date": "2022-10-12",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PGC 2022",
+    "game_item_id": "Item_Hands_22PGC_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_22PGC_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of black gloves with metallic accents on the fingertips and several rings on the fingers. The gloves appear sleek and fitted, suggesting a sci-fi or goth aesthetic.",
+    "description_ko": "이미지는 손가락 끝에 금속 장식이 있고 여러 개의 반지가 있는 검은색 장갑 한 켤레를 보여줍니다. 장갑은 매끄럽고 꼭 맞는 느낌을 주며 SF 또는 고스 스타일을 암시합니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "metallic accents"
+    ],
+    "accessory": [
+      "ring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "metallic accents",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "ring",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:08:37.492Z"
+}

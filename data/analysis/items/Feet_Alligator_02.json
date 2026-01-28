@@ -1,0 +1,70 @@
+{
+  "item_id": "11030380",
+  "name": "Blood Hunter Boots",
+  "metadata": {
+    "item_id": "11030380",
+    "name": "Blood Hunter Boots",
+    "release_date": "2024-01-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2401 Eclipse",
+    "game_item_id": "Item_Feet_Alligator_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Alligator_02"
+  },
+  "tags": {
+    "description": "The image showcases a pair of black goth-style boots with chunky soles. The boots feature red accents, decorative chains, and intricate silver detailing, giving them a rugged yet stylish appearance.",
+    "description_ko": "이미지는 청키한 밑창이 있는 검은색 고스 스타일 부츠 한 켤레를 보여줍니다. 이 부츠는 빨간색 악센트, 장식 체인, 복잡한 은색 디테일이 특징이며 견고하면서도 스타일리시한 외관을 제공합니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "red",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace",
+      "padding"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:54:22.818Z"
+}

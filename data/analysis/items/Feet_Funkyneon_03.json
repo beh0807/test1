@@ -1,0 +1,76 @@
+{
+  "item_id": "11030436",
+  "name": "Heart Huntress Boots",
+  "metadata": {
+    "item_id": "11030436",
+    "name": "Heart Huntress Boots",
+    "release_date": "2024-10-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2410 Succubus : Store",
+    "game_item_id": "Item_Feet_Funkyneon_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Funkyneon_03"
+  },
+  "tags": {
+    "description": "The image showcases a pair of goth-punk boots with red flame detailing and studded straps, paired with mismatched hosiery: one leg features red argyle-patterned stockings, while the other sports fishnet stockings with a drip design. The overall look is edgy and bold.",
+    "description_ko": "이미지는 빨간색 불꽃 디테일과 스터드 스트랩이 있는 고스펑크 부츠 한 켤레를 보여줍니다. 한쪽 다리는 빨간색 아가일 무늬 스타킹이 있고, 다른 쪽 다리는 물방울 디자인이 있는 망사 스타킹을 신고 있습니다. 전체적인 룩은 엣지있고 대담합니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "print",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "scary",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "bold"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "bold",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:57:39.337Z"
+}

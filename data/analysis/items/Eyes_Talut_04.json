@@ -1,0 +1,57 @@
+{
+  "item_id": "31080013",
+  "name": "Unbothered Sunglasses",
+  "metadata": {
+    "item_id": "31080013",
+    "name": "Unbothered Sunglasses",
+    "release_date": "2025-08-13",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2508 : OES",
+    "game_item_id": "Item_Eyes_Talut_04_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Talut_04"
+  },
+  "tags": {
+    "description": "Black sunglasses with a pixelated checkerboard pattern on the lenses. The glasses have a sleek, modern design with angular frames and a minimalist aesthetic.",
+    "description_ko": "렌즈에 픽셀화된 체커보드 패턴이 있는 검은색 선글라스입니다. 안경은 각진 프레임과 미니멀한 미학으로 세련되고 현대적인 디자인을 가지고 있습니다.",
+    "item_type": "sunglasses",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:15:47.780Z"
+}

@@ -1,0 +1,76 @@
+{
+  "item_id": "11070131",
+  "name": "Wasteland Wanderer Gas Mask",
+  "metadata": {
+    "item_id": "11070131",
+    "name": "Wasteland Wanderer Gas Mask",
+    "release_date": "2023-07-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2307 Skin Workshop",
+    "game_item_id": "Item_Mask_Dystopia_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Dystopia_01"
+  },
+  "tags": {
+    "description": "This is a gray gas mask with orange-tinted eye coverings and a large circular filter with a radiation symbol on the front. The mask appears worn and rusty, suggesting a post-apocalyptic or survival setting.",
+    "description_ko": "주황색 색조의 눈 덮개와 전면에 방사능 기호가 있는 큰 원형 필터가 있는 회색 방독면입니다. 마스크는 닳고 녹슬어 보이며 종말 이후 또는 생존 환경을 암시합니다.",
+    "item_type": "gasmask",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "orange"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "filter"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "filter",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:57:51.930Z"
+}

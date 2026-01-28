@@ -1,0 +1,55 @@
+{
+  "item_id": "11030147",
+  "name": "Tribal Glyph Boots",
+  "metadata": {
+    "item_id": "11030147",
+    "name": "Tribal Glyph Boots",
+    "release_date": "2020-10-21",
+    "event_name": "survivorpass_console",
+    "collection_name": "pass",
+    "comment1": "SurvivorPass #9",
+    "game_item_id": "Item_Feet_Worker_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Worker_02"
+  },
+  "tags": {
+    "description": "The image showcases a pair of brown, laced-up boots with a rugged, worn appearance. They feature a thick sole, eyelets for the laces, and a padded ankle cuff, suggesting durability and practicality for outdoor use.",
+    "description_ko": "이미지에는 낡고 거친 느낌의 갈색 끈 부츠 한 켤레가 있습니다. 두꺼운 밑창, 끈을 위한 아일렛, 패딩 처리된 발목 커프가 특징이며, 내구성이 뛰어나고 야외에서 사용하기에 실용적입니다.",
+    "item_type": "boots",
+    "color": "brown",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:40:31.130Z"
+}

@@ -1,0 +1,53 @@
+{
+  "item_id": "31010010",
+  "name": "Telnyashka",
+  "metadata": {
+    "item_id": "31010010",
+    "name": "Telnyashka",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Body_Mailru_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Mailru_01"
+  },
+  "tags": {
+    "description": "This is a long-sleeved shirt featuring a classic blue and white horizontal striped pattern. It appears to be made of a comfortable fabric, possibly cotton or a cotton blend, and has a round-neck design.",
+    "description_ko": "클래식한 파란색과 흰색 가로 줄무늬 패턴이 특징인 긴팔 셔츠입니다. 면 또는 면 혼방으로 추정되는 편안한 소재로 만들어졌으며, 라운드넥 디자인입니다.",
+    "item_type": "shirt",
+    "color": "blue",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:44:26.154Z"
+}

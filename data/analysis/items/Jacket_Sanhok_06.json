@@ -1,0 +1,69 @@
+{
+  "item_id": "11050122",
+  "name": "Retro Summer Shirt",
+  "metadata": {
+    "item_id": "11050122",
+    "name": "Retro Summer Shirt",
+    "release_date": "2020-06-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer Set",
+    "game_item_id": "Item_Jacket_Sanhok_06_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Sanhok_06"
+  },
+  "tags": {
+    "description": "This open-front shirt features an orange and white stripe pattern on the body, with solid gray short sleeves. The shirt has a casual, retro style with a worn texture, and button closure.",
+    "description_ko": "이 오픈 프론트 셔츠는 몸통에 주황색과 흰색 스트라이프 패턴이 있고, 회색 반팔 소매가 특징입니다. 이 셔츠는 캐주얼하고 복고풍 스타일로 낡은 질감과 단추 여밈이 있습니다.",
+    "item_type": "blazer",
+    "color": "orange",
+    "secondary_colors": [
+      "gray",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:22:19.731Z"
+}

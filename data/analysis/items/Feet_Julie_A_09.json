@@ -1,0 +1,71 @@
+{
+  "item_id": "11030527",
+  "name": "Dramatic Flair Boots",
+  "metadata": {
+    "item_id": "11030527",
+    "name": "Dramatic Flair Boots",
+    "release_date": "2026-01-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2601 Elegance : Store",
+    "game_item_id": "Item_Feet_Julie_A_09_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Julie_A_09"
+  },
+  "tags": {
+    "description": "A pair of blue and white boots featuring a retro floral pattern. They have a mid-height block heel and a glossy finish.",
+    "description_ko": "레트로 플로럴 패턴이 특징인 파란색과 흰색 부츠 한 켤레입니다. 중간 높이의 블록 힐과 광택 있는 마감이 특징입니다.",
+    "item_type": "boots",
+    "color": "blue",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "vinyl"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "vibrant"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "proposed",
+      "value": "vibrant",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:02:53.572Z"
+}

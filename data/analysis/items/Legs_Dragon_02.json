@@ -1,0 +1,63 @@
+{
+  "item_id": "11020168",
+  "name": "Duncan's Sweats",
+  "metadata": {
+    "item_id": "11020168",
+    "name": "Duncan's Sweats",
+    "release_date": "2020-07-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #8",
+    "game_item_id": "Item_Legs_Dragon_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Dragon_02"
+  },
+  "tags": {
+    "description": "These are a pair of camouflage patterned trackpants, featuring a muted color palette of grays and white. The pants have an elastic waistband and cuffs, indicating a casual and comfortable style.",
+    "description_ko": "회색과 흰색의 차분한 색상 팔레트를 특징으로 하는 카모플라주 패턴 트랙팬츠입니다. 바지는 허리 밴드와 커프스에 탄성이 있어 캐주얼하고 편안한 스타일을 나타냅니다.",
+    "item_type": "trackpants",
+    "color": "gray",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "camouflage",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:11:16.858Z"
+}

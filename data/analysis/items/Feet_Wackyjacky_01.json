@@ -1,0 +1,55 @@
+{
+  "item_id": "11030345",
+  "name": "WackyJacky101's Knee-High Boots",
+  "metadata": {
+    "item_id": "11030345",
+    "name": "WackyJacky101's Knee-High Boots",
+    "release_date": "2023-05-17",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Collaboration Wackyjacky",
+    "game_item_id": "Item_Feet_Wackyjacky_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Wackyjacky_01"
+  },
+  "tags": {
+    "description": "A pair of black leather thigh-high boots featuring lace-up detailing, buckles, and a worn texture. The boots appear sturdy and rugged, suggesting a gothic or punk-inspired style.",
+    "description_ko": "레이스업 디테일, 버클, 그리고 마모된 질감이 특징인 검은색 가죽 허벅지 높이의 부츠 한 켤레. 이 부츠는 튼튼하고 견고해 보이며 고딕 또는 펑크 스타일에서 영감을 받은 듯합니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "lace",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:52:11.717Z"
+}

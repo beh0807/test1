@@ -1,0 +1,60 @@
+{
+  "item_id": "11010089",
+  "name": "Lumi's Shirt",
+  "metadata": {
+    "item_id": "11010089",
+    "name": "Lumi's Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_Lumi_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Lumi_01"
+  },
+  "tags": {
+    "description": "This is a light purple t-shirt with a large, darker purple graphic print on the front. The print features a stylized female figure in profile, set within a blocky shape.",
+    "description_ko": "앞면에 더 어두운 보라색 그래픽 프린트가 있는 밝은 보라색 티셔츠입니다. 프린트는 블록 모양 안에 설정된 스타일화된 여성 인물의 옆모습을 특징으로 합니다.",
+    "item_type": "tshirt",
+    "color": "purple",
+    "secondary_colors": [],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:34:33.920Z"
+}

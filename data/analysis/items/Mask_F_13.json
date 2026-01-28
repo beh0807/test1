@@ -1,0 +1,54 @@
+{
+  "item_id": "11070108",
+  "name": "McLaren Mask (Orange)",
+  "metadata": {
+    "item_id": "11070108",
+    "name": "McLaren Mask (Orange)",
+    "release_date": "2022-09-07",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "McLaren highest package",
+    "game_item_id": "Item_Mask_F_13_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_F_13"
+  },
+  "tags": {
+    "description": "This is an orange face mask with the 'McLaren' logo printed on the side. It has a grey trim and ear loops. The mask has a fabric texture and appears to be in new condition.",
+    "description_ko": "측면에 'McLaren' 로고가 인쇄된 주황색 안면 마스크입니다. 회색 트림과 귀걸이가 있습니다. 마스크는 패브릭 질감이며 새것처럼 보입니다.",
+    "item_type": "mask",
+    "color": "orange",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "vivid",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:56:32.801Z"
+}

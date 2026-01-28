@@ -1,0 +1,54 @@
+{
+  "item_id": "11070115",
+  "name": "PGC 2022 Tac-Tech Mask",
+  "metadata": {
+    "item_id": "11070115",
+    "name": "PGC 2022 Tac-Tech Mask",
+    "release_date": "2022-10-12",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PGC 2022",
+    "game_item_id": "Item_Mask_22PGC_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_22PGC_01"
+  },
+  "tags": {
+    "description": "This is a black sci-fi style mask with purple tinted goggles. The mask covers the lower half of the face and has angular detailing on the sides.",
+    "description_ko": "보라색 틴트 고글이 달린 검은색 공상 과학 스타일 마스크입니다. 마스크는 얼굴의 아랫부분을 가리고 측면에 각진 디테일이 있습니다.",
+    "item_type": "mask",
+    "color": "black",
+    "secondary_colors": [
+      "purple"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:56:57.444Z"
+}

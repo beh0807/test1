@@ -1,0 +1,54 @@
+{
+  "item_id": "11070061",
+  "name": "Flying Chicken Neck Pillow",
+  "metadata": {
+    "item_id": "11070061",
+    "name": "Flying Chicken Neck Pillow",
+    "release_date": "2020-04-22",
+    "event_name": "store",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Mask_Neckpillow_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Neckpillow_01"
+  },
+  "tags": {
+    "description": "This is a pink neck pillow with a pattern of small white chickens. It has a soft, padded texture, designed for comfort and support.",
+    "description_ko": "이것은 작은 흰색 닭 무늬가 있는 분홍색 목 베개입니다. 부드러운 패딩 질감으로 편안함과 지지력을 위해 설계되었습니다.",
+    "item_type": "mask",
+    "color": "pink",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:53:13.646Z"
+}

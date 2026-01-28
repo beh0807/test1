@@ -1,0 +1,69 @@
+{
+  "item_id": "11030042",
+  "name": "Fancy Shoes",
+  "metadata": {
+    "item_id": "11030042",
+    "name": "Fancy Shoes",
+    "release_date": "2019-01-30",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "EAST ERANGEL POLICE CRATE",
+    "game_item_id": "Item_Feet_H_04_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_H_04"
+  },
+  "tags": {
+    "description": "These are a pair of worn two-tone wingtip shoes. The shoes feature a black toe and heel with off-white panels.",
+    "description_ko": "이것은 낡은 투톤 윙팁 신발 한 켤레입니다. 신발은 검은색 발가락과 뒤꿈치, 그리고 흰색에 가까운 패널이 특징입니다.",
+    "item_type": "shoes",
+    "color": "beige",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "semi-formal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:34:34.961Z"
+}

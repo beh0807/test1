@@ -1,0 +1,70 @@
+{
+  "item_id": "11030260",
+  "name": "Polar Bear Feet",
+  "metadata": {
+    "item_id": "11030260",
+    "name": "Polar Bear Feet",
+    "release_date": "2021-12-01",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Christmas 2021",
+    "game_item_id": "Item_Feet_Grizzly_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Grizzly_02"
+  },
+  "tags": {
+    "description": "These are white, furry paw-shaped slippers or shoes with prominent black claws. They appear comfortable and novelty, suggesting a playful or animal-themed style.",
+    "description_ko": "흰색 털이 복슬복슬한 발 모양 슬리퍼 또는 신발이며 눈에 띄는 검은색 발톱이 있습니다. 편안하고 참신해 보이며 장난스럽거나 동물 테마 스타일을 암시합니다.",
+    "item_type": "shoes",
+    "color": "white",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful",
+      "novelty"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "novelty",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:47:10.613Z"
+}

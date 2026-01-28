@@ -1,0 +1,58 @@
+{
+  "item_id": "11010536",
+  "name": "Nautical Nomad Zip-Up",
+  "metadata": {
+    "item_id": "11010536",
+    "name": "Nautical Nomad Zip-Up",
+    "release_date": "2023-07-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2307 Skin Workshop",
+    "game_item_id": "Item_Body_Airseller_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Airseller_01"
+  },
+  "tags": {
+    "description": "This is a black, short-sleeved, zip-up shirt with orange trim and a red belt. It features additional gray fabric layers at the bottom, and a small gray pouch attached to the belt.",
+    "description_ko": "검은색 반팔에 지퍼가 달린 셔츠로, 주황색 트리밍과 빨간색 벨트가 있습니다. 하단에는 추가적인 회색 천 레이어가 있으며, 벨트에는 작은 회색 파우치가 부착되어 있습니다.",
+    "item_type": "shirt",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:54:02.406Z"
+}

@@ -1,0 +1,71 @@
+{
+  "item_id": "11020145",
+  "name": "Dinoland Leggings",
+  "metadata": {
+    "item_id": "11020145",
+    "name": "Dinoland Leggings",
+    "release_date": "2020-04-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Legs_Leggings_06_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Leggings_06"
+  },
+  "tags": {
+    "description": "These are leggings with a colorful and vibrant dinosaur-themed graphic print. The print features various cartoon dinosaurs, \"Dino Land\" text, and other playful designs on a purple and multicolored background.",
+    "description_ko": "화려하고 생동감 넘치는 공룡 테마 그래픽 프린트가 특징인 레깅스입니다. 프린트는 다양한 만화 공룡, \"Dino Land\" 텍스트, 보라색과 여러 색상이 혼합된 배경 위에 다른 재미있는 디자인을 포함합니다.",
+    "item_type": "leggings",
+    "color": "purple",
+    "secondary_colors": [
+      "blue",
+      "green",
+      "orange",
+      "pink",
+      "yellow"
+    ],
+    "palette": "vivid",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:09:57.103Z"
+}

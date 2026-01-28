@@ -1,0 +1,70 @@
+{
+  "item_id": "11020111",
+  "name": "Fresh Athletic Shorts",
+  "metadata": {
+    "item_id": "11020111",
+    "name": "Fresh Athletic Shorts",
+    "release_date": "2019-10-23",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #5",
+    "game_item_id": "Item_Legs_Sanhok_08_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Sanhok_08"
+  },
+  "tags": {
+    "description": "These are color-blocked shorts featuring panels of gray, blue, brown, and purple. The design includes a ribbed waistband and a subtle logo on one leg, adding a sporty and casual aesthetic.",
+    "description_ko": "회색, 파란색, 갈색, 보라색 패널이 특징인 컬러 블록 반바지입니다. 늑골이 있는 허리 밴드와 한쪽 다리에 새겨진 은은한 로고가 스포티하고 캐주얼한 미학을 더합니다.",
+    "item_type": "shorts",
+    "color": "gray",
+    "secondary_colors": [
+      "blue",
+      "brown",
+      "purple"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:07:42.276Z"
+}

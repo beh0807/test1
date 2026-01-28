@@ -1,0 +1,62 @@
+{
+  "item_id": "31030017",
+  "name": "#1.0/99 Shoes",
+  "metadata": {
+    "item_id": "31030017",
+    "name": "#1.0/99 Shoes",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Feet_XB_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_XB_02"
+  },
+  "tags": {
+    "description": "The image shows a pair of slip-on shoes. They feature a black fabric upper with a white sole and bright green accents on the inside and back.",
+    "description_ko": "이미지에는 슬립온 신발 한 켤레가 보입니다. 흰색 밑창과 안쪽 및 뒤쪽에 밝은 녹색 액센트가 있는 검은색 천 갑피가 특징입니다.",
+    "item_type": "shoes",
+    "color": "black",
+    "secondary_colors": [
+      "green",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:56:53.442Z"
+}

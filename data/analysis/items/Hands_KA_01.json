@@ -1,0 +1,53 @@
+{
+  "item_id": "31040003",
+  "name": "Rubber Coated Gloves",
+  "metadata": {
+    "item_id": "31040003",
+    "name": "Rubber Coated Gloves",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Kakao Promotion",
+    "game_item_id": "Item_Hands_KA_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_KA_01"
+  },
+  "tags": {
+    "description": "A pair of white work gloves, heavily stained with red, giving them a bloody appearance. They appear worn and used.",
+    "description_ko": "피로 심하게 얼룩진 흰색 작업 장갑 한 켤레로, 핏빛 외관을 띕니다. 낡고 사용된 것처럼 보입니다.",
+    "item_type": "gloves",
+    "color": "white",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "bloody",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "plain",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:59:11.051Z"
+}

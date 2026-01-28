@@ -1,0 +1,67 @@
+{
+  "item_id": "11010210",
+  "name": "Ginger Bread Onesie",
+  "metadata": {
+    "item_id": "11010210",
+    "name": "Ginger Bread Onesie",
+    "release_date": "2019-11-20",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Christmas 2019",
+    "game_item_id": "Item_Body_Xone_Ginger_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "\"Outer",
+    "constraint_slotnames_hide": "Legs\"",
+    "analytic_category": "\"TorsoArmor",
+    "item_type": "Belt\"",
+    "base_name": "skin.costume"
+  },
+  "tags": {
+    "description": "This is a gingerbread man onesie with a hood featuring a gingerbread man's face. The onesie is brown with white trim, pink accents, and blue swirl details on the legs.",
+    "description_ko": "이것은 진저브레드 맨의 얼굴이 있는 후드가 달린 진저브레드 맨 원피스입니다. 원피스는 갈색 바탕에 흰색 트림, 분홍색 액센트, 다리에 파란색 소용돌이 디테일이 있습니다.",
+    "item_type": "hoodie",
+    "color": "brown",
+    "secondary_colors": [
+      "blue",
+      "pink",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "hood",
+      "pocket"
+    ],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "comfortable",
+      "cute"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:41:42.342Z"
+}

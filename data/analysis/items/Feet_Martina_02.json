@@ -1,0 +1,57 @@
+{
+  "item_id": "11030471",
+  "name": "Bee a Baddie Boots",
+  "metadata": {
+    "item_id": "11030471",
+    "name": "Bee a Baddie Boots",
+    "release_date": "2025-05-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2505 Bee : Store",
+    "game_item_id": "Item_Feet_Martina_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Martina_02"
+  },
+  "tags": {
+    "description": "These are chunky black and yellow boots with a blocky, futuristic design. The boots feature a high ankle, visible gold-colored studs, and a heavily treaded sole, giving them a rugged yet stylish look.",
+    "description_ko": "청키한 검정색과 노란색 부츠로, 블록형의 미래지향적인 디자인이 특징입니다. 발목이 높고, 금색 스터드가 보이며, 무거운 트레드 솔이 있어 견고하면서도 스타일리시한 느낌을 줍니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:59:40.571Z"
+}

@@ -1,0 +1,62 @@
+{
+  "item_id": "11010413",
+  "name": "Jeremy Lin Tee",
+  "metadata": {
+    "item_id": "11010413",
+    "name": "Jeremy Lin Tee",
+    "release_date": "2021-12-01",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Jeremy Lin",
+    "game_item_id": "Item_Body_LinB_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_LinB_01"
+  },
+  "tags": {
+    "description": "This is a light blue basketball jersey with a white abstract logo on the front. The jersey is layered over a short-sleeved white t-shirt, creating a sporty and casual appearance.",
+    "description_ko": "이것은 앞면에 흰색 추상 로고가 있는 밝은 파란색 농구 저지입니다. 저지는 반팔 흰색 티셔츠 위에 레이어드되어 스포티하고 캐주얼한 느낌을 줍니다.",
+    "item_type": "tshirt",
+    "color": "blue",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:49:15.837Z"
+}

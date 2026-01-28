@@ -1,0 +1,52 @@
+{
+  "item_id": "11020154",
+  "name": "Naval Officer Pants",
+  "metadata": {
+    "item_id": "11020154",
+    "name": "Naval Officer Pants",
+    "release_date": "2020-05-20",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "NAVAL OFFICER ATTIRE SET",
+    "game_item_id": "Item_Legs_Marine_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Marine_01"
+  },
+  "tags": {
+    "description": "These are grey slim-fit slacks, featuring a button closure and a smooth, slightly wrinkled texture. They appear to be modern and suitable for a semi-formal occasion.",
+    "description_ko": "단추로 여미는 방식과 부드럽고 약간 주름진 질감이 특징인 회색 슬림핏 슬랙스입니다. 현대적이며 세미 정장 스타일에 적합해 보입니다.",
+    "item_type": "slacks",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:10:28.609Z"
+}

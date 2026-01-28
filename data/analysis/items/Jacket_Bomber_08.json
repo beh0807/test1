@@ -1,0 +1,56 @@
+{
+  "item_id": "11050126",
+  "name": "Zero Techwear Bomber Jacket",
+  "metadata": {
+    "item_id": "11050126",
+    "name": "Zero Techwear Bomber Jacket",
+    "release_date": "2020-07-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #8",
+    "game_item_id": "Item_Jacket_Bomber_08_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Bomber_08"
+  },
+  "tags": {
+    "description": "This is a stylish jacket featuring a unique design with a tiger print on one sleeve and floral embroidery on the body. The jacket has a purple main body, a beige second sleeve, and a zipper closure.",
+    "description_ko": "이것은 한쪽 소매에 호랑이 무늬가 있고 몸통에 꽃무늬 자수가 있는 독특한 디자인의 세련된 재킷입니다. 재킷은 보라색 몸통, 베이지색 두 번째 소매, 지퍼 여밈이 특징입니다.",
+    "item_type": "jacket",
+    "color": "purple",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "embroidery",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:22:33.817Z"
+}

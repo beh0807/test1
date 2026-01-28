@@ -1,0 +1,64 @@
+{
+  "item_id": "31030040",
+  "name": "Legendary League Basketball Sneakers",
+  "metadata": {
+    "item_id": "31030040",
+    "name": "Legendary League Basketball Sneakers",
+    "release_date": "2022-09-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2209 OES",
+    "game_item_id": "Item_Feet_BR02_13_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BR02_13"
+  },
+  "tags": {
+    "description": "A pair of gray high-top sneakers with orange laces and brown soles are displayed. The shoes have a worn texture and a casual style, suggesting they are designed for comfort and functionality.",
+    "description_ko": "주황색 끈과 갈색 밑창이 있는 회색 하이탑 스니커즈 한 켤레가 전시되어 있습니다. 신발은 닳은 듯한 질감과 캐주얼 스타일을 가지고 있어 편안함과 기능성을 위해 디자인된 것으로 보입니다.",
+    "item_type": "sneakers",
+    "color": "gray",
+    "secondary_colors": [
+      "brown",
+      "orange"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:58:00.721Z"
+}

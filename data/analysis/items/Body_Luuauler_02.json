@@ -1,0 +1,61 @@
+{
+  "item_id": "11010175",
+  "name": "Luuauler's Shirt v2",
+  "metadata": {
+    "item_id": "11010175",
+    "name": "Luuauler's Shirt v2",
+    "release_date": "2019-09-25",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_Luuauler_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Luuauler_02"
+  },
+  "tags": {
+    "description": "This is a white, worn-looking t-shirt with the words \"Send Food\" written on the front in purple letters with a yellow shadow. It has a round-neck and short sleeves.",
+    "description_ko": "이 제품은 흰색의 닳아 보이는 티셔츠로, 앞면에 노란색 그림자가 있는 보라색 글자로 \"Send Food\"라고 쓰여 있습니다. 라운드넥과 반팔 소매가 있습니다.",
+    "item_type": "tshirt",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:39:49.197Z"
+}

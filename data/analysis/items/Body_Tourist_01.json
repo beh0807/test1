@@ -1,0 +1,63 @@
+{
+  "item_id": "11010347",
+  "name": "Silky Smooth Pajama Top (Blue)",
+  "metadata": {
+    "item_id": "11010347",
+    "name": "Silky Smooth Pajama Top (Blue)",
+    "release_date": "2021-04-28",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pajama",
+    "game_item_id": "Item_Body_Tourist_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Tourist_01"
+  },
+  "tags": {
+    "description": "This is a teal-colored camisole or tank top with black lace trim. The top features thin straps and a V-neckline framed by the lace, giving it a delicate and feminine look.",
+    "description_ko": "검은색 레이스 장식이 있는 청록색 캐미솔 또는 탱크 탑입니다. 상의는 얇은 스트랩과 레이스로 장식된 V넥이 특징이며, 섬세하고 여성스러운 느낌을 줍니다.",
+    "item_type": "tanktop",
+    "color": "teal",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "v-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "satin"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "discarded",
+      "value": "lace",
+      "from": "material",
+      "reason": "not in material.values (strict)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:47:21.086Z"
+}

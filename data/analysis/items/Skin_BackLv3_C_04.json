@@ -1,0 +1,59 @@
+{
+  "item_id": "12032069",
+  "name": "Legend Status Duffle Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032069",
+    "name": "Legend Status Duffle Backpack (Level 3)",
+    "release_date": "2021-02-09",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "BasketBall",
+    "game_item_id": "Item_Skin_BackLv3_C_04_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_C_04"
+  },
+  "tags": {
+    "description": "The white and blue PUBG backpack has a 'Legend' logo on the front. This modern-era bag has a small zip pocket and black and yellow stripe detailing down the front.",
+    "description_ko": "흰색과 파란색 PUBG 백팩은 앞면에 'Legend' 로고가 있습니다. 이 현대 시대 가방에는 작은 지퍼 포켓과 앞면에 검은색과 노란색 줄무늬 디테일이 있습니다.",
+    "item_type": "backpack",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "blue",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:27:59.419Z"
+}

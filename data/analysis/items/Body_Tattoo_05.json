@@ -1,0 +1,60 @@
+{
+  "item_id": "11010203",
+  "name": "Spider's Elbow Sleeve Tattoo",
+  "metadata": {
+    "item_id": "11010203",
+    "name": "Spider's Elbow Sleeve Tattoo",
+    "release_date": "2019-10-23",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #5",
+    "game_item_id": "Item_Body_Tattoo_05_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Tattoo_05"
+  },
+  "tags": {
+    "description": "A gray sleeveless t-shirt features an illustrative graphic of a woman with crossed swords on the front. The arms appear to have tattoo sleeves, adding to the retro punk style of the item.",
+    "description_ko": "앞면에 교차된 칼을 든 여성의 삽화가 있는 회색 민소매 티셔츠입니다. 팔에는 문신 슬리브가 있어 레트로 펑크 스타일을 더합니다.",
+    "item_type": "tshirt",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:41:18.633Z"
+}

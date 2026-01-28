@@ -1,0 +1,68 @@
+{
+  "item_id": "11010254",
+  "name": "VTR Activist Top",
+  "metadata": {
+    "item_id": "11010254",
+    "name": "VTR Activist Top",
+    "release_date": "2020-07-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #8",
+    "game_item_id": "Item_Body_Durar_03_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Durar_03"
+  },
+  "tags": {
+    "description": "The image shows a blue ribbed vest with tan canvas straps and attached pouches. It features a label with the text \"VTR X AK\" and \"THE ASSOCIATION\" on the front and has a central zipper.",
+    "description_ko": "이미지는 베이지색 캔버스 스트랩과 부착된 파우치가 있는 파란색 골지 조끼를 보여줍니다. 앞면에는 \"VTR X AK\"와 \"THE ASSOCIATION\" 텍스트가 있는 라벨이 있고 중앙 지퍼가 있습니다.",
+    "item_type": "tanktop",
+    "color": "blue",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "v-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "padding",
+      "patch",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:44:04.888Z"
+}

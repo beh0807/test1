@@ -1,0 +1,73 @@
+{
+  "item_id": "11060200",
+  "name": "Chillin on the Nile Hat",
+  "metadata": {
+    "item_id": "11060200",
+    "name": "Chillin on the Nile Hat",
+    "release_date": "2024-05-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2405 Egypt : Store",
+    "game_item_id": "Item_Head_Maya_06_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Maya_06"
+  },
+  "tags": {
+    "description": "This is a tan bucket hat with black stripes featuring gold Egyptian hieroglyphs. The hat has a simple, casual design with a unique and stylish flair from the Egyptian theme.",
+    "description_ko": "이것은 금색 이집트 상형 문자가 있는 검은색 줄무늬가 있는 황갈색 버킷 햇입니다. 이 모자는 이집트 테마에서 오는 독특하고 세련된 감각과 함께 심플하고 캐주얼한 디자인을 가지고 있습니다.",
+    "item_type": "hat",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "gold"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "unique"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "unique",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:46:43.671Z"
+}

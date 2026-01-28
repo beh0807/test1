@@ -1,0 +1,56 @@
+{
+  "item_id": "12031112",
+  "name": "Dark Punk - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031112",
+    "name": "Dark Punk - Helmet (Level 1)",
+    "release_date": "2022-03-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survival Pass Punk Wave",
+    "game_item_id": "Item_Skin_Helmet_Biker_A_24_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_A_24"
+  },
+  "tags": {
+    "description": "This is a black, retro-style helmet with a dark visor, designed in a combat style. It features ear coverings and a chin strap, presenting a worn and rugged appearance.",
+    "description_ko": "검은색 레트로 스타일 헬멧으로, 어두운 색상의 바이저가 있으며 전투 스타일로 디자인되었습니다. 귀덮개와 턱 끈이 특징이며, 낡고 험악한 외관을 보여줍니다.",
+    "item_type": "helmet",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal",
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "military",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:13:45.368Z"
+}

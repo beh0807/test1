@@ -1,0 +1,54 @@
+{
+  "item_id": "31070011",
+  "name": "PAI 2019 Mask",
+  "metadata": {
+    "item_id": "31070011",
+    "name": "PAI 2019 Mask",
+    "release_date": "2018-11-21",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Mask_F_02_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_F_02"
+  },
+  "tags": {
+    "description": "This is a black fabric face mask with a white bear face design on the front. It has a simple, cartoonish style.",
+    "description_ko": "이것은 앞면에 흰색 곰 얼굴 디자인이 있는 검은색 천 마스크입니다. 심플하고 만화같은 스타일입니다.",
+    "item_type": "mask",
+    "color": "black",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:13:41.953Z"
+}

@@ -1,0 +1,53 @@
+{
+  "item_id": "11060145",
+  "name": "Bunny Express Uniform Hat",
+  "metadata": {
+    "item_id": "11060145",
+    "name": "Bunny Express Uniform Hat",
+    "release_date": "2022-04-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2022-04 Mayday",
+    "game_item_id": "Item_Head_C_20_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_C_20"
+  },
+  "tags": {
+    "description": "The image showcases a two-tone baseball cap with a white crown and a red brim and sides. A subtle gray rabbit logo is displayed on the front panel.",
+    "description_ko": "이미지는 흰색 크라운과 빨간색 챙과 옆면이 있는 투톤 야구 모자를 보여줍니다. 앞면 패널에는 은은한 회색 토끼 로고가 표시되어 있습니다.",
+    "item_type": "cap",
+    "color": "white",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:44:07.769Z"
+}

@@ -1,0 +1,59 @@
+{
+  "item_id": "11020031",
+  "name": "Combat Pants (Coral)",
+  "metadata": {
+    "item_id": "11020031",
+    "name": "Combat Pants (Coral)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "BOX5(FEVER CRATE)",
+    "game_item_id": "Item_Legs_C_08_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_C_08"
+  },
+  "tags": {
+    "description": "The image shows a pair of red cargo pants with a slim fit and knee pads. The pants feature a built-in beige belt and have a rugged, survivalist appearance.",
+    "description_ko": "이미지는 슬림핏과 무릎 패드가 있는 빨간색 카고 바지를 보여줍니다. 이 바지는 베이지색 내장형 벨트가 특징이며 견고하고 생존주의적인 외관을 가지고 있습니다.",
+    "item_type": "cargo-pants",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "belt",
+      "buckle",
+      "built-in-belt",
+      "padding",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:03:11.905Z"
+}

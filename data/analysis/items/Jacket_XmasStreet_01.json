@@ -1,0 +1,68 @@
+{
+  "item_id": "11050344",
+  "name": "Son of Santa Jacket",
+  "metadata": {
+    "item_id": "11050344",
+    "name": "Son of Santa Jacket",
+    "release_date": "2024-12-04",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2412 SurvivorPass : Let It Snow",
+    "game_item_id": "Item_Jacket_XmasStreet_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_XmasStreet_01"
+  },
+  "tags": {
+    "description": "This is a white jacket with a festive 'Happy Holidays' pattern in red. It features a Santa Claus graphic on the front, along with a blue snowflake patch. The jacket has a bomber style with ribbed cuffs and hem, and a glimpse of a blue turtleneck sweater underneath.",
+    "description_ko": "빨간색의 축제 분위기 'Happy Holidays' 패턴이 있는 흰색 재킷입니다. 앞면에는 산타클로스 그래픽이 있고 파란색 눈송이 패치가 있습니다. 이 재킷은 골지 커프스와 밑단이 있는 봄버 스타일이며, 아래에는 파란색 터틀넥 스웨터가 살짝 보입니다.",
+    "item_type": "jacket",
+    "color": "white",
+    "secondary_colors": [
+      "blue",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "festive"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "festive",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:33:44.556Z"
+}

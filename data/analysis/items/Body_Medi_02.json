@@ -1,0 +1,60 @@
+{
+  "item_id": "11010288",
+  "name": "Karakin Local Blouse",
+  "metadata": {
+    "item_id": "11010288",
+    "name": "Karakin Local Blouse",
+    "release_date": "2020-11-18",
+    "event_name": "minipass",
+    "collection_name": "pass",
+    "comment1": "Mini Pass",
+    "game_item_id": "Item_Body_Medi_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Medi_02"
+  },
+  "tags": {
+    "description": "A beige cold shoulder blouse with a textured fabric and three-quarter sleeves. The blouse features intricate lace-like patterns on the shoulder and upper sleeve, giving it an elegant and stylish appearance.",
+    "description_ko": "베이지색 콜드 숄더 블라우스로, 질감이 있는 원단과 3/4 소매가 특징입니다. 블라우스 어깨와 윗 소매 부분에는 복잡한 레이스 모양 패턴이 있어 우아하고 스타일리시한 느낌을 줍니다.",
+    "item_type": "blouse",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "three-quarter",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:45:28.627Z"
+}

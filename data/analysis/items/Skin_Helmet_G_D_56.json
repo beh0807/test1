@@ -1,0 +1,84 @@
+{
+  "item_id": "12031169",
+  "name": "Bunny Bucket - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031169",
+    "name": "Bunny Bucket - Helmet (Level 3)",
+    "release_date": "2023-09-06",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "23 Thanksgiving Day",
+    "game_item_id": "Item_Skin_Helmet_G_D_56_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_D_56"
+  },
+  "tags": {
+    "description": "This is a white level 3 PUBG helmet with rabbit ears, visor and chinstrap. It features a heart painted on the side, dripping with blood.",
+    "description_ko": "토끼 귀, 바이저 및 턱끈이 있는 흰색 레벨 3 PUBG 헬멧입니다. 옆면에는 피가 뚝뚝 떨어지는 하트가 그려져 있습니다.",
+    "item_type": "helmet",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "horror",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "bloody",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "visor",
+      "chinstrap",
+      "rabbit ears"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "visor",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "chinstrap",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "rabbit ears",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:17:08.231Z"
+}

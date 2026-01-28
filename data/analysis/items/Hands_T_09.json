@@ -1,0 +1,64 @@
+{
+  "item_id": "11040111",
+  "name": "17GAMING Gloves",
+  "metadata": {
+    "item_id": "11040111",
+    "name": "17GAMING Gloves",
+    "release_date": "2023-04-12",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2304 PGS",
+    "game_item_id": "Item_Hands_T_09_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_T_09"
+  },
+  "tags": {
+    "description": "The image showcases a pair of gaming gloves featuring a striking color scheme of black, white, and orange. The gloves are adorned with the \"17 GAMING\" logo and striped patterns, which creates a sporty aesthetic, suggesting they are designed for competitive gaming or esports.",
+    "description_ko": "이 이미지는 검정색, 흰색, 주황색의 눈에 띄는 색상 구성표가 특징인 한 쌍의 게이밍 장갑을 보여줍니다. 이 장갑은 \"17 GAMING\" 로고와 스트라이프 패턴으로 장식되어 스포티한 미학을 연출하며, 경쟁적인 게임 또는 e스포츠를 위해 디자인되었음을 시사합니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "orange",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:09:37.026Z"
+}

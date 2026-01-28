@@ -1,0 +1,54 @@
+{
+  "item_id": "31070019",
+  "name": "Taego Survivor Mask",
+  "metadata": {
+    "item_id": "31070019",
+    "name": "Taego Survivor Mask",
+    "release_date": "2021-07-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Global Event",
+    "game_item_id": "Item_Mask_F_10_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_F_10"
+  },
+  "tags": {
+    "description": "This is a black facemask with a white graphic pattern on the front. It features two loops for securing around the ears, made for a regular fit.",
+    "description_ko": "이것은 앞면에 흰색 그래픽 패턴이 있는 검은색 안면 마스크입니다. 귀에 고정할 수 있는 두 개의 고리가 있으며 레귤러 핏으로 제작되었습니다.",
+    "item_type": "mask",
+    "color": "black",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:14:06.646Z"
+}

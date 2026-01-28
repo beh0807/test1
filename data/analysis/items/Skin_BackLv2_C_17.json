@@ -1,0 +1,69 @@
+{
+  "item_id": "12032198",
+  "name": "Blood Hunter Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032198",
+    "name": "Blood Hunter Backpack (Level 2)",
+    "release_date": "2024-01-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2401 Eclipse",
+    "game_item_id": "Item_Skin_BackLv2_C_17_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_C_17"
+  },
+  "tags": {
+    "description": "This is a black backpack with a red skull and flame graphic on the front. It features a flap closure with decorative silver metal plates and buckles, giving it a punk and horror style look.",
+    "description_ko": "검은색 백팩으로, 앞면에 빨간색 해골과 불꽃 그래픽이 있습니다. 덮개형 잠금장치가 있으며 은색 금속 장식과 버클이 달려 있어 펑크 및 호러 스타일의 룩을 연출합니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "red",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "print",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:35:45.937Z"
+}

@@ -1,0 +1,66 @@
+{
+  "item_id": "31070001",
+  "name": "PLAYERUNKNOWN's Bandana",
+  "metadata": {
+    "item_id": "31070001",
+    "name": "PLAYERUNKNOWN's Bandana",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Mask_PU_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_PU_01"
+  },
+  "tags": {
+    "description": "This is a red plaid balaclava mask. It features a dark red and black checkered pattern, providing full face and neck coverage, with fringed edges at the bottom. The mask has a worn and rugged appearance, suggesting a survival or combat theme.",
+    "description_ko": "붉은색 격자무늬 바라클라바 마스크입니다. 어두운 빨간색과 검은색의 체크무늬가 특징이며, 얼굴과 목 전체를 가리고 밑단에는 프린지 장식이 있습니다. 마스크는 낡고 거친 외관을 가지고 있어 생존 또는 전투 테마를 연상시킵니다.",
+    "item_type": "balaclava",
+    "color": "red",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "fringed edges"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "fringed edges",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:13:10.910Z"
+}

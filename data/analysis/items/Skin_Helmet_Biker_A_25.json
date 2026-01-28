@@ -1,0 +1,69 @@
+{
+  "item_id": "12031108",
+  "name": "Peppermint - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031108",
+    "name": "Peppermint - Helmet (Level 1)",
+    "release_date": "2022-02-16",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2022 White Day",
+    "game_item_id": "Item_Skin_Helmet_Biker_A_25_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_A_25"
+  },
+  "tags": {
+    "description": "This is a retro-style motorcycle helmet with pink and white stripes. It features a built-in visor and ear pads with blue trim, providing a classic yet eye-catching look.",
+    "description_ko": "이것은 분홍색과 흰색 줄무늬가 있는 복고풍 스타일의 모터사이클 헬멧입니다. 내장된 바이저와 파란색 트림이 있는 귀 패드가 특징이며, 클래식하면서도 눈길을 사로잡는 외관을 제공합니다.",
+    "item_type": "motorcycle-helmet",
+    "color": "pink",
+    "secondary_colors": [
+      "black",
+      "blue",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal",
+      "rubber"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "built-in-belt",
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:13:34.961Z"
+}

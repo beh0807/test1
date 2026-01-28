@@ -1,0 +1,55 @@
+{
+  "item_id": "11080057",
+  "name": "Sheepover Sleep Mask",
+  "metadata": {
+    "item_id": "11080057",
+    "name": "Sheepover Sleep Mask",
+    "release_date": "2021-04-28",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pajama",
+    "game_item_id": "Item_Eyes_Blinder_04_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Blinder_04"
+  },
+  "tags": {
+    "description": "This is a pair of beige goggles with a dog face design. It features black eyes, a red tongue, and a silver trim around the design, along with a matching silver corrugated band.",
+    "description_ko": "강아지 얼굴 디자인이 있는 베이지색 고글입니다. 검은색 눈, 빨간색 혀, 디자인을 두르는 은색 트림, 그리고 어울리는 은색 골판지 밴드가 특징입니다.",
+    "item_type": "goggles",
+    "color": "beige",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:03:12.893Z"
+}

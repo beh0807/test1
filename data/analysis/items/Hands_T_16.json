@@ -1,0 +1,58 @@
+{
+  "item_id": "31040018",
+  "name": "Autumn Survivor Gloves",
+  "metadata": {
+    "item_id": "31040018",
+    "name": "Autumn Survivor Gloves",
+    "release_date": "2023-09-06",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2309 PHQ",
+    "game_item_id": "Item_Hands_T_16_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_T_16"
+  },
+  "tags": {
+    "description": "These are gloves featuring a white and orange color scheme. The back of the hand includes an orange armored plate with a symbol, while the palm side is orange with black reinforced areas. The fingers are white with small orange accents.",
+    "description_ko": "흰색과 주황색 색상 구성이 특징인 장갑입니다. 손등에는 심볼이 있는 주황색 갑옷판이 있으며, 손바닥 면은 주황색이며 검은색으로 보강된 부분이 있습니다. 손가락은 흰색이며 작은 주황색 액센트가 있습니다.",
+    "item_type": "gloves",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "orange"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:00:01.877Z"
+}

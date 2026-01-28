@@ -1,0 +1,68 @@
+{
+  "item_id": "11020038",
+  "name": "BURGAOfps' Tracksuit Pants",
+  "metadata": {
+    "item_id": "11020038",
+    "name": "BURGAOfps' Tracksuit Pants",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Legs_BR01_Burgaofps_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR01_Burgaofps_01"
+  },
+  "tags": {
+    "description": "The image showcases gray trackpants with a red stripe down the side and a black and red 'R' logo on the left thigh. The pants appear worn and slightly dirty, giving them a rugged appearance.",
+    "description_ko": "이미지는 측면에 빨간색 줄무늬가 있고 왼쪽 허벅지에 검정색과 빨간색 'R' 로고가 있는 회색 트랙 팬츠를 보여줍니다. 바지는 닳고 약간 더러워 보이며 거친 느낌을 줍니다.",
+    "item_type": "trackpants",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "logo",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "rugged"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:03:34.231Z"
+}

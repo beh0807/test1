@@ -1,0 +1,70 @@
+{
+  "item_id": "11050211",
+  "name": "SanYang's Hoodie",
+  "metadata": {
+    "item_id": "11050211",
+    "name": "SanYang's Hoodie",
+    "release_date": "2022-06-08",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "CN Sanyang",
+    "game_item_id": "Item_Jacket_Lunch_02_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Lunch_02"
+  },
+  "tags": {
+    "description": "This is a blue hooded vest with a zipper front. The vest features a cartoon dog logo on the chest and the words \"Sa Yarn\" in white on the side, giving it a casual, streetwear style.",
+    "description_ko": "이것은 앞면에 지퍼가 달린 파란색 후드 조끼입니다. 조끼는 가슴에 만화 강아지 로고가 있고 옆면에는 흰색으로 \"Sa Yarn\"이라는 단어가 있어 캐주얼한 스트리트 스타일을 연출합니다.",
+    "item_type": "vest",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:27:07.422Z"
+}

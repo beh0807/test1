@@ -1,0 +1,56 @@
+{
+  "item_id": "11030499",
+  "name": "G-DRAGON's Stage Shoes",
+  "metadata": {
+    "item_id": "11030499",
+    "name": "G-DRAGON's Stage Shoes",
+    "release_date": "2025-09-10",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration G-Dragon",
+    "game_item_id": "Item_Feet_POW_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_POW_01"
+  },
+  "tags": {
+    "description": "These are a pair of black Mary Jane shoes worn with short white socks. The shoes have a squared toe and a strap across the instep, one with a buckle.",
+    "description_ko": "짧은 흰색 양말과 함께 신은 검정색 메리 제인 신발 한 켤레입니다. 신발은 사각형 앞코와 발등을 가로지르는 스트랩이 있으며, 하나에는 버클이 있습니다.",
+    "item_type": "shoes",
+    "color": "black",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:01:14.208Z"
+}

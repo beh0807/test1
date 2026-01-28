@@ -1,0 +1,78 @@
+{
+  "item_id": "11080093",
+  "name": "Rondo Readers",
+  "metadata": {
+    "item_id": "11080093",
+    "name": "Rondo Readers",
+    "release_date": "2023-12-06",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass : Rondo",
+    "game_item_id": "Item_Eyes_Summer20_03_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Summer20_03"
+  },
+  "tags": {
+    "description": "Red and gold-colored glasses with unique frame shapes and a dangling accessory, plus a gold square earring with a red jewel.",
+    "description_ko": "독특한 프레임 모양과 매달린 액세서리가 있는 빨간색과 금색 안경과 빨간색 보석이 달린 금색 사각형 귀걸이입니다.",
+    "item_type": "glasses",
+    "color": "red",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "removed",
+      "value": "null",
+      "from": "accessory",
+      "reason": "empty/none value"
+    },
+    {
+      "action": "removed",
+      "value": "null",
+      "from": "feature",
+      "reason": "empty/none value"
+    },
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:05:03.276Z"
+}

@@ -1,0 +1,73 @@
+{
+  "item_id": "11010489",
+  "name": "Snowbelle Dress",
+  "metadata": {
+    "item_id": "11010489",
+    "name": "Snowbelle Dress",
+    "release_date": "2022-12-06",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survior Pass: Vikendi Reborn",
+    "game_item_id": "Item_Body_Santagirl_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "TorsoArmor",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Santagirl_01"
+  },
+  "tags": {
+    "description": "A red strapless mini dress with a herringbone pattern and a form-fitting silhouette. The dress appears to be made of a textured material, paired with matching red platform shoes.",
+    "description_ko": "헤링본 패턴과 몸에 꼭 맞는 실루엣이 돋보이는 레드 색상의 튜브 미니 드레스입니다. 질감이 있는 소재로 만들어진 것으로 보이며, 어울리는 레드 플랫폼 슈즈와 매치되어 있습니다.",
+    "item_type": "dress",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "slim",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "chic"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "neckline",
+      "reason": "not in neckline.values (strict)"
+    },
+    {
+      "action": "proposed",
+      "value": "chic",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:52:22.212Z"
+}

@@ -1,0 +1,58 @@
+{
+  "item_id": "12032072",
+  "name": "Bigtop Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032072",
+    "name": "Bigtop Backpack (Level 1)",
+    "release_date": "2021-04-28",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Circus",
+    "game_item_id": "Item_Skin_Back_E_07_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Back_E_07"
+  },
+  "tags": {
+    "description": "A blue, white, and red backpack with stars and stripes pattern. The backpack has a white front panel adorned with red and blue stars, horizontal red and blue stripes at the bottom, and a striped strap with a buckle.",
+    "description_ko": "별과 줄무늬 패턴이 있는 파란색, 흰색, 빨간색 배낭입니다. 배낭의 앞면 패널은 빨간색과 파란색 별로 장식되어 있고, 하단에는 가로 방향의 빨간색과 파란색 줄무늬가 있으며, 버클이 달린 줄무늬 스트랩이 있습니다.",
+    "item_type": "backpack",
+    "color": "blue",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:28:10.408Z"
+}

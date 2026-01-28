@@ -1,0 +1,59 @@
+{
+  "item_id": "11050310",
+  "name": "Ducati Daredevil Jacket (Red)",
+  "metadata": {
+    "item_id": "11050310",
+    "name": "Ducati Daredevil Jacket (Red)",
+    "release_date": "2024-04-09",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "2404 Ducati : Workshop",
+    "game_item_id": "Item_Jacket_Corse_02_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Corse_02"
+  },
+  "tags": {
+    "description": "This is a red and black Ducati jacket. It features the Ducati logo on the chest and collar, with Ducati Corse lettering down the left side. The jacket has a zipper closure, black color-blocked panels, and an Italian flag detail on the shoulder.",
+    "description_ko": "이것은 빨간색과 검은색의 Ducati 재킷입니다. 가슴과 칼라에 Ducati 로고가 있고 왼쪽에는 Ducati Corse 레터링이 있습니다. 재킷은 지퍼로 여미는 스타일이며, 검은색 컬러 블록 패널과 어깨에 이탈리아 국기 디테일이 있습니다.",
+    "item_type": "jacket",
+    "color": "red",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding",
+      "patch",
+      "zipper"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:31:53.027Z"
+}

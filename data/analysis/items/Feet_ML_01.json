@@ -1,0 +1,64 @@
+{
+  "item_id": "11030305",
+  "name": "McLaren Sneakers",
+  "metadata": {
+    "item_id": "11030305",
+    "name": "McLaren Sneakers",
+    "release_date": "2022-09-07",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "McLaren Pass",
+    "game_item_id": "Item_Feet_ML_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_ML_01"
+  },
+  "tags": {
+    "description": "A pair of high-top sneakers with a white body and orange accents, including the laces and sole trim. The sneakers appear to be made of leather or a similar synthetic material and have a sporty style.",
+    "description_ko": "흰색 몸체와 주황색 악센트(끈 및 밑창 트림 포함)가 있는 하이탑 운동화 한 켤레입니다. 운동화는 가죽 또는 유사한 합성 소재로 만들어진 것으로 보이며 스포티한 스타일을 가지고 있습니다.",
+    "item_type": "sneakers",
+    "color": "gray",
+    "secondary_colors": [
+      "orange",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:49:49.531Z"
+}

@@ -1,0 +1,68 @@
+{
+  "item_id": "11010216",
+  "name": "Rapture Squad Tactical Vest",
+  "metadata": {
+    "item_id": "11010216",
+    "name": "Rapture Squad Tactical Vest",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6",
+    "game_item_id": "Item_Body_Rapture_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Rapture_01"
+  },
+  "tags": {
+    "description": "This is a gray camouflage military shirt with a padded black vest. The vest is secured with adjustable straps and buckles, creating an armored appearance suitable for combat.",
+    "description_ko": "회색 위장 무늬가 있는 군용 셔츠에 패딩 처리된 검은색 조끼가 있습니다. 조끼는 조절 가능한 스트랩과 버클로 고정되어 전투에 적합한 갑옷 같은 외형을 만듭니다.",
+    "item_type": "shirt",
+    "color": "gray",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "camouflage",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "buckle",
+      "button",
+      "padding",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:42:03.353Z"
+}

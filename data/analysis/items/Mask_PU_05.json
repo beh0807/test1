@@ -1,0 +1,74 @@
+{
+  "item_id": "31070017",
+  "name": "El Solitario Wolf Face Scarf",
+  "metadata": {
+    "item_id": "31070017",
+    "name": "El Solitario Wolf Face Scarf",
+    "release_date": "2021-06-02",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "ElSolitario",
+    "game_item_id": "Item_Mask_PU_05_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_PU_05"
+  },
+  "tags": {
+    "description": "A gray balaclava with a textured pattern and a black and white checkered scarf around the neck. The scarf has a fringed end.",
+    "description_ko": "회색 텍스처 패턴의 바라클라바와 목에 흑백 체크 무늬 스카프가 있습니다. 스카프는 프린지 끝이 있습니다.",
+    "item_type": "balaclava",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [
+      "scarf"
+    ],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "texture"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "texture",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:14:03.415Z"
+}

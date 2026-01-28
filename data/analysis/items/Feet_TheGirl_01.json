@@ -1,0 +1,74 @@
+{
+  "item_id": "11030080",
+  "name": "Kansas Silver Slippers",
+  "metadata": {
+    "item_id": "11030080",
+    "name": "Kansas Silver Slippers",
+    "release_date": "2019-09-25",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2019",
+    "game_item_id": "Item_Feet_TheGirl_01_C",
+    "category": "Feet",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_TheGirl_01"
+  },
+  "tags": {
+    "description": "Pair of silver sequined Mary Jane shoes, each fitted with a silvery-white sock, adding a touch of retro glamor.",
+    "description_ko": "레트로한 화려함을 더하는 은색 스팽글 메리 제인 슈즈 한 쌍으로, 각각 은백색 양말이 달려 있습니다.",
+    "item_type": "skirt",
+    "color": "silver",
+    "secondary_colors": [
+      "silver",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "glamorous"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "proposed",
+      "value": "glamorous",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:36:48.374Z"
+}

@@ -1,0 +1,64 @@
+{
+  "item_id": "31010033",
+  "name": "PGI Title Top",
+  "metadata": {
+    "item_id": "31010033",
+    "name": "PGI Title Top",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "esports",
+    "comment1": "PGI",
+    "game_item_id": "Item_Body_CTop_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_CTop_01"
+  },
+  "tags": {
+    "description": "A gray and black sports bra featuring the text 'PGI BERLIN 2018' in red on the elastic band. The bra has a colorblock design with a light gray front and black sides and back.",
+    "description_ko": "탄성 밴드에 빨간색으로 'PGI BERLIN 2018' 텍스트가 특징인 회색 및 검은색 스포츠 브라입니다. 브라는 밝은 회색 전면과 검은색 측면 및 뒷면이 있는 컬러 블록 디자인입니다.",
+    "item_type": "tanktop",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": "cropped",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:45:35.848Z"
+}

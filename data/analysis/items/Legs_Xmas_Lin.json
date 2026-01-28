@@ -1,0 +1,74 @@
+{
+  "item_id": "11020276",
+  "name": "Jeremy Lin Jeans",
+  "metadata": {
+    "item_id": "11020276",
+    "name": "Jeremy Lin Jeans",
+    "release_date": "2021-12-01",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Jeremy Lin",
+    "game_item_id": "Item_Legs_Xmas_Lin_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Xmas_Lin"
+  },
+  "tags": {
+    "description": "These are a pair of slim fit, blue pants with a silver belt and silver trim at the bottom of the legs. The pants appear to be made of a durable fabric and have a modern style.",
+    "description_ko": "이것은 슬림 핏의 파란색 바지로, 은색 벨트와 다리 하단에 은색 트림이 있습니다. 이 바지는 튼튼한 천으로 만들어진 것으로 보이며 현대적인 스타일을 가지고 있습니다.",
+    "item_type": "pants",
+    "color": "blue",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "belt",
+      "built-in-belt"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:17:33.437Z"
+}

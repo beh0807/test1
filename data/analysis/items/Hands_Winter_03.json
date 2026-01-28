@@ -1,0 +1,57 @@
+{
+  "item_id": "11040205",
+  "name": "Dramatic Flair Gloves",
+  "metadata": {
+    "item_id": "11040205",
+    "name": "Dramatic Flair Gloves",
+    "release_date": "2026-01-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2601 Elegance : Store",
+    "game_item_id": "Item_Hands_Winter_03_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Winter_03"
+  },
+  "tags": {
+    "description": "These are a pair of silver gloves covered in sequins. They appear to be formal gloves, perhaps for a performance or special occasion.",
+    "description_ko": "반짝이는 스팽글로 덮인 은색 장갑 한 켤레입니다. 공연이나 특별한 날을 위한 공식적인 장갑으로 보입니다.",
+    "item_type": "gloves",
+    "color": "silver",
+    "secondary_colors": [],
+    "palette": "bright",
+    "pattern": "dot",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "satin"
+    ],
+    "texture": "glossy",
+    "style": "formal",
+    "era": "modern",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:15:01.799Z"
+}

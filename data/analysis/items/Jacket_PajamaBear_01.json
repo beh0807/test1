@@ -1,0 +1,52 @@
+{
+  "item_id": "11050332",
+  "name": "Happy Hibernation Hoodie (Sand)",
+  "metadata": {
+    "item_id": "11050332",
+    "name": "Happy Hibernation Hoodie (Sand)",
+    "release_date": "2024-10-10",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2410 SurvivorPass : Bedtime Beasts",
+    "game_item_id": "Item_Jacket_PajamaBear_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_PajamaBear_01"
+  },
+  "tags": {
+    "description": "This is a beige bear-themed coat. The coat features a hood with bear ears and a bear face, as well as bear paw details at the bottom with pink pads.",
+    "description_ko": "베이지색 곰 테마 코트입니다. 이 코트는 곰 귀와 곰 얼굴이 있는 후드와 분홍색 패드가 있는 곰 발바닥 디테일이 특징입니다.",
+    "item_type": "coat",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:33:08.131Z"
+}

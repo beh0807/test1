@@ -1,0 +1,67 @@
+{
+  "item_id": "12032065",
+  "name": "Vivid Pages Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032065",
+    "name": "Vivid Pages Backpack (Level 1)",
+    "release_date": "2021-01-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "graffiti",
+    "game_item_id": "Item_Skin_Back_E_06_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Back_E_06"
+  },
+  "tags": {
+    "description": "This is a black backpack with a distinct retro style. It features a vibrant geometric pattern on the front, incorporating a mix of neon colors, polka dots, and abstract shapes, giving it a bold and stylish appearance.",
+    "description_ko": "독특한 복고풍 스타일의 검은색 백팩입니다. 네온 색상, 물방울 무늬, 추상적인 도형이 혼합된 생생한 기하학적 패턴이 전면에 특징적으로 나타나며 대담하고 스타일리시한 외관을 연출합니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "pink",
+      "white",
+      "yellow"
+    ],
+    "palette": "neon",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:27:45.259Z"
+}

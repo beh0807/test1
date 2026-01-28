@@ -1,0 +1,64 @@
+{
+  "item_id": "11070121",
+  "name": "Breakout Balaclava",
+  "metadata": {
+    "item_id": "11070121",
+    "name": "Breakout Balaclava",
+    "release_date": "2023-04-12",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass: Bank Robber",
+    "game_item_id": "Item_Mask_Robberies_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Robberies_01"
+  },
+  "tags": {
+    "description": "A purple knitted balaclava mask featuring rabbit ears on the top. It has two eye holes and a simple design, giving it a cute yet slightly eerie appearance.",
+    "description_ko": "보라색 니트 발라클라바 마스크로, 상단에 토끼 귀가 달려 있습니다. 두 개의 눈 구멍이 있으며 단순한 디자인으로 귀여우면서도 약간 으스스한 느낌을 줍니다.",
+    "item_type": "mask",
+    "color": "purple",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "edgy",
+      "plain",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "rabbit ears"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "rabbit ears",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:57:17.623Z"
+}

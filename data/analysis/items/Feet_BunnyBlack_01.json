@@ -1,0 +1,65 @@
+{
+  "item_id": "11030364",
+  "name": "Bunny Bandit Boots",
+  "metadata": {
+    "item_id": "11030364",
+    "name": "Bunny Bandit Boots",
+    "release_date": "2023-09-06",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "23 Thanksgiving Day",
+    "game_item_id": "Item_Feet_BunnyBlack_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BunnyBlack_01"
+  },
+  "tags": {
+    "description": "These are shiny black, over-the-knee boots. The boots have a slightly slouchy appearance around the ankles and calves, and feature a thin, stiletto heel.",
+    "description_ko": "무릎 위까지 올라오는 반짝이는 검은색 부츠입니다. 발목과 종아리 부분에 약간 헐렁한 느낌이 있으며, 얇은 스틸레토 힐이 특징입니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "vinyl"
+    ],
+    "texture": "glossy",
+    "style": "formal",
+    "era": "modern",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:53:21.951Z"
+}

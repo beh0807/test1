@@ -1,0 +1,79 @@
+{
+  "item_id": "11020128",
+  "name": "Safina Pants",
+  "metadata": {
+    "item_id": "11020128",
+    "name": "Safina Pants",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6",
+    "game_item_id": "Item_Legs_Medi_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Medi_01"
+  },
+  "tags": {
+    "description": "Loose-fitting teal pants with a decorative pattern of red and beige ovals running down the side. The pants have a drawstring waist and elastic cuffs, giving them a casual, comfortable appearance.",
+    "description_ko": "옆면에 빨간색과 베이지색 타원형의 장식 패턴이 있는 넉넉한 핏의 청록색 바지입니다. 드로스트링 허리와 신축성 있는 커프스가 있어 캐주얼하고 편안한 느낌을 줍니다.",
+    "item_type": "pants",
+    "color": "blue",
+    "secondary_colors": [
+      "beige",
+      "red"
+    ],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "drawstring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "proposed",
+      "value": "drawstring",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:08:41.791Z"
+}

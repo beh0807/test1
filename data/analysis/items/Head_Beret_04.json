@@ -1,0 +1,52 @@
+{
+  "item_id": "11060168",
+  "name": "LINE FRIENDS SALLY Beret",
+  "metadata": {
+    "item_id": "11060168",
+    "name": "LINE FRIENDS SALLY Beret",
+    "release_date": "2022-12-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Line Friends",
+    "game_item_id": "Item_Head_Beret_04_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Beret_04"
+  },
+  "tags": {
+    "description": "This is a yellow beret with two black circles on top. It has a smooth texture and a simple, casual style.",
+    "description_ko": "노란색 베레모로 상단에 두 개의 검은색 원이 있습니다. 부드러운 질감에 심플하고 캐주얼한 스타일입니다.",
+    "item_type": "beret",
+    "color": "yellow",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:45:24.025Z"
+}

@@ -1,0 +1,85 @@
+{
+  "item_id": "11060155",
+  "name": "Wasteland Beanie",
+  "metadata": {
+    "item_id": "11060155",
+    "name": "Wasteland Beanie",
+    "release_date": "2022-07-13",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Deston Pass",
+    "game_item_id": "Item_Head_Wasteland_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Wasteland_01"
+  },
+  "tags": {
+    "description": "A gray knit beanie with steampunk-style goggles attached to the front. The goggles have a brown leather strap and copper-colored lenses, giving the beanie a retro and adventurous look.",
+    "description_ko": "앞면에 스팀펑크 스타일의 고글이 부착된 회색 니트 비니입니다. 고글은 갈색 가죽 스트랩과 구리색 렌즈가 있어 비니에 복고풍의 모험적인 느낌을 더합니다.",
+    "item_type": "hat",
+    "color": "gray",
+    "secondary_colors": [
+      "brown",
+      "copper"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit",
+      "leather",
+      "metal"
+    ],
+    "texture": "soft",
+    "style": "retro",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "adventurous"
+    ],
+    "accessory": [
+      "goggles"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "proposed",
+      "value": "adventurous",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "goggles",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:44:42.127Z"
+}

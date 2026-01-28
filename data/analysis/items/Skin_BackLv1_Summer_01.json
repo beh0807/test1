@@ -1,0 +1,76 @@
+{
+  "item_id": "12032083",
+  "name": "Beachwear Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032083",
+    "name": "Beachwear Backpack (Level 1)",
+    "release_date": "2021-07-07",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer",
+    "game_item_id": "Item_Skin_BackLv1_Summer_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_Summer_01"
+  },
+  "tags": {
+    "description": "This is a beige drawstring backpack with blue and white stripes at the bottom. It has a braided strap and a casual style, making it suitable for everyday use.",
+    "description_ko": "이것은 베이지색 드로우스트링 백팩으로 하단에 파란색과 흰색 줄무늬가 있습니다. 꼰 끈과 캐주얼 스타일로 일상적으로 사용하기에 적합합니다.",
+    "item_type": "backpack",
+    "color": "beige",
+    "secondary_colors": [
+      "blue",
+      "brown",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "drawstring"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "drawstring",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:28:51.037Z"
+}

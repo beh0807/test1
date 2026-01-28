@@ -1,0 +1,73 @@
+{
+  "item_id": "11030074",
+  "name": "Rabbit Season Hi-Top Sneakers",
+  "metadata": {
+    "item_id": "11030074",
+    "name": "Rabbit Season Hi-Top Sneakers",
+    "release_date": "2019-08-21",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Rabbit Season",
+    "game_item_id": "Item_Feet_MMoon_01_C",
+    "category": "Feet",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_MMoon_01"
+  },
+  "tags": {
+    "description": "A pair of high-top canvas sneakers featuring a beige color, orange laces, and a worn appearance. The sneakers have a classic, casual style with a distressed finish.",
+    "description_ko": "베이지색 캔버스 소재 하이탑 스니커즈로, 오렌지색 끈과 낡은 듯한 외관이 특징입니다. 빈티지한 마감으로 클래식하고 캐주얼한 스타일을 연출합니다.",
+    "item_type": "shorts",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": null,
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "discarded",
+      "value": "canvas",
+      "from": "material",
+      "reason": "not in material.values (strict)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:36:28.881Z"
+}

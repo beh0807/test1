@@ -1,0 +1,52 @@
+{
+  "item_id": "11060085",
+  "name": "Husky Mask",
+  "metadata": {
+    "item_id": "11060085",
+    "name": "Husky Mask",
+    "release_date": "2020-10-21",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Guanggun",
+    "game_item_id": "Item_Head_Husky_01_C",
+    "category": "Multislot",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "Mask",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Husky_01"
+  },
+  "tags": {
+    "description": "This is a husky head item from PUBG. It is gray and white with blue eyes and a black nose. It is a matte-textured item.",
+    "description_ko": "펍지에서 나온 허스키 머리 아이템입니다. 파란 눈과 검은 코를 가진 회색과 흰색입니다. 무광택 질감의 아이템입니다.",
+    "item_type": "wig",
+    "color": "gray",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:40:55.328Z"
+}

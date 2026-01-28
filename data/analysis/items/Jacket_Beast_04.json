@@ -1,0 +1,70 @@
+{
+  "item_id": "11050354",
+  "name": "Mr. Fix It Suit Top",
+  "metadata": {
+    "item_id": "11050354",
+    "name": "Mr. Fix It Suit Top",
+    "release_date": "2025-06-11",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2506 Service : Store",
+    "game_item_id": "Item_Jacket_Beast_04_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Beast_04"
+  },
+  "tags": {
+    "description": "This is a blue jacket with racing-inspired design elements, including brand logos like 'Castello Autohaus,' yellow accents, and a harness-like strap system. It features a gray hood and a patch on the sleeve, creating a sporty and rugged aesthetic.",
+    "description_ko": "이것은 'Castello Autohaus'와 같은 브랜드 로고, 노란색 액센트, 하네스 같은 스트랩 시스템을 포함한 레이싱에서 영감을 받은 디자인 요소가 있는 파란색 재킷입니다. 회색 후드와 소매에 패치가 있어 스포티하고 견고한 미학을 연출합니다.",
+    "item_type": "jacket",
+    "color": "blue",
+    "secondary_colors": [
+      "gray",
+      "white",
+      "yellow"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "metal",
+      "nylon"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "hood",
+      "patch",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:34:18.532Z"
+}

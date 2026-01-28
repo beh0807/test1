@@ -1,0 +1,54 @@
+{
+  "item_id": "11060177",
+  "name": "Nautical Nomad Visor",
+  "metadata": {
+    "item_id": "11060177",
+    "name": "Nautical Nomad Visor",
+    "release_date": "2023-07-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2307 Skin Workshop",
+    "game_item_id": "Item_Head_Airseller_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Airseller_01"
+  },
+  "tags": {
+    "description": "A gray sun visor features an orange patch with a black circle logo and '373K' inscription. The visor has a buckle closure and a ribbed gray interior band.",
+    "description_ko": "회색 선바이저는 검은색 원형 로고와 '373K' 문구가 있는 주황색 패치가 특징입니다. 바이저에는 버클 잠금장치와 골지 회색 내부 밴드가 있습니다.",
+    "item_type": "hat",
+    "color": "gray",
+    "secondary_colors": [
+      "orange"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:45:50.690Z"
+}

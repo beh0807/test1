@@ -1,0 +1,61 @@
+{
+  "item_id": "11080004",
+  "name": "Aviator Sunglasses",
+  "metadata": {
+    "item_id": "11080004",
+    "name": "Aviator Sunglasses",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box4",
+    "game_item_id": "Item_Eyes_I_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_I_01"
+  },
+  "tags": {
+    "description": "Dark aviator sunglasses with a metal frame and tinted lenses. These sunglasses appear worn and have a vintage feel.",
+    "description_ko": "어두운 색조 렌즈와 메탈 프레임으로 된 어비에이터 선글라스입니다. 낡은 느낌이 들며 빈티지한 분위기를 자아냅니다.",
+    "item_type": "sunglasses",
+    "color": "black",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:00:32.391Z"
+}

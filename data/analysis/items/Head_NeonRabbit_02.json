@@ -1,0 +1,66 @@
+{
+  "item_id": "31060038",
+  "name": "Red Velvet Bunny Ears",
+  "metadata": {
+    "item_id": "31060038",
+    "name": "Red Velvet Bunny Ears",
+    "release_date": "2023-09-06",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2309 OES",
+    "game_item_id": "Item_Head_NeonRabbit_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_NeonRabbit_02"
+  },
+  "tags": {
+    "description": "A black robotic headband with red and gray futuristic bunny ears, featuring geometric designs. The headband has additional detailing with symbols on the side.",
+    "description_ko": "기하학적 디자인이 특징인 빨간색과 회색의 미래적인 토끼 귀가 달린 검은색 로봇 헤드밴드입니다. 헤드밴드 측면에는 기호가 추가되어 있습니다.",
+    "item_type": "headband",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "geometric"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "geometric",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:12:01.612Z"
+}

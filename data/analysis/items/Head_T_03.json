@@ -1,0 +1,55 @@
+{
+  "item_id": "11060054",
+  "name": "Karakin Head Wrap",
+  "metadata": {
+    "item_id": "11060054",
+    "name": "Karakin Head Wrap",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass_console",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6",
+    "game_item_id": "Item_Head_T_03_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_T_03"
+  },
+  "tags": {
+    "description": "This is a brown bandana with a repeating pattern of green floral designs with small white dots, and it has a tied end. The overall impression is rugged and suitable for a casual or combat style.",
+    "description_ko": "이것은 녹색 꽃무늬와 작은 흰색 점들이 반복되는 패턴이 있는 갈색 반다나이며, 묶인 끝이 있습니다. 전반적인 인상은 튼튼하며 캐주얼 또는 전투 스타일에 적합합니다.",
+    "item_type": "bandana",
+    "color": "brown",
+    "secondary_colors": [
+      "green",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [
+      "tie"
+    ],
+    "mood": [
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:39:17.287Z"
+}

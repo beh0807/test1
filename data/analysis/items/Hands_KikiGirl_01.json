@@ -1,0 +1,51 @@
+{
+  "item_id": "11040097",
+  "name": "Wastepunk Gloves",
+  "metadata": {
+    "item_id": "11040097",
+    "name": "Wastepunk Gloves",
+    "release_date": "2022-11-09",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2211 Skin Workshop",
+    "game_item_id": "Item_Hands_KikiGirl_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_KikiGirl_01"
+  },
+  "tags": {
+    "description": "These are fingerless gloves in a dark gray color with a knitted or woven texture. They appear to be designed for combat or tactical use, possibly made of a durable material to withstand wear and tear.",
+    "description_ko": "어두운 회색 색상의 손가락이 없는 장갑으로, 니트 또는 직조 텍스처가 있습니다. 내구성이 강한 재질로 제작되어 전투 또는 전술 용도로 설계된 것으로 보입니다.",
+    "item_type": "gloves",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:08:47.762Z"
+}

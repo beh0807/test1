@@ -1,0 +1,51 @@
+{
+  "item_id": "11040171",
+  "name": "Minx Mandy's Gloves",
+  "metadata": {
+    "item_id": "11040171",
+    "name": "Minx Mandy's Gloves",
+    "release_date": "2025-03-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2503 Magical : Store",
+    "game_item_id": "Item_Hands_CosmicBunny_03_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_CosmicBunny_03"
+  },
+  "tags": {
+    "description": "The image features a pair of fluffy black gloves. One glove is a fingerless design with a golden floral accent, while the other covers the entire hand.",
+    "description_ko": "이미지는 푹신한 검은색 장갑 한 켤레를 특징으로 합니다. 한쪽 장갑은 금색 꽃무늬 악센트가 있는 벙어리 장갑 디자인이고, 다른 장갑은 손 전체를 덮습니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "floral",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:13:05.749Z"
+}

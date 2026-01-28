@@ -1,0 +1,55 @@
+{
+  "item_id": "11040164",
+  "name": "Briggs the Butler Gloves",
+  "metadata": {
+    "item_id": "11040164",
+    "name": "Briggs the Butler Gloves",
+    "release_date": "2024-12-04",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2412 TacticalMaid : Store",
+    "game_item_id": "Item_Hands_TacticalButler_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_TacticalButler_01"
+  },
+  "tags": {
+    "description": "These are a pair of white and beige gloves, featuring a combination of solid panels and perforated detailing. The gloves have a modern, streamlined design, suitable for combat or tactical wear, with a sturdy construction and clean aesthetic.",
+    "description_ko": "흰색과 베이지색이 혼합된 장갑으로, 단색 패널과 구멍이 뚫린 디테일이 특징입니다. 이 장갑은 현대적이고 유선형 디자인으로, 튼튼한 구조와 깔끔한 미학으로 전투 또는 전술 착용에 적합합니다.",
+    "item_type": "gloves",
+    "color": "white",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:12:42.019Z"
+}

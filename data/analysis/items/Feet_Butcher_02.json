@@ -1,0 +1,70 @@
+{
+  "item_id": "11030036",
+  "name": "Festive Boots",
+  "metadata": {
+    "item_id": "11030036",
+    "name": "Festive Boots",
+    "release_date": "2018-12-05",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "Christmas 2018",
+    "game_item_id": "Item_Feet_Butcher_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Butcher_02"
+  },
+  "tags": {
+    "description": "The image shows a pair of vintage leather boots with tall, red and white patterned socks sticking out. The boots are old and worn, with a dark brown color and several eyelets, while the socks feature a festive pattern with deer and snowflakes.",
+    "description_ko": "이미지는 키가 크고 빨간색과 흰색 패턴 양말이 삐져나온 빈티지 가죽 부츠 한 켤레를 보여줍니다. 부츠는 낡고 닳았으며 짙은 갈색을 띠고 여러 개의 아일렛이 있으며 양말은 사슴과 눈송이가 있는 축제 패턴이 특징입니다.",
+    "item_type": "boots",
+    "color": "brown",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:34:14.409Z"
+}

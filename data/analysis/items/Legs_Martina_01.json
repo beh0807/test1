@@ -1,0 +1,60 @@
+{
+  "item_id": "11020423",
+  "name": "Chrono Retro Commando Bottom",
+  "metadata": {
+    "item_id": "11020423",
+    "name": "Chrono Retro Commando Bottom",
+    "release_date": "2024-04-09",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2404 Workshop",
+    "game_item_id": "Item_Legs_Martina_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Martina_01"
+  },
+  "tags": {
+    "description": "These are tattered leather pants with a high-waisted suspender design. The pants are dark brown with camouflage patches, giving them a worn, survivalist look.",
+    "description_ko": "낡은 가죽 바지로 하이웨이스트 멜빵 디자인입니다. 바지는 어두운 갈색이며 위장 패치가 있어 낡고 생존주의적인 느낌을 줍니다.",
+    "item_type": "pants",
+    "color": "brown",
+    "secondary_colors": [
+      "gray",
+      "green"
+    ],
+    "palette": "dark",
+    "pattern": "camouflage",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "button",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:25:53.336Z"
+}

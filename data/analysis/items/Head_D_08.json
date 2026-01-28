@@ -1,0 +1,52 @@
+{
+  "item_id": "31060025",
+  "name": "Fan-tastic Beanie",
+  "metadata": {
+    "item_id": "31060025",
+    "name": "Fan-tastic Beanie",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Amazon prime",
+    "game_item_id": "Item_Head_D_08_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_D_08"
+  },
+  "tags": {
+    "description": "A purple beanie with a square tag featuring a crown logo on the side. The beanie has a knit texture and a casual style.",
+    "description_ko": "보라색 비니로 옆면에 왕관 로고가 있는 사각형 태그가 있습니다. 니트 질감과 캐주얼 스타일이 특징입니다.",
+    "item_type": "hat",
+    "color": "purple",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:11:18.864Z"
+}

@@ -1,0 +1,63 @@
+{
+  "item_id": "11060146",
+  "name": "Bunny Express Warehouse Cap",
+  "metadata": {
+    "item_id": "11060146",
+    "name": "Bunny Express Warehouse Cap",
+    "release_date": "2022-04-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2022-04 Mayday",
+    "game_item_id": "Item_Head_Rider2022_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Rider2022_01"
+  },
+  "tags": {
+    "description": "A black baseball cap features a white rabbit logo. It has a yellow button on top, yellow stitching detail on the visor, and yellow adjustable ties.",
+    "description_ko": "검은색 야구 모자에는 흰색 토끼 로고가 있습니다. 상단에 노란색 버튼이 있고, 챙에는 노란색 스티칭 디테일이 있으며, 노란색 조절끈이 있습니다.",
+    "item_type": "cap",
+    "color": "black",
+    "secondary_colors": [
+      "white",
+      "yellow"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "rigid",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:44:11.042Z"
+}

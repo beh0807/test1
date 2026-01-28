@@ -1,0 +1,52 @@
+{
+  "item_id": "11010416",
+  "name": "Ohm's Costume",
+  "metadata": {
+    "item_id": "11010416",
+    "name": "Ohm's Costume",
+    "release_date": "2021-11-03",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Black Friday",
+    "game_item_id": "Item_Body_Heroes_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Legs",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Heroes_01"
+  },
+  "tags": {
+    "description": "A blue and gold bodysuit with a lightning bolt graphic on the chest. The bodysuit has a slim fit and long sleeves, with a turtleneck neckline and a glossy texture.",
+    "description_ko": "가슴에 번개 그래픽이 있는 파란색과 금색 바디수트입니다. 바디수트는 슬림핏에 긴소매, 터틀넥 네크라인과 광택이 있는 질감을 가지고 있습니다.",
+    "item_type": "bodysuit",
+    "color": "blue",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "turtleneck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "satin"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:49:25.876Z"
+}

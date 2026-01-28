@@ -1,0 +1,78 @@
+{
+  "item_id": "11030441",
+  "name": "Maid of Mayhem Boots",
+  "metadata": {
+    "item_id": "11030441",
+    "name": "Maid of Mayhem Boots",
+    "release_date": "2024-12-04",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2412 TacticalMaid : Store",
+    "game_item_id": "Item_Feet_TacticalMaid_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_TacticalMaid_01"
+  },
+  "tags": {
+    "description": "A pair of black platform boots with silver toe caps and multiple buckles, paired with beige socks featuring lace tops and a pattern of stars and crescent moons. These boots have a goth or punk aesthetic.",
+    "description_ko": "은색 토 캡과 여러 개의 버클이 있는 검은색 플랫폼 부츠 한 켤레와 레이스 탑과 별과 초승달 패턴이 있는 베이지색 양말이 짝을 이룹니다. 이 부츠는 고스 또는 펑크 미학을 가지고 있습니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "beige",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "lace",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "platform sole"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "punk",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "platform sole",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:57:57.059Z"
+}

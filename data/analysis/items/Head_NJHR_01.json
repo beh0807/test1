@@ -1,0 +1,49 @@
+{
+  "item_id": "11060207",
+  "name": "HAERIN's PUBG x NewJeans Beanie",
+  "metadata": {
+    "item_id": "11060207",
+    "name": "HAERIN's PUBG x NewJeans Beanie",
+    "release_date": "2024-06-12",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration NewJeans",
+    "game_item_id": "Item_Head_NJHR_01_C",
+    "category": "Multislot",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "Mask",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_NJHR_01"
+  },
+  "tags": {
+    "description": "This is a light blue, fluffy hat with two heart-shaped antennae on top. It also features a dangling string with a ball on the end.",
+    "description_ko": "이것은 하늘색의 푹신한 모자로, 상단에 하트 모양의 안테나가 두 개 달려 있습니다. 또한 끝에 공이 달린 매달린 줄이 특징입니다.",
+    "item_type": "hat",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:47:00.045Z"
+}

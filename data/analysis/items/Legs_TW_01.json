@@ -1,0 +1,80 @@
+{
+  "item_id": "31020013",
+  "name": "Twitch Prime Combat Pants",
+  "metadata": {
+    "item_id": "31020013",
+    "name": "Twitch Prime Combat Pants",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Legs_TW_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_TW_01"
+  },
+  "tags": {
+    "description": "Distressed blue jeans with patches and bloody stains, featuring a brown belt and multiple pockets. The jeans have a rugged, worn appearance.",
+    "description_ko": "패치와 핏자국이 있는 디스트레스드 블루 진. 브라운 벨트와 여러 개의 주머니가 특징입니다. 험하고 닳은 외관을 가지고 있습니다.",
+    "item_type": "jeans",
+    "color": "blue",
+    "secondary_colors": [
+      "brown",
+      "gray",
+      "red"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rough",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "bloody",
+    "feature": [
+      "belt",
+      "buckle",
+      "distressed",
+      "patch",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:50:49.147Z"
+}

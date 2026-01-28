@@ -1,0 +1,59 @@
+{
+  "item_id": "11010260",
+  "name": "Duncan's Vest",
+  "metadata": {
+    "item_id": "11010260",
+    "name": "Duncan's Vest",
+    "release_date": "2020-07-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #8",
+    "game_item_id": "Item_Body_DuncanS_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_DuncanS_01"
+  },
+  "tags": {
+    "description": "This item is a gray denim vest layered over a white hooded T-shirt. The vest has distressed details and a patch, while the shirt features a graphic print and a hood.",
+    "description_ko": "이 아이템은 흰색 후드 티셔츠 위에 겹쳐 입은 회색 데님 조끼입니다. 조끼는 디스트레스 디테일과 패치가 있으며, 셔츠는 그래픽 프린트와 후드가 특징입니다.",
+    "item_type": "shirt",
+    "color": "gray",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "sleeveless",
+    "material": [
+      "denim",
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "distressed",
+      "hood",
+      "patch",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:44:23.298Z"
+}

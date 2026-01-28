@@ -1,0 +1,63 @@
+{
+  "item_id": "11020457",
+  "name": "Aixleft's Gaming Streamer Pants",
+  "metadata": {
+    "item_id": "11020457",
+    "name": "Aixleft's Gaming Streamer Pants",
+    "release_date": "2024-11-06",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "Collaboration Streamer Aixleft",
+    "game_item_id": "Item_Legs_Exercise_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Exercise_02"
+  },
+  "tags": {
+    "description": "These blue trackpants feature a playful gradient from light blue to purple, adorned with light blue graphic patterns including cat faces, bells, and crosses. They have a relaxed fit and a white stripe down the side.",
+    "description_ko": "이 파란색 트랙팬츠는 하늘색에서 보라색으로의 재미있는 그라데이션이 특징이며, 고양이 얼굴, 방울, 십자가를 포함한 밝은 파란색 그래픽 패턴으로 장식되어 있습니다. 편안한 핏이며 측면에 흰색 줄무늬가 있습니다.",
+    "item_type": "trackpants",
+    "color": "blue",
+    "secondary_colors": [
+      "purple"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:27:51.018Z"
+}

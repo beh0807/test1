@@ -1,0 +1,74 @@
+{
+  "item_id": "11030052",
+  "name": "chocoTaco's Kicks",
+  "metadata": {
+    "item_id": "11030052",
+    "name": "chocoTaco's Kicks",
+    "release_date": "2019-04-24",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR Batch 4",
+    "game_item_id": "Item_Feet_ChocoTaco_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_ChocoTaco_01"
+  },
+  "tags": {
+    "description": "These are brown high-top sneakers with a retro design, featuring orange and yellow stripes, and a patch of a smiling taco on the side. The shoes appear worn, giving them a distressed and rugged look.",
+    "description_ko": "이것은 복고풍 디자인의 갈색 하이탑 스니커즈로, 주황색과 노란색 줄무늬가 있고 옆면에 웃는 타코 패치가 특징입니다. 신발은 낡아 보이며, 닳고 험한 느낌을 줍니다.",
+    "item_type": "sneakers",
+    "color": "brown",
+    "secondary_colors": [
+      "beige",
+      "orange",
+      "yellow"
+    ],
+    "palette": "muted",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "rubber"
+    ],
+    "texture": "rigid",
+    "style": "street",
+    "era": "retro",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace",
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:35:12.286Z"
+}

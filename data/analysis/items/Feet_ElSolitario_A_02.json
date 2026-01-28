@@ -1,0 +1,66 @@
+{
+  "item_id": "11030202",
+  "name": "El Solitario Biker Boots (Gray)",
+  "metadata": {
+    "item_id": "11030202",
+    "name": "El Solitario Biker Boots (Gray)",
+    "release_date": "2021-06-02",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "ElSolitario",
+    "game_item_id": "Item_Feet_ElSolitario_A_02_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_ElSolitario_A_02"
+  },
+  "tags": {
+    "description": "A pair of knee-high boots, primarily brown with metallic silver armor plating on the shins, featuring buckle straps. They give a rugged, combat-ready appearance.",
+    "description_ko": "무릎 높이의 부츠 한 쌍으로, 주로 갈색이며 정강이에는 금속성 은색 갑옷 판이 있고 버클 스트랩이 특징입니다. 튼튼하고 전투 준비가 된 외관을 제공합니다.",
+    "item_type": "boots",
+    "color": "brown",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:43:47.845Z"
+}

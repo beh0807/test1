@@ -1,0 +1,70 @@
+{
+  "item_id": "11020202",
+  "name": "Dress Slacks (White)",
+  "metadata": {
+    "item_id": "11020202",
+    "name": "Dress Slacks (White)",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Legs_Polka_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Polka_03"
+  },
+  "tags": {
+    "description": "These are high-waisted, wide-legged white pants with a slim brown belt. They have a vintage style and appear worn or dirty.",
+    "description_ko": "슬림한 갈색 벨트가 있는 하이웨이스트 와이드 레그 화이트 바지입니다. 빈티지 스타일이며 낡거나 더러워 보입니다.",
+    "item_type": "pants",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "wide",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "retro",
+    "era": "vintage",
+    "condition": "worn",
+    "feature": [
+      "belt"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "discarded",
+      "value": "casual",
+      "from": "formality",
+      "reason": "not in formality.values (strict)"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:13:11.835Z"
+}

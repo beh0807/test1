@@ -1,0 +1,63 @@
+{
+  "item_id": "11020057",
+  "name": "Plaid Pleated Skirt",
+  "metadata": {
+    "item_id": "11020057",
+    "name": "Plaid Pleated Skirt",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Legs_Pleats_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Pleats_01"
+  },
+  "tags": {
+    "description": "This is a pleated mini skirt with a gray and brown plaid pattern. It appears worn and slightly dirty, suggesting a rugged or casual style.",
+    "description_ko": "회색과 갈색의 격자 무늬가 있는 주름 미니스커트입니다. 낡고 약간 더러워 보이는 외관으로, 튼튼하거나 캐주얼한 스타일을 연출합니다.",
+    "item_type": "skirt",
+    "color": "gray",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "muted",
+    "pattern": "check",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:04:37.168Z"
+}

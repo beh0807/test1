@@ -1,0 +1,56 @@
+{
+  "item_id": "11030456",
+  "name": "Daydreamer Shoes",
+  "metadata": {
+    "item_id": "11030456",
+    "name": "Daydreamer Shoes",
+    "release_date": "2025-02-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2502 Valentine : Store",
+    "game_item_id": "Item_Feet_School21_04_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_School21_04"
+  },
+  "tags": {
+    "description": "The image features a pair of brown Mary Jane shoes worn with white knee-high socks. The shoes have a glossy finish and a strap across the instep, while the socks are knitted with a ribbed texture at the top.",
+    "description_ko": "이미지는 흰색 무릎 높이 양말과 함께 착용된 갈색 메리 제인 신발 한 켤레를 보여줍니다. 신발은 광택이 있고 발등에 스트랩이 있으며, 양말은 상단에 골지 질감으로 짜여 있습니다.",
+    "item_type": "shoes",
+    "color": "brown",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit",
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "retro",
+    "era": "retro",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:58:49.216Z"
+}

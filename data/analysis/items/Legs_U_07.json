@@ -1,0 +1,53 @@
+{
+  "item_id": "11020203",
+  "name": "Shorts and Leggings (Black)",
+  "metadata": {
+    "item_id": "11020203",
+    "name": "Shorts and Leggings (Black)",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Legs_U_07_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_U_07"
+  },
+  "tags": {
+    "description": "The image showcases black leather shorts layered over gray leggings. The shorts have an elastic waistband and a glossy texture, creating a stylish yet rugged aesthetic.",
+    "description_ko": "이미지는 회색 레깅스 위에 레이어드된 검은색 가죽 반바지를 보여줍니다. 반바지는 신축성 있는 허리 밴드와 광택 있는 질감을 가지고 있어 세련되면서도 견고한 미학을 연출합니다.",
+    "item_type": "leggings",
+    "color": "black",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:13:15.106Z"
+}

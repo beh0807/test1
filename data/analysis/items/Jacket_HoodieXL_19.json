@@ -1,0 +1,81 @@
+{
+  "item_id": "31050145",
+  "name": "Aura Hoodie",
+  "metadata": {
+    "item_id": "31050145",
+    "name": "Aura Hoodie",
+    "release_date": "2025-02-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2502 OES",
+    "game_item_id": "Item_Jacket_HoodieXL_19_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_HoodieXL_19"
+  },
+  "tags": {
+    "description": "This is a black hoodie with a checkerboard pattern on the sleeves and the text '+10,000 Aura' printed in pixelated white font on the chest. It features a hood with white lining and a front pocket, giving it a casual and sporty appearance.",
+    "description_ko": "소매에 바둑판 무늬가 있고 가슴에 픽셀화된 흰색 글꼴로 '+10,000 Aura'라는 텍스트가 인쇄된 검은색 후드티입니다. 흰색 안감이 있는 후드와 앞면 포켓이 있어 캐주얼하고 스포티한 느낌을 줍니다.",
+    "color": "black",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "check",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "hood",
+      "pocket",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "item_type": [
+      "hoodie"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "hoodie",
+      "from": "item_type",
+      "reason": "not in item_type.Outer"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:09:12.006Z"
+}

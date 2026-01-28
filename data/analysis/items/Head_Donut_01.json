@@ -1,0 +1,73 @@
+{
+  "item_id": "11060244",
+  "name": "Unsettling Glaze Mask",
+  "metadata": {
+    "item_id": "11060244",
+    "name": "Unsettling Glaze Mask",
+    "release_date": "2025-09-10",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2509 Donut Debacle : SurvivorPass",
+    "game_item_id": "Item_Head_Donut_01_C",
+    "category": "Multislot",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "Mask",
+    "constraint_slotnames_hide": "Eyes",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Donut_01"
+  },
+  "tags": {
+    "description": "A comical headgear resembling a pink sprinkled donut wearing a gray baseball cap with a 'Donuts House' logo. The donut features googly eyes and a small mouth, giving it a playful and quirky appearance.",
+    "description_ko": "분홍색 스프링클 도넛을 닮은 코믹한 헤드기어로, 'Donuts House' 로고가 있는 회색 야구 모자를 쓰고 있습니다. 도넛은 툭 튀어나온 눈과 작은 입이 있어 장난스럽고 엉뚱한 외모를 가지고 있습니다.",
+    "item_type": "cap",
+    "color": "pink",
+    "secondary_colors": [
+      "beige",
+      "brown",
+      "gray"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful",
+      "quirky"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "quirky",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:48:54.910Z"
+}

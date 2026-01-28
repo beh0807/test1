@@ -1,0 +1,63 @@
+{
+  "item_id": "11060060",
+  "name": "Schwizard's Hat (Green)",
+  "metadata": {
+    "item_id": "11060060",
+    "name": "Schwizard's Hat (Green)",
+    "release_date": "2020-03-18",
+    "event_name": "store_exclusive",
+    "collection_name": "",
+    "comment1": "FBR - Wizard",
+    "game_item_id": "Item_Head_FBRCone_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_FBRCone_01"
+  },
+  "tags": {
+    "description": "A wizard's hat with a tall, pointed shape and a wide brim, decorated with sun-like motifs, paired with a long, white wig. The hat has a textured, slightly distressed appearance.",
+    "description_ko": "높고 뾰족한 모양에 넓은 챙이 있는 마법사 모자로, 태양 모양의 모티프로 장식되어 있으며, 긴 흰색 가발과 짝을 이룹니다. 모자는 질감이 있고 약간 낡은 듯한 외관을 가지고 있습니다.",
+    "item_type": "wig",
+    "color": "green",
+    "secondary_colors": [
+      "beige",
+      "gold",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "retro",
+    "era": "medieval",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:39:34.965Z"
+}

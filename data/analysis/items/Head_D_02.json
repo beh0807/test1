@@ -1,0 +1,58 @@
+{
+  "item_id": "11060006",
+  "name": "Beanie (Brown)",
+  "metadata": {
+    "item_id": "11060006",
+    "name": "Beanie (Brown)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box4",
+    "game_item_id": "Item_Head_D_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_D_02"
+  },
+  "tags": {
+    "description": "A gray knit beanie hat. It features a solid color with a ribbed texture, indicative of knitted fabric. The beanie has a casual style and appears to be in normal condition.",
+    "description_ko": "회색 니트 비니 모자입니다. 니트 직물의 골지 질감이 있는 단색이 특징입니다. 캐주얼한 스타일의 비니이며 상태는 양호해 보입니다.",
+    "item_type": "hat",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "knit"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:36:46.060Z"
+}

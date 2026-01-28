@@ -1,0 +1,72 @@
+{
+  "item_id": "31030057",
+  "name": "Galaxy Girl Boots",
+  "metadata": {
+    "item_id": "31030057",
+    "name": "Galaxy Girl Boots",
+    "release_date": "2025-03-12",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "2503 8th Anniversary : OES",
+    "game_item_id": "Item_Feet_Iceq_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Iceq_03"
+  },
+  "tags": {
+    "description": "These are knee-high leather boots with fur trim. The boots are black with a low heel and lace-up front.",
+    "description_ko": "무릎 높이의 가죽 부츠로 퍼 트리밍이 있습니다. 부츠는 검은색이며 낮은 굽과 레이스업 앞면이 있습니다.",
+    "item_type": "boots",
+    "color": "black",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "modern",
+    "condition": "new",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "fur"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "discarded",
+      "value": "casual",
+      "from": "formality",
+      "reason": "not in formality.values (strict)"
+    },
+    {
+      "action": "proposed",
+      "value": "fur",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:58:55.399Z"
+}

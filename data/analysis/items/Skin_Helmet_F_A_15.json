@@ -1,0 +1,67 @@
+{
+  "item_id": "12031044",
+  "name": "Malevolent Mime - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031044",
+    "name": "Malevolent Mime - Helmet (Level 2)",
+    "release_date": "2020-09-16",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Halloween 2020",
+    "game_item_id": "Item_Skin_Helmet_F_A_15_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_A_15"
+  },
+  "tags": {
+    "description": "This is a checkered helmet with black and white squares. It has a gold rim and leather straps, giving it a retro look.",
+    "description_ko": "흑백 체크 무늬가 있는 헬멧입니다. 금색 챙과 가죽 스트랩이 있어 복고풍의 느낌을 줍니다.",
+    "item_type": "helmet",
+    "color": "black",
+    "secondary_colors": [
+      "gold",
+      "red",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:09:49.647Z"
+}

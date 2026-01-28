@@ -1,0 +1,63 @@
+{
+  "item_id": "11060108",
+  "name": "Groovy Bandana",
+  "metadata": {
+    "item_id": "11060108",
+    "name": "Groovy Bandana",
+    "release_date": "2021-03-31",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "hippie",
+    "game_item_id": "Item_Head_T_04_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_T_04"
+  },
+  "tags": {
+    "description": "This is a floral bandana with beige base and floral prints with pink, orange and green colors. It features a tied knot at the bottom and a worn, vintage look.",
+    "description_ko": "베이지색 바탕에 핑크, 오렌지, 그린 색상의 플로럴 프린트가 있는 플로럴 반다나입니다. 하단에 묶인 매듭이 있고 낡은 빈티지한 느낌을 줍니다.",
+    "item_type": "bandana",
+    "color": "beige",
+    "secondary_colors": [
+      "green",
+      "orange",
+      "pink"
+    ],
+    "palette": "muted",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:42:13.672Z"
+}

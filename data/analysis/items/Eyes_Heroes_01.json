@@ -1,0 +1,50 @@
+{
+  "item_id": "11080067",
+  "name": "Crimson Hex's Mask",
+  "metadata": {
+    "item_id": "11080067",
+    "name": "Crimson Hex's Mask",
+    "release_date": "2021-11-03",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Black Friday",
+    "game_item_id": "Item_Eyes_Heroes_01_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_Heroes_01"
+  },
+  "tags": {
+    "description": "A red superhero eye mask with a hexagonal pattern, giving it a sleek and sci-fi appearance. It is a full-face mask with eye openings, providing a dramatic and mysterious look.",
+    "description_ko": "육각형 패턴이 있는 빨간색 슈퍼히어로 눈 마스크로, 세련되고 SF적인 외관을 제공합니다. 눈 구멍이 있는 풀페이스 마스크로 극적이고 신비로운 느낌을 줍니다.",
+    "item_type": "glasses",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "special"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:03:41.864Z"
+}

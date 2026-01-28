@@ -1,0 +1,62 @@
+{
+  "item_id": "31010050",
+  "name": "Soccer Stars Jersey (White/Blue)",
+  "metadata": {
+    "item_id": "31010050",
+    "name": "Soccer Stars Jersey (White/Blue)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Event",
+    "game_item_id": "Item_Body_Half_09_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Half_09"
+  },
+  "tags": {
+    "description": "The Argentina Jersey is a light blue and white striped t-shirt, with a round neckline and short sleeves. It features a PUBG logo patch on the upper left chest, and is in worn condition.",
+    "description_ko": "아르헨티나 저지는 밝은 파란색과 흰색 줄무늬 티셔츠로, 둥근 네크라인과 짧은 소매가 있습니다. 왼쪽 가슴 상단에는 PUBG 로고 패치가 있으며, 닳은 상태입니다.",
+    "item_type": "tshirt",
+    "color": "blue",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:46:29.275Z"
+}

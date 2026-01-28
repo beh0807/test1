@@ -1,0 +1,74 @@
+{
+  "item_id": "12032079",
+  "name": "Blood Hound Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032079",
+    "name": "Blood Hound Backpack (Level 2)",
+    "release_date": "2021-06-02",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Vigilantes",
+    "game_item_id": "Item_Skin_BackLv2_D_04_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_D_04"
+  },
+  "tags": {
+    "description": "This is a red and black backpack with a graphic print of a ribcage and heart. The bag has a front pocket, side pockets, and adjustable straps.",
+    "description_ko": "해당 상품은 늑골과 심장의 그래픽 프린트가 있는 빨간색과 검은색 백팩입니다. 가방에는 앞 주머니, 옆 주머니 및 조절 가능한 스트랩이 있습니다.",
+    "item_type": "backpack",
+    "color": "red",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "matte",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "scary",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:28:36.888Z"
+}

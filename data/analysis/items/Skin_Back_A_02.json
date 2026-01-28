@@ -1,0 +1,59 @@
+{
+  "item_id": "12032006",
+  "name": "Olive Riveted Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032006",
+    "name": "Olive Riveted Backpack (Level 3)",
+    "release_date": "2019-07-24",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #4",
+    "game_item_id": "Item_Skin_Back_A_02_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Back_A_02"
+  },
+  "tags": {
+    "description": "This is a military-style backpack, predominantly brown with multiple pockets and metal rivet details. It appears rugged and functional, suitable for combat or survival scenarios.",
+    "description_ko": "군대 스타일의 배낭으로, 주로 갈색이며 여러 개의 주머니와 금속 리벳 디테일이 있습니다. 튼튼하고 기능적으로 보이며 전투 또는 생존 시나리오에 적합합니다.",
+    "item_type": "backpack",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "padding",
+      "pocket",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:24:13.554Z"
+}

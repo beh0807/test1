@@ -1,0 +1,58 @@
+{
+  "item_id": "12032019",
+  "name": "Rapture Squad Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032019",
+    "name": "Rapture Squad Backpack (Level 1)",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6",
+    "game_item_id": "Item_Skin_Back_E_03_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Back_E_03"
+  },
+  "tags": {
+    "description": "A black backpack with a carbon fiber-like texture on its front. The pack features a red and black buckle closure and gray trim, suggesting a modern, tactical design.",
+    "description_ko": "전면에 탄소 섬유와 같은 질감이 있는 검은색 백팩입니다. 팩에는 빨간색과 검은색 버클 잠금 장치와 회색 트림이 있어 현대적인 전술 디자인을 연상시킵니다.",
+    "item_type": "backpack",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "glossy",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:25:00.530Z"
+}

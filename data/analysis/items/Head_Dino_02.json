@@ -1,0 +1,66 @@
+{
+  "item_id": "11060068",
+  "name": "Dinoland Mascot Head",
+  "metadata": {
+    "item_id": "11060068",
+    "name": "Dinoland Mascot Head",
+    "release_date": "2020-04-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #7",
+    "game_item_id": "Item_Head_Dino_02_C",
+    "category": "Multislot",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "Mask",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Dino_02"
+  },
+  "tags": {
+    "description": "This is a yellow dinosaur headgear for PUBG, resembling a cartoonish dinosaur. It has button eyes and prominent, slightly menacing teeth, and a small brown spike on top.",
+    "description_ko": "이것은 만화 같은 공룡을 닮은 PUBG용 노란색 공룡 머리 장식입니다. 단추 눈과 약간 위협적인 뚜렷한 이빨, 그리고 상단에 작은 갈색 스파이크가 있습니다.",
+    "item_type": "hood",
+    "color": "yellow",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "fantasy",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:40:02.050Z"
+}

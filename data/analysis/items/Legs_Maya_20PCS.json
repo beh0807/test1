@@ -1,0 +1,60 @@
+{
+  "item_id": "11020158",
+  "name": "PCS1 Pants",
+  "metadata": {
+    "item_id": "11020158",
+    "name": "PCS1 Pants",
+    "release_date": "2020-06-17",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "PCS 2020",
+    "game_item_id": "Item_Legs_Maya_20PCS_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Maya_20PCS"
+  },
+  "tags": {
+    "description": "These are slim-fit black pants with knee pads and thigh straps featuring pouches. The pants have a military style with a rugged appearance, suitable for combat or survival situations.",
+    "description_ko": "무릎 보호대와 허벅지 스트랩이 있는 슬림핏 블랙 바지입니다. 바지에는 파우치가 있으며 밀리터리 스타일로 견고한 외관을 가지고 있어 전투 또는 생존 상황에 적합합니다.",
+    "item_type": "pants",
+    "color": "black",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "belt",
+      "buckle",
+      "padding",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:10:42.432Z"
+}

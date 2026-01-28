@@ -1,0 +1,71 @@
+{
+  "item_id": "12032245",
+  "name": "Make Love Not War Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032245",
+    "name": "Make Love Not War Backpack (Level 2)",
+    "release_date": "2025-02-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2502 Valentine : Store",
+    "game_item_id": "Item_Skin_BackLv2_C_22_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_C_22"
+  },
+  "tags": {
+    "description": "A light blue backpack featuring a vintage-style floral portrait. The backpack has beige accents, adjustable straps, and a small rose patch on the front pocket, giving it a blend of classic art and practical design.",
+    "description_ko": "빈티지 스타일의 꽃무늬 초상화가 특징인 밝은 파란색 백팩입니다. 이 백팩은 베이지색 액센트, 조절 가능한 스트랩, 앞면 주머니에 작은 장미 패치가 있어 클래식 아트와 실용적인 디자인이 조화를 이룹니다.",
+    "item_type": "backpack",
+    "color": "blue",
+    "secondary_colors": [
+      "beige",
+      "green",
+      "red",
+      "yellow"
+    ],
+    "palette": "pastel",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "smooth",
+    "style": "retro",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "patch",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:38:36.304Z"
+}

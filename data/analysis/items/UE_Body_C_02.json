@@ -1,0 +1,50 @@
+{
+  "item_id": "1708002",
+  "name": "Tank-top (Charcoal)",
+  "metadata": {
+    "item_id": "1708002",
+    "name": "Tank-top (Charcoal)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "",
+    "game_item_id": "Item_UE_Body_C_02_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "UE_Body_C_02"
+  },
+  "tags": {
+    "description": "A simple, dark gray tank top. It appears to be made of a soft fabric and has a regular fit.",
+    "description_ko": "심플한 다크 그레이 색상의 탱크 탑입니다. 부드러운 천으로 만들어진 듯하며 레귤러 핏입니다.",
+    "item_type": "tanktop",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:43:02.138Z"
+}

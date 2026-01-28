@@ -1,0 +1,53 @@
+{
+  "item_id": "11070082",
+  "name": "Venator Mask",
+  "metadata": {
+    "item_id": "11070082",
+    "name": "Venator Mask",
+    "release_date": "2021-07-07",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Retro",
+    "game_item_id": "Item_Mask_Sailor_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Sailor_01"
+  },
+  "tags": {
+    "description": "A black fabric facemask features a round filter on one side and ear loops. It presents a utilitarian and protective appearance.",
+    "description_ko": "검은색 천 마스크는 한쪽에 둥근 필터가 있고 귀걸이가 있습니다. 실용적이고 보호적인 외관을 보여줍니다.",
+    "item_type": "mask",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:54:42.721Z"
+}

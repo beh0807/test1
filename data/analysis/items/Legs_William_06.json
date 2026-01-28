@@ -1,0 +1,55 @@
+{
+  "item_id": "31020074",
+  "name": "Wanyoo Pants",
+  "metadata": {
+    "item_id": "31020074",
+    "name": "Wanyoo Pants",
+    "release_date": "2022-06-08",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Wanyoo",
+    "game_item_id": "Item_Legs_William_06_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_William_06"
+  },
+  "tags": {
+    "description": "These are slim-fit black cargo pants with padding at the knees and cargo pockets on the sides. They have a rugged and military-inspired appearance.",
+    "description_ko": "무릎에 패딩이 있고 옆면에 카고 포켓이 있는 슬림핏 블랙 카고 바지입니다. 튼튼하고 밀리터리풍의 외관을 가지고 있습니다.",
+    "item_type": "cargo-pants",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "padding",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:54:03.870Z"
+}

@@ -1,0 +1,50 @@
+{
+  "item_id": "11020471",
+  "name": "Daydreamer Skirt",
+  "metadata": {
+    "item_id": "11020471",
+    "name": "Daydreamer Skirt",
+    "release_date": "2025-02-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2502 Valentine : Store",
+    "game_item_id": "Item_Legs_MuchaA_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_MuchaA_03"
+  },
+  "tags": {
+    "description": "This is a short, beige skirt with a pleated lower portion and a fitted waistband. The skirt has a casual and simple design, making it a versatile piece for various outfits.",
+    "description_ko": "플리츠 아랫부분과 꼭 맞는 허리 밴드가 있는 짧은 베이지색 스커트입니다. 캐주얼하고 심플한 디자인으로 다양한 의상에 매치하기 좋습니다.",
+    "item_type": "skirt",
+    "color": "beige",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:28:42.241Z"
+}

@@ -1,0 +1,73 @@
+{
+  "item_id": "12031113",
+  "name": "Dark Punk - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031113",
+    "name": "Dark Punk - Helmet (Level 3)",
+    "release_date": "2022-03-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survival Pass Punk Wave",
+    "game_item_id": "Item_Skin_Helmet_G_B_30_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_B_30"
+  },
+  "tags": {
+    "description": "This is a black combat helmet with spikes on top and a red visor. It has a worn and rugged appearance, suggesting it's ready for battle.",
+    "description_ko": "검은색 전투 헬멧으로 상단에 스파이크가 있고 빨간색 바이저가 있습니다. 닳고 험악한 외관은 전투 준비가 되었음을 암시합니다.",
+    "item_type": "combat-helmet",
+    "color": "black",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "spikes",
+      "visor"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "spikes",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "visor",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:13:48.630Z"
+}

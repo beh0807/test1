@@ -1,0 +1,63 @@
+{
+  "item_id": "11030295",
+  "name": "Quickdraw Boots",
+  "metadata": {
+    "item_id": "11030295",
+    "name": "Quickdraw Boots",
+    "release_date": "2022-07-13",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Deston Pass",
+    "game_item_id": "Item_Feet_IronHead_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_IronHead_03"
+  },
+  "tags": {
+    "description": "These are knee-high, brown leather boots. They feature a lace-up closure with metallic eyelets and a low block heel, giving them a vintage or military-inspired appearance.",
+    "description_ko": "이것은 무릎 높이의 갈색 가죽 부츠입니다. 금속 아일렛이 있는 레이스업 클로저와 낮은 블록 힐이 특징이며 빈티지 또는 밀리터리 스타일의 외관을 제공합니다.",
+    "item_type": "boots",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:49:13.499Z"
+}

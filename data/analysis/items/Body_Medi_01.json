@@ -1,0 +1,52 @@
+{
+  "item_id": "11010221",
+  "name": "Safina Open Shoulder Blouse",
+  "metadata": {
+    "item_id": "11010221",
+    "name": "Safina Open Shoulder Blouse",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6",
+    "game_item_id": "Item_Body_Medi_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Medi_01"
+  },
+  "tags": {
+    "description": "The image features a khaki-colored blouse with a round neckline and cold-shoulder cutouts. The blouse has three-quarter sleeves and a vertical seam down the front.",
+    "description_ko": "이미지는 카키색 블라우스로, 둥근 네크라인과 콜드 숄더 컷아웃이 특징입니다. 블라우스는 3/4 소매와 앞면에 수직 솔기가 있습니다.",
+    "item_type": "blouse",
+    "color": "khaki",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "three-quarter",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:42:17.224Z"
+}

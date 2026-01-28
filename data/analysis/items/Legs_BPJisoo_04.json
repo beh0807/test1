@@ -1,0 +1,54 @@
+{
+  "item_id": "11020307",
+  "name": "RASH BeiXi's Lion Shorts",
+  "metadata": {
+    "item_id": "11020307",
+    "name": "RASH BeiXi's Lion Shorts",
+    "release_date": "2022-04-13",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "CN Streamer",
+    "game_item_id": "Item_Legs_BPJisoo_04_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BPJisoo_04"
+  },
+  "tags": {
+    "description": "These are short beige shorts featuring a cream-colored panel at the front with a paw print design. The shorts have a ribbed waistband and hem, giving them a sporty appearance.",
+    "description_ko": "앞면에 크림색 패널과 발자국 디자인이 특징인 짧은 베이지색 반바지입니다. 반바지에는 골지 허리 밴드와 밑단이 있어 스포티한 느낌을 줍니다.",
+    "item_type": "shorts",
+    "color": "beige",
+    "secondary_colors": [
+      "cream"
+    ],
+    "palette": "midtone",
+    "pattern": "other",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:19:16.505Z"
+}

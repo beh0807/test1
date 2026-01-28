@@ -1,0 +1,56 @@
+{
+  "item_id": "12031100",
+  "name": "Dogspot - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031100",
+    "name": "Dogspot - Helmet (Level 2)",
+    "release_date": "2021-11-03",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Singles Day",
+    "game_item_id": "Item_Skin_Helmet_F_B_29_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_B_29"
+  },
+  "tags": {
+    "description": "This is a helmet that looks like a Dalmatian dog. It is white with black spots, has floppy ears, and red straps and trim.",
+    "description_ko": "달마시안 개처럼 보이는 헬멧입니다. 흰색 바탕에 검은색 반점이 있고, 늘어진 귀와 빨간색 스트랩 및 트림이 있습니다.",
+    "item_type": "helmet",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "dot",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:13:06.503Z"
+}

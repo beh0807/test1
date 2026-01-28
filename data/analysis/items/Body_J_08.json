@@ -1,0 +1,52 @@
+{
+  "item_id": "11010364",
+  "name": "Son Heung-min's Shirt",
+  "metadata": {
+    "item_id": "11010364",
+    "name": "Son Heung-min's Shirt",
+    "release_date": "2021-07-07",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Son HeungMin",
+    "game_item_id": "Item_Body_J_08_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_J_08"
+  },
+  "tags": {
+    "description": "This is a black, long-sleeved shirt with a ribbed texture and a short silver zipper at the turtleneck. It has a slim fit and modern style.",
+    "description_ko": "터틀넥에 짧은 은색 지퍼가 달린 검정색 긴팔 셔츠입니다. 골지 질감과 슬림핏, 모던 스타일이 특징입니다.",
+    "item_type": "shirt",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": "turtleneck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:47:39.962Z"
+}

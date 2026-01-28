@@ -1,0 +1,68 @@
+{
+  "item_id": "31060048",
+  "name": "8th Anniversary Headband",
+  "metadata": {
+    "item_id": "31060048",
+    "name": "8th Anniversary Headband",
+    "release_date": "2025-03-12",
+    "event_name": "",
+    "collection_name": "anniversary",
+    "comment1": "2503 8th Anniversary : OES",
+    "game_item_id": "Item_Head_8THband_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_8THband_01"
+  },
+  "tags": {
+    "description": "A red and gold headband adorned with heart-shaped ruby accents, crescent moon, stars, and topped with a like button displaying a heart and the number 8. The overall style is fantasy with a touch of elegance.",
+    "description_ko": "하트 모양의 루비 장식, 초승달, 별, 그리고 하트와 숫자 8이 표시된 좋아요 버튼으로 장식된 빨간색과 금색 머리띠입니다. 전체적인 스타일은 판타지풍이며 우아함이 느껴집니다.",
+    "item_type": "headband",
+    "color": "red",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "special"
+    ],
+    "texture": "glossy",
+    "style": "goth",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:12:36.708Z"
+}

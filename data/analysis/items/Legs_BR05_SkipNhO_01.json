@@ -1,0 +1,73 @@
+{
+  "item_id": "11020043",
+  "name": "SkipNhO's Track Suit Pants",
+  "metadata": {
+    "item_id": "11020043",
+    "name": "SkipNhO's Track Suit Pants",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Legs_BR05_SkipNhO_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR05_SkipNhO_01"
+  },
+  "tags": {
+    "description": "Green track pants with a cartoon frog face graphic on the right leg, featuring a purple ribbed waistband and cuffs. The pants have a mottled texture with white speckles, suggesting a sporty or casual design.",
+    "description_ko": "오른쪽 다리에 만화 개구리 얼굴 그래픽이 있는 녹색 트랙 팬츠로, 보라색 골지 허리 밴드와 커프스가 특징입니다. 바지는 흰색 반점이 있는 얼룩덜룩한 질감을 가지고 있어 스포티하거나 캐주얼한 디자인을 연상시킵니다.",
+    "item_type": "trackpants",
+    "color": "green",
+    "secondary_colors": [
+      "purple"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": null,
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "sporty"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "sporty",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:03:51.939Z"
+}

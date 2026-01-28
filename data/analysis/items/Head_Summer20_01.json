@@ -1,0 +1,68 @@
+{
+  "item_id": "11060071",
+  "name": "Polka Dot Ribboned Straw Hat",
+  "metadata": {
+    "item_id": "11060071",
+    "name": "Polka Dot Ribboned Straw Hat",
+    "release_date": "2020-06-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Summer Set",
+    "game_item_id": "Item_Head_Summer20_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Summer20_01"
+  },
+  "tags": {
+    "description": "A beige straw sun hat with a wide brim, decorated with a black band and a white polka-dotted bow on one side. It gives off a classic and stylish summer vibe.",
+    "description_ko": "챙이 넓은 베이지색 밀짚모자로, 검은색 띠와 한쪽에 흰색 물방울 무늬 리본으로 장식되어 있습니다. 클래식하고 스타일리시한 여름 분위기를 연출합니다.",
+    "item_type": "hat",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "dot",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "bow"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "bow",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:40:12.180Z"
+}

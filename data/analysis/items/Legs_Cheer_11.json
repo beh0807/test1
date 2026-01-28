@@ -1,0 +1,68 @@
+{
+  "item_id": "11020349",
+  "name": "LINE FRIENDS CONY Skirt",
+  "metadata": {
+    "item_id": "11020349",
+    "name": "LINE FRIENDS CONY Skirt",
+    "release_date": "2022-12-06",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Line Friends",
+    "game_item_id": "Item_Legs_Cheer_11_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Cheer_11"
+  },
+  "tags": {
+    "description": "This is a pleated mini skirt with a plaid pattern of blue and pink. It has a white logo printed on the front.",
+    "description_ko": "블루와 핑크의 격자 무늬가 있는 플리츠 미니스커트입니다. 앞면에 흰색 로고가 프린트되어 있습니다.",
+    "item_type": "skirt",
+    "color": "blue",
+    "secondary_colors": [
+      "pink",
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "check",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "pleated"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "pleated",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:21:44.918Z"
+}

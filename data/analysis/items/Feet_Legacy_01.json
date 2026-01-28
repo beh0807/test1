@@ -1,0 +1,56 @@
+{
+  "item_id": "11030263",
+  "name": "Battle-hardened Legacy Boots",
+  "metadata": {
+    "item_id": "11030263",
+    "name": "Battle-hardened Legacy Boots",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Legacy Reward",
+    "game_item_id": "Item_Feet_Legacy_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Legacy_01"
+  },
+  "tags": {
+    "description": "These are brown combat boots with a thick, lugged sole. They have a lace-up closure and a buckle detail at the ankle, giving them a rugged and stylish look.",
+    "description_ko": "두꺼운 러그 솔이 있는 갈색 전투화입니다. 끈으로 묶는 형식이며 발목에 버클 디테일이 있어 견고하고 스타일리시한 룩을 연출합니다.",
+    "item_type": "boots",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "lace",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:47:20.404Z"
+}

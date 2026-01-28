@@ -1,0 +1,72 @@
+{
+  "item_id": "11020003",
+  "name": "Bloody Combat Pants",
+  "metadata": {
+    "item_id": "11020003",
+    "name": "Bloody Combat Pants",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box1",
+    "game_item_id": "Item_Legs_C_07_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_C_07"
+  },
+  "tags": {
+    "description": "These are blue cargo pants featuring a slim fit, knee pads, and multiple pockets. They appear rugged and ready for combat.",
+    "description_ko": "슬림핏, 무릎 보호대, 여러 개의 주머니가 특징인 파란색 카고 바지입니다. 튼튼하고 전투에 적합해 보입니다.",
+    "item_type": "cargo-pants",
+    "color": "blue",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "buckle",
+      "built-in-belt",
+      "padding",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:01:48.300Z"
+}

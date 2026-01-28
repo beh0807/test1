@@ -1,0 +1,60 @@
+{
+  "item_id": "11020058",
+  "name": "Camo Snow Pants (Red)",
+  "metadata": {
+    "item_id": "11020058",
+    "name": "Camo Snow Pants (Red)",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Legs_Q_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Q_03"
+  },
+  "tags": {
+    "description": "These are red camouflage cargo pants featuring a pixelated pattern with red, brown, and white hues. They have attached black knee pads and multiple pockets, conveying a military or combat-ready aesthetic.",
+    "description_ko": "이것은 붉은색, 갈색, 흰색 색조의 픽셀 패턴이 특징인 붉은색 카모플라주 카고 바지입니다. 검은색 무릎 보호대가 부착되어 있으며 여러 개의 주머니가 있어 밀리터리 또는 전투 준비가 된 미학을 전달합니다.",
+    "item_type": "cargo-pants",
+    "color": "red",
+    "secondary_colors": [
+      "brown",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "camouflage",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "rigid",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "buckle",
+      "padding",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:04:40.735Z"
+}

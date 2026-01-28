@@ -1,0 +1,61 @@
+{
+  "item_id": "11010123",
+  "name": "Sosnovka Military Shirt",
+  "metadata": {
+    "item_id": "11010123",
+    "name": "Sosnovka Military Shirt",
+    "release_date": "2019-02-27",
+    "event_name": "",
+    "collection_name": "ranked",
+    "comment1": "Season 2 Reward",
+    "game_item_id": "Item_Body_D_07_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_D_07"
+  },
+  "tags": {
+    "description": "This is a long-sleeved shirt in a muted gray-green color, featuring button-down closure and chest pockets. The shirt has details such as a bandage on the left arm, a small pocket with a zipper on the right arm, and a brown leather strap detail.",
+    "description_ko": "차분한 회색-녹색 색상의 긴팔 셔츠로, 버튼다운 여밈과 가슴 포켓이 특징입니다. 셔츠에는 왼쪽 팔의 붕대, 오른쪽 팔의 지퍼가 달린 작은 포켓, 갈색 가죽 스트랩 디테일과 같은 세부 사항이 있습니다.",
+    "item_type": "shirt",
+    "color": "gray",
+    "secondary_colors": [
+      "beige",
+      "green"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "pocket",
+      "roll-up",
+      "strap"
+    ],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:36:39.609Z"
+}

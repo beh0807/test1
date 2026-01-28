@@ -1,0 +1,78 @@
+{
+  "item_id": "12031055",
+  "name": "Manticore Yellow Motocross - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031055",
+    "name": "Manticore Yellow Motocross - Helmet (Level 1)",
+    "release_date": "2020-11-18",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Dirt Bike",
+    "game_item_id": "Item_Skin_Helmet_MotorcrossB_01_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_MotorcrossB_01"
+  },
+  "tags": {
+    "description": "This is a motorcycle helmet with yellow, black, and white color scheme. It has a yellow visor and an orange-rimmed goggle attached by blue straps that read 'MANTIC'. The helmet is designed with a sporty, modern aesthetic.",
+    "description_ko": "노란색, 검은색, 흰색 배색의 오토바이 헬멧입니다. 노란색 바이저와 'MANTIC'이라고 적힌 파란색 스트랩으로 부착된 주황색 테두리의 고글이 있습니다. 스포티하고 현대적인 미학으로 디자인된 헬멧입니다.",
+    "item_type": "motorcycle-helmet",
+    "color": "yellow",
+    "secondary_colors": [
+      "black",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "active",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "visor"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "visor",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:10:29.317Z"
+}

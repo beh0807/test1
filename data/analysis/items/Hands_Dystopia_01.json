@@ -1,0 +1,62 @@
+{
+  "item_id": "11040120",
+  "name": "Wasteland Wanderer Gloves",
+  "metadata": {
+    "item_id": "11040120",
+    "name": "Wasteland Wanderer Gloves",
+    "release_date": "2023-07-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2307 Skin Workshop",
+    "game_item_id": "Item_Hands_Dystopia_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Dystopia_01"
+  },
+  "tags": {
+    "description": "The image showcases a pair of black tactical gloves, designed for combat or survival scenarios. The gloves feature reinforced sections and a sleek, modern design, conveying a sense of protection and functionality.",
+    "description_ko": "이미지는 전투 또는 생존 시나리오를 위해 디자인된 한 쌍의 검은색 전술 장갑을 보여줍니다. 이 장갑은 강화된 부분과 매끄럽고 현대적인 디자인이 특징이며 보호와 기능성을 전달합니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sci-fi",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sci-fi",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:10:08.581Z"
+}

@@ -1,0 +1,54 @@
+{
+  "item_id": "11020013",
+  "name": "Tracksuit Pants (Light Blue)",
+  "metadata": {
+    "item_id": "11020013",
+    "name": "Tracksuit Pants (Light Blue)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box4",
+    "game_item_id": "Item_Legs_BR01_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR01_02"
+  },
+  "tags": {
+    "description": "The image shows a pair of light blue trackpants with a white stripe down the side. They appear worn and are stained with red, suggesting blood.",
+    "description_ko": "이미지에는 옆면에 흰색 줄무늬가 있는 밝은 파란색 트랙 팬츠가 있습니다. 낡아 보이며 빨간색 얼룩이 묻어 있어 혈흔을 암시합니다.",
+    "item_type": "trackpants",
+    "color": "blue",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "muted",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "bloody",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:02:17.762Z"
+}

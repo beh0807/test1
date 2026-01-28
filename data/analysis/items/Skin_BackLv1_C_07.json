@@ -1,0 +1,60 @@
+{
+  "item_id": "12032124",
+  "name": "Moon Lizard Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032124",
+    "name": "Moon Lizard Backpack (Level 1)",
+    "release_date": "2022-05-11",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survival Pass Galaxy Squad",
+    "game_item_id": "Item_Skin_BackLv1_C_07_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_C_07"
+  },
+  "tags": {
+    "description": "This is a purple and gray sci-fi backpack with armored panels. It has a unique geometric design with a small yellow logo on the front.",
+    "description_ko": "이것은 갑옷 패널이 있는 보라색과 회색의 공상 과학 배낭입니다. 앞면에 작은 노란색 로고가 있는 독특한 기하학적 디자인을 가지고 있습니다.",
+    "item_type": "backpack",
+    "color": "purple",
+    "secondary_colors": [
+      "gray",
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "nylon"
+    ],
+    "texture": "rigid",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "padding",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:31:15.991Z"
+}

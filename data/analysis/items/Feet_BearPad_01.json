@@ -1,0 +1,51 @@
+{
+  "item_id": "11030488",
+  "name": "Padded Paw Slippers",
+  "metadata": {
+    "item_id": "11030488",
+    "name": "Padded Paw Slippers",
+    "release_date": "2025-08-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2508 AnimalCos : Store",
+    "game_item_id": "Item_Feet_BearPad_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_BearPad_01"
+  },
+  "tags": {
+    "description": "These are a pair of fuzzy, cream-colored slipper shoes. They have a rounded toe and a soft, plush appearance.",
+    "description_ko": "이것은 푹신하고 크림색 슬리퍼 신발 한 켤레입니다. 둥근 앞코와 부드럽고 부드러운 외관을 가지고 있습니다.",
+    "item_type": "shoes",
+    "color": "cream",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:00:37.463Z"
+}

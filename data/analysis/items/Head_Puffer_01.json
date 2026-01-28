@@ -1,0 +1,51 @@
+{
+  "item_id": "31060036",
+  "name": "Fish Out of Water Head Warmer",
+  "metadata": {
+    "item_id": "31060036",
+    "name": "Fish Out of Water Head Warmer",
+    "release_date": "2023-07-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2307 OES",
+    "game_item_id": "Item_Head_Puffer_01_C",
+    "category": "Multislot",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "Mask",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Puffer_01"
+  },
+  "tags": {
+    "description": "This is a novelty headgear resembling a pufferfish. It features a blue cap with a pink snout, white lower section with blue polka dots, and a side fin. The item has a face opening and appears to be made of a soft, plush material.",
+    "description_ko": "복어 모양을 닮은 참신한 헤드기어입니다. 핑크색 코가 달린 파란색 모자, 파란색 물방울 무늬가 있는 흰색 하단 부분, 측면 지느러미가 특징입니다. 얼굴이 보이는 구멍이 있으며 부드러운 플러시 소재로 만들어진 것으로 보입니다.",
+    "item_type": "hood",
+    "color": "blue",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "pastel",
+    "pattern": "dot",
+    "fit": null,
+    "neckline": "hood",
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:11:55.567Z"
+}

@@ -1,0 +1,57 @@
+{
+  "item_id": "12032299",
+  "name": "Doctor Harbinger's Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032299",
+    "name": "Doctor Harbinger's Backpack (Level 2)",
+    "release_date": "2026-02-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2602 Spring Fest : Workshop",
+    "game_item_id": "Item_Skin_BackLv2_AC_08_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_AC_08"
+  },
+  "tags": {
+    "description": "This is a beige and brown backpack that has a roll top and leather straps. The bag has vials with green liquid as well as some scientific writing on the front.",
+    "description_ko": "롤탑과 가죽 스트랩이 달린 베이지색과 갈색 백팩입니다. 가방에는 녹색 액체가 담긴 바이알과 전면에 과학적인 글이 있습니다.",
+    "item_type": "backpack",
+    "color": "beige",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:41:52.931Z"
+}

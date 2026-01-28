@@ -1,0 +1,70 @@
+{
+  "item_id": "11050053",
+  "name": "Bekesha",
+  "metadata": {
+    "item_id": "11050053",
+    "name": "Bekesha",
+    "release_date": "2018-12-19",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "MailRu Promotion",
+    "game_item_id": "Item_Jacket_Russia_01_C",
+    "category": "Multislot",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "Torso",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Russia_01"
+  },
+  "tags": {
+    "description": "A brown belted jacket with multiple pockets and darker brown accents, featuring a striped black and white collar detail. It has a worn, rugged appearance suitable for a survival-themed game.",
+    "description_ko": "갈색 벨트 재킷으로 여러 개의 주머니와 더 어두운 갈색 액센트가 특징이며, 검은색과 흰색 줄무늬 칼라 디테일이 있습니다. 서바이벌 테마 게임에 적합한 낡고 튼튼한 외관을 가지고 있습니다.",
+    "item_type": "jacket",
+    "color": "brown",
+    "secondary_colors": [
+      "beige",
+      "black",
+      "gray"
+    ],
+    "palette": "muted",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "built-in-belt",
+      "button",
+      "patch",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:18:11.778Z"
+}

@@ -1,0 +1,68 @@
+{
+  "item_id": "11050142",
+  "name": "Haven Leather Jacket (Black)",
+  "metadata": {
+    "item_id": "11050142",
+    "name": "Haven Leather Jacket (Black)",
+    "release_date": "2020-12-16",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Pass10",
+    "game_item_id": "Item_Jacket_TD_03_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_TD_03"
+  },
+  "tags": {
+    "description": "This is a black, cropped leather jacket with a black and white checkered collar. The jacket features stripes on the sleeves, a zipper closure, and an attached belt. The right shoulder and arm have armored padding.",
+    "description_ko": "검은색 크롭 레더 재킷으로, 흑백 체크무늬 칼라가 특징입니다. 소매에 스트라이프가 있고 지퍼 클로저가 있으며 벨트가 부착되어 있습니다. 오른쪽 어깨와 팔에는 갑옷 패딩이 있습니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "stripe",
+    "fit": "cropped",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "leather"
+    ],
+    "texture": "matte",
+    "style": "punk",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored",
+      "belt",
+      "buckle",
+      "padding",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "stripe",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:23:20.073Z"
+}

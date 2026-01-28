@@ -1,0 +1,73 @@
+{
+  "item_id": "11030227",
+  "name": "Academia Shoes with Leggings",
+  "metadata": {
+    "item_id": "11030227",
+    "name": "Academia Shoes with Leggings",
+    "release_date": "2021-08-04",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "School",
+    "game_item_id": "Item_Feet_J_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_J_03"
+  },
+  "tags": {
+    "description": "The image shows a pair of black leather loafer shoes with red tassel accents and white socks. The shoes appear modern in style, giving off a stylish and semi-formal impression.",
+    "description_ko": "이미지는 빨간색 태슬 장식이 있는 검정색 가죽 로퍼 신발 한 켤레와 흰색 양말을 보여줍니다. 신발은 현대적인 스타일로 보이며 스타일리시하고 세미 포멀한 느낌을 줍니다.",
+    "item_type": "shoes",
+    "color": "black",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "formal",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "normal",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "tassel"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "tassel",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:45:15.304Z"
+}

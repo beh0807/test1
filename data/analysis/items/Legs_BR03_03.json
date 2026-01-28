@@ -1,0 +1,64 @@
+{
+  "item_id": "31020057",
+  "name": "Neon Deco Shorts",
+  "metadata": {
+    "item_id": "31020057",
+    "name": "Neon Deco Shorts",
+    "release_date": "2021-10-06",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Viewership",
+    "game_item_id": "Item_Legs_BR03_03_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR03_03"
+  },
+  "tags": {
+    "description": "These are black denim shorts with a brown grommet belt. The shorts are cuffed at the hem and appear to be worn.",
+    "description_ko": "갈색 그로밋 벨트가 있는 검은색 데님 반바지입니다. 밑단은 커프스 처리되어 있으며 닳아 보입니다.",
+    "item_type": "shorts",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim",
+      "leather",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "belt",
+      "built-in-belt",
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:53:05.235Z"
+}

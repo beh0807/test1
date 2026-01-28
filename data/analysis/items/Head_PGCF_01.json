@@ -1,0 +1,74 @@
+{
+  "item_id": "11060189",
+  "name": "PGC 2023 Empress's Hat",
+  "metadata": {
+    "item_id": "11060189",
+    "name": "PGC 2023 Empress's Hat",
+    "release_date": "2023-10-11",
+    "event_name": "store_esports",
+    "collection_name": "esports",
+    "comment1": "2023 PGC",
+    "game_item_id": "Item_Head_PGCF_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_PGCF_01"
+  },
+  "tags": {
+    "description": "This is a blue peaked cap with a black visor and chinstrap. It features a white band around the crown and a golden star badge at the front.",
+    "description_ko": "파란색 정점으로 덮개와 검은색 챙, 턱끈이 있습니다. 윗부분에는 흰색 밴드가 있고 앞면에는 금색 별 배지가 있습니다.",
+    "item_type": "cap",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "military",
+    "era": "modern",
+    "formality": "formal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [
+      "badge"
+    ],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "military",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:46:09.918Z"
+}

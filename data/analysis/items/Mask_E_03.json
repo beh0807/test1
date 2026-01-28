@@ -1,0 +1,77 @@
+{
+  "item_id": "11070106",
+  "name": "Bunny Academy Hazard Mask",
+  "metadata": {
+    "item_id": "11070106",
+    "name": "Bunny Academy Hazard Mask",
+    "release_date": "2022-08-10",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "22 Thanksgiving Day",
+    "game_item_id": "Item_Mask_E_03_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_E_03"
+  },
+  "tags": {
+    "description": "This is a white gas mask with bunny ears attached to the top. The mask has bronze eye pieces and a purple air filter at the bottom, creating a unique and somewhat unsettling appearance.",
+    "description_ko": "이것은 상단에 토끼 귀가 달린 흰색 방독면입니다. 마스크는 브론즈 색상의 안구 피스와 하단에 보라색 에어 필터가 있어 독특하고 다소 불안한 느낌을 줍니다.",
+    "item_type": "gasmask",
+    "color": "white",
+    "secondary_colors": [
+      "bronze",
+      "pink",
+      "purple"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur",
+      "metal",
+      "rubber"
+    ],
+    "texture": "soft",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "edgy",
+      "scary",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "unsettling"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "unsettling",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:56:26.200Z"
+}

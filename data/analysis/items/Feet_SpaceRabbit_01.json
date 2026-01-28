@@ -1,0 +1,58 @@
+{
+  "item_id": "11030423",
+  "name": "Astro Bunny Sneakers",
+  "metadata": {
+    "item_id": "11030423",
+    "name": "Astro Bunny Sneakers",
+    "release_date": "2024-09-04",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2409 Thanksgiving Day : Store",
+    "game_item_id": "Item_Feet_SpaceRabbit_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_SpaceRabbit_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of futuristic-looking sneakers with grey leg coverings. The sneakers have white and neon green accents, and the leg coverings are metallic gray with teal socks.",
+    "description_ko": "이미지는 미래적인 디자인의 스니커즈 한 켤레와 회색 다리 덮개를 보여줍니다. 스니커즈는 흰색과 네온 녹색 액센트가 있으며, 다리 덮개는 메탈릭 회색이며 청록색 양말이 있습니다.",
+    "item_type": "sneakers",
+    "color": "gray",
+    "secondary_colors": [
+      "green",
+      "teal",
+      "white"
+    ],
+    "palette": "neon",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber",
+      "special"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:56:53.382Z"
+}

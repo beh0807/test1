@@ -1,0 +1,63 @@
+{
+  "item_id": "21020002",
+  "name": "Combat Pants (Brown)",
+  "metadata": {
+    "item_id": "21020002",
+    "name": "Combat Pants (Brown)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Basic costume. Unable to sell.",
+    "game_item_id": "Item_Legs_C_03_C",
+    "category": "Legs",
+    "preview_category": "",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_C_03"
+  },
+  "tags": {
+    "description": "These are slim-fit brown cargo pants with a belt. They appear modern and casual with visible pockets and a rugged texture, suitable for combat or survival scenarios.",
+    "description_ko": "벨트가 있는 슬림핏 브라운 카고 바지입니다. 포켓이 보이고 거친 질감으로 현대적이고 캐주얼해 보이며 전투나 생존 시나리오에 적합합니다.",
+    "item_type": "bottom",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "belt",
+      "built-in-belt",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:43:55.616Z"
+}

@@ -1,0 +1,67 @@
+{
+  "item_id": "11020127",
+  "name": "Widestripe Slacks",
+  "metadata": {
+    "item_id": "11020127",
+    "name": "Widestripe Slacks",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6",
+    "game_item_id": "Item_Legs_Xmas_P6_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Xmas_P6"
+  },
+  "tags": {
+    "description": "These are gray and white striped pants with a slim fit. They appear worn and dirty, giving them a rugged look.",
+    "description_ko": "슬림핏의 회색과 흰색 스트라이프 바지입니다. 닳고 더러워 보여서 튼튼한 느낌을 줍니다.",
+    "item_type": "pants",
+    "color": "gray",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "dirty"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "dirty",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:08:38.266Z"
+}

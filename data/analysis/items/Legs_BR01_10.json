@@ -1,0 +1,61 @@
+{
+  "item_id": "11020271",
+  "name": "Dash Doberman Pants",
+  "metadata": {
+    "item_id": "11020271",
+    "name": "Dash Doberman Pants",
+    "release_date": "2021-11-03",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Singles Day",
+    "game_item_id": "Item_Legs_BR01_10_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_BR01_10"
+  },
+  "tags": {
+    "description": "These red pajama pants feature an all-over graphic print of a Doberman dog's head and paw prints. The pants have a loose, comfortable fit and are likely made of a soft fabric.",
+    "description_ko": "이 붉은색 파자마 바지는 도베르만 개의 머리와 발자국이 전체적으로 그래픽 프린트되어 있습니다. 바지는 넉넉하고 편안한 핏을 가지고 있으며 부드러운 천으로 만들어졌을 가능성이 큽니다.",
+    "item_type": "pants",
+    "color": "red",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:17:16.070Z"
+}

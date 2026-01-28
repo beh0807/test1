@@ -1,0 +1,62 @@
+{
+  "item_id": "11020065",
+  "name": "Voennie Shtani",
+  "metadata": {
+    "item_id": "11020065",
+    "name": "Voennie Shtani",
+    "release_date": "2018-12-19",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "MailRu Promotion",
+    "game_item_id": "Item_Legs_Hunter_04_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Hunter_04"
+  },
+  "tags": {
+    "description": "These are brown cargo pants with cargo pockets on the thighs. They have a button closure at the waist and the ends of the pants are ribbed.",
+    "description_ko": "허벅지에 화물 주머니가 달린 갈색 카고 바지입니다. 허리에 버튼 클로저가 있고 바지 끝단은 골지 처리되어 있습니다.",
+    "item_type": "cargo-pants",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:05:04.272Z"
+}

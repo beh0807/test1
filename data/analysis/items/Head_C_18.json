@@ -1,0 +1,71 @@
+{
+  "item_id": "31060024",
+  "name": "Ready to Rumble Hat",
+  "metadata": {
+    "item_id": "31060024",
+    "name": "Ready to Rumble Hat",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Tutorial Reward",
+    "game_item_id": "Item_Head_C_18_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_C_18"
+  },
+  "tags": {
+    "description": "A black baseball cap with a carbon fiber texture and triangle pattern. The cap features a small orange logo on the front.",
+    "description_ko": "카본 파이버 질감과 삼각형 패턴이 있는 검은색 야구 모자입니다. 모자 전면에는 작은 주황색 로고가 있습니다.",
+    "item_type": "cap",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "logo",
+      "from": "feature",
+      "to": "pattern",
+      "reason": "value in pattern.values"
+    },
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:11:15.579Z"
+}

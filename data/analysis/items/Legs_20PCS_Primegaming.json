@@ -1,0 +1,63 @@
+{
+  "item_id": "31020082",
+  "name": "Kingmaker Shorts",
+  "metadata": {
+    "item_id": "31020082",
+    "name": "Kingmaker Shorts",
+    "release_date": "2022-12-06",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2212 Prime Gaming Drops",
+    "game_item_id": "Item_Legs_20PCS_Primegaming_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_20PCS_Primegaming"
+  },
+  "tags": {
+    "description": "These cargo shorts fade from purple at the waist to teal at the bottom. They feature side cargo pockets and a textured pattern near the hem.",
+    "description_ko": "이 카고 반바지는 허리 부분의 보라색에서 밑단의 청록색으로 색이 바랩니다. 옆면에는 카고 포켓이 있고 밑단 근처에는 질감이 있는 패턴이 있습니다.",
+    "item_type": "shorts",
+    "color": "blue",
+    "secondary_colors": [
+      "purple"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:54:32.786Z"
+}

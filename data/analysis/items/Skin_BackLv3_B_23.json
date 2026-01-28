@@ -1,0 +1,55 @@
+{
+  "item_id": "12032254",
+  "name": "Bee Fearless Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032254",
+    "name": "Bee Fearless Backpack (Level 3)",
+    "release_date": "2025-05-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2505 Bee : Store",
+    "game_item_id": "Item_Skin_BackLv3_B_23_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_B_23"
+  },
+  "tags": {
+    "description": "This is a yellow and black backpack designed to resemble a bee. It features horizontal black stripes on a yellow base, light blue wings on either side, and a brown hexagon patch with a bee emblem.",
+    "description_ko": "이것은 꿀벌을 닮도록 디자인된 노란색과 검은색 백팩입니다. 노란색 바탕에 가로 검정색 줄무늬, 양쪽에 하늘색 날개, 꿀벌 엠블럼이 있는 갈색 육각형 패치가 특징입니다.",
+    "item_type": "backpack",
+    "color": "yellow",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "vinyl"
+    ],
+    "texture": "glossy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:39:08.890Z"
+}

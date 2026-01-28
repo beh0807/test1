@@ -1,0 +1,62 @@
+{
+  "item_id": "31010020",
+  "name": "Porcelain",
+  "metadata": {
+    "item_id": "31010020",
+    "name": "Porcelain",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Exclusive",
+    "game_item_id": "Item_Body_CN_04_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_CN_04"
+  },
+  "tags": {
+    "description": "This is a blue and beige slim-fit t-shirt from PUBG featuring a floral pattern. It has short sleeves, a round neck, and the word \"BATTLEGROUNDS\" printed across the chest along with some other symbols.",
+    "description_ko": "이것은 플로럴 패턴이 특징인 PUBG의 슬림핏 파란색과 베이지색 티셔츠입니다. 짧은 소매와 라운드넥이 있으며 가슴 부분에 다른 기호와 함께 \"BATTLEGROUNDS\"라는 단어가 인쇄되어 있습니다.",
+    "item_type": "tshirt",
+    "color": "blue",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "muted",
+    "pattern": "floral",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:44:55.332Z"
+}

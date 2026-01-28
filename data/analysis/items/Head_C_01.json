@@ -1,0 +1,75 @@
+{
+  "item_id": "11060001",
+  "name": "Vintage Baseball Cap (Red/White)",
+  "metadata": {
+    "item_id": "11060001",
+    "name": "Vintage Baseball Cap (Red/White)",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "box2",
+    "game_item_id": "Item_Head_C_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_C_01"
+  },
+  "tags": {
+    "description": "This is a maroon and gray baseball cap featuring a stylized 'S' logo on the front. The cap appears worn, with visible distressing and a faded color palette, giving it a casual and vintage vibe.",
+    "description_ko": "마룬색과 회색 야구 모자로, 앞면에 스타일리시한 'S' 로고가 특징입니다. 모자는 마모된 듯한 외관을 가지고 있으며, 눈에 띄는 디스트레스드 디테일과 바랜 색상 팔레트로 캐주얼하고 빈티지한 분위기를 연출합니다.",
+    "item_type": "cap",
+    "color": "red",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "muted",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "street",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "distressed"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "rugged"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:36:31.415Z"
+}

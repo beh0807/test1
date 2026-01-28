@@ -1,0 +1,55 @@
+{
+  "item_id": "12031283",
+  "name": "Temporal Navigator - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031283",
+    "name": "Temporal Navigator - Helmet (Level 2)",
+    "release_date": "2026-02-04",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2602 Spring Fest : Workshop",
+    "game_item_id": "Item_Skin_Helmet_Pillar_36_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Pillar_36"
+  },
+  "tags": {
+    "description": "This is a black futuristic helmet with gold accents and a colorful visor. It has a tactical design with an armored-style look.",
+    "description_ko": "이것은 금색 액센트와 다채로운 바이저가 있는 검은색 미래형 헬멧입니다. 갑옷 스타일의 외관으로 전술적인 디자인을 가지고 있습니다.",
+    "item_type": "helmet",
+    "color": "black",
+    "secondary_colors": [
+      "gold"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal",
+      "special"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "armored"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:23:52.936Z"
+}

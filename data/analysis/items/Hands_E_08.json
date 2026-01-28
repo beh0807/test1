@@ -1,0 +1,56 @@
+{
+  "item_id": "31040008",
+  "name": "Ready to Rumble Gloves",
+  "metadata": {
+    "item_id": "31040008",
+    "name": "Ready to Rumble Gloves",
+    "release_date": "2022-01-12",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Tutorial Reward",
+    "game_item_id": "Item_Hands_E_08_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_E_08"
+  },
+  "tags": {
+    "description": "These are red and black driving gloves. They feature padding on the knuckles and fingers, with a checkered pattern on the back of the hand.",
+    "description_ko": "빨간색과 검은색 운전 장갑입니다. 너클과 손가락에 패딩이 있고 손등에 체크무늬가 있습니다.",
+    "item_type": "gloves",
+    "color": "red",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "check",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:59:27.936Z"
+}

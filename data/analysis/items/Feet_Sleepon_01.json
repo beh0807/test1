@@ -1,0 +1,58 @@
+{
+  "item_id": "11030161",
+  "name": "Fancy Holiday Shoes",
+  "metadata": {
+    "item_id": "11030161",
+    "name": "Fancy Holiday Shoes",
+    "release_date": "2020-12-16",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "Christmas",
+    "game_item_id": "Item_Feet_Sleepon_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Sleepon_01"
+  },
+  "tags": {
+    "description": "A pair of black leather formal shoes with a glossy texture. They appear to be in worn condition.",
+    "description_ko": "광택이 있는 질감의 검은색 가죽 정장 구두 한 켤레입니다. 낡은 상태로 보입니다.",
+    "item_type": "shoes",
+    "color": "black",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "formal",
+    "era": "modern",
+    "formality": "formal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "formal",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:41:22.899Z"
+}

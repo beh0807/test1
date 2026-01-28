@@ -1,0 +1,67 @@
+{
+  "item_id": "12032050",
+  "name": "Karakin Local Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032050",
+    "name": "Karakin Local Backpack (Level 2)",
+    "release_date": "2020-11-18",
+    "event_name": "minipass",
+    "collection_name": "pass",
+    "comment1": "Mini Pass",
+    "game_item_id": "Item_Skin_BackLv2_C_02_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_C_02"
+  },
+  "tags": {
+    "description": "This is a beige and blue backpack featuring a beige patterned top section and a blue bottom section. It has brown straps and a mesh side pocket, giving it a worn, casual look.",
+    "description_ko": "베이지색과 파란색 백팩으로, 베이지색 패턴의 상단 부분과 파란색 하단 부분이 특징입니다. 갈색 스트랩과 메쉬 사이드 포켓이 있어 캐주얼한 느낌을 줍니다.",
+    "item_type": "backpack",
+    "color": "beige",
+    "secondary_colors": [
+      "blue",
+      "brown"
+    ],
+    "palette": "muted",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:26:50.643Z"
+}

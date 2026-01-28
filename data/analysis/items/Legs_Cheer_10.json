@@ -1,0 +1,68 @@
+{
+  "item_id": "31020076",
+  "name": "Prep Skirt",
+  "metadata": {
+    "item_id": "31020076",
+    "name": "Prep Skirt",
+    "release_date": "2022-08-10",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2209 OES",
+    "game_item_id": "Item_Legs_Cheer_10_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Cheer_10"
+  },
+  "tags": {
+    "description": "This is a dark blue pleated skirt with a regular fit. The skirt appears worn and slightly dirty, giving it a casual look.",
+    "description_ko": "일반 핏의 짙은 파란색 주름 치마입니다. 치마는 낡고 약간 더러워 보이며 캐주얼한 느낌을 줍니다.",
+    "item_type": "skirt",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": null,
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "pleated"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "pleated",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:54:10.066Z"
+}

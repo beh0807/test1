@@ -1,0 +1,57 @@
+{
+  "item_id": "11040181",
+  "name": "PNC 2025 Power Up Gloves",
+  "metadata": {
+    "item_id": "11040181",
+    "name": "PNC 2025 Power Up Gloves",
+    "release_date": "2025-07-09",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2507 PNC : Pick'em",
+    "game_item_id": "Item_Hands_25PNCM_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_25PNCM_01"
+  },
+  "tags": {
+    "description": "These are off-white and black fingerless gloves with a futuristic, sci-fi aesthetic. The gloves have padding on the palms and a small logo on the back.",
+    "description_ko": "미래적인 공상 과학 미학을 가진 아이보리색과 검은색 벙어리장갑입니다. 장갑은 손바닥에 패딩이 있고 뒷면에 작은 로고가 있습니다.",
+    "item_type": "gloves",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "purple"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:13:40.612Z"
+}

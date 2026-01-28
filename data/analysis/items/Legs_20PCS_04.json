@@ -1,0 +1,68 @@
+{
+  "item_id": "11020482",
+  "name": "Leopard Demon Shorts",
+  "metadata": {
+    "item_id": "11020482",
+    "name": "Leopard Demon Shorts",
+    "release_date": "2025-05-14",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2505 AsianDemon : SurvivorPass",
+    "game_item_id": "Item_Legs_20PCS_04_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_20PCS_04"
+  },
+  "tags": {
+    "description": "These are mid-length shorts featuring a unique design. The shorts are predominantly black with a subtle leopard print pattern. A striking brown leopard print panel runs down the side of each leg, adding a bold contrast.",
+    "description_ko": "독특한 디자인이 돋보이는 미드렝스 반바지입니다. 이 반바지는 은은한 레오파드 프린트 패턴이 있는 주로 검은색입니다. 눈에 띄는 갈색 레오파드 프린트 패널이 각 다리 옆면을 따라 이어져 강렬한 대비를 더합니다.",
+    "item_type": "shorts",
+    "color": "black",
+    "secondary_colors": [
+      "brown"
+    ],
+    "palette": "dark",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "glossy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "pocket"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "discarded",
+      "value": "leopard",
+      "from": "pattern",
+      "reason": "not in pattern.values (strict)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:29:19.283Z"
+}

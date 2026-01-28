@@ -1,0 +1,53 @@
+{
+  "item_id": "11030046",
+  "name": "Sosnovka Military Boots",
+  "metadata": {
+    "item_id": "11030046",
+    "name": "Sosnovka Military Boots",
+    "release_date": "2019-02-27",
+    "event_name": "",
+    "collection_name": "ranked",
+    "comment1": "Season 2 Reward",
+    "game_item_id": "Item_Feet_OU_03_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_OU_03"
+  },
+  "tags": {
+    "description": "Brown leather boots with laces and buckles. One boot features three buckle straps, while the other has quilted padding.",
+    "description_ko": "끈과 버클이 달린 갈색 가죽 부츠. 한쪽 부츠는 버클 스트랩이 3개 있고 다른 쪽은 퀼팅 패딩이 있습니다.",
+    "item_type": "boots",
+    "color": "brown",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "buckle",
+      "lace",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:34:49.570Z"
+}

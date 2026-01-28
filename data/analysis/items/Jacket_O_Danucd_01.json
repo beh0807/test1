@@ -1,0 +1,67 @@
+{
+  "item_id": "11050095",
+  "name": "Danucd's Hoodie",
+  "metadata": {
+    "item_id": "11050095",
+    "name": "Danucd's Hoodie",
+    "release_date": "2019-11-20",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Jacket_O_Danucd_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_O_Danucd_01"
+  },
+  "tags": {
+    "description": "This is a PUBG-themed hoodie featuring a black body, camouflage sleeves, and a blue rabbit graphic on the chest. The hoodie also has a hood and a full zipper, with the text \"BACK2 BACK\" printed on the bottom.",
+    "description_ko": "이것은 검은색 몸통, 위장 무늬 소매, 가슴에 파란색 토끼 그래픽이 특징인 PUBG 테마 후드티입니다. 후드티에는 후드와 전체 지퍼가 있으며 하단에는 \"BACK2 BACK\"이라는 텍스트가 인쇄되어 있습니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "gray",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "camouflage",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "three-quarter",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood",
+      "pocket",
+      "print",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:20:43.762Z"
+}

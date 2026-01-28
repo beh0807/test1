@@ -1,0 +1,60 @@
+{
+  "item_id": "11010383",
+  "name": "Academia Top",
+  "metadata": {
+    "item_id": "11010383",
+    "name": "Academia Top",
+    "release_date": "2021-08-04",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "School",
+    "game_item_id": "Item_Body_School_03_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_School_03"
+  },
+  "tags": {
+    "description": "This is a gray cable-knit cardigan sweater with red and gray trim, worn over a white collared shirt and a striped red and black tie. The sweater features a crest with a crown on the left breast.",
+    "description_ko": "흰색 칼라 셔츠와 줄무늬 빨간색 및 검은색 넥타이 위에 회색 케이블 니트 가디건 스웨터가 빨간색과 회색 트림으로 되어 있습니다. 스웨터 왼쪽 가슴에는 왕관이 있는 문장이 있습니다.",
+    "item_type": "blouse",
+    "color": "gray",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "knit"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "embroidery"
+    ],
+    "accessory": [
+      "badge",
+      "tie"
+    ],
+    "mood": [
+      "cute",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:48:24.688Z"
+}

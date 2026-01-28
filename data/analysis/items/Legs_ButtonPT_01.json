@@ -1,0 +1,73 @@
+{
+  "item_id": "11020377",
+  "name": "Gold Pearl Shorts",
+  "metadata": {
+    "item_id": "11020377",
+    "name": "Gold Pearl Shorts",
+    "release_date": "2023-07-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Marine Look",
+    "game_item_id": "Item_Legs_ButtonPT_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_ButtonPT_01"
+  },
+  "tags": {
+    "description": "These are high-waisted shorts made of a gray denim fabric, featuring a unique design with vertical rows of large, brass-colored buttons on each side. The shorts have a cuffed hem and offer a vintage military-inspired aesthetic.",
+    "description_ko": "회색 데님 원단으로 만들어진 하이웨이스트 반바지로, 양쪽에 세로로 배열된 크고 놋쇠 색상의 단추가 독특한 디자인을 가지고 있습니다. 밑단은 커프 처리되어 있으며 빈티지한 밀리터리 스타일의 미학을 제공합니다.",
+    "item_type": "shorts",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "solid",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "denim"
+    ],
+    "texture": "rigid",
+    "style": "casual",
+    "era": "retro",
+    "condition": "new",
+    "feature": [
+      "button",
+      "roll-up"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "retro",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values (style priority)"
+    },
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "discarded",
+      "value": "casual",
+      "from": "formality",
+      "reason": "not in formality.values (strict)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:23:24.527Z"
+}

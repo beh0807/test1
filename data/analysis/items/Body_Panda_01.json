@@ -1,0 +1,68 @@
+{
+  "item_id": "31010007",
+  "name": "PandaTV T-Shirt",
+  "metadata": {
+    "item_id": "31010007",
+    "name": "PandaTV T-Shirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "CN Exclusive",
+    "game_item_id": "Item_Body_Panda_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Panda_01"
+  },
+  "tags": {
+    "description": "This is a green short-sleeved t-shirt with a graphic of a panda and the words \"PANDA TV\" printed on the chest. The shirt features a gradient from green to black and has a worn texture.",
+    "description_ko": "가슴에 팬더 그림과 \"PANDA TV\"라는 글자가 프린트된 녹색 반팔 티셔츠입니다. 녹색에서 검은색으로 그라데이션이 있으며 낡은 질감이 특징입니다.",
+    "item_type": "tshirt",
+    "color": "green",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "slim",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:44:17.383Z"
+}

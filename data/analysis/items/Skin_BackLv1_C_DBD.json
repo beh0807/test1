@@ -1,0 +1,53 @@
+{
+  "item_id": "12032150",
+  "name": "\"Dead by Daylight \"\"Killer\"\" Backpack (Level 1)\"",
+  "metadata": {
+    "item_id": "12032150",
+    "name": "\"Dead by Daylight \"\"Killer\"\" Backpack (Level 1)\"",
+    "release_date": "2022-10-12",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration DEAD BY DAYLIGHT",
+    "game_item_id": "Item_Skin_BackLv1_C_DBD_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_C_DBD"
+  },
+  "tags": {
+    "description": "The backpack is dark blue and has a dark image printed on the front. The image shows a person standing in a dark forest. It looks like a futuristic item.",
+    "description_ko": "이 백팩은 짙은 파란색이며 앞면에 어두운 이미지가 인쇄되어 있습니다. 이 이미지는 어두운 숲 속에 서 있는 사람을 보여줍니다. 미래적인 아이템처럼 보입니다.",
+    "item_type": "backpack",
+    "color": "blue",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "nylon"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:32:50.090Z"
+}

@@ -1,0 +1,63 @@
+{
+  "item_id": "32030006",
+  "name": "The Last of Us Ellie's Backpack",
+  "metadata": {
+    "item_id": "32030006",
+    "name": "The Last of Us Ellie's Backpack",
+    "release_date": "2018-11-21",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Dolphin",
+    "game_item_id": "Item_Skin_BackPack_01_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackPack_01"
+  },
+  "tags": {
+    "description": "This is a worn and rugged backpack featuring a mix of gray and green tones with blue straps. It is adorned with patches and a cat-shaped keychain, suggesting a survivalist or post-apocalyptic aesthetic.",
+    "description_ko": "회색과 녹색 톤이 혼합된 낡고 튼튼한 백팩으로, 파란색 스트랩이 달려 있습니다. 패치와 고양이 모양의 열쇠고리로 장식되어 생존주의 또는 포스트 아포칼립스적인 미학을 보여줍니다.",
+    "item_type": "backpack",
+    "color": "gray",
+    "secondary_colors": [
+      "blue",
+      "green"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "patch",
+      "pocket",
+      "strap",
+      "zipper"
+    ],
+    "accessory": [
+      "badge",
+      "chain"
+    ],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:16:04.529Z"
+}

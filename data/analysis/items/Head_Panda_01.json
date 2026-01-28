@@ -1,0 +1,65 @@
+{
+  "item_id": "31060040",
+  "name": "Panda Hairband",
+  "metadata": {
+    "item_id": "31060040",
+    "name": "Panda Hairband",
+    "release_date": "2023-12-06",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2312 OES",
+    "game_item_id": "Item_Head_Panda_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Panda_01"
+  },
+  "tags": {
+    "description": "A cartoonish panda head with a bamboo stalk sits atop a horseshoe-shaped headpiece. The headpiece is black with a slightly textured finish, and the panda has a fluffy white head with black ears and eye patches.",
+    "description_ko": "만화 스타일의 판다 머리가 대나무 줄기와 함께 말굽 모양의 머리 장식 위에 놓여 있습니다. 머리 장식은 검은색이며 약간 질감이 있는 마감 처리가 되어 있고, 판다는 솜털 같은 흰색 머리에 검은색 귀와 눈 패치가 있습니다.",
+    "item_type": "headband",
+    "color": "black",
+    "secondary_colors": [
+      "green",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "mood": [
+      "playful"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "playful",
+      "from": "mood",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:12:09.047Z"
+}

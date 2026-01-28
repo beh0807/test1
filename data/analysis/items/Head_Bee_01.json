@@ -1,0 +1,53 @@
+{
+  "item_id": "11060233",
+  "name": "Stinger Sweetheart Headband",
+  "metadata": {
+    "item_id": "11060233",
+    "name": "Stinger Sweetheart Headband",
+    "release_date": "2025-05-14",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2505 Bee : Store",
+    "game_item_id": "Item_Head_Bee_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Bee_01"
+  },
+  "tags": {
+    "description": "This is a head accessory that appears to be two yellow pom-poms attached to a black headband. The pom-poms are spherical and textured, while the headband has a glossy finish.",
+    "description_ko": "이것은 검은색 머리띠에 두 개의 노란색 폼폼이 달린 머리 장신구입니다. 폼폼은 구형이고 질감이 있으며, 머리띠는 광택이 있습니다.",
+    "item_type": "headband",
+    "color": "yellow",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:48:17.261Z"
+}

@@ -1,0 +1,60 @@
+{
+  "item_id": "31080005",
+  "name": "Snow Glasses",
+  "metadata": {
+    "item_id": "31080005",
+    "name": "Snow Glasses",
+    "release_date": "2018-12-19",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "VIKENDI Marketing",
+    "game_item_id": "Item_Eyes_F_02_C",
+    "category": "Eyes",
+    "preview_category": "GLASSES",
+    "equipslot_id": "Eyes",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Eyes_F_02"
+  },
+  "tags": {
+    "description": "The image features Vikendi sunglasses with a white frame and purple-tinted lenses that reflect a mountain landscape. A purple stripe accents the top of the side arms, adding a pop of color to the design.",
+    "description_ko": "이미지에는 흰색 프레임과 산 풍경을 반사하는 보라색 색조 렌즈가 있는 Vikendi 선글라스가 있습니다. 보라색 스트라이프가 측면 암 상단을 강조하여 디자인에 색상 포인트를 더합니다.",
+    "item_type": "sunglasses",
+    "color": "purple",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "vivid",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "sports",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T18:15:22.172Z"
+}

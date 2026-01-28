@@ -1,0 +1,50 @@
+{
+  "item_id": "31070036",
+  "name": "Sandstorm Wrap Scarf",
+  "metadata": {
+    "item_id": "31070036",
+    "name": "Sandstorm Wrap Scarf",
+    "release_date": "2025-10-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2510 PHQ",
+    "game_item_id": "Item_Mask_PU_08_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_PU_08"
+  },
+  "tags": {
+    "description": "This is a dark gray cloth mask with a rough texture, wrapped multiple times to cover the face and head, with ragged edges adding to its worn appearance. It gives a sense of a survival or combat setting.",
+    "description_ko": "얼굴과 머리를 덮기 위해 여러 번 감싸진 어두운 회색 천 마스크로, 거친 질감과 닳아 보이는 가장자리가 특징입니다. 생존 또는 전투 상황의 분위기를 연출합니다.",
+    "item_type": "mask",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:15:01.526Z"
+}

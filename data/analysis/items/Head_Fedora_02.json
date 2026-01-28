@@ -1,0 +1,64 @@
+{
+  "item_id": "11060053",
+  "name": "Old Blue Eyes Fedora",
+  "metadata": {
+    "item_id": "11060053",
+    "name": "Old Blue Eyes Fedora",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #6",
+    "game_item_id": "Item_Head_Fedora_02_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_Fedora_02"
+  },
+  "tags": {
+    "description": "This is a dark brown fedora hat with a light blue band. It is a modern hat with a semi-formal style.",
+    "description_ko": "밝은 파란색 밴드가 있는 짙은 갈색 페도라 모자입니다. 세미 포멀 스타일의 현대적인 모자입니다.",
+    "item_type": "hat",
+    "color": "brown",
+    "secondary_colors": [
+      "blue"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "semi-formal",
+    "condition": "new",
+    "feature": [
+      "belt"
+    ],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:39:13.729Z"
+}

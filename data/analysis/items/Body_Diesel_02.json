@@ -1,0 +1,77 @@
+{
+  "item_id": "11010256",
+  "name": "Lunchmeat's Vest",
+  "metadata": {
+    "item_id": "11010256",
+    "name": "Lunchmeat's Vest",
+    "release_date": "2020-07-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass #8",
+    "game_item_id": "Item_Body_Diesel_02_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Outer",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Diesel_02"
+  },
+  "tags": {
+    "description": "This is a brown studded vest over a graphic t-shirt. The vest is made of leather and has a diamond-quilted pattern on the front, with spike studs on the shoulders. A chunky chain bracelet is included with the outfit.",
+    "description_ko": "그래픽 티셔츠 위에 갈색 스터드 조끼입니다. 조끼는 가죽으로 만들어졌으며 앞면에 다이아몬드 퀼트 패턴이 있고 어깨에 스파이크 스터드가 있습니다. 굵은 체인 팔찌가 의상에 포함되어 있습니다.",
+    "item_type": "tshirt",
+    "color": "brown",
+    "secondary_colors": [
+      "beige",
+      "gray"
+    ],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric",
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "button",
+      "padding",
+      "quilting",
+      "rivet"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:44:12.444Z"
+}

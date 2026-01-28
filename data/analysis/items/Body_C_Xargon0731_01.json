@@ -1,0 +1,52 @@
+{
+  "item_id": "11010087",
+  "name": "Xargon's Tank Top",
+  "metadata": {
+    "item_id": "11010087",
+    "name": "Xargon's Tank Top",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Body_C_Xargon0731_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_C_Xargon0731_01"
+  },
+  "tags": {
+    "description": "A white tank top features a graphic print of a cartoon man with sunglasses and a suit. The tank top has a classic cut with a rounded neckline and sleeveless design.",
+    "description_ko": "선글라스와 양복을 입은 만화 남자의 그래픽 프린트가 있는 흰색 탱크 탑입니다. 둥근 네크라인과 민소매 디자인의 클래식한 컷이 특징입니다.",
+    "item_type": "tanktop",
+    "color": "white",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "regular",
+    "neckline": "round-neck",
+    "sleeve": "sleeveless",
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T14:34:25.907Z"
+}

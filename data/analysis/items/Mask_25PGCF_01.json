@@ -1,0 +1,54 @@
+{
+  "item_id": "11070168",
+  "name": "PGC 2025 Veiled Guardian Mask",
+  "metadata": {
+    "item_id": "11070168",
+    "name": "PGC 2025 Veiled Guardian Mask",
+    "release_date": "2025-11-05",
+    "event_name": "esports",
+    "collection_name": "esports",
+    "comment1": "2511 PGC : Pick'em",
+    "game_item_id": "Item_Mask_25PGCF_01_C",
+    "category": "Multislot",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "Eyes",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_25PGCF_01"
+  },
+  "tags": {
+    "description": "This is a sci-fi style mask with a gold-colored front section and a black back section, featuring a honeycomb pattern on the sides. It has two curved gold tusks at the bottom and a ribbed black hose extending from the side.",
+    "description_ko": "전면이 금색이고 후면이 검은색인 공상 과학 스타일 마스크로, 측면에 벌집 무늬가 특징입니다. 하단에는 곡선 모양의 금색 엄니 두 개가 있고 측면에서 갈비뼈 모양의 검은색 호스가 뻗어 나와 있습니다.",
+    "item_type": "mask",
+    "color": "gold",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:59:56.356Z"
+}

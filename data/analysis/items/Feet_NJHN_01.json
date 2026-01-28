@@ -1,0 +1,68 @@
+{
+  "item_id": "11030406",
+  "name": "HANNI's PUBG x NewJeans Boots",
+  "metadata": {
+    "item_id": "11030406",
+    "name": "HANNI's PUBG x NewJeans Boots",
+    "release_date": "2024-06-12",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration NewJeans",
+    "game_item_id": "Item_Feet_NJHN_01_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_NJHN_01"
+  },
+  "tags": {
+    "description": "The image shows a pair of yellow boots with pink toe caps and gray platform soles. White straps are crisscrossed around the upper part of the boots, and there's a small red accent on one of the boots.",
+    "description_ko": "이미지는 분홍색 토캡과 회색 플랫폼 밑창이 있는 노란색 부츠 한 켤레를 보여줍니다. 흰색 스트랩이 부츠 윗부분에 엇갈려 있고, 부츠 중 하나에 작은 빨간색 액센트가 있습니다.",
+    "item_type": "boots",
+    "color": "yellow",
+    "secondary_colors": [
+      "gray",
+      "pink",
+      "red",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "rubber"
+    ],
+    "texture": "glossy",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "street",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:55:54.227Z"
+}

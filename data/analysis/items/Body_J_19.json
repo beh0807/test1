@@ -1,0 +1,56 @@
+{
+  "item_id": "31019956",
+  "name": "Niu Mowang's Top",
+  "metadata": {
+    "item_id": "31019956",
+    "name": "Niu Mowang's Top",
+    "release_date": "2024-02-07",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2024 SPRING FEST : OES",
+    "game_item_id": "Item_Body_J_19_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_J_19"
+  },
+  "tags": {
+    "description": "This is a long-sleeved, slim-fit shirt with a turtleneck, featuring a striking green and black geometric pattern outlined in gold. A white graphic is centered on the chest, and the shirt has white trim along the neck and hem.",
+    "description_ko": "이것은 긴팔의 슬림핏 셔츠로 터틀넥이 특징이며 금색으로 윤곽이 그려진 눈에 띄는 녹색과 검은색 기하학적 패턴이 있습니다. 흰색 그래픽이 가슴 중앙에 있고 셔츠는 목과 밑단에 흰색 트림이 있습니다.",
+    "item_type": "shirt",
+    "color": "green",
+    "secondary_colors": [
+      "black",
+      "gold",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": "turtleneck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:49:22.414Z"
+}

@@ -1,0 +1,63 @@
+{
+  "item_id": "11040169",
+  "name": "Winter Cheerleader Nails",
+  "metadata": {
+    "item_id": "11040169",
+    "name": "Winter Cheerleader Nails",
+    "release_date": "2025-03-12",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "2503 SurvivorPass : Spirit Squad",
+    "game_item_id": "Item_Hands_Diva_02_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_Diva_02"
+  },
+  "tags": {
+    "description": "The image showcases a set of pale, iridescent fingernails seemingly floating in the dark, alongside a light blue wristband. The nails are long and pointed, giving off an ethereal impression.",
+    "description_ko": "이미지는 어둠 속에 떠 있는 듯한 창백하고 무지갯빛 손톱 세트와 밝은 파란색 손목 밴드를 보여줍니다. 손톱은 길고 뾰족하며 몽환적인 느낌을 줍니다.",
+    "item_type": "wristband",
+    "color": "blue",
+    "secondary_colors": [
+      "beige"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "fantasy",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [
+      "band"
+    ],
+    "mood": [
+      "elegant",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "fantasy",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:12:58.917Z"
+}

@@ -1,0 +1,72 @@
+{
+  "item_id": "12032130",
+  "name": "Aqua Camo Backpack (Level 2)",
+  "metadata": {
+    "item_id": "12032130",
+    "name": "Aqua Camo Backpack (Level 2)",
+    "release_date": "2022-07-13",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "22 Summer",
+    "game_item_id": "Item_Skin_BackLv2_A_13_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv2_A_13"
+  },
+  "tags": {
+    "description": "This is a blue camouflage backpack with a black shiny top flap and accents. It features adjustable straps with silver buckles, multiple pockets, and a military style design.",
+    "description_ko": "검은색의 반짝이는 탑 플랩과 액센트가 있는 파란색 위장 백팩입니다. 실버 버클이 달린 조절 가능한 스트랩, 여러 개의 포켓 및 밀리터리 스타일 디자인이 특징입니다.",
+    "item_type": "backpack",
+    "color": "blue",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "bright",
+    "pattern": "camouflage",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "nylon"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "adjustable strap"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "adjustable strap",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:31:36.623Z"
+}

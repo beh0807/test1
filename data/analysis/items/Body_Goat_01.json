@@ -1,0 +1,82 @@
+{
+  "item_id": "11010498",
+  "name": "Demon Biker Top",
+  "metadata": {
+    "item_id": "11010498",
+    "name": "Demon Biker Top",
+    "release_date": "2023-03-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2303 Skin Workshop",
+    "game_item_id": "Item_Body_Goat_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "Belt",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Goat_01"
+  },
+  "tags": {
+    "description": "This is a dark goth-punk style torso armor set. It features a studded halter top with a chain detail, multiple belts with pouches and hanging chains, and spiked gauntlets.",
+    "description_ko": "어두운 고스 펑크 스타일의 몸통 갑옷 세트입니다. 체인 디테일이 있는 스터드 홀터 탑, 파우치와 체인이 달린 여러 개의 벨트, 스파이크 건틀릿이 특징입니다.",
+    "item_type": "tanktop",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "collar",
+    "sleeve": "sleeveless",
+    "material": [
+      "leather",
+      "metal"
+    ],
+    "texture": "matte",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "armored",
+      "buckle",
+      "built-in-belt",
+      "rivet",
+      "strap"
+    ],
+    "accessory": [
+      "chain"
+    ],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "belt"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "belt",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:52:47.045Z"
+}

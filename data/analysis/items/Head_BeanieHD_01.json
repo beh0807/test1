@@ -1,0 +1,71 @@
+{
+  "item_id": "11060212",
+  "name": "Astro Bunny Beanie",
+  "metadata": {
+    "item_id": "11060212",
+    "name": "Astro Bunny Beanie",
+    "release_date": "2024-09-04",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2409 Thanksgiving Day : Store",
+    "game_item_id": "Item_Head_BeanieHD_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_BeanieHD_01"
+  },
+  "tags": {
+    "description": "A futuristic gray hat with bunny ears and integrated headphones. The hat features a quilted metallic texture and neon green accents, blending sci-fi aesthetics with a playful design.",
+    "description_ko": "토끼 귀와 통합된 헤드폰이 달린 미래적인 회색 모자입니다. 모자는 퀼팅된 메탈릭 질감과 네온 그린 액센트가 특징이며, SF 미학과 장난기 넘치는 디자인이 조화를 이루고 있습니다.",
+    "item_type": "hat",
+    "color": "gray",
+    "secondary_colors": [
+      "black",
+      "green",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "cute",
+      "stylish",
+      "survival"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "headphones"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "headphones",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:47:16.819Z"
+}

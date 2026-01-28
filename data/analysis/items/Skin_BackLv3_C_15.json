@@ -1,0 +1,57 @@
+{
+  "item_id": "12032154",
+  "name": "Neymar Jr.'s Backpack (Level 3)",
+  "metadata": {
+    "item_id": "12032154",
+    "name": "Neymar Jr.'s Backpack (Level 3)",
+    "release_date": "2022-11-09",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration Neymar Jr",
+    "game_item_id": "Item_Skin_BackLv3_C_15_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv3_C_15"
+  },
+  "tags": {
+    "description": "This is a white and gold Neymar Jr. x PUBG backpack. It features a diagonal stripe design, the \"NEYMAR JR X PUBG\" logo printed on its side, and a small patch with the number \"10\" on it. The backpack has a unique silver pattern on the lower half.",
+    "description_ko": "흰색과 금색의 네이마르 주니어 x PUBG 백팩입니다. 대각선 스트라이프 디자인이 특징이며, 측면에 \"NEYMAR JR X PUBG\" 로고가 프린트되어 있고, 숫자 \"10\"이 있는 작은 패치가 있습니다. 백팩 하단에는 독특한 은색 패턴이 있습니다.",
+    "item_type": "backpack",
+    "color": "white",
+    "secondary_colors": [
+      "gold",
+      "gray"
+    ],
+    "palette": "bright",
+    "pattern": "logo",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "patch",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:33:04.351Z"
+}

@@ -1,0 +1,62 @@
+{
+  "item_id": "11030081",
+  "name": "Madsy Silent Hunter",
+  "metadata": {
+    "item_id": "11030081",
+    "name": "Madsy Silent Hunter",
+    "release_date": "2019-09-25",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "Oliver Jones Edition",
+    "game_item_id": "Item_Feet_MadsyBoxer_01_C",
+    "category": "Feet",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_MadsyBoxer_01"
+  },
+  "tags": {
+    "description": "The image showcases a pair of high-top athletic shoes, primarily beige with white accents. These shoes feature a lace-up closure and a breathable mesh-like texture, suggesting a design geared towards sports or active use.",
+    "description_ko": "이미지에는 흰색 액센트가 있는 베이지색 하이탑 운동화 한 켤레가 있습니다. 이 신발은 끈으로 묶는 스타일과 통기성이 좋은 메시와 같은 질감이 특징이며 스포츠 또는 활동적인 용도에 적합한 디자인임을 알 수 있습니다.",
+    "item_type": "pants",
+    "color": "beige",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:36:52.058Z"
+}

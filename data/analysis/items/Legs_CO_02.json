@@ -1,0 +1,55 @@
+{
+  "item_id": "11020360",
+  "name": "Breakout Pants",
+  "metadata": {
+    "item_id": "11020360",
+    "name": "Breakout Pants",
+    "release_date": "2023-04-12",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass: Bank Robber",
+    "game_item_id": "Item_Legs_CO_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_CO_02"
+  },
+  "tags": {
+    "description": "These are orange prison pants with distressed detailing, featuring tears, dirt stains, and the word \"CRIMINAL\" printed down the leg. They have a slim fit and a casual, rugged style.",
+    "description_ko": "찢어진 디테일이 돋보이는 주황색 죄수 바지로, 찢김, 흙 얼룩이 있으며 다리 아래로 \"CRIMINAL\"이라는 단어가 인쇄되어 있습니다. 슬림핏에 캐주얼하고 견고한 스타일입니다.",
+    "item_type": "pants",
+    "color": "orange",
+    "secondary_colors": [],
+    "palette": "midtone",
+    "pattern": "graphic",
+    "fit": "slim",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "street",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "torn",
+    "feature": [
+      "built-in-belt",
+      "distressed",
+      "print"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged",
+      "scary",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:22:24.913Z"
+}

@@ -1,0 +1,60 @@
+{
+  "item_id": "11050097",
+  "name": "Peppermint Heavy Fur Coat",
+  "metadata": {
+    "item_id": "11050097",
+    "name": "Peppermint Heavy Fur Coat",
+    "release_date": "2019-11-20",
+    "event_name": "store_exclusive",
+    "collection_name": "anniversary",
+    "comment1": "Christmas 2019",
+    "game_item_id": "Item_Jacket_Fur_03_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Fur_03"
+  },
+  "tags": {
+    "description": "This is a red and white striped fur coat with a fluffy white collar. The coat is open at the front and has long sleeves.",
+    "description_ko": "이것은 푹신한 흰색 칼라가 있는 빨간색과 흰색 줄무늬 모피 코트입니다. 코트는 앞면이 열려 있고 긴 소매가 있습니다.",
+    "item_type": "coat",
+    "color": "red",
+    "secondary_colors": [
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": "regular",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fur"
+    ],
+    "texture": "fluffy",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:20:50.290Z"
+}

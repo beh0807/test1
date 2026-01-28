@@ -1,0 +1,56 @@
+{
+  "item_id": "31070015",
+  "name": "FaceIt Global Summit Mask",
+  "metadata": {
+    "item_id": "31070015",
+    "name": "FaceIt Global Summit Mask",
+    "release_date": "2019-03-27",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "",
+    "game_item_id": "Item_Mask_F_05_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_F_05"
+  },
+  "tags": {
+    "description": "The facemask has a camouflage pattern in beige, gray and black colors with orange trims, and features a Faceit Summit patch. It appears to be made of fabric, providing a blend of style and protection.",
+    "description_ko": "이 마스크는 베이지색, 회색, 검은색 카무플라주 패턴에 오렌지색 트림이 있으며, Faceit Summit 패치가 특징입니다. 패브릭 소재로 만들어져 스타일과 보호 기능을 모두 제공합니다.",
+    "item_type": "facemask",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "gray"
+    ],
+    "palette": "muted",
+    "pattern": "camouflage",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T18:13:56.498Z"
+}

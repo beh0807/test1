@@ -1,0 +1,64 @@
+{
+  "item_id": "11030194",
+  "name": "Pathfinder's Shoes",
+  "metadata": {
+    "item_id": "11030194",
+    "name": "Pathfinder's Shoes",
+    "release_date": "2021-04-28",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Discovery",
+    "game_item_id": "Item_Feet_Butcher_04_C",
+    "category": "Feet",
+    "preview_category": "FEET",
+    "equipslot_id": "Feet",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Feet_Butcher_04"
+  },
+  "tags": {
+    "description": "A pair of worn, dark brown leather boots with visible eyelets and thick gray socks extending from the top. The boots appear aged and distressed, suggesting a vintage or utilitarian style.",
+    "description_ko": "눈에 띄는 아일렛과 두꺼운 회색 양말이 위로 삐져나온 한 켤레의 낡은 짙은 갈색 가죽 부츠입니다. 부츠는 오래되고 낡아 보이며 빈티지 또는 실용적인 스타일을 연상시킵니다.",
+    "item_type": "boots",
+    "color": "brown",
+    "secondary_colors": [
+      "gray"
+    ],
+    "palette": "muted",
+    "pattern": "solid",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "vintage",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "lace"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "plain",
+      "rugged",
+      "survival"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "vintage",
+      "from": "mood",
+      "to": "era",
+      "reason": "value in era.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:43:18.497Z"
+}

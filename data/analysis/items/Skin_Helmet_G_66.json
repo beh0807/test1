@@ -1,0 +1,59 @@
+{
+  "item_id": "12031197",
+  "name": "Astro Bunny - Helmet (Level 3)",
+  "metadata": {
+    "item_id": "12031197",
+    "name": "Astro Bunny - Helmet (Level 3)",
+    "release_date": "2024-09-04",
+    "event_name": "store",
+    "collection_name": "anniversary",
+    "comment1": "2409 Thanksgiving Day : Store",
+    "game_item_id": "Item_Skin_Helmet_G_66_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_G_66"
+  },
+  "tags": {
+    "description": "This is a purple and white Level 3 helmet from PUBG, with a futuristic sci-fi style, featuring a black visor and bunny ears. It has neon green accents on the sides and chin.",
+    "description_ko": "이것은 PUBG의 보라색과 흰색 레벨 3 헬멧으로, 미래적인 공상 과학 스타일이며, 검은색 바이저와 토끼 귀가 특징입니다. 측면과 턱에 네온 그린 액센트가 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "purple",
+    "secondary_colors": [
+      "black",
+      "gray",
+      "green",
+      "white"
+    ],
+    "palette": "bright",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "sci-fi",
+    "era": "futuristic",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "armored",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:18:47.422Z"
+}

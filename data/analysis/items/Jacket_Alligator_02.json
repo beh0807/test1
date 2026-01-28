@@ -1,0 +1,82 @@
+{
+  "item_id": "11050298",
+  "name": "Blood Hunter Longcoat",
+  "metadata": {
+    "item_id": "11050298",
+    "name": "Blood Hunter Longcoat",
+    "release_date": "2024-01-10",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2401 Eclipse",
+    "game_item_id": "Item_Jacket_Alligator_02_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_Alligator_02"
+  },
+  "tags": {
+    "description": "This is a black leather coat with red accents and a red fur collar. The coat has diamond-shaped patterns and metal spikes along the front edges, giving it a punk and edgy appearance.",
+    "description_ko": "검은색 가죽 코트로, 붉은색 포인트와 붉은색 털 칼라가 특징입니다. 코트 앞쪽 가장자리를 따라 다이아몬드 모양 패턴과 금속 스파이크가 있어 펑크하고 엣지있는 느낌을 줍니다.",
+    "item_type": "coat",
+    "color": "black",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "dark",
+    "pattern": "other",
+    "fit": "long",
+    "neckline": "collar",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fur",
+      "leather",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "horror",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "buckle"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "edgy",
+      "rugged"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "spike"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "goth",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "moved",
+      "value": "horror",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    },
+    {
+      "action": "proposed",
+      "value": "spike",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:31:13.014Z"
+}

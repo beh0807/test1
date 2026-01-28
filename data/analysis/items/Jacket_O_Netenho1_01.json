@@ -1,0 +1,66 @@
+{
+  "item_id": "11050032",
+  "name": "netenho1's Hoodie",
+  "metadata": {
+    "item_id": "11050032",
+    "name": "netenho1's Hoodie",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Jacket_O_Netenho1_01_C",
+    "category": "Jacket",
+    "preview_category": "OUTER",
+    "equipslot_id": "Outer",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Jacket_O_Netenho1_01"
+  },
+  "tags": {
+    "description": "This is a black hoodie with red accents on the cuffs and hem. It features a white square patch on the chest with a stylized red \"N\" logo. The hoodie has a zipper closure and a hood.",
+    "description_ko": "커프스와 밑단에 빨간색 액센트가 있는 검은색 후드티입니다. 가슴에는 스타일리시한 빨간색 \"N\" 로고가 있는 흰색 사각형 패치가 있습니다. 후드티는 지퍼 잠금과 후드가 있습니다.",
+    "item_type": "jacket",
+    "color": "black",
+    "secondary_colors": [
+      "red",
+      "white"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": "hood",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "hood",
+      "patch",
+      "pocket",
+      "zipper"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:17:00.518Z"
+}

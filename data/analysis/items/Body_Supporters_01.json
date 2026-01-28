@@ -1,0 +1,63 @@
+{
+  "item_id": "11010273",
+  "name": "Los Leones Lions Away Jersey",
+  "metadata": {
+    "item_id": "11010273",
+    "name": "Los Leones Lions Away Jersey",
+    "release_date": "2020-10-21",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "Baseball",
+    "game_item_id": "Item_Body_Supporters_01_C",
+    "category": "Body",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_Supporters_01"
+  },
+  "tags": {
+    "description": "This is a cropped baseball shirt with white and red stripes and red sleeves. It has a large red letter 'L' on the chest and the number '31' on the left side.",
+    "description_ko": "흰색과 빨간색 줄무늬와 빨간색 소매가 있는 크롭 야구 셔츠입니다. 가슴에는 큰 빨간색 'L' 글자가 있고 왼쪽에는 숫자 '31'이 있습니다.",
+    "item_type": "shirt",
+    "color": "white",
+    "secondary_colors": [
+      "red"
+    ],
+    "palette": "bright",
+    "pattern": "stripe",
+    "fit": "cropped",
+    "neckline": "v-neck",
+    "sleeve": "short-sleeve",
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "button",
+      "patch"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "comfortable",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "casual",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:44:48.699Z"
+}

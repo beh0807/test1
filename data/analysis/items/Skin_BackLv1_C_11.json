@@ -1,0 +1,71 @@
+{
+  "item_id": "12032244",
+  "name": "Siren's Backpack (Level 1)",
+  "metadata": {
+    "item_id": "12032244",
+    "name": "Siren's Backpack (Level 1)",
+    "release_date": "2025-01-15",
+    "event_name": "",
+    "collection_name": "",
+    "comment1": "2501 Spring Fest : Stepup",
+    "game_item_id": "Item_Skin_BackLv1_C_11_C",
+    "category": "EquipSkin",
+    "preview_category": "BACKPACK",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_BackLv1_C_11"
+  },
+  "tags": {
+    "description": "This is a white backpack that looks like a gift box, with a distinctive pattern in silver and a decorative white cloth accent that gives it an elegant appearance. The bag has a small flower attachment on the top left.",
+    "description_ko": "선물 상자처럼 보이는 흰색 백팩으로, 은색의 독특한 패턴과 장식적인 흰색 천 장식이 우아한 느낌을 줍니다. 가방 상단 왼쪽에는 작은 꽃 장식이 달려 있습니다.",
+    "item_type": "backpack",
+    "color": "white",
+    "secondary_colors": [
+      "silver"
+    ],
+    "palette": "pastel",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "strap",
+      "zipper"
+    ],
+    "accessory": [
+      "scarf"
+    ],
+    "mood": [
+      "comfortable",
+      "cute",
+      "elegant",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "accessory": [
+      "flower"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "proposed",
+      "value": "flower",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T17:38:32.647Z"
+}

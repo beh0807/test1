@@ -1,0 +1,55 @@
+{
+  "item_id": "12031194",
+  "name": "Ali the Fox Jimmy - Helmet (Level 1)",
+  "metadata": {
+    "item_id": "12031194",
+    "name": "Ali the Fox Jimmy - Helmet (Level 1)",
+    "release_date": "2024-08-07",
+    "event_name": "",
+    "collection_name": "collab",
+    "comment1": "Collaboration AliTheFox",
+    "game_item_id": "Item_Skin_Helmet_Biker_A_34_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_Biker_A_34"
+  },
+  "tags": {
+    "description": "The item is a cartoonish yellow helmet designed like a chick, complete with a beak, eye, and pink cheek designs. The inside has ear coverings and is green with a cartoon pattern.",
+    "description_ko": "이 아이템은 만화 스타일의 노란색 헬멧으로, 병아리처럼 디자인되었으며 부리, 눈, 핑크색 볼 디자인이 특징입니다. 내부는 귀덮개가 있고 만화 패턴이 있는 녹색입니다.",
+    "item_type": "helmet",
+    "color": "yellow",
+    "secondary_colors": [
+      "green"
+    ],
+    "palette": "bright",
+    "pattern": "graphic",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "smooth",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "padding"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:18:37.381Z"
+}

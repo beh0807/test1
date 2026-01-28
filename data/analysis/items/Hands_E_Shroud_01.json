@@ -1,0 +1,59 @@
+{
+  "item_id": "11040009",
+  "name": "shroud's Tactical Gloves",
+  "metadata": {
+    "item_id": "11040009",
+    "name": "shroud's Tactical Gloves",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Hands_E_Shroud_01_C",
+    "category": "Hands",
+    "preview_category": "HANDS",
+    "equipslot_id": "Hands",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Hands_E_Shroud_01"
+  },
+  "tags": {
+    "description": "These are black and white gloves with light blue accents, designed for hand protection. They feature knuckle padding, a wrist strap, and a logo on the back of the hand.",
+    "description_ko": "손 보호를 위해 디자인된 검정색과 흰색 장갑으로, 하늘색 액센트가 있습니다. 너클 패딩, 손목 스트랩, 손등에 로고가 특징입니다.",
+    "item_type": "gloves",
+    "color": "black",
+    "secondary_colors": [
+      "blue",
+      "gray",
+      "white"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "smooth",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "padding",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "rugged",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:03:41.451Z"
+}

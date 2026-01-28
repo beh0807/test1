@@ -1,0 +1,72 @@
+{
+  "item_id": "11020044",
+  "name": "Xargon's Skirt",
+  "metadata": {
+    "item_id": "11020044",
+    "name": "Xargon's Skirt",
+    "release_date": "2018-01-01",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Legs_J_Xargon0731_01_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_J_Xargon0731_01"
+  },
+  "tags": {
+    "description": "This is a white miniskirt with diagonal black and yellow stripes. The skirt has two buttons on the side and is made of a slightly rough-looking material, giving it a worn appearance.",
+    "description_ko": "흰색 미니스커트로 대각선으로 검은색과 노란색 줄무늬가 있습니다. 스커트 옆면에는 단추가 두 개 달려 있고 약간 거칠어 보이는 소재로 만들어져 있어 낡은 느낌을 줍니다.",
+    "item_type": "skirt",
+    "color": "white",
+    "secondary_colors": [
+      "black",
+      "yellow"
+    ],
+    "palette": "midtone",
+    "pattern": "stripe",
+    "material": [
+      "fabric"
+    ],
+    "texture": "rough",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "button"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "fit",
+      "reason": "not in fit.values (strict)"
+    },
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "neckline",
+      "reason": "not in neckline.values (strict)"
+    },
+    {
+      "action": "discarded",
+      "value": "null",
+      "from": "sleeve",
+      "reason": "not in sleeve.values (strict)"
+    }
+  ],
+  "analyzedAt": "2026-01-25T15:03:55.683Z"
+}

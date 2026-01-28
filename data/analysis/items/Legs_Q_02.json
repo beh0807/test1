@@ -1,0 +1,64 @@
+{
+  "item_id": "11020059",
+  "name": "Tri-Color Snow Pants",
+  "metadata": {
+    "item_id": "11020059",
+    "name": "Tri-Color Snow Pants",
+    "release_date": "2018-12-19",
+    "event_name": "survivorpass_exclusive",
+    "collection_name": "pass",
+    "comment1": "SURVIVOR PASS VIKENDI (PC)",
+    "game_item_id": "Item_Legs_Q_02_C",
+    "category": "Legs",
+    "preview_category": "LEGS",
+    "equipslot_id": "Legs",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Legs_Q_02"
+  },
+  "tags": {
+    "description": "These are a pair of rugged, dirty cargo pants. They have a beige/gray upper portion with blue accents at the waist and lower leg. The pants feature prominent black knee pads and multiple cargo pockets.",
+    "description_ko": "이것은 튼튼하고 더러워진 카고 바지입니다. 상단은 베이지색/회색이며 허리 및 하단 다리 부분에 파란색 액센트가 있습니다. 바지는 눈에 띄는 검은색 무릎 패드와 여러 개의 카고 포켓이 특징입니다.",
+    "item_type": "cargo-pants",
+    "color": "beige",
+    "secondary_colors": [
+      "black",
+      "blue",
+      "red"
+    ],
+    "palette": "midtone",
+    "pattern": "colorblock",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal",
+      "nylon",
+      "rubber"
+    ],
+    "texture": "rough",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "dirty",
+    "feature": [
+      "armored",
+      "buckle",
+      "padding",
+      "pocket",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "combat",
+      "edgy",
+      "rugged",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T15:04:44.001Z"
+}

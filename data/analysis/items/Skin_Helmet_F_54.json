@@ -1,0 +1,59 @@
+{
+  "item_id": "12031213",
+  "name": "Make Love Not War - Helmet (Level 2)",
+  "metadata": {
+    "item_id": "12031213",
+    "name": "Make Love Not War - Helmet (Level 2)",
+    "release_date": "2025-02-12",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2502 Valentine : Store",
+    "game_item_id": "Item_Skin_Helmet_F_54_C",
+    "category": "EquipSkin",
+    "preview_category": "HELMET",
+    "equipslot_id": "",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.gear",
+    "item_type": "gear",
+    "base_name": "Skin_Helmet_F_54"
+  },
+  "tags": {
+    "description": "A light green level 3 combat helmet with floral and portrait-like print, featuring tan straps with gold buckles.",
+    "description_ko": "밝은 녹색 레벨 3 전투 헬멧으로, 플로럴 및 초상화 같은 프린트가 특징이며, 황갈색 스트랩과 금색 버클이 있습니다.",
+    "item_type": "combat-helmet",
+    "color": "green",
+    "secondary_colors": [
+      "orange",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "palette": "pastel",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric",
+      "metal"
+    ],
+    "texture": "glossy",
+    "style": "military",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "print",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "combat",
+      "stylish",
+      "survival"
+    ]
+  },
+  "analyzedAt": "2026-01-25T17:19:44.165Z"
+}

@@ -1,0 +1,54 @@
+{
+  "item_id": "11070051",
+  "name": "Hold Out Shemagh",
+  "metadata": {
+    "item_id": "11070051",
+    "name": "Hold Out Shemagh",
+    "release_date": "2020-01-22",
+    "event_name": "survivorpass",
+    "collection_name": "pass",
+    "comment1": "Survivor Pass# 6",
+    "game_item_id": "Item_Mask_Durar_01_C",
+    "category": "Mask",
+    "preview_category": "MASK",
+    "equipslot_id": "Mask",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Mask_Durar_01"
+  },
+  "tags": {
+    "description": "The gray mask features a delicate floral pattern with black tulip outlines, creating a stylish and elegant appearance. It seems to be made of a soft, lightweight fabric.",
+    "description_ko": "섬세한 꽃무늬가 돋보이는 회색 마스크는 검은색 튤립 윤곽선으로 세련되고 우아한 느낌을 줍니다. 부드럽고 가벼운 원단으로 제작된 것으로 보입니다.",
+    "item_type": "mask",
+    "color": "gray",
+    "secondary_colors": [],
+    "palette": "muted",
+    "pattern": "floral",
+    "fit": null,
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "soft",
+    "style": "casual",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "normal",
+    "feature": [
+      "print"
+    ],
+    "accessory": [
+      "scarf"
+    ],
+    "mood": [
+      "comfortable",
+      "elegant",
+      "plain",
+      "stylish"
+    ]
+  },
+  "analyzedAt": "2026-01-25T16:52:40.245Z"
+}

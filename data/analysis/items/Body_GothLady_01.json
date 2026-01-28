@@ -1,0 +1,85 @@
+{
+  "item_id": "11010519",
+  "name": "Pastel Goth Top",
+  "metadata": {
+    "item_id": "11010519",
+    "name": "Pastel Goth Top",
+    "release_date": "2023-05-17",
+    "event_name": "store",
+    "collection_name": "",
+    "comment1": "2305 PastelGoth",
+    "game_item_id": "Item_Body_GothLady_01_C",
+    "category": "Multislot",
+    "preview_category": "TORSO",
+    "equipslot_id": "Torso",
+    "constraint_slotnames_block": "Hands",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Body_GothLady_01"
+  },
+  "tags": {
+    "description": "This is a pink long-sleeve top with a turtleneck. It features a black lace bralette with leather straps and a heart-shaped cutout on the chest. The sleeves end in thumb-hole cuffs and one wrist features a leather bracelet.",
+    "description_ko": "터틀넥이 있는 핑크색 긴팔 탑입니다. 가슴에 하트 모양 컷아웃과 가죽 스트랩이 있는 블랙 레이스 브라렛이 특징입니다. 소매는 엄지손가락 구멍 커프로 끝나고 한쪽 손목에는 가죽 팔찌가 있습니다.",
+    "item_type": "blouse",
+    "color": "pink",
+    "secondary_colors": [
+      "black"
+    ],
+    "palette": "pastel",
+    "pattern": "solid",
+    "fit": "slim",
+    "neckline": "turtleneck",
+    "sleeve": "long-sleeve",
+    "material": [
+      "fabric",
+      "leather"
+    ],
+    "texture": "soft",
+    "style": "goth",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "new",
+    "feature": [
+      "buckle",
+      "lace",
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "comfortable",
+      "cute",
+      "edgy",
+      "stylish"
+    ]
+  },
+  "proposed_tags": {
+    "feature": [
+      "cutout"
+    ],
+    "accessory": [
+      "bracelet"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "discarded",
+      "value": "lace",
+      "from": "material",
+      "reason": "not in material.values (strict)"
+    },
+    {
+      "action": "proposed",
+      "value": "cutout",
+      "from": "feature",
+      "reason": "new value for flexible field"
+    },
+    {
+      "action": "proposed",
+      "value": "bracelet",
+      "from": "accessory",
+      "reason": "new value for flexible field"
+    }
+  ],
+  "analyzedAt": "2026-01-25T14:53:22.711Z"
+}

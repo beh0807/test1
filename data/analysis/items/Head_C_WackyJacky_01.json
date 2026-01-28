@@ -1,0 +1,64 @@
+{
+  "item_id": "11060020",
+  "name": "WackyJacky101's Hat",
+  "metadata": {
+    "item_id": "11060020",
+    "name": "WackyJacky101's Hat",
+    "release_date": "2018-11-21",
+    "event_name": "",
+    "collection_name": "streamer",
+    "comment1": "TBR",
+    "game_item_id": "Item_Head_C_WackyJacky_01_C",
+    "category": "Head",
+    "preview_category": "HEAD",
+    "equipslot_id": "Head",
+    "constraint_slotnames_block": "",
+    "constraint_slotnames_hide": "",
+    "analytic_category": "skin.costume",
+    "item_type": "costume",
+    "base_name": "Head_C_WackyJacky_01"
+  },
+  "tags": {
+    "description": "This is a black baseball cap with a flat gray brim and a silver logo on the front. The cap has a sporty, street style and appears to be in worn condition.",
+    "description_ko": "검은색 야구 모자로, 평평한 회색 챙과 앞면에 은색 로고가 있습니다. 스포티하고 스트리트 스타일이며 마모된 상태로 보입니다.",
+    "item_type": "cap",
+    "color": "black",
+    "secondary_colors": [
+      "gray",
+      "silver"
+    ],
+    "palette": "dark",
+    "pattern": "logo",
+    "fit": "regular",
+    "neckline": null,
+    "sleeve": null,
+    "material": [
+      "fabric"
+    ],
+    "texture": "matte",
+    "style": "sports",
+    "era": "modern",
+    "formality": "informal",
+    "condition": "worn",
+    "feature": [
+      "strap"
+    ],
+    "accessory": [],
+    "mood": [
+      "active",
+      "edgy",
+      "rugged",
+      "stylish"
+    ]
+  },
+  "normalization_log": [
+    {
+      "action": "moved",
+      "value": "sports",
+      "from": "mood",
+      "to": "style",
+      "reason": "value in style.values"
+    }
+  ],
+  "analyzedAt": "2026-01-25T16:37:28.364Z"
+}
